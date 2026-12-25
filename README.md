@@ -1,3 +1,13 @@
+# SILR × EnJade · M1 珞石 H1 四路并行推演
+
+**[先看四格同步视频](./m1/evidence/four_worlds.mp4)**　·　[H1 抓取全景](./m1/evidence/H1.mp4)　·　[结果、代码与复跑说明](./m1/README.md)　·　[下载 M1 审核包](https://github.com/perfect668/first-step/raw/refs/heads/main/M1_review.zip)
+
+[![两路保持、持布左移和立即松开](./m1/evidence/low_25.png)](./m1/evidence/four_worlds.mp4)
+
+H1 右臂将方巾一角抬高 5 cm 和 8 cm 后，分别将当时的布形同步给四个 EnJade 副本。两路保持的逐点偏差为零，左移带动 A 角移动 5 cm，松开后 A 角回到桌面附近。换位复测通过，推演前后原场景状态一致。仅验证仿真推演。
+
+---
+
 # SILR × EnJade · M0 官方 Franka 首折
 
 **平台验收通过。** 在一张 NVIDIA L40 上，按 B=1、4、8 的顺序运行官方单臂首折，然后用新进程复跑 B=1。14 条轨迹均完成 600 步，通过官方搬运检查，全部数组有限。该实验使用固定初态和同一控制器，只检验官方基线能否运行、回放、复跑和并行。没有评估 SILR 折叠精度、MPPI、视觉策略或真机。

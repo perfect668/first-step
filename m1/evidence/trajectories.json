@@ -1,0 +1,9 @@
+{
+  "source.npz": "1ca727f3cbceff5e6f9050c94b2a398cf70c637cfe22c2d481ee0b0ad8a327fd",
+  "mesh.npz": "8638e692895fcdf32d1e766be34866dfe847bd33c5b95dc625fb943f8996ad16",
+  "model.npz": "b4d40651e2e30e6f03610a04d00b69f6f6afe65a37c6c89ba462bab12be22faa",
+  "low_normal.npz": "fede68d01f4a4bad2a6c8835ae88dd58bd72da521e44bb6e13ea36a3d1bff368",
+  "low_swapped.npz": "0e26e72ec62f8c5817b7ed422e45594b53811d04e729b414a7b702f7e0081c7b",
+  "high_normal.npz": "f198d3f8519d4bafc45dea698012447f884633facb1e7a0ec21078a8d4242773",
+  "high_swapped.npz": "2657b3c27e51c0ff22f27b320d569ffed05b0db9c1fc915c8a82dc1273c79662"
+}

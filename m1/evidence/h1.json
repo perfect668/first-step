@@ -1,0 +1,208 @@
+{
+  "stage_ends": {
+    "dry_A_to_B": 240,
+    "dry_return": 480,
+    "miss_approach": 552,
+    "miss_close": 612,
+    "miss_lift": 672,
+    "open_return": 732,
+    "approach": 828,
+    "close": 888,
+    "lift": 960,
+    "hold": 996,
+    "lift_more": 1044,
+    "hold_high": 1080
+  },
+  "arm_joint_order": [
+    "AR5-5_07R_joint_1",
+    "AR5-5_07R_joint_2",
+    "AR5-5_07R_joint_3",
+    "AR5-5_07R_joint_4",
+    "AR5-5_07R_joint_5",
+    "AR5-5_07R_joint_6",
+    "AR5-5_07R_joint_7"
+  ],
+  "joint_bounds_rad": [
+    [
+      -3.106686068549906,
+      3.106686068549906
+    ],
+    [
+      -2.094395102393195,
+      2.094395102393195
+    ],
+    [
+      -3.106686068549906,
+      3.106686068549906
+    ],
+    [
+      -1.047197551196598,
+      2.530727415391778
+    ],
+    [
+      -3.106686068549906,
+      3.106686068549906
+    ],
+    [
+      -1.047197551196598,
+      1.047197551196598
+    ],
+    [
+      -1.570796326794897,
+      1.570796326794897
+    ]
+  ],
+  "min_margin_rad": [
+    1.6845095333328461,
+    0.4742870738197291,
+    0.5488033658973137,
+    0.2661047902056821,
+    2.577419875981549,
+    0.8402897355915337,
+    0.07252852265574017
+  ],
+  "speed_limits_rad_s": [
+    3.490658503988659,
+    3.490658503988659,
+    4.71238898038469,
+    5.235987755982989,
+    4.1887902047863905,
+    4.1887902047863905,
+    4.1887902047863905
+  ],
+  "max_abs_rad_s": [
+    0.58955665299528,
+    0.9963625598357639,
+    0.4579181436062463,
+    1.372672988799577,
+    0.530701540695897,
+    0.5695890669498493,
+    0.6978417712810892
+  ],
+  "max_speed_ratio": 0.2854368477172011,
+  "slider_speed_m_s": 0.07047388888888916,
+  "max_xyz_error_m": 9.94881647394524e-09,
+  "max_angle_error_rad": 2.92327999323983e-09,
+  "urdf": "/root/gpufree-data/CareSpace/assets/h1/controller07.urdf",
+  "urdf_sha256": "8a16426d8f4ada4bf1042418ac8a2d229d110e5ffc8327e382e0131b0e7c4b39",
+  "reference_sha256": "f033514557d161a6db7b475b282c56d24c1e36b6a26d3c4c7b49d4cf266ae212",
+  "mesh_sha256": {
+    "mesh/01_saddle_p02.stl": "5efb4640af277d438a8fd89ee1fbc53bb01312ce3d17df5ef6fb6ad9d87bd875",
+    "mesh/02_pilot_p02.stl": "3091f826bcb4b925e16f7f26f115621dc40e1302c0c23816444830f8cddbaffd",
+    "mesh/ar5-5_07l_base.stl": "8353ab853fb0855cdcf4b9718057a64a04d3d184320403d2881d9f979f25634a",
+    "mesh/ar5-5_07l_link1.stl": "4f9558775d32684ae66199a4217426922485b04365a89e5c3c11988f444be945",
+    "mesh/ar5-5_07l_link2.stl": "7ad609b658a84b964d487640d6fddde836d8d7cddec5682344fa1ff5ee6128bf",
+    "mesh/ar5-5_07l_link3.stl": "691610ba9b02d74496da7702821e6cf4ae5d2975f935f17df899ed84c904fd33",
+    "mesh/ar5-5_07l_link4.stl": "105717aaa4f7e59cb349c3b1bc491305955820b80360de133ffc938423e30981",
+    "mesh/ar5-5_07l_link5.stl": "08356726ace5be1dc8e97e55380212745dac1ea027edc948f36dc6423b7298c0",
+    "mesh/ar5-5_07l_link6.stl": "fe14c2aa45f77ad9cff50c5d163cddf4865e704971e7092d468040640e8088b9",
+    "mesh/ar5-5_07l_link7.stl": "0ebde0ca7c8ab54490036e91a211583547807985691c28bd1c84fac98f9ae78c",
+    "mesh/ar5-5_07r_base.stl": "fccb5e85cbed32430d4cca938a72e89ee7af4ab672791b2871dbc641bf014205",
+    "mesh/ar5-5_07r_link1.stl": "053c88c9b1c47ab3388aaa15941d72c9e55d1cefcd4373bde5e00bb142757d5e",
+    "mesh/ar5-5_07r_link2.stl": "05e16b4cca0f3d646e3ec846980e5c186c12fff9ec7165950fdda5ee3e4bc5d2",
+    "mesh/ar5-5_07r_link3.stl": "c31992b84ba11b99673dff636ed7946db3ea641ae713fa8b258993a1e3bed47f",
+    "mesh/ar5-5_07r_link4.stl": "4c479cc181e368685c1f0eaa3e11e1d67b980128d69f2f9730b01efff8614ab0",
+    "mesh/ar5-5_07r_link5.stl": "2c0427c56fdec7b27c90c98cb0f5b02a7dc7e29ed929704f93d1f7ac5f2dd633",
+    "mesh/ar5-5_07r_link6.stl": "2ce67a0978edac8e21dee70d9b1d32295ea9462bd5b2e948378474dda224d50d",
+    "mesh/ar5-5_07r_link7.stl": "5d97ed78145fd542ab663aaa21bac701bb9441b20b1f461f97e5e1915825ded2",
+    "mesh/base_link_case.stl": "fccd1cfaad1d9f4a79398f118956a0d0c26dd3af58de58d8e3a9cde1d325f47d",
+    "mesh/base_link_panel.stl": "2b604034acc69d1c9adbd701efc4c6456690311ac373db54566b92e6e8ac4cb5",
+    "mesh/calf.stl": "54179add96d1587624eeaf4a56d4ac2f8a610e25ab989763c3c2ecd80c7747c5",
+    "mesh/chest.stl": "a8c276e78473a2c6651f319d4ef7995ef20497c8719e3da3b1dc60533cb15683",
+    "mesh/head_link_case.stl": "b924bcbafd6ba3b30f24dc951f904b6cb0a62f4c756ec56c145f827f4b67adbd",
+    "mesh/head_link_panel.stl": "ed3aab3db9b227a8cc5586758bde83a15725b97e5a58102f69dfcba47b9a850c",
+    "mesh/hub.stl": "ecc2ddc52dc35a706c46c453f8a6d1646a1ef0813748f73ef5e491ea078f547c",
+    "mesh/l_gripper_base.stl": "0b839dc0bcb7d94e3422c74f6396b54a0441ba4836448ab5586e7f372d1bdbf3",
+    "mesh/l_gripper_link1.stl": "1d3cc57085b4a8321df4631bb2285d72765384d6fcbe3717cf6b2612884bd879",
+    "mesh/l_gripper_link2.stl": "e7d8743cdfc833df7af64167b02e5df9c32e8ba01278217f9734c551909eb800",
+    "mesh/neck.stl": "e97f82193a1dc9af9f62cd3e32d37b8cde14a89fc0c7b4ed02db1dbd493df8a2",
+    "mesh/r_gripper_base.stl": "0b839dc0bcb7d94e3422c74f6396b54a0441ba4836448ab5586e7f372d1bdbf3",
+    "mesh/r_gripper_link1.stl": "1d3cc57085b4a8321df4631bb2285d72765384d6fcbe3717cf6b2612884bd879",
+    "mesh/r_gripper_link2.stl": "e7d8743cdfc833df7af64167b02e5df9c32e8ba01278217f9734c551909eb800",
+    "mesh/thigh.stl": "25ceba59d8a413eb8d3abefc9d53082b41da5dcaf19431ed4befeb09555175cc",
+    "mesh/tyre.stl": "35fd1db34d137091ce1e28116657073b7ceafa671ef876580c6dd7e7b005a071",
+    "mesh/waist.stl": "9f165726b88ede8eb28312c87a53849804a91df7b4ae46d1f315c2cc8f857d98"
+  },
+  "flange_ref_error_m": {
+    "R": 2.974110841161678e-07,
+    "L": 4.0074486149293864e-07
+  },
+  "flange_to_R_tcp": [
+    [
+      -3.608562227150236e-12,
+      -0.7071067811865476,
+      -0.7071067811865476,
+      0.0
+    ],
+    [
+      -3.6086218606017512e-12,
+      0.7071067811865474,
+      -0.7071067811865476,
+      0.0
+    ],
+    [
+      1.0,
+      2.6461606676182162e-17,
+      -5.1034142734565816e-12,
+      0.13839999999999997
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "flange_to_tip": [
+    [
+      0.7071067811865475,
+      -0.7071067811865476,
+      6.727879229715253e-18,
+      9.284473337007047e-19
+    ],
+    [
+      0.7071067811865476,
+      0.7071067811865474,
+      1.0877762162119766e-19,
+      1.5011311783725277e-20
+    ],
+    [
+      2.544726075666099e-17,
+      2.6461606676182162e-17,
+      1.0,
+      0.15640000000000007
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "fixed_home": {
+    "Calf_joint": -3.169381793152151e-06,
+    "Thigh_joint": -1.570797119140345,
+    "Waist_joint": -3.961727241440189e-06,
+    "Chest_joint": -1.584690896576076e-06,
+    "Neck_joint": -0.01016072422866826,
+    "Head_joint": 0.06428765399724941,
+    "AR5-5_07L_joint_1": -0.0003683151787579586,
+    "AR5-5_07L_joint_2": 1.570796326794896,
+    "AR5-5_07L_joint_3": -1.570796566479395,
+    "AR5-5_07L_joint_4": 2.007697064896545,
+    "AR5-5_07L_joint_5": -4.793689962142629e-07,
+    "AR5-5_07L_joint_6": 2.97208777652843e-05,
+    "AR5-5_07L_joint_7": -4.793689962142629e-07,
+    "L_gripper_joint1": 0.032,
+    "L_gripper_joint2": 0.032,
+    "AR5-5_07R_joint_1": 0.0003687146529214705,
+    "AR5-5_07R_joint_2": 1.570795328109488,
+    "AR5-5_07R_joint_3": 1.570796326794897,
+    "AR5-5_07R_joint_4": 2.007699461741526,
+    "AR5-5_07R_joint_5": 1.29429628977851e-05,
+    "AR5-5_07R_joint_6": 3.091930025581996e-05,
+    "AR5-5_07R_joint_7": -1.198422490535657e-06,
+    "R_gripper_joint1": 0.032,
+    "R_gripper_joint2": 0.032
+  }
+}

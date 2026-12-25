@@ -1,0 +1,22 @@
+{
+  "gpu": "NVIDIA L40",
+  "driver": "580.126.09",
+  "scope": "NVML v2 used, all processes, excludes driver reserved, includes source",
+  "start_utc": "2026-12-25T08:40:21.222147+00:00",
+  "command": [
+    "/root/gpufree-data/silr-enjade/enjade/.build-env/bin/python",
+    "-u",
+    "/root/gpufree-data/silr-enjade/first-step/m1/simulate.py",
+    "/root/gpufree-data/silr-enjade/results/m1_20261225T084018Z_iYz5oT"
+  ],
+  "cwd": "/root/gpufree-data/silr-enjade",
+  "exit": 0,
+  "sample_target_ms": 5,
+  "samples": 1166,
+  "timed_samples": 167,
+  "max_interval_ms": 47.49302286654711,
+  "baseline_MiB": 134.1875,
+  "peak_MiB": 1127.5,
+  "timed_peak_MiB": 1127.5,
+  "process_s": 5.988565458916128
+}

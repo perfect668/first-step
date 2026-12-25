@@ -1,0 +1,11 @@
+RESULTS /root/gpufree-data/silr-enjade/results/m1_20261225T084018Z_iYz5oT
+H1 path 1081 angles and rates OK
+low [('hold', 0.0, 50.75), ('repeat', 0.0, 50.75), ('left', 50.0, 50.75), ('open', -4.896, 0.75)] 0.0 0.0 {'physics': {'sync_ms': {'p50': 2.613926772028208, 'p95': 2.753190463408828}, 'batch_25_ms': {'p50': 42.87529503926635, 'p95': 43.825978226959705}, 'combined_ms': {'p50': 45.557874254882336, 'p95': 46.44190249964595}}, 'control': {'sync_ms': {'p50': 2.5805444456636906, 'p95': 2.691951859742403}, 'batch_25_ms': {'p50': 34.362164326012135, 'p95': 34.513020515441895}, 'combined_ms': {'p50': 36.957602482289076, 'p95': 37.154883379116654}}}
+high [('hold', 0.0, 80.75), ('repeat', 0.0, 80.75), ('left', 50.0, 80.75), ('open', -12.753, 0.751)] 0.0 0.0 None
+DONE /root/gpufree-data/silr-enjade/results/m1_20261225T084018Z_iYz5oT
+
+{'gpu': 'NVIDIA L40', 'driver': '580.126.09', 'scope': 'NVML v2 used, all processes, excludes driver reserved, includes source', 'start_utc': '2026-12-25T08:40:21.222147+00:00', 'command': ['/root/gpufree-data/silr-enjade/enjade/.build-env/bin/python', '-u', '/root/gpufree-data/silr-enjade/first-step/m1/simulate.py', '/root/gpufree-data/silr-enjade/results/m1_20261225T084018Z_iYz5oT'], 'cwd': '/root/gpufree-data/silr-enjade', 'exit': 0, 'sample_target_ms': 5, 'samples': 1166, 'timed_samples': 167, 'max_interval_ms': 47.49302286654711, 'baseline_MiB': 134.1875, 'peak_MiB': 1127.5, 'timed_peak_MiB': 1127.5, 'process_s': 5.988565458916128}
+low two synchronized batches, all 4 clocks x 25 ticks, hold and swap PASS
+high two synchronized batches, all 4 clocks x 25 ticks, hold and swap PASS
+PASS including raw trajectories
+EXIT=0

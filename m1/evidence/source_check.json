@@ -1,0 +1,17 @@
+{
+  "status": {
+    "remaining": 0,
+    "completed": 1080,
+    "error": 0,
+    "failed_frame": 0
+  },
+  "max_pin_error_mm": 3.703479154782932e-06,
+  "miss_lift_A_delta_mm": 0.0,
+  "A_heights_mm": [
+    0.7499656639993191,
+    50.74996501207352,
+    80.74996620416641
+  ],
+  "distinct_observations": true,
+  "solver_steps_per_branch": 25
+}
