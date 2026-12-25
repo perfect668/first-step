@@ -1,0 +1,12 @@
+pilot,version,height_m,release_m,arc_steps,ticks,phase,outcome,final_cm,cloth_cm2
+1,m2-rule-1,0.18,0.005,88,1195,settle,settle_timeout,,
+2,m2-rule-1,0.206,0.004,88,1195,settle,settle_timeout,,
+3,m2-rule-1,0.155,0.007,88,514,lower,ik_not_converged,,
+4,m2-rule-1,0.191,0.01,66,1085,settle,settle_timeout,,
+5,m2-rule-1,0.2,0.006,112,1280,settle,episode_timeout,,
+6,m2-rule-1,0.176,0.004,88,1195,settle,settle_timeout,,
+7,m2-rule-1,0.181,0.003,88,1195,settle,settle_timeout,,
+8,m2-rule-1,0.182,0.008,78,1145,settle,settle_timeout,,
+9,m2-rule-1,0.175,0.007,100,1255,settle,settle_timeout,,
+10,m2-rule-1,0.17,0.004,80,1155,settle,settle_timeout,,
+11,m2-rule-2,0.17,0.004,80,795,,passed,0.6272261624212135,1.2123462263692528

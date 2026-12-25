@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/root/gpufree-data/silr-enjade/first-step/m2/fold.py", line 155, in run_one
+    joints, grip.T, res = solve(robot, p, yaw, gap, scene, joints, grip.width)
+                          ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/gpufree-data/silr-enjade/first-step/m2/fold.py", line 46, in solve
+    q, tip = robot.solve(goal, seed)
+             ~~~~~~~~~~~^^^^^^^^^^^^
+  File "/root/gpufree-data/silr-enjade/first-step/m1/h1.py", line 121, in solve
+    raise ValueError(f"unreachable pose {target[:3,3]} residual {e}")
+ValueError: unreachable pose [ 0.55069416 -0.06663656  1.211551  ] residual [-2.79852264e-06 -2.74508968e-06 -3.23465699e-11 -1.08434652e-05
+  1.10617704e-05 -2.92569781e-05]

@@ -1,0 +1,21 @@
+Initial five cases = results/m2_20261225T090511Z_z4KpTr
+One-command rerun = results/m2_20261225T091212Z_Rkm6TC
+bash first-step/m2/run.sh
+Full trajectory files in rerun vs initial SHA-256 manifest
+mesh.npz: OK
+rot_minus/trajectory.npz: OK
+rot_plus/trajectory.npz: OK
+standard/trajectory.npz: OK
+x_minus/trajectory.npz: OK
+x_plus/trajectory.npz: OK
+5/5 identical actions.csv
+5/5 identical states.csv
+5/5 identical physics.csv
+5/5 identical windows.csv
+5/5 identical passive.csv
+standard 796 frames [0.627226, 1.212346] verified
+x_plus 796 frames [0.079138, 0.748226] verified
+x_minus 796 frames [0.029587, 0.633844] verified
+rot_plus 796 frames [0.151873, 1.253848] verified
+rot_minus 871 frames [0.294619, 1.561193] verified
+Audit passed. Task successes 5/5. Raw arrays included: True

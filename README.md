@@ -1,3 +1,13 @@
+# SILR × EnJade · M2 珞石 H1 单臂对角折叠
+
+**[完整折叠视频](./m2/evidence/standard/fold.mp4)**　·　[五组回放、结果与复跑说明](./m2/README.md)　·　[整布错位图](./m2/evidence/alignment.png)　·　[下载 M2 审核包](https://github.com/perfect668/first-step/raw/refs/heads/main/M2_review.zip)
+
+[![标准摆法松开并撤手后，两角相距 0.627 cm](./m2/evidence/standard/fold_795.png)](./m2/evidence/standard/fold.mp4)
+
+H1 右臂使用相同规则在五种开发摆法下从空爪完成折叠。五组松爪落稳后的角距均小于 2 cm，布边仍有局部错位。规则直接读取仿真布点，尚未加入 MPPI 或视觉。
+
+---
+
 # SILR × EnJade · M1 珞石 H1 四路并行推演
 
 **[先看四格同步视频](./m1/evidence/four_worlds.mp4)**　·　[H1 抓取全景](./m1/evidence/H1.mp4)　·　[结果、代码与复跑说明](./m1/README.md)　·　[下载 M1 审核包](https://github.com/perfect668/first-step/raw/refs/heads/main/M1_review.zip)
