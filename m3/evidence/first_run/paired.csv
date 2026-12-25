@@ -1,0 +1,11 @@
+scenario,case,direct,mppi,direct_recovery,mppi_recovery,direct_steps,mppi_steps,delta_pre_cm,delta_pre_cm2,delta_pre_over20,delta_open_cm,delta_open_cm2,delta_open_over20,delta_final_cm,delta_final_cm2,delta_final_over20,delta_recover_steps,delta_decision_p50_ms
+normal,standard,True,False,not_applied,not_applied,,,,,,,,,,,,,172.11345629766583
+normal,x_plus,True,False,not_applied,not_applied,,,,,,,,,,,,,171.68312426656485
+normal,x_minus,True,False,not_applied,not_applied,,,,,,,,,,,,,173.63835591822863
+normal,rot_plus,True,False,not_applied,not_applied,,,,,,,,,,,,,172.2925011999905
+normal,rot_minus,True,False,not_applied,not_applied,,,,,,,,,,,,,169.47403363883495
+push,standard,True,False,recovered,no_increase,1,,,,,,,,,,,,173.19136438891292
+push,x_plus,True,False,recovered,recovered,1,1,,,,,,,,,,0,172.14634595438838
+push,x_minus,True,False,recovered,no_increase,1,,,,,,,,,,,,174.36855752021074
+push,rot_plus,True,False,recovered,no_increase,1,,,,,,,,,,,,172.64869855716825
+push,rot_minus,True,False,recovered,no_increase,1,,,,,,,,,,,,175.22025620564818

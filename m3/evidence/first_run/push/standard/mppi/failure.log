@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/root/gpufree-data/silr-enjade/first-step/m3/episode.py", line 97, in run_one
+    cmd,path,timing,cmds,bundle,raw=decide(obs,grip,stage,robot,scene,cfg,planner,rng,k)
+                                    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/gpufree-data/silr-enjade/first-step/m3/execution.py", line 100, in decide
+    cmds,bundle,stats=planner.decide(obs,grip,stage,rng,k)
+                      ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/gpufree-data/silr-enjade/first-step/m3/planner.py", line 125, in decide
+    ab,tip,mse,sync_ms=self.candidates(obs.points,grip,cmds,moves,order,audit)
+                       ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/gpufree-data/silr-enjade/first-step/m3/planner.py", line 105, in candidates
+    check(not status["error"] and status["completed"]==(h+1)*self.sub,status)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/gpufree-data/silr-enjade/first-step/m1/cloth.py", line 12, in check
+    raise RuntimeError(str(detail))
+RuntimeError: {'completed': 23, 'error': 5, 'worlds': [{'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 1, 'completed': 23, 'error': 5, 'failed_frame': 24}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}]}

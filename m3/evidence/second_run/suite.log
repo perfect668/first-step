@@ -1,0 +1,26 @@
+control_check 3.9 667.5 standard [0, 22, 44] pre 0.0003295557802139778 final 0.6272261624212135 mse 1.2123462263692528 steps 159 None None
+tests 5.7 4339.5 self checks passed 3.469446951953614e-18 0.0 0.0 0.0 1.375357081234684
+normal/standard/direct 3.86 707.5 standard [0, 22, 44] pre 0.0003295557802139778 final 0.6272261624212135 mse 1.2123462263692528 steps 159 None None
+normal/standard/mppi 23.81 3695.5 standard [0, 22, 44] pre 0.028899683278234386 final 1.7416419878963152 mse 3.195695465022512 steps 189 None None
+push/standard/direct 3.86 677.5 standard [0, 22, 44] pre 0.003323875024199231 final 0.16126293590063878 mse 2.8052322265549163 steps 163 None None
+push/standard/mppi 23.04 3583.5 standard [0, 22, 44] pre 0.0822851005104357 final 0.46802764174780714 mse 4.985619982204541 steps 186 None None
+normal/x_plus/direct 3.99 721.5 x_plus [0, 22, 44] pre 0.002409716346858169 final 0.07913798105425779 mse 0.7482257710995999 steps 159 None None
+normal/x_plus/mppi 24.01 3837.5 x_plus [0, 22, 44] pre 0.12827757220077438 final 1.3581313592966289 mse 2.8001969183677047 steps 207 None None
+push/x_plus/direct 4.33 767.5 x_plus [0, 22, 44] pre 0.00027420667247757925 final 0.6094665867389306 mse 1.8093520653899968 steps 192 None None
+push/x_plus/mppi 22.99 3755.5 x_plus [0, 22, 44] pre 0.0323741946687278 final 1.5555541438922633 mse 4.324697957898798 steps 159 None None
+normal/x_minus/direct 3.88 705.5 x_minus [0, 22, 44] pre 0.00015833316458515047 final 0.02958701395760918 mse 0.6338438475693713 steps 159 None None
+normal/x_minus/mppi 27.16 3949.5 x_minus [0, 22, 44] pre 0.23371520054910194 final 1.1423358188449741 mse 3.622583933955507 steps 159 None None
+push/x_minus/direct 4.17 657.5 x_minus [0, 22, 44] pre 0.0005905910566553974 final 1.775190094432479 mse 1.9426215253284247 steps 175 None None
+push/x_minus/mppi 27.3 3901.5 x_minus [0, 22, 44] pre 0.24357600856648884 final None mse None steps 279 settle settle_timeout
+normal/rot_plus/direct 4.38 721.5 rot_plus [0, 22, 44] pre 0.002206781478910369 final 0.15187262572250132 mse 1.25384771805168 steps 159 None None
+normal/rot_plus/mppi 25.97 3837.5 rot_plus [0, 22, 44] pre 0.12365273407803781 final 0.12655053374034828 mse 2.71839262237603 steps 159 None None
+push/rot_plus/direct 4.45 673.5 rot_plus [0, 22, 44] pre 0.003928403952501752 final 0.2278905491512518 mse 1.5491668313278286 steps 159 None None
+push/rot_plus/mppi 25.6 3787.5 rot_plus [0, 22, 44] pre 0.1314660619080208 final 0.8974714278716699 mse 2.86008569145022 steps 159 None None
+normal/rot_minus/direct 4.9 659.5 rot_minus [0, 22, 44] pre 0.0009788171725782788 final 0.2946188715944519 mse 1.5611932158087476 steps 174 None None
+normal/rot_minus/mppi 16.18 3567.5 rot_minus [0, 22, 44] pre None final None mse None steps 77 carry unreachable pose [ 0.48539461 -0.14588266 1.32277498] residual [-1.56415210e-05 -5.92921391e-06 2.40297826e-09 -2.
+push/rot_minus/direct 5.06 715.5 rot_minus [0, 22, 44] pre 0.0005102131535258695 final 0.4742613261188963 mse 1.6888025020978994 steps 203 None None
+push/rot_minus/mppi 27.58 3829.5 rot_minus [0, 22, 44] pre 0.1566241132034337 final None mse None steps 279 settle settle_timeout
+bench_64 7.32 3553.5 K 64 wall_ms [374.12, 344.85, 359.11, 341.65, 357.03, 333.3]
+bench_128 8.93 3613.5 K 128 wall_ms [646.08, 622.58, 615.45, 620.28, 610.64, 617.33]
+bench_256 12.13 3545.5 K 256 wall_ms [1335.83, 1279.58, 1189.67, 1162.94, 1180.87, 1181.95]
+20 episodes and three single-decision benchmarks finished

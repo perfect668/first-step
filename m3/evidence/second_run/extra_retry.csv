@@ -1,0 +1,2 @@
+scenario,case,step,route,initial_error,retry_error,diagnostic_error,diagnostic_weight,delta_mm
+normal,x_minus,110,15,5,5,0,0.0025309177603840814,0.03189007647947624

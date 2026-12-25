@@ -1,0 +1,12 @@
+{
+  "gpu": "NVIDIA L40",
+  "driver": "580.126.09",
+  "scope": "NVML v2 used, entire card, 5ms target, excludes reserved, no rendering",
+  "started": "2026-12-25T09:55:48.680852+00:00",
+  "samples": 1531,
+  "elapsed_s": 7.832847013138235,
+  "exit": 0,
+  "max_gap_ms": 61.93314213305712,
+  "baseline_MiB": 136.1875,
+  "peak_MiB": 3571.5
+}

@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/root/gpufree-data/silr-enjade/first-step/m3/episode.py", line 120, in run_one
+    raise ValueError(timing["failed"])
+ValueError: unreachable pose [ 0.48539461 -0.14588266 1.32277498] residual [-1.56415210e-05 -5.92921391e-06 2.40297826e-09 -2.34040485e-05 6.17481372e-05 -2.77915617e-05]

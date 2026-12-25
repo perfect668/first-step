@@ -1,0 +1,355 @@
+{
+  "case": "standard",
+  "shift_x_m": 0,
+  "angle_deg": 0,
+  "captured": [
+    0,
+    22,
+    44
+  ],
+  "kept": false,
+  "pre_cm": null,
+  "final_cm": null,
+  "cloth_cm2": null,
+  "controls": 109,
+  "ticks": 545,
+  "success": false,
+  "failure": "{'completed': 23, 'error': 5, 'worlds': [{'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 1, 'completed': 23, 'error': 5, 'failed_frame': 24}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}]}",
+  "failure_phase": "align",
+  "last_window": null,
+  "events": {
+    "grasp": {
+      "tick": 135,
+      "T": [
+        [
+          -1.1865402487301772e-12,
+          0.9999999999999998,
+          6.73558912675019e-13,
+          0.2399999946269339
+        ],
+        [
+          0.9999999999999998,
+          1.1865064863935845e-12,
+          2.0233308308308706e-12,
+          -0.3757142722630932
+        ],
+        [
+          2.0234446165680346e-12,
+          6.735430262844384e-13,
+          -0.9999999999999998,
+          0.0007499825687484751
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "width_m": 0.001,
+      "ids": [
+        0,
+        22,
+        44
+      ],
+      "local_m": [
+        [
+          -0.014285713431792076,
+          8.631132147281997e-12,
+          1.690472025133035e-08
+        ],
+        [
+          2.427280598678088e-12,
+          8.648082250304015e-12,
+          2.452749114923954e-11
+        ],
+        [
+          0.014285713436646637,
+          8.66503233058692e-12,
+          1.6904778060779217e-08
+        ]
+      ]
+    }
+  },
+  "max_pin_error_mm": 2.0983964032897295e-05,
+  "status": {
+    "remaining": 0,
+    "completed": 545,
+    "error": 0,
+    "failed_frame": 0
+  },
+  "max_speed_ratio": 0.23065994891280733,
+  "min_margin_rad": 0.08080420937369448,
+  "max_fk_error": 8.597310585667373e-09,
+  "elapsed_s": 19.732792234048247,
+  "mode": "mppi",
+  "condition": "push",
+  "seed": 20261225,
+  "K": 32,
+  "batch": 32,
+  "decisions": 82,
+  "fallbacks": 0,
+  "push": {
+    "recovery": "no_increase",
+    "steps": null,
+    "start": 175,
+    "end": 190,
+    "pre_cm": 42.20455629250554,
+    "end_cm": 42.07294239212188,
+    "ids": [
+      460,
+      461,
+      482,
+      483
+    ],
+    "direction_m": [
+      -0.04242640371017914,
+      0.042426410032206326,
+      0.0
+    ],
+    "initial_patch": [
+      [
+        0.5260403752326965,
+        -0.10183729976415634,
+        0.0007499673520214856
+      ],
+      [
+        0.5403256416320801,
+        -0.1016688346862793,
+        0.0007499833591282368
+      ],
+      [
+        0.5258730053901672,
+        -0.0875529870390892,
+        0.0007499833591282368
+      ],
+      [
+        0.5401577353477478,
+        -0.08738533407449722,
+        0.0007499674102291465
+      ]
+    ],
+    "actual_m": [
+      [
+        -0.04242640733718872,
+        0.04242641106247902,
+        0.0
+      ],
+      [
+        -0.04242640733718872,
+        0.04242641106247902,
+        0.0
+      ],
+      [
+        -0.04242640733718872,
+        0.04242641106247902,
+        0.0
+      ],
+      [
+        -0.04242640733718872,
+        0.04242641106247902,
+        0.0
+      ]
+    ],
+    "B_mm": 60.00000329319577,
+    "target_error_m": 2.8673849780081813e-08
+  },
+  "clocks": {
+    "completed": 23,
+    "error": 5,
+    "worlds": [
+      {
+        "remaining": 0,
+        "completed": 25,
+        "error": 0,
+        "failed_frame": 0
+      },
+      {
+        "remaining": 0,
+        "completed": 25,
+        "error": 0,
+        "failed_frame": 0
+      },
+      {
+        "remaining": 0,
+        "completed": 25,
+        "error": 0,
+        "failed_frame": 0
+      },
+      {
+        "remaining": 0,
+        "completed": 25,
+        "error": 0,
+        "failed_frame": 0
+      },
+      {
+        "remaining": 0,
+        "completed": 25,
+        "error": 0,
+        "failed_frame": 0
+      },
+      {
+        "remaining": 0,
+        "completed": 25,
+        "error": 0,
+        "failed_frame": 0
+      },
+      {
+        "remaining": 0,
+        "completed": 25,
+        "error": 0,
+        "failed_frame": 0
+      },
+      {
+        "remaining": 0,
+        "completed": 25,
+        "error": 0,
+        "failed_frame": 0
+      },
+      {
+        "remaining": 0,
+        "completed": 25,
+        "error": 0,
+        "failed_frame": 0
+      },
+      {
+        "remaining": 0,
+        "completed": 25,
+        "error": 0,
+        "failed_frame": 0
+      },
+      {
+        "remaining": 0,
+        "completed": 25,
+        "error": 0,
+        "failed_frame": 0
+      },
+      {
+        "remaining": 0,
+        "completed": 25,
+        "error": 0,
+        "failed_frame": 0
+      },
+      {
+        "remaining": 0,
+        "completed": 25,
+        "error": 0,
+        "failed_frame": 0
+      },
+      {
+        "remaining": 0,
+        "completed": 25,
+        "error": 0,
+        "failed_frame": 0
+      },
+      {
+        "remaining": 0,
+        "completed": 25,
+        "error": 0,
+        "failed_frame": 0
+      },
+      {
+        "remaining": 0,
+        "completed": 25,
+        "error": 0,
+        "failed_frame": 0
+      },
+      {
+        "remaining": 0,
+        "completed": 25,
+        "error": 0,
+        "failed_frame": 0
+      },
+      {
+        "remaining": 0,
+        "completed": 25,
+        "error": 0,
+        "failed_frame": 0
+      },
+      {
+        "remaining": 0,
+        "completed": 25,
+        "error": 0,
+        "failed_frame": 0
+      },
+      {
+        "remaining": 0,
+        "completed": 25,
+        "error": 0,
+        "failed_frame": 0
+      },
+      {
+        "remaining": 0,
+        "completed": 25,
+        "error": 0,
+        "failed_frame": 0
+      },
+      {
+        "remaining": 0,
+        "completed": 25,
+        "error": 0,
+        "failed_frame": 0
+      },
+      {
+        "remaining": 0,
+        "completed": 25,
+        "error": 0,
+        "failed_frame": 0
+      },
+      {
+        "remaining": 0,
+        "completed": 25,
+        "error": 0,
+        "failed_frame": 0
+      },
+      {
+        "remaining": 1,
+        "completed": 23,
+        "error": 5,
+        "failed_frame": 24
+      },
+      {
+        "remaining": 0,
+        "completed": 25,
+        "error": 0,
+        "failed_frame": 0
+      },
+      {
+        "remaining": 0,
+        "completed": 25,
+        "error": 0,
+        "failed_frame": 0
+      },
+      {
+        "remaining": 0,
+        "completed": 25,
+        "error": 0,
+        "failed_frame": 0
+      },
+      {
+        "remaining": 0,
+        "completed": 25,
+        "error": 0,
+        "failed_frame": 0
+      },
+      {
+        "remaining": 0,
+        "completed": 25,
+        "error": 0,
+        "failed_frame": 0
+      },
+      {
+        "remaining": 0,
+        "completed": 25,
+        "error": 0,
+        "failed_frame": 0
+      },
+      {
+        "remaining": 0,
+        "completed": 25,
+        "error": 0,
+        "failed_frame": 0
+      }
+    ]
+  }
+}

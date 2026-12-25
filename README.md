@@ -1,3 +1,13 @@
+# SILR × EnJade · M3 规则引导的 MPPI 对角折叠
+
+**[正常折叠同步视频](./m3/evidence/media/normal.mp4)**　·　**[推移 6 cm 同步视频](./m3/evidence/media/push.mp4)**　·　[结果、分析和复跑命令](./m3/README.md)　·　[20 回合明细](./m3/evidence/results.csv)　·　[下载 M3 审核包](https://github.com/perfect668/first-step/raw/refs/heads/main/M3_review.zip)
+
+[![左侧为 M2，右侧为规则加 MPPI。四个红点受到横向推移](./m3/evidence/media/push_190.png)](./m3/evidence/media/push.mp4)
+
+在五种开发摆法上，规则组正常和受扰各成功 5 次，加入 MPPI 后分别成功 4 次和 3 次。七对共同落稳的回合中，MPPI 的整布误差均更大，中位决策耗时增加约 172 至 174 ms。本轮只测 H1 右臂仿真。
+
+---
+
 # SILR × EnJade · M2 珞石 H1 单臂对角折叠
 
 **[完整折叠视频](./m2/evidence/standard/fold.mp4)**　·　[五组回放、结果与复跑说明](./m2/README.md)　·　[整布错位图](./m2/evidence/alignment.png)　·　[下载 M2 审核包](https://github.com/perfect668/first-step/raw/refs/heads/main/M2_review.zip)

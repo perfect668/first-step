@@ -1,0 +1,54 @@
+{
+  "parent": "af0f7e31f0fee59a2a1dd838030be87d7fe176b4",
+  "experiment": "M3-H1-v3",
+  "retry_capacity": 524288,
+  "retry_cache": 2097152,
+  "seed": 20261225,
+  "K": 32,
+  "batch": 32,
+  "horizon": 5,
+  "sigma_m": 0.005,
+  "temperature": 0.08,
+  "workspace_min_m": [
+    0.17,
+    -0.565,
+    0
+  ],
+  "workspace_max_m": [
+    0.73,
+    0.085,
+    0.3
+  ],
+  "inset_m": 0.02,
+  "table_margin_m": 0.005,
+  "cost": {
+    "ab": 1,
+    "table": 50,
+    "limit": 20,
+    "action": 10,
+    "height": 2,
+    "terminal": 1
+  },
+  "push": {
+    "after_step": 35,
+    "tick": 175,
+    "arc_done": 8,
+    "ids": [
+      460,
+      461,
+      482,
+      483
+    ],
+    "meters": 0.06,
+    "ticks": 15,
+    "direction": "initial A-to-B rotated +90 deg",
+    "profile": "quintic smoothstep"
+  },
+  "bench_K": [
+    64,
+    128,
+    256
+  ],
+  "bench_repeats": 5,
+  "diagnostic_step": 35
+}

@@ -1,0 +1,69 @@
+{
+  "version": "m2-rule-2",
+  "baseline": "bd89dbe98dfb9f1b13f2c2efb70ad6c52b775bc8",
+  "enjade": "8d4b3c334b4d2cdac0c2012a9de39143db673485",
+  "cases": [
+    [
+      "standard",
+      0,
+      0
+    ],
+    [
+      "x_plus",
+      0.02,
+      0
+    ],
+    [
+      "x_minus",
+      -0.02,
+      0
+    ],
+    [
+      "rot_plus",
+      0,
+      5
+    ],
+    [
+      "rot_minus",
+      0,
+      -5
+    ]
+  ],
+  "seed_rad": [
+    -0.75,
+    -1.7,
+    0.88,
+    2.26,
+    0.29,
+    0.45,
+    -0.43
+  ],
+  "hover_m": 0.075,
+  "arc_height_m": 0.17,
+  "release_height_m": 0.004,
+  "withdraw_m": 0.07,
+  "steps": {
+    "approach": 18,
+    "close": 9,
+    "arc": 80,
+    "align": 6,
+    "open": 8,
+    "withdraw": 14
+  },
+  "max_step_m": 0.016,
+  "max_turn_rad": 0.06,
+  "settle": {
+    "window_controls": 12,
+    "min_wait_controls": 24,
+    "max_wait_controls": 144,
+    "limits": {
+      "rms_extent_mm": 1.2,
+      "max_extent_mm": 7.5,
+      "corner_extent_mm": 1.5,
+      "distance_range_mm": 1.0,
+      "rms_speed_mm_s": 10.0
+    }
+  },
+  "episode_cap_controls": 310,
+  "corner_limit_cm": 2
+}

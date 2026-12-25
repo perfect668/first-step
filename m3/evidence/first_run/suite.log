@@ -1,0 +1,26 @@
+control_check 3.87 681.5 standard [0, 22, 44] pre 0.0003295557802139778 final 0.6272261624212135 mse 1.2123462263692528 steps 159 None None
+tests 5.75 4353.5 self checks passed 3.469446951953614e-18 0.0 0.0 0.0 1.375357081234684
+normal/standard/direct 3.84 721.5 standard [0, 22, 44] pre 0.0003295557802139778 final 0.6272261624212135 mse 1.2123462263692528 steps 159 None None
+normal/standard/mppi 18.43 3629.5 standard [0, 22, 44] pre None final None mse None steps 98 arc {'completed': 22, 'error': 5, 'worlds': [{'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remainin
+push/standard/direct 3.94 773.5 standard [0, 22, 44] pre 0.003323875024199231 final 0.16126293590063878 mse 2.8052322265549163 steps 163 None None
+push/standard/mppi 21.05 3551.5 standard [0, 22, 44] pre None final None mse None steps 109 align {'completed': 23, 'error': 5, 'worlds': [{'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remai
+normal/x_plus/direct 3.89 685.5 x_plus [0, 22, 44] pre 0.002409716346858169 final 0.07913798105425779 mse 0.7482257710995999 steps 159 None None
+normal/x_plus/mppi 20.86 3593.5 x_plus [0, 22, 44] pre None final None mse None steps 109 align {'completed': 20, 'error': 5, 'worlds': [{'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaini
+push/x_plus/direct 4.27 731.5 x_plus [0, 22, 44] pre 0.00027420667247757925 final 0.6094665867389306 mse 1.8093520653899968 steps 192 None None
+push/x_plus/mppi 21.01 3639.5 x_plus [0, 22, 44] pre None final None mse None steps 109 align {'completed': 23, 'error': 5, 'worlds': [{'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaini
+normal/x_minus/direct 3.85 775.5 x_minus [0, 22, 44] pre 0.00015833316458515047 final 0.02958701395760918 mse 0.6338438475693713 steps 159 None None
+normal/x_minus/mppi 21.4 3555.5 x_minus [0, 22, 44] pre None final None mse None steps 109 align {'completed': 20, 'error': 5, 'worlds': [{'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remain
+push/x_minus/direct 4.02 695.5 x_minus [0, 22, 44] pre 0.0005905910566553974 final 1.775190094432479 mse 1.9426215253284247 steps 175 None None
+push/x_minus/mppi 21.2 3603.5 x_minus [0, 22, 44] pre None final None mse None steps 109 align {'completed': 20, 'error': 5, 'worlds': [{'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remain
+normal/rot_plus/direct 3.81 741.5 rot_plus [0, 22, 44] pre 0.002206781478910369 final 0.15187262572250132 mse 1.25384771805168 steps 159 None None
+normal/rot_plus/mppi 20.83 3521.5 rot_plus [0, 22, 44] pre None final None mse None steps 109 align {'completed': 20, 'error': 5, 'worlds': [{'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remai
+push/rot_plus/direct 3.78 659.5 rot_plus [0, 22, 44] pre 0.003928403952501752 final 0.2278905491512518 mse 1.5491668313278286 steps 159 None None
+push/rot_plus/mppi 18.5 3565.5 rot_plus [0, 22, 44] pre None final None mse None steps 98 arc {'completed': 24, 'error': 5, 'worlds': [{'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remainin
+normal/rot_minus/direct 4.17 709.5 rot_minus [0, 22, 44] pre 0.0009788171725782788 final 0.2946188715944519 mse 1.5611932158087476 steps 174 None None
+normal/rot_minus/mppi 13.85 3617.5 rot_minus [0, 22, 44] pre None final None mse None steps 77 carry unreachable pose [ 0.48539461 -0.14588266 1.32277498] residual [-1.56415210e-05 -5.92921391e-06 2.40297826e-09 -2.
+push/rot_minus/direct 4.41 765.5 rot_minus [0, 22, 44] pre 0.0005102131535258695 final 0.4742613261188963 mse 1.6888025020978994 steps 203 None None
+push/rot_minus/mppi 21.31 3543.5 rot_minus [0, 22, 44] pre None final None mse None steps 109 align {'completed': 20, 'error': 5, 'worlds': [{'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'rema
+bench_64 6.14 3593.5 K 64 wall_ms [335.21, 310.53, 320.75, 330.86, 308.84, 309.04]
+bench_128 7.87 3525.5 K 128 wall_ms [610.76, 593.36, 585.72, 585.64, 594.25, 584.72]
+bench_256 11.21 3585.5 K 256 wall_ms [1185.32, 1142.11, 1158.19, 1146.05, 1142.2, 1140.03]
+20 episodes and three single-decision benchmarks finished
