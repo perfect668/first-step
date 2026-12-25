@@ -1,0 +1,13 @@
+{
+  "batch": 1,
+  "warm_steps": 240,
+  "mode": "concurrent",
+  "independent": false,
+  "state": {
+    "remaining": 0,
+    "completed": 890,
+    "error": 0,
+    "failed_frame": 0
+  },
+  "max_spread_m": 0.0
+}

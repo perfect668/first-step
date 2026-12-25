@@ -1,3 +1,13 @@
+# SILR × EnJade · M4 珞石 H1 床边铺被仿真
+
+**[主场景同步视频](./m4/evidence/media/settle.mp4)**　·　**[假人碰撞开关对照](./m4/evidence/media/support.mp4)**　·　[灰白格病号服](./m4/evidence/media/gown.png)　·　[右臂预抓位](./m4/evidence/media/reach.png)　·　[结果和复跑命令](./m4/README.md)　·　[下载 M4 审核包](https://github.com/perfect668/first-step/raw/refs/heads/main/M4_review.zip)
+
+[![1.80 米被子从空中落到颈部，床尾最低点低于垫面约 13.9 厘米](./m4/evidence/media/S0.png)](./m4/evidence/media/settle.mp4)
+
+沿用 CareSpace 的 XYY.00 床、仰卧假人和 H1。被子在重力和接触下落稳，近侧小腿投影覆盖 100%，面部露出。三次独立重建得到相同的 S0。右臂在 7 个被边点上方通过静态预抓位检查。实际抓取留待 M5。
+
+---
+
 # SILR × EnJade · M3 规则引导的 MPPI 对角折叠
 
 **[正常折叠同步视频](./m3/evidence/media/normal.mp4)**　·　**[推移 6 cm 同步视频](./m3/evidence/media/push.mp4)**　·　[结果、分析和复跑命令](./m3/README.md)　·　[20 回合明细](./m3/evidence/results.csv)　·　[下载 M3 审核包](https://github.com/perfect668/first-step/raw/refs/heads/main/M3_review.zip)

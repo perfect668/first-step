@@ -1,0 +1,19 @@
+{
+  "trial": "reset2",
+  "steps": 120,
+  "seconds": 1.0,
+  "rebuild_steps": 1440,
+  "start_mm": 0.0,
+  "start_velocity_error_mm_s": 0.0,
+  "start_coverage": 1.0,
+  "end_coverage": 1.0,
+  "near_end_rms_mm": 0.5614616870880127,
+  "near_end_max_mm": 1.9848896265029907,
+  "near_peak_mm": 1.9848896265029907,
+  "end_rms_mm_s": 3.402235984802246,
+  "end_peak_mm_s": 44.09294509887695,
+  "rms_mm_s": 3.3388259410858154,
+  "max_mm_s": 54.12534713745117,
+  "rms_extent_mm": 0.6610924601554871,
+  "max_extent_mm": 3.191240072250366
+}
