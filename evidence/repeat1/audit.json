@@ -1,0 +1,51 @@
+[
+  {
+    "world": 0,
+    "file": "results/m0_20261225T081056674040Z/repeat1/0/trajectory.npz",
+    "sha256": "a4b4e8fe4b1c4b2f8017cbbab25509fab704822e44adf15feab4ed7356a48c7b",
+    "arrays": {
+      "q": {
+        "shape": [
+          601,
+          1979,
+          3
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "bitwise_equal_B1": true,
+        "max_abs_diff_B1": 0.0
+      },
+      "pose": {
+        "shape": [
+          601,
+          10,
+          12
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "bitwise_equal_B1": true,
+        "max_abs_diff_B1": 0.0
+      },
+      "commands": {
+        "shape": [
+          600,
+          9,
+          5
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "bitwise_equal_B1": true,
+        "max_abs_diff_B1": 0.0
+      },
+      "dt": {
+        "shape": [],
+        "dtype": "float64",
+        "finite": true,
+        "bitwise_equal_B1": true,
+        "max_abs_diff_B1": 0.0
+      }
+    },
+    "max_cloth_delta_mm": 0.0,
+    "final_cloth_rms_mm": 0.0
+  }
+]

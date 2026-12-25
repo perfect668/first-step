@@ -1,0 +1,15 @@
+{
+  "command": "/root/gpufree-data/silr-enjade/enjade/.build-env/bin/python experiments/contact/run_franka_gpu.py --verify-setup --verify-capture",
+  "cwd": "/root/gpufree-data/silr-enjade/enjade",
+  "start_utc": "2026-12-25T08:10:56.710766+00:00",
+  "exit_code": 0,
+  "end_utc": "2026-12-25T08:10:58.112023+00:00",
+  "process_s": 1.401258,
+  "nvml_index": 0,
+  "sampling_target_ms": 20,
+  "scope": "whole device, all processes included, sampled maximum",
+  "baseline_MiB": 738.625,
+  "peak_MiB": 1401.9375,
+  "samples": 70,
+  "max_gap_ms": 44.372
+}

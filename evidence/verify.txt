@@ -1,0 +1,5 @@
+fold1: 1/1 x 600 steps, wall 331.02, GPU 431.41, 1377.94 MiB
+fold4: 4/4 x 600 steps, wall 1020.68, GPU 1371.65, 1893.94 MiB
+fold8: 8/8 x 600 steps, wall 1578.74, GPU 2144.46, 2597.94 MiB
+repeat1: 1/1 x 600 steps, wall 334.77, GPU 432.12, 1383.94 MiB
+PASS: M0 snapshot and raw file hashes

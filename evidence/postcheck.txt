@@ -1,0 +1,12 @@
+post-run NVML comparison 2026-12-25T08:12:54.069961+00:00
+sampling API v1 c_nvmlMemory_t(total: 48305799168 B, free: 47493545984 B, used: 812253184 B)
+API v2 snapshot c_nvmlMemory_v2_t(version: 33554472 B, total: 48305799168 B, reserved: 640090112 B, free: 47493545984 B, used: 172163072 B)
+EnJade git tree ad75957cc2a260dd8a9ff8ed95487cd4545e94be
+git status --porcelain ''
+[STREAM]
+codec_name=h264
+width=1280
+height=720
+duration=5.033333
+nb_frames=151
+[/STREAM]

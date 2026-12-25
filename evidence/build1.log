@@ -1,0 +1,323 @@
+deps/relay/libcublas-13-0.deb: OK
+deps/relay/libcublas-dev-13-0.deb: OK
+Fri Dec 25 08:06:06 UTC 2026
+-- The CXX compiler identification is GNU 13.3.0
+-- The CUDA compiler identification is NVIDIA 13.0.88 with host compiler GNU 13.3.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Detecting CUDA compiler ABI info
+-- Detecting CUDA compiler ABI info - done
+-- Check for working CUDA compiler: /root/gpufree-data/silr-enjade/deps/sysroot/usr/local/cuda-13.0/bin/nvcc - skipped
+-- Detecting CUDA compile features
+-- Detecting CUDA compile features - done
+-- Found Python: /root/gpufree-data/silr-enjade/enjade/.build-env/bin/python (found suitable version "3.13.18", minimum required is "3.13") found components: Interpreter
+-- Found CUDAToolkit: /root/gpufree-data/silr-enjade/deps/sysroot/usr/local/cuda-13.0/targets/x86_64-linux/include;/root/gpufree-data/silr-enjade/deps/sysroot/usr/local/cuda-13.0/targets/x86_64-linux/include/cccl (found suitable version "13.0.88", minimum required is "13")
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- EnJade CUDA target: sm_89
+-- CuTe AOT contact.contact_area: 26 declared specializations
+-- CuTe AOT contact.mpm_response: 6 declared specializations
+-- CuTe AOT model.mpm_solver: 19 declared specializations
+-- CuTe AOT assembly.bsr.runtime: 31 declared specializations
+-- CuTe AOT solver.soft_linesearch: 20 declared specializations
+-- CuTe AOT contact.dat_search: 56 declared specializations
+-- CuTe AOT contact.dat_refine: 18 declared specializations
+-- CuTe AOT solver.vertex_kernels: 16 declared specializations
+-- CuTe AOT model.body: 20 declared specializations
+-- CuTe AOT solver.dual_state_local_pcg: 27 declared specializations
+-- CuTe AOT contact.recovery: 10 declared specializations
+-- CuTe AOT model.preparation_kernels: 56 declared specializations
+-- CuTe AOT model.joint: 18 declared specializations
+-- CuTe AOT model.joint_block: 20 declared specializations
+-- CuTe AOT assembly.bsr.affine: 5 declared specializations
+-- CuTe AOT model.mpm_lite: 11 declared specializations
+-- CuTe AOT common.storage_kernels: 31 declared specializations
+-- CuTe AOT solver.refinement_kernels: 2 declared specializations
+-- CuTe AOT assembly.preparation: 11 declared specializations
+-- CuTe AOT model.control: 17 declared specializations
+-- CuTe AOT model.affine: 7 declared specializations
+-- CuTe AOT contact.preparation_kernels: 8 declared specializations
+-- CuTe AOT solver.pcg: 37 declared specializations
+-- CuTe AOT solver.galerkin: 6 declared specializations
+-- CuTe AOT common.preparation: 10 declared specializations
+-- CuTe AOT solver.run: 9 declared specializations
+-- CuTe AOT model.preparation: 8 declared specializations
+-- CuTe AOT assembly.local: 3 declared specializations
+-- CuTe AOT contact.bvh: 1 declared specializations
+-- CuTe AOT contact.point_dat: 2 declared specializations
+-- CuTe AOT contact.global_ccd: 2 declared specializations
+-- CuTe AOT contact.wrench: 1 declared specializations
+-- CuTe AOT solver._hybrid_dat.local_jacobi: 1 declared specializations
+-- CuTe AOT solver._hybrid_dat.search: 6 declared specializations
+-- CuTe AOT solver._hybrid_dat.programs: 44 declared specializations
+-- Configuring done (3.7s)
+-- Generating done (0.1s)
+-- Build files have been written to: /root/gpufree-data/silr-enjade/enjade/build/cmake
+[1/87] Building CXX object CMakeFiles/vertex_galerkin.dir/src/enjade/solver/galerkin.cc.o
+[2/87] Building CXX object CMakeFiles/vertex_runtime.dir/src/enjade/common/runtime.cc.o
+[3/87] Building CUDA object CMakeFiles/vertex_runtime.dir/src/enjade/solver/reset.cu.o
+[4/87] Generating generated/grid_sync.bc
+[5/87] Generating generated/cloth_fb/response_birth.o, generated/cloth_fb/response_publish_fused.o, generated/cloth_fb/prediction.o, generated/cloth_fb/outer.o, generated/cloth_fb/predict_planes.o, generated/cloth_fb/planes.o
+[6/87] Building CUDA object CMakeFiles/vertex_runtime.dir/src/enjade/solver/multihop.cu.o
+[7/87] Linking CXX shared module /root/gpufree-data/silr-enjade/enjade/build/native/hybrid_dat/any.so
+[8/87] Linking CXX shared module /root/gpufree-data/silr-enjade/enjade/build/native/hybrid_dat/recovery.so
+[9/87] Building CUDA object CMakeFiles/vertex_runtime.dir/src/enjade/solver/_schedule/schedule.cu.o
+[10/87] CuTe native AOT: contact.contact_area
+[11/87] CuTe native AOT: assembly.bsr.runtime
+/root/gpufree-data/silr-enjade/enjade/.build-env/lib/python3.13/site-packages/nvidia_cutlass_dsl/dsl_packages/cutlass/base_dsl/dsl.py:789: UserWarning: Dynamic variable in block size ?, 1, 1, cannot auto-generate `nvvm.reqntid`
+  warnings.warn(message, UserWarning)
+[12/87] CuTe native AOT: solver.soft_linesearch
+[13/87] CuTe native AOT: contact.mpm_response
+[14/87] CuTe native AOT: model.mpm_solver
+[15/87] CuTe native AOT: solver.vertex_kernels
+[16/87] CuTe native AOT: contact.dat_search
+[17/87] CuTe native AOT: contact.dat_refine
+/root/gpufree-data/silr-enjade/enjade/.build-env/lib/python3.13/site-packages/nvidia_cutlass_dsl/dsl_packages/cutlass/base_dsl/dsl.py:789: UserWarning: Dynamic variable in block size ?, 1, 1, cannot auto-generate `nvvm.reqntid`
+  warnings.warn(message, UserWarning)
+[18/87] CuTe native AOT: model.body
+[19/87] CuTe native AOT: solver.dual_state_local_pcg
+/root/gpufree-data/silr-enjade/enjade/.build-env/lib/python3.13/site-packages/nvidia_cutlass_dsl/dsl_packages/cutlass/base_dsl/dsl.py:789: UserWarning: Dynamic variable in block size ?, 1, 1, cannot auto-generate `nvvm.reqntid`
+  warnings.warn(message, UserWarning)
+[20/87] CuTe native AOT: contact.recovery
+[21/87] CuTe native AOT: model.preparation_kernels
+[22/87] CuTe native AOT: model.joint
+[23/87] CuTe native AOT: assembly.bsr.affine
+[24/87] CuTe native AOT: model.mpm_lite
+[25/87] CuTe native AOT: common.storage_kernels
+[26/87] CuTe native AOT: solver.refinement_kernels
+[27/87] CuTe native AOT: assembly.preparation
+[28/87] CuTe native AOT: model.control
+[29/87] CuTe native AOT: model.affine
+[30/87] CuTe native AOT: contact.preparation_kernels
+[31/87] CuTe native AOT: model.joint_block
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+[32/87] CuTe native AOT: solver.galerkin
+[33/87] CuTe native AOT: common.preparation
+[34/87] CuTe native AOT: model.preparation
+[35/87] CuTe native AOT: solver.run
+[36/87] CuTe native AOT: contact.bvh
+[37/87] CuTe native AOT: assembly.local
+[38/87] CuTe native AOT: contact.point_dat
+[39/87] CuTe native AOT: contact.global_ccd
+[40/87] CuTe native AOT: contact.wrench
+[41/87] CuTe native AOT: solver._hybrid_dat.local_jacobi
+[42/87] CuTe native AOT: solver._hybrid_dat.search
+[43/87] Linking CXX shared module /root/gpufree-data/silr-enjade/enjade/build/native/artifacts/contact_contact_area.so
+[44/87] Linking CXX shared module /root/gpufree-data/silr-enjade/enjade/build/native/artifacts/contact_mpm_response.so
+[45/87] Linking CXX shared module /root/gpufree-data/silr-enjade/enjade/build/native/artifacts/model_mpm_solver.so
+[46/87] Linking CXX shared module /root/gpufree-data/silr-enjade/enjade/build/native/artifacts/assembly_bsr_runtime.so
+[47/87] Linking CXX shared module /root/gpufree-data/silr-enjade/enjade/build/native/artifacts/solver_soft_linesearch.so
+[48/87] Linking CXX shared module /root/gpufree-data/silr-enjade/enjade/build/native/artifacts/contact_dat_search.so
+[49/87] Linking CXX shared module /root/gpufree-data/silr-enjade/enjade/build/native/artifacts/contact_dat_refine.so
+[50/87] Linking CXX shared module /root/gpufree-data/silr-enjade/enjade/build/native/artifacts/solver_vertex_kernels.so
+[51/87] Linking CXX shared module /root/gpufree-data/silr-enjade/enjade/build/native/artifacts/model_body.so
+[52/87] Linking CXX shared module /root/gpufree-data/silr-enjade/enjade/build/native/artifacts/solver_dual_state_local_pcg.so
+[53/87] Linking CXX shared module /root/gpufree-data/silr-enjade/enjade/build/native/artifacts/contact_recovery.so
+[54/87] Linking CXX shared module /root/gpufree-data/silr-enjade/enjade/build/native/artifacts/model_preparation_kernels.so
+[55/87] Linking CXX shared module /root/gpufree-data/silr-enjade/enjade/build/native/artifacts/model_joint.so
+[56/87] Linking CXX shared module /root/gpufree-data/silr-enjade/enjade/build/native/artifacts/model_joint_block.so
+[57/87] Linking CXX shared module /root/gpufree-data/silr-enjade/enjade/build/native/artifacts/assembly_bsr_affine.so
+[58/87] Linking CXX shared module /root/gpufree-data/silr-enjade/enjade/build/native/artifacts/model_mpm_lite.so
+[59/87] Linking CXX shared module /root/gpufree-data/silr-enjade/enjade/build/native/artifacts/common_storage_kernels.so
+[60/87] Linking CXX shared module /root/gpufree-data/silr-enjade/enjade/build/native/artifacts/solver_refinement_kernels.so
+[61/87] Linking CXX shared module /root/gpufree-data/silr-enjade/enjade/build/native/artifacts/assembly_preparation.so
+[62/87] Linking CXX shared module /root/gpufree-data/silr-enjade/enjade/build/native/artifacts/model_control.so
+[63/87] Linking CXX shared module /root/gpufree-data/silr-enjade/enjade/build/native/artifacts/model_affine.so
+[64/87] Linking CXX shared module /root/gpufree-data/silr-enjade/enjade/build/native/artifacts/contact_preparation_kernels.so
+[65/87] Linking CXX shared module /root/gpufree-data/silr-enjade/enjade/build/native/artifacts/solver_galerkin.so
+[66/87] Linking CXX shared module /root/gpufree-data/silr-enjade/enjade/build/native/artifacts/common_preparation.so
+[67/87] Linking CXX shared module /root/gpufree-data/silr-enjade/enjade/build/native/artifacts/solver_run.so
+[68/87] Linking CXX shared module /root/gpufree-data/silr-enjade/enjade/build/native/artifacts/model_preparation.so
+[69/87] Linking CXX shared module /root/gpufree-data/silr-enjade/enjade/build/native/artifacts/assembly_local.so
+[70/87] Linking CXX shared module /root/gpufree-data/silr-enjade/enjade/build/native/artifacts/contact_bvh.so
+[71/87] Linking CXX shared module /root/gpufree-data/silr-enjade/enjade/build/native/artifacts/contact_point_dat.so
+[72/87] Linking CXX shared module /root/gpufree-data/silr-enjade/enjade/build/native/artifacts/contact_global_ccd.so
+[73/87] Linking CXX shared module /root/gpufree-data/silr-enjade/enjade/build/native/artifacts/contact_wrench.so
+[74/87] Linking CXX shared module /root/gpufree-data/silr-enjade/enjade/build/native/artifacts/solver__hybrid_dat_local_jacobi.so
+[75/87] Linking CXX shared module /root/gpufree-data/silr-enjade/enjade/build/native/artifacts/solver__hybrid_dat_search.so
+[76/87] Linking CXX shared module /root/gpufree-data/silr-enjade/enjade/build/native/pcg_artifacts/galerkin.so
+[77/87] Linking CXX shared module /root/gpufree-data/silr-enjade/enjade/build/native/pcg_artifacts/runtime.so
+[78/87] Generating /root/gpufree-data/silr-enjade/enjade/build/native/hybrid_dat/manifest.json
+[79/87] Generating generated/unit_probes/probe_0.o, generated/unit_probes/probe_6.o, generated/unit_probes/probe_12.o, generated/unit_probes/row_arena.o, generated/unit_probes/box_mesh.o
+[80/87] Generating /root/gpufree-data/silr-enjade/enjade/build/native/pcg_artifacts/manifest.json
+[81/87] Linking CXX shared module /root/gpufree-data/silr-enjade/enjade/build/native/unit_probes.so
+[82/87] CuTe native AOT: solver.pcg
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+[83/87] Linking CXX shared module /root/gpufree-data/silr-enjade/enjade/build/native/artifacts/solver_pcg.so
+[84/87] CuTe native AOT: solver._hybrid_dat.programs
+/root/gpufree-data/silr-enjade/enjade/.build-env/lib/python3.13/site-packages/nvidia_cutlass_dsl/dsl_packages/cutlass/base_dsl/dsl.py:789: UserWarning: Dynamic variable in block size ?, 1, 1, cannot auto-generate `nvvm.reqntid`
+  warnings.warn(message, UserWarning)
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+warning: Linking two modules of different data layouts: '/root/gpufree-data/silr-enjade/enjade/build/cmake/generated/grid_sync.bc' is 'e-p6:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64' whereas 'LLVMDialectModule' is 'e-p:64:64:64-p3:32:32:32-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-i128:128:128-f32:32:32-f64:64:64-v16:16:16-v32:32:32-v64:64:64-v128:128:128-n16:32:64'
+
+[85/87] Linking CXX shared module /root/gpufree-data/silr-enjade/enjade/build/native/artifacts/solver__hybrid_dat_programs.so
+[86/87] Generating /root/gpufree-data/silr-enjade/enjade/build/native/artifacts/hybrid_dat_manifest.json
+[87/87] Generating /root/gpufree-data/silr-enjade/enjade/build/native/artifacts/manifest.json
+Fri Dec 25 08:10:49 UTC 2026

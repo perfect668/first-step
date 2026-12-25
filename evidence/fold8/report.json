@@ -1,0 +1,1264 @@
+{
+  "status": {
+    "completed": 600,
+    "error": 0,
+    "worlds": [
+      {
+        "remaining": 0,
+        "completed": 600,
+        "error": 0,
+        "failed_frame": 0
+      },
+      {
+        "remaining": 0,
+        "completed": 600,
+        "error": 0,
+        "failed_frame": 0
+      },
+      {
+        "remaining": 0,
+        "completed": 600,
+        "error": 0,
+        "failed_frame": 0
+      },
+      {
+        "remaining": 0,
+        "completed": 600,
+        "error": 0,
+        "failed_frame": 0
+      },
+      {
+        "remaining": 0,
+        "completed": 600,
+        "error": 0,
+        "failed_frame": 0
+      },
+      {
+        "remaining": 0,
+        "completed": 600,
+        "error": 0,
+        "failed_frame": 0
+      },
+      {
+        "remaining": 0,
+        "completed": 600,
+        "error": 0,
+        "failed_frame": 0
+      },
+      {
+        "remaining": 0,
+        "completed": 600,
+        "error": 0,
+        "failed_frame": 0
+      }
+    ]
+  },
+  "solver": {
+    "inner": 10,
+    "residual_forwarding": true,
+    "joint_dat": true,
+    "linesearch": true,
+    "dat_max_passes": 8,
+    "affine_bodies": true,
+    "point_dat": true,
+    "coarse_modes": 0,
+    "pdas": false,
+    "pd_cloth": false,
+    "hybrid_dat_coordinates": "unit",
+    "cloth_final_lp": "scalar",
+    "record_dat_stats": true,
+    "cloth_only_fb_offset": true,
+    "refinement": false,
+    "comparison": {
+      "hybrid_ubt_jacobi_sweeps": 0,
+      "hybrid_final_ubt": false,
+      "global_ccd": false,
+      "analytic_scalar_final": false,
+      "hybrid_joint_solver": "maximal_jacobi",
+      "analytic_motion_bounds": false
+    },
+    "linesearch_method": "endpoint",
+    "outer_speed": null,
+    "inner_rtol": null,
+    "audit_contact_queues": false,
+    "pcg_radius": 0,
+    "pcg_neighbors": 6
+  },
+  "segments": [
+    {
+      "frames": 88,
+      "gpu_ms": 234.4990692138672
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.5082240104675293
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 4.20249605178833
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.3525760173797607
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.407871961593628
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.3248960971832275
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.1979520320892334
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.3074240684509277
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.3218560218811035
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.215359926223755
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.127295970916748
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.0812160968780518
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.121151924133301
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.152895927429199
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.0986239910125732
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.126271963119507
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.150847911834717
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.1037440299987793
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.1047680377960205
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.0863358974456787
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.1447041034698486
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.0464000701904297
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.101696014404297
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.1037440299987793
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.150815963745117
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.0904319286346436
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.136512041091919
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.0801279544830322
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.142656087875366
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.0791680812835693
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.1344640254974365
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.1037440299987793
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.2276480197906494
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.185663938522339
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.180543899536133
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.1436800956726074
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.2174079418182373
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.1651840209960938
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.1989760398864746
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.146752119064331
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.1354880332946777
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.146752119064331
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.1539199352264404
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.1385600566864014
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.1354880332946777
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.1252479553222656
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.1487998962402344
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.1160318851470947
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.146752119064331
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.2358078956604004
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.1928319931030273
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.2122879028320312
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.2184319496154785
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.200000047683716
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.264512062072754
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.353600025177002
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.283967971801758
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.2737278938293457
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.21126389503479
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.2686080932617188
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.191807985305786
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.175424098968506
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.140608072280884
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.167232036590576
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.225600004196167
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.206144094467163
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.171328067779541
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.195904016494751
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.2020480632781982
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.1784958839416504
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.1549439430236816
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.1385600566864014
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.2276480197906494
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.1938560009002686
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.140608072280884
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.1825919151306152
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.167232036590576
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.2481279373168945
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.1948800086975098
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.171328067779541
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.2020480632781982
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.190783977508545
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.1293439865112305
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.206144094467163
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.2174079418182373
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.1825919151306152
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.181567907333374
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.1877119541168213
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.1877119541168213
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.210239887237549
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.2419838905334473
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.2378880977630615
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.2133119106292725
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.1703040599823
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.127295970916748
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.250175952911377
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.264512062072754
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.3966081142425537
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.5133440494537354
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.423232078552246
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.4897921085357666
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.748863935470581
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.8789119720458984
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.34335994720459
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.3699839115142822
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.7406721115112305
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.340287923812866
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.433471918106079
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 3.3566720485687256
+    },
+    {
+      "frames": 404,
+      "gpu_ms": 1654.9844970703125
+    }
+  ],
+  "outer": 5,
+  "dt": 0.008333333333333333,
+  "worlds": 8,
+  "execution": "concurrent",
+  "wall_s": 3.0404055807739496,
+  "gpu_ms": 2238.3283665180206,
+  "dat": [
+    {
+      "cloth_final_lp": "scalar",
+      "joint_columns": 9,
+      "hybrid_joint_solver": "maximal_jacobi",
+      "dat_solver": "maximal joint Jacobi with pair UBT + point DAT, final spatial dual",
+      "final_simplex_backend": "cute",
+      "intermediate_inequality_elimination": true,
+      "lp_coordinates": "unit",
+      "lp_objective": "displacement",
+      "final_dual_scheduler": true,
+      "hybrid_dat_backend": "cute",
+      "intermediate_block_jacobi_sweeps": 8,
+      "local_upper_bound_pass": true,
+      "explicit_final_upper_bound_pass": false,
+      "final_direct_passes": {
+        "subset": 0,
+        "expand": 0,
+        "fallback": 0,
+        "full": 600
+      },
+      "final_dual": [
+        0,
+        74,
+        53,
+        600,
+        0,
+        0
+      ],
+      "final_route": "NATIVE_DIRECT",
+      "final_rows": 1956,
+      "selected_endpoints": 0
+    },
+    {
+      "cloth_final_lp": "scalar",
+      "joint_columns": 9,
+      "hybrid_joint_solver": "maximal_jacobi",
+      "dat_solver": "maximal joint Jacobi with pair UBT + point DAT, final spatial dual",
+      "final_simplex_backend": "cute",
+      "intermediate_inequality_elimination": true,
+      "lp_coordinates": "unit",
+      "lp_objective": "displacement",
+      "final_dual_scheduler": true,
+      "hybrid_dat_backend": "cute",
+      "intermediate_block_jacobi_sweeps": 8,
+      "local_upper_bound_pass": true,
+      "explicit_final_upper_bound_pass": false,
+      "final_direct_passes": {
+        "subset": 0,
+        "expand": 0,
+        "fallback": 0,
+        "full": 600
+      },
+      "final_dual": [
+        0,
+        74,
+        53,
+        600,
+        0,
+        0
+      ],
+      "final_route": "NATIVE_DIRECT",
+      "final_rows": 1956,
+      "selected_endpoints": 0
+    },
+    {
+      "cloth_final_lp": "scalar",
+      "joint_columns": 9,
+      "hybrid_joint_solver": "maximal_jacobi",
+      "dat_solver": "maximal joint Jacobi with pair UBT + point DAT, final spatial dual",
+      "final_simplex_backend": "cute",
+      "intermediate_inequality_elimination": true,
+      "lp_coordinates": "unit",
+      "lp_objective": "displacement",
+      "final_dual_scheduler": true,
+      "hybrid_dat_backend": "cute",
+      "intermediate_block_jacobi_sweeps": 8,
+      "local_upper_bound_pass": true,
+      "explicit_final_upper_bound_pass": false,
+      "final_direct_passes": {
+        "subset": 0,
+        "expand": 0,
+        "fallback": 0,
+        "full": 600
+      },
+      "final_dual": [
+        0,
+        74,
+        53,
+        600,
+        0,
+        0
+      ],
+      "final_route": "NATIVE_DIRECT",
+      "final_rows": 1956,
+      "selected_endpoints": 0
+    },
+    {
+      "cloth_final_lp": "scalar",
+      "joint_columns": 9,
+      "hybrid_joint_solver": "maximal_jacobi",
+      "dat_solver": "maximal joint Jacobi with pair UBT + point DAT, final spatial dual",
+      "final_simplex_backend": "cute",
+      "intermediate_inequality_elimination": true,
+      "lp_coordinates": "unit",
+      "lp_objective": "displacement",
+      "final_dual_scheduler": true,
+      "hybrid_dat_backend": "cute",
+      "intermediate_block_jacobi_sweeps": 8,
+      "local_upper_bound_pass": true,
+      "explicit_final_upper_bound_pass": false,
+      "final_direct_passes": {
+        "subset": 0,
+        "expand": 0,
+        "fallback": 0,
+        "full": 600
+      },
+      "final_dual": [
+        0,
+        74,
+        53,
+        600,
+        0,
+        0
+      ],
+      "final_route": "NATIVE_DIRECT",
+      "final_rows": 1956,
+      "selected_endpoints": 0
+    },
+    {
+      "cloth_final_lp": "scalar",
+      "joint_columns": 9,
+      "hybrid_joint_solver": "maximal_jacobi",
+      "dat_solver": "maximal joint Jacobi with pair UBT + point DAT, final spatial dual",
+      "final_simplex_backend": "cute",
+      "intermediate_inequality_elimination": true,
+      "lp_coordinates": "unit",
+      "lp_objective": "displacement",
+      "final_dual_scheduler": true,
+      "hybrid_dat_backend": "cute",
+      "intermediate_block_jacobi_sweeps": 8,
+      "local_upper_bound_pass": true,
+      "explicit_final_upper_bound_pass": false,
+      "final_direct_passes": {
+        "subset": 0,
+        "expand": 0,
+        "fallback": 0,
+        "full": 600
+      },
+      "final_dual": [
+        0,
+        74,
+        53,
+        600,
+        0,
+        0
+      ],
+      "final_route": "NATIVE_DIRECT",
+      "final_rows": 1956,
+      "selected_endpoints": 0
+    },
+    {
+      "cloth_final_lp": "scalar",
+      "joint_columns": 9,
+      "hybrid_joint_solver": "maximal_jacobi",
+      "dat_solver": "maximal joint Jacobi with pair UBT + point DAT, final spatial dual",
+      "final_simplex_backend": "cute",
+      "intermediate_inequality_elimination": true,
+      "lp_coordinates": "unit",
+      "lp_objective": "displacement",
+      "final_dual_scheduler": true,
+      "hybrid_dat_backend": "cute",
+      "intermediate_block_jacobi_sweeps": 8,
+      "local_upper_bound_pass": true,
+      "explicit_final_upper_bound_pass": false,
+      "final_direct_passes": {
+        "subset": 0,
+        "expand": 0,
+        "fallback": 0,
+        "full": 600
+      },
+      "final_dual": [
+        0,
+        74,
+        53,
+        600,
+        0,
+        0
+      ],
+      "final_route": "NATIVE_DIRECT",
+      "final_rows": 1956,
+      "selected_endpoints": 0
+    },
+    {
+      "cloth_final_lp": "scalar",
+      "joint_columns": 9,
+      "hybrid_joint_solver": "maximal_jacobi",
+      "dat_solver": "maximal joint Jacobi with pair UBT + point DAT, final spatial dual",
+      "final_simplex_backend": "cute",
+      "intermediate_inequality_elimination": true,
+      "lp_coordinates": "unit",
+      "lp_objective": "displacement",
+      "final_dual_scheduler": true,
+      "hybrid_dat_backend": "cute",
+      "intermediate_block_jacobi_sweeps": 8,
+      "local_upper_bound_pass": true,
+      "explicit_final_upper_bound_pass": false,
+      "final_direct_passes": {
+        "subset": 0,
+        "expand": 0,
+        "fallback": 0,
+        "full": 600
+      },
+      "final_dual": [
+        0,
+        74,
+        53,
+        600,
+        0,
+        0
+      ],
+      "final_route": "NATIVE_DIRECT",
+      "final_rows": 1956,
+      "selected_endpoints": 0
+    },
+    {
+      "cloth_final_lp": "scalar",
+      "joint_columns": 9,
+      "hybrid_joint_solver": "maximal_jacobi",
+      "dat_solver": "maximal joint Jacobi with pair UBT + point DAT, final spatial dual",
+      "final_simplex_backend": "cute",
+      "intermediate_inequality_elimination": true,
+      "lp_coordinates": "unit",
+      "lp_objective": "displacement",
+      "final_dual_scheduler": true,
+      "hybrid_dat_backend": "cute",
+      "intermediate_block_jacobi_sweeps": 8,
+      "local_upper_bound_pass": true,
+      "explicit_final_upper_bound_pass": false,
+      "final_direct_passes": {
+        "subset": 0,
+        "expand": 0,
+        "fallback": 0,
+        "full": 600
+      },
+      "final_dual": [
+        0,
+        74,
+        53,
+        600,
+        0,
+        0
+      ],
+      "final_route": "NATIVE_DIRECT",
+      "final_rows": 1956,
+      "selected_endpoints": 0
+    }
+  ],
+  "execution_report": [
+    {
+      "grid": 192,
+      "route": "guarded-grid",
+      "cache": [
+        0,
+        2400
+      ],
+      "page_grids": {
+        "blocks": [
+          96,
+          192
+        ],
+        "dense_reuse": 0
+      },
+      "grid_queries": [
+        {
+          "bins": 0,
+          "cell": 1.0,
+          "warps": 1
+        },
+        {
+          "bins": 8192,
+          "cell": 0.013249999843537807,
+          "warps": 1
+        }
+      ],
+      "anchor": {
+        "checks": 600,
+        "misses": 574,
+        "first_tile_rejects": 573,
+        "pairs": [
+          3202,
+          7789
+        ]
+      },
+      "terminal": {
+        "checks": 600,
+        "misses": 573,
+        "first_tile_rejects": 572,
+        "pairs": [
+          3202,
+          7789
+        ]
+      }
+    },
+    {
+      "grid": 192,
+      "route": "guarded-grid",
+      "cache": [
+        0,
+        2400
+      ],
+      "page_grids": {
+        "blocks": [
+          96,
+          192
+        ],
+        "dense_reuse": 0
+      },
+      "grid_queries": [
+        {
+          "bins": 0,
+          "cell": 1.0,
+          "warps": 1
+        },
+        {
+          "bins": 8192,
+          "cell": 0.013249999843537807,
+          "warps": 1
+        }
+      ],
+      "anchor": {
+        "checks": 600,
+        "misses": 574,
+        "first_tile_rejects": 573,
+        "pairs": [
+          3202,
+          7789
+        ]
+      },
+      "terminal": {
+        "checks": 600,
+        "misses": 573,
+        "first_tile_rejects": 572,
+        "pairs": [
+          3202,
+          7789
+        ]
+      }
+    },
+    {
+      "grid": 192,
+      "route": "guarded-grid",
+      "cache": [
+        0,
+        2400
+      ],
+      "page_grids": {
+        "blocks": [
+          96,
+          192
+        ],
+        "dense_reuse": 0
+      },
+      "grid_queries": [
+        {
+          "bins": 0,
+          "cell": 1.0,
+          "warps": 1
+        },
+        {
+          "bins": 8192,
+          "cell": 0.013249999843537807,
+          "warps": 1
+        }
+      ],
+      "anchor": {
+        "checks": 600,
+        "misses": 574,
+        "first_tile_rejects": 573,
+        "pairs": [
+          3202,
+          7789
+        ]
+      },
+      "terminal": {
+        "checks": 600,
+        "misses": 573,
+        "first_tile_rejects": 572,
+        "pairs": [
+          3202,
+          7789
+        ]
+      }
+    },
+    {
+      "grid": 192,
+      "route": "guarded-grid",
+      "cache": [
+        0,
+        2400
+      ],
+      "page_grids": {
+        "blocks": [
+          96,
+          192
+        ],
+        "dense_reuse": 0
+      },
+      "grid_queries": [
+        {
+          "bins": 0,
+          "cell": 1.0,
+          "warps": 1
+        },
+        {
+          "bins": 8192,
+          "cell": 0.013249999843537807,
+          "warps": 1
+        }
+      ],
+      "anchor": {
+        "checks": 600,
+        "misses": 574,
+        "first_tile_rejects": 573,
+        "pairs": [
+          3202,
+          7789
+        ]
+      },
+      "terminal": {
+        "checks": 600,
+        "misses": 573,
+        "first_tile_rejects": 572,
+        "pairs": [
+          3202,
+          7789
+        ]
+      }
+    },
+    {
+      "grid": 192,
+      "route": "guarded-grid",
+      "cache": [
+        0,
+        2400
+      ],
+      "page_grids": {
+        "blocks": [
+          96,
+          192
+        ],
+        "dense_reuse": 0
+      },
+      "grid_queries": [
+        {
+          "bins": 0,
+          "cell": 1.0,
+          "warps": 1
+        },
+        {
+          "bins": 8192,
+          "cell": 0.013249999843537807,
+          "warps": 1
+        }
+      ],
+      "anchor": {
+        "checks": 600,
+        "misses": 574,
+        "first_tile_rejects": 573,
+        "pairs": [
+          3202,
+          7789
+        ]
+      },
+      "terminal": {
+        "checks": 600,
+        "misses": 573,
+        "first_tile_rejects": 572,
+        "pairs": [
+          3202,
+          7789
+        ]
+      }
+    },
+    {
+      "grid": 192,
+      "route": "guarded-grid",
+      "cache": [
+        0,
+        2400
+      ],
+      "page_grids": {
+        "blocks": [
+          96,
+          192
+        ],
+        "dense_reuse": 0
+      },
+      "grid_queries": [
+        {
+          "bins": 0,
+          "cell": 1.0,
+          "warps": 1
+        },
+        {
+          "bins": 8192,
+          "cell": 0.013249999843537807,
+          "warps": 1
+        }
+      ],
+      "anchor": {
+        "checks": 600,
+        "misses": 574,
+        "first_tile_rejects": 573,
+        "pairs": [
+          3202,
+          7789
+        ]
+      },
+      "terminal": {
+        "checks": 600,
+        "misses": 573,
+        "first_tile_rejects": 572,
+        "pairs": [
+          3202,
+          7789
+        ]
+      }
+    },
+    {
+      "grid": 192,
+      "route": "guarded-grid",
+      "cache": [
+        0,
+        2400
+      ],
+      "page_grids": {
+        "blocks": [
+          96,
+          192
+        ],
+        "dense_reuse": 0
+      },
+      "grid_queries": [
+        {
+          "bins": 0,
+          "cell": 1.0,
+          "warps": 1
+        },
+        {
+          "bins": 8192,
+          "cell": 0.013249999843537807,
+          "warps": 1
+        }
+      ],
+      "anchor": {
+        "checks": 600,
+        "misses": 574,
+        "first_tile_rejects": 573,
+        "pairs": [
+          3202,
+          7789
+        ]
+      },
+      "terminal": {
+        "checks": 600,
+        "misses": 573,
+        "first_tile_rejects": 572,
+        "pairs": [
+          3202,
+          7789
+        ]
+      }
+    },
+    {
+      "grid": 192,
+      "route": "guarded-grid",
+      "cache": [
+        0,
+        2400
+      ],
+      "page_grids": {
+        "blocks": [
+          96,
+          192
+        ],
+        "dense_reuse": 0
+      },
+      "grid_queries": [
+        {
+          "bins": 0,
+          "cell": 1.0,
+          "warps": 1
+        },
+        {
+          "bins": 8192,
+          "cell": 0.013249999843537807,
+          "warps": 1
+        }
+      ],
+      "anchor": {
+        "checks": 600,
+        "misses": 574,
+        "first_tile_rejects": 573,
+        "pairs": [
+          3202,
+          7789
+        ]
+      },
+      "terminal": {
+        "checks": 600,
+        "misses": 573,
+        "first_tile_rejects": 572,
+        "pairs": [
+          3202,
+          7789
+        ]
+      }
+    }
+  ],
+  "independent_clocks": true,
+  "transport": [
+    {
+      "no_early_release": true,
+      "folds": [
+        {
+          "begin_frame": 180,
+          "opening_frame": 420,
+          "max_hand_relative_drift_m": 0.01276858989149332,
+          "patch_rest_diameter_m": 0.026162952184677124,
+          "patch_lift_m": 0.1888895183801651,
+          "worst_frame": 380
+        }
+      ]
+    },
+    {
+      "no_early_release": true,
+      "folds": [
+        {
+          "begin_frame": 180,
+          "opening_frame": 420,
+          "max_hand_relative_drift_m": 0.01276858989149332,
+          "patch_rest_diameter_m": 0.026162952184677124,
+          "patch_lift_m": 0.1888895183801651,
+          "worst_frame": 380
+        }
+      ]
+    },
+    {
+      "no_early_release": true,
+      "folds": [
+        {
+          "begin_frame": 180,
+          "opening_frame": 420,
+          "max_hand_relative_drift_m": 0.01276858989149332,
+          "patch_rest_diameter_m": 0.026162952184677124,
+          "patch_lift_m": 0.1888895183801651,
+          "worst_frame": 380
+        }
+      ]
+    },
+    {
+      "no_early_release": true,
+      "folds": [
+        {
+          "begin_frame": 180,
+          "opening_frame": 420,
+          "max_hand_relative_drift_m": 0.01276858989149332,
+          "patch_rest_diameter_m": 0.026162952184677124,
+          "patch_lift_m": 0.1888895183801651,
+          "worst_frame": 380
+        }
+      ]
+    },
+    {
+      "no_early_release": true,
+      "folds": [
+        {
+          "begin_frame": 180,
+          "opening_frame": 420,
+          "max_hand_relative_drift_m": 0.01276858989149332,
+          "patch_rest_diameter_m": 0.026162952184677124,
+          "patch_lift_m": 0.1888895183801651,
+          "worst_frame": 380
+        }
+      ]
+    },
+    {
+      "no_early_release": true,
+      "folds": [
+        {
+          "begin_frame": 180,
+          "opening_frame": 420,
+          "max_hand_relative_drift_m": 0.01276858989149332,
+          "patch_rest_diameter_m": 0.026162952184677124,
+          "patch_lift_m": 0.1888895183801651,
+          "worst_frame": 380
+        }
+      ]
+    },
+    {
+      "no_early_release": true,
+      "folds": [
+        {
+          "begin_frame": 180,
+          "opening_frame": 420,
+          "max_hand_relative_drift_m": 0.01276858989149332,
+          "patch_rest_diameter_m": 0.026162952184677124,
+          "patch_lift_m": 0.1888895183801651,
+          "worst_frame": 380
+        }
+      ]
+    },
+    {
+      "no_early_release": true,
+      "folds": [
+        {
+          "begin_frame": 180,
+          "opening_frame": 420,
+          "max_hand_relative_drift_m": 0.01276858989149332,
+          "patch_rest_diameter_m": 0.026162952184677124,
+          "patch_lift_m": 0.1888895183801651,
+          "worst_frame": 380
+        }
+      ]
+    }
+  ],
+  "world_steps_s": 2144.457476302709,
+  "ms_step": 3.7305472775300346
+}

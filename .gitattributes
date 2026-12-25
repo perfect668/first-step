@@ -1,0 +1,5 @@
+* text=auto eol=lf
+evidence/** -text
+*.zip binary
+*.png binary
+*.mp4 binary

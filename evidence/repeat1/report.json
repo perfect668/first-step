@@ -1,0 +1,579 @@
+{
+  "status": {
+    "remaining": 0,
+    "completed": 600,
+    "error": 0,
+    "failed_frame": 0
+  },
+  "solver": {
+    "inner": 10,
+    "residual_forwarding": true,
+    "joint_dat": true,
+    "linesearch": true,
+    "dat_max_passes": 8,
+    "affine_bodies": true,
+    "point_dat": true,
+    "coarse_modes": 0,
+    "pdas": false,
+    "pd_cloth": false,
+    "hybrid_dat_coordinates": "unit",
+    "cloth_final_lp": "scalar",
+    "record_dat_stats": true,
+    "cloth_only_fb_offset": true,
+    "refinement": false,
+    "comparison": {
+      "hybrid_ubt_jacobi_sweeps": 0,
+      "hybrid_final_ubt": false,
+      "global_ccd": false,
+      "analytic_scalar_final": false,
+      "hybrid_joint_solver": "maximal_jacobi",
+      "analytic_motion_bounds": false
+    },
+    "linesearch_method": "endpoint",
+    "outer_speed": null,
+    "inner_rtol": null,
+    "audit_contact_queues": false,
+    "pcg_radius": 0,
+    "pcg_neighbors": 6
+  },
+  "segments": [
+    {
+      "frames": 88,
+      "gpu_ms": 146.78636169433594
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.276319980621338
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.634752035140991
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.1985280513763428
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.3398399353027344
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.210815906524658
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.08076810836792
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.155519962310791
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.2169599533081055
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.110464096069336
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.0684800148010254
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.066431999206543
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.052095890045166
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.096127986907959
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.038719892501831
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.040832042694092
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.051071882247925
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.062335968017578
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.070528030395508
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.051071882247925
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.071552038192749
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.0357120037078857
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.041856050491333
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.0357120037078857
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.085887908935547
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.0480000972747803
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.08076810836792
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.0633599758148193
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.066431999206543
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.0602879524230957
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.0776960849761963
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.0736000537872314
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.1011838912963867
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.1473278999328613
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.1616640090942383
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.1370880603790283
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.15449595451355
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.136064052581787
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.1084160804748535
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.1084160804748535
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.0992000102996826
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.12172794342041
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.1032960414886475
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.1125121116638184
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.1032960414886475
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.116607904434204
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.0899839401245117
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.100224018096924
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.1094400882720947
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.12992000579834
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.1370880603790283
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.1585919857025146
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.141184091567993
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.150304079055786
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.15449595451355
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.173952102661133
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.1667840480804443
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.1688320636749268
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.169856071472168
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.1473278999328613
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.160640001296997
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.120703935623169
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.1391360759735107
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.1626880168914795
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.1934080123901367
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.1432321071624756
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.1381120681762695
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.155519962310791
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.170880079269409
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.163680076599121
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.1391360759735107
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.1381120681762695
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.165760040283203
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.1780478954315186
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.1340160369873047
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.150399923324585
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.1637120246887207
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.1637120246887207
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.1678080558776855
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.15449595451355
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.1626880168914795
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.14630389213562
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.140160083770752
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.155519962310791
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.1760001182556152
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.1585919857025146
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.169856071472168
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.1637120246887207
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.1667840480804443
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.1534719467163086
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.1923840045928955
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.1493759155273438
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.159615993499756
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.155456066131592
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.1186559200286865
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.151423931121826
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.174976110458374
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.249727964401245
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.347007989883423
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.3101439476013184
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.401279926300049
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.662400007247925
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.5589759349823
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.2855679988861084
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.2773759365081787
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.65830397605896
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.2906880378723145
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.3244800567626953
+    },
+    {
+      "frames": 1,
+      "gpu_ms": 2.2906880378723145
+    },
+    {
+      "frames": 404,
+      "gpu_ms": 1007.9849243164062
+    }
+  ],
+  "outer": 5,
+  "dt": 0.008333333333333333,
+  "worlds": 1,
+  "execution": "concurrent",
+  "wall_s": 1.7922730864956975,
+  "gpu_ms": 1388.4979107379913,
+  "dat": [
+    {
+      "cloth_final_lp": "scalar",
+      "joint_columns": 9,
+      "hybrid_joint_solver": "maximal_jacobi",
+      "dat_solver": "maximal joint Jacobi with pair UBT + point DAT, final spatial dual",
+      "final_simplex_backend": "cute",
+      "intermediate_inequality_elimination": true,
+      "lp_coordinates": "unit",
+      "lp_objective": "displacement",
+      "final_dual_scheduler": true,
+      "hybrid_dat_backend": "cute",
+      "intermediate_block_jacobi_sweeps": 8,
+      "local_upper_bound_pass": true,
+      "explicit_final_upper_bound_pass": false,
+      "final_direct_passes": {
+        "subset": 0,
+        "expand": 0,
+        "fallback": 0,
+        "full": 600
+      },
+      "final_dual": [
+        0,
+        74,
+        53,
+        600,
+        0,
+        0
+      ],
+      "final_route": "NATIVE_DIRECT",
+      "final_rows": 1956,
+      "selected_endpoints": 0
+    }
+  ],
+  "execution_report": [
+    {
+      "grid": 192,
+      "route": "guarded-grid",
+      "cache": [
+        0,
+        2400
+      ],
+      "grid_queries": [
+        {
+          "bins": 0,
+          "cell": 1.0,
+          "warps": 1
+        },
+        {
+          "bins": 8192,
+          "cell": 0.013249999843537807,
+          "warps": 1
+        }
+      ],
+      "anchor": {
+        "checks": 600,
+        "misses": 574,
+        "first_tile_rejects": 573,
+        "pairs": [
+          3202,
+          7789
+        ]
+      },
+      "terminal": {
+        "checks": 600,
+        "misses": 573,
+        "first_tile_rejects": 572,
+        "pairs": [
+          3202,
+          7789
+        ]
+      }
+    }
+  ],
+  "independent_clocks": false,
+  "transport": [
+    {
+      "no_early_release": true,
+      "folds": [
+        {
+          "begin_frame": 180,
+          "opening_frame": 420,
+          "max_hand_relative_drift_m": 0.01276858989149332,
+          "patch_rest_diameter_m": 0.026162952184677124,
+          "patch_lift_m": 0.1888895183801651,
+          "worst_frame": 380
+        }
+      ]
+    }
+  ],
+  "world_steps_s": 432.12164408738505,
+  "ms_step": 2.314163184563319
+}

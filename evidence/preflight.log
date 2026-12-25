@@ -1,0 +1,232 @@
+{
+  "input_hashes": {
+    "model.npz": "751712c94c593912b37fd9228802882919f3c351a2b0dee568fa2a51e7de1e7c",
+    "motion.npz": "91beeae0e54ef8b011a50a71e23b1aae4c6ec1eed6302fd6322b390b47b34b66",
+    "run.json": "a8e08d927c9887f63e7a6dd24e9e84f158ac1599451fd4901bc0678484f893cb"
+  },
+  "grid": 41,
+  "targets": [
+    1261,
+    9
+  ],
+  "dt": 0.008333333333333333,
+  "outer": 5,
+  "dat_solver": "maximal joint Jacobi with pair UBT + point DAT, final spatial dual",
+  "solver": {
+    "inner": 10,
+    "residual_forwarding": true,
+    "joint_dat": true,
+    "linesearch": true,
+    "dat_max_passes": 8,
+    "affine_bodies": true,
+    "point_dat": true,
+    "coarse_modes": 0,
+    "pdas": false,
+    "pd_cloth": false,
+    "hybrid_dat_coordinates": "unit",
+    "cloth_final_lp": "scalar",
+    "record_dat_stats": false,
+    "cloth_only_fb_offset": true,
+    "refinement": false,
+    "comparison": {
+      "hybrid_ubt_jacobi_sweeps": 0,
+      "hybrid_final_ubt": false,
+      "global_ccd": false,
+      "analytic_scalar_final": false,
+      "hybrid_joint_solver": "maximal_jacobi",
+      "analytic_motion_bounds": false
+    },
+    "linesearch_method": "endpoint",
+    "outer_speed": null,
+    "inner_rtol": null,
+    "audit_contact_queues": false,
+    "pcg_radius": 0,
+    "pcg_neighbors": 6
+  },
+  "contact": {
+    "radius": 0.0005,
+    "margin": 0.001,
+    "friction": 1.6,
+    "damping": 0,
+    "alpha": 0.95,
+    "beta": 1000,
+    "gamma": 0.99,
+    "stiffness": 1600,
+    "rest_exclusion": 0.001,
+    "capacity": 262144,
+    "self_contact": true,
+    "rigid_dat": true,
+    "plane_radius": -1.0,
+    "plane_margin": -1.0,
+    "plane_friction": 0.7,
+    "plane_damping": 0,
+    "plane_frozen": false,
+    "dat_epsilon": 1e-06,
+    "dat_gamma": 0.9,
+    "dat_bound_push": 8e-07,
+    "swept_prediction": true,
+    "reference_area": 0.0,
+    "force_decay": false,
+    "normal_form": "fb",
+    "soft_contact_width": 0.0001,
+    "freeze_friction_limit": "assembly",
+    "soft_self_contact": true
+  },
+  "package_file": "/root/gpufree-data/silr-enjade/enjade/src/enjade/__init__.py",
+  "loaded_aot": [
+    {
+      "file": "/root/gpufree-data/silr-enjade/enjade/build/native/artifacts/assembly_bsr_affine.so",
+      "sha256": "2690d77fecb7ef4daf2253757864e7003893bbdaf1f831aabf8390124fa1aeba"
+    },
+    {
+      "file": "/root/gpufree-data/silr-enjade/enjade/build/native/artifacts/assembly_bsr_runtime.so",
+      "sha256": "7683a5d35d80feb70e59a75d74971f51282cd7106ff6f04fa17c7b4c0976662b"
+    },
+    {
+      "file": "/root/gpufree-data/silr-enjade/enjade/build/native/artifacts/assembly_local.so",
+      "sha256": "17611e4e5f7e4dd643aa72197302388ba162641bb68b6814e826e7b4cf87f298"
+    },
+    {
+      "file": "/root/gpufree-data/silr-enjade/enjade/build/native/artifacts/assembly_preparation.so",
+      "sha256": "56c28b359d76c6432dc2617b1de96fa330d71eeaa72f0b47ef4d350ad20ed195"
+    },
+    {
+      "file": "/root/gpufree-data/silr-enjade/enjade/build/native/artifacts/common_preparation.so",
+      "sha256": "417d4937c9d036209189c596edc0d8b333463466a6239e0d0286955ba6c903d8"
+    },
+    {
+      "file": "/root/gpufree-data/silr-enjade/enjade/build/native/artifacts/common_storage_kernels.so",
+      "sha256": "20e37dee7a54e808f502e6acb97bda317dd2dccfb611c7c8a973d4bba36bc515"
+    },
+    {
+      "file": "/root/gpufree-data/silr-enjade/enjade/build/native/artifacts/contact_bvh.so",
+      "sha256": "ee192ec12ed3a636ac6eefdea99b596bf575a2cf5b72b75438bcecf788e4af2e"
+    },
+    {
+      "file": "/root/gpufree-data/silr-enjade/enjade/build/native/artifacts/contact_contact_area.so",
+      "sha256": "188b8d0e7664c17c92d2c199f9cb0ca6bc64eb111d2ad65b86e9c3c145edc6b7"
+    },
+    {
+      "file": "/root/gpufree-data/silr-enjade/enjade/build/native/artifacts/contact_dat_refine.so",
+      "sha256": "96426d02b2849e973877272eaf07f3c18cea24a4d285cee1f45eaddb23211964"
+    },
+    {
+      "file": "/root/gpufree-data/silr-enjade/enjade/build/native/artifacts/contact_dat_search.so",
+      "sha256": "0c8923527476a0e81d68a4797ed2867ef443d203aecd84ce33d31f9c4277bb1f"
+    },
+    {
+      "file": "/root/gpufree-data/silr-enjade/enjade/build/native/artifacts/contact_global_ccd.so",
+      "sha256": "50180336060441b57889b58ba6235eb8fc712dbc447d6c3b20331f4b2798ea0a"
+    },
+    {
+      "file": "/root/gpufree-data/silr-enjade/enjade/build/native/artifacts/contact_mpm_response.so",
+      "sha256": "8a6a0613713a6786d55dc0747a76a1aaf3c5392bb08073c12d792fb5127bafee"
+    },
+    {
+      "file": "/root/gpufree-data/silr-enjade/enjade/build/native/artifacts/contact_point_dat.so",
+      "sha256": "0864e7d563e3e908ed4d30170cda86082189efc192a560d3f45c677d5f7be496"
+    },
+    {
+      "file": "/root/gpufree-data/silr-enjade/enjade/build/native/artifacts/contact_preparation_kernels.so",
+      "sha256": "5348bb57829def0b3ff1b50287c53bd9fd52a894411dd73a9cacb4f2864f88b0"
+    },
+    {
+      "file": "/root/gpufree-data/silr-enjade/enjade/build/native/artifacts/contact_recovery.so",
+      "sha256": "3423d08289faa7265274086bf53851f97a6f5b0eae69f0fef214605fa8bd459c"
+    },
+    {
+      "file": "/root/gpufree-data/silr-enjade/enjade/build/native/artifacts/contact_wrench.so",
+      "sha256": "8cb7a46f530c7eab50903e9066a36b7790c65e81d2ea5a266163f3ef46882d87"
+    },
+    {
+      "file": "/root/gpufree-data/silr-enjade/enjade/build/native/artifacts/model_affine.so",
+      "sha256": "6eb68c034e887f12da3d4db5bf89c894f9fcd5cd2dcc0f65ead592e195100ae1"
+    },
+    {
+      "file": "/root/gpufree-data/silr-enjade/enjade/build/native/artifacts/model_body.so",
+      "sha256": "2d894c7f1ccb1a387cbe8baed26358337c3578d509a5c385d61dd3387fa4a7f7"
+    },
+    {
+      "file": "/root/gpufree-data/silr-enjade/enjade/build/native/artifacts/model_control.so",
+      "sha256": "628598b8339b2f936947b4b777f79c4bd33ef767f25715cd18ccd1379b756a55"
+    },
+    {
+      "file": "/root/gpufree-data/silr-enjade/enjade/build/native/artifacts/model_joint.so",
+      "sha256": "5534735adc743fc30276fa5234d6401e071ad06f9ae486b3ee38a99ed3f8e1f3"
+    },
+    {
+      "file": "/root/gpufree-data/silr-enjade/enjade/build/native/artifacts/model_joint_block.so",
+      "sha256": "788ba9d4f656df9917b786d7b0fb1821ec6ddcd992340e7b58ec669c68a9f898"
+    },
+    {
+      "file": "/root/gpufree-data/silr-enjade/enjade/build/native/artifacts/model_mpm_lite.so",
+      "sha256": "3bc5269c0d3a4bf0ff881befc68b190d4f51d769765f641d87a06a6f27a0ef59"
+    },
+    {
+      "file": "/root/gpufree-data/silr-enjade/enjade/build/native/artifacts/model_mpm_solver.so",
+      "sha256": "922534d2f6c38b185a00ad943a2606ffa35adfb843189ee8560f86f0536885b7"
+    },
+    {
+      "file": "/root/gpufree-data/silr-enjade/enjade/build/native/artifacts/model_preparation.so",
+      "sha256": "30e589f8093b355c88f99e280b1d6f8a82332bce1c2d233e1cc23028d174d0a5"
+    },
+    {
+      "file": "/root/gpufree-data/silr-enjade/enjade/build/native/artifacts/model_preparation_kernels.so",
+      "sha256": "97e96f771d81e60a3cdd6c8008152ea9db78fe52910f5355b5919895ad1679ee"
+    },
+    {
+      "file": "/root/gpufree-data/silr-enjade/enjade/build/native/artifacts/solver__hybrid_dat_local_jacobi.so",
+      "sha256": "671f693fff42bd29a2a1b18bcf77eeae2ae1171e947aa536c3b5cd9aa6352736"
+    },
+    {
+      "file": "/root/gpufree-data/silr-enjade/enjade/build/native/artifacts/solver__hybrid_dat_programs.so",
+      "sha256": "3f7567c571229b9506e3d94fc739aa856a1c70b0cac58d0d11dd1ec58c2682f6"
+    },
+    {
+      "file": "/root/gpufree-data/silr-enjade/enjade/build/native/artifacts/solver__hybrid_dat_search.so",
+      "sha256": "ecab5c6fa0ad0af5bf6026929a391fa1fa59b3bb2a9015b7a1f5efe0b6a2c2ea"
+    },
+    {
+      "file": "/root/gpufree-data/silr-enjade/enjade/build/native/artifacts/solver_dual_state_local_pcg.so",
+      "sha256": "9e3ce4fcedf1aaff5f6066ac24bcaf75cecd62acd42e61b2c1828ceba71f6f80"
+    },
+    {
+      "file": "/root/gpufree-data/silr-enjade/enjade/build/native/artifacts/solver_galerkin.so",
+      "sha256": "09a7248a8306484c1abfc44d6ceea30b76bc9701cc9619b25010d258ef0dc7de"
+    },
+    {
+      "file": "/root/gpufree-data/silr-enjade/enjade/build/native/artifacts/solver_pcg.so",
+      "sha256": "cdf14afd8c23419eb98f9c6e5624edb12c88d80dd6a2f27153afb9ef15758829"
+    },
+    {
+      "file": "/root/gpufree-data/silr-enjade/enjade/build/native/artifacts/solver_refinement_kernels.so",
+      "sha256": "3150bd973b4c15cfb9a3bd6bb9202684aa6de52f84a4765094c112bc87949264"
+    },
+    {
+      "file": "/root/gpufree-data/silr-enjade/enjade/build/native/artifacts/solver_run.so",
+      "sha256": "754ac19160656922f64949869ec07b349689331fa666c521905d20244204fc95"
+    },
+    {
+      "file": "/root/gpufree-data/silr-enjade/enjade/build/native/artifacts/solver_soft_linesearch.so",
+      "sha256": "1e87a4f2e364122698582bd2313bdd958329182ad069ae1dcc9649d76d846c78"
+    },
+    {
+      "file": "/root/gpufree-data/silr-enjade/enjade/build/native/artifacts/solver_vertex_kernels.so",
+      "sha256": "19052fd3de99490c12f82f3a6229c670dbdefded6a1bb883bfbc657670681956"
+    },
+    {
+      "file": "/root/gpufree-data/silr-enjade/enjade/build/native/hybrid_dat/any.so",
+      "sha256": "00c2143571ab5ce771038ba7a8a68a414e8d4428090f974d34467b93518cb60d"
+    },
+    {
+      "file": "/root/gpufree-data/silr-enjade/enjade/build/native/hybrid_dat/recovery.so",
+      "sha256": "73c880ed5f88bdaa07a0fcaf21f93ad72707c5c4c544ecb432d080c77a2425ca"
+    },
+    {
+      "file": "/root/gpufree-data/silr-enjade/enjade/build/native/pcg_artifacts/runtime.so",
+      "sha256": "1e5dff822f234edddc1eef8201099f2cbf15c8fbff839a9dba118966bccbc53f"
+    }
+  ],
+  "graph_captured": true,
+  "simulated_frames": 0
+}

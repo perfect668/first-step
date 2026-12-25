@@ -1,0 +1,122 @@
+{
+  "libz3-4": [
+    "https://mirrors.tuna.tsinghua.edu.cn/ubuntu/pool/universe/z/z3/libz3-4_4.8.12-3.1build1_amd64.deb",
+    "67ceb432593fe62afbaf3bd85c73d46c66fa19433a6b58326a3248162f139b19",
+    5836188
+  ],
+  "libllvm22": [
+    "https://apt.llvm.org/noble/pool/main/l/llvm-toolchain-22/libllvm22_22.1.8~++20260714014902+ca7933e47d3a-1~exp1~20260714135019.80_amd64.deb",
+    "e94d23161316c53ebe8c9e35038468e06a5e47dbdf207a3c54a22ab40e37cbb6",
+    32294134
+  ],
+  "libclang-cpp22": [
+    "https://apt.llvm.org/noble/pool/main/l/llvm-toolchain-22/libclang-cpp22_22.1.8~++20260714014902+ca7933e47d3a-1~exp1~20260714135019.80_amd64.deb",
+    "620b7960fef6ca4647b813889d4f3ae3f8bd5de71c949550c98a6030427acb18",
+    14350170
+  ],
+  "libclang-common-22-dev": [
+    "https://apt.llvm.org/noble/pool/main/l/llvm-toolchain-22/libclang-common-22-dev_22.1.8~++20260714014902+ca7933e47d3a-1~exp1~20260714135019.80_amd64.deb",
+    "90cee393eefbe1cb5bf463b7d4aea4ab5512d06525641e6836d21c4d7191944e",
+    806620
+  ],
+  "libclang1-22": [
+    "https://apt.llvm.org/noble/pool/main/l/llvm-toolchain-22/libclang1-22_22.1.8~++20260714014902+ca7933e47d3a-1~exp1~20260714135019.80_amd64.deb",
+    "25ca957fa2054cc607218df0a5c01994416062abc76fe008327fb95420afc509",
+    8600844
+  ],
+  "clang-22": [
+    "https://apt.llvm.org/noble/pool/main/l/llvm-toolchain-22/clang-22_22.1.8~++20260714014902+ca7933e47d3a-1~exp1~20260714135019.80_amd64.deb",
+    "e969e7f97a6e71326bae2cec6d76059cb9bf6562bfe89d03bcb65c3cee1aac05",
+    180506
+  ],
+  "cuda-nvcc-13-0": [
+    "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/cuda-nvcc-13-0_13.0.88-1_amd64.deb",
+    "394e9c9101dfe18c96e50452bcbb31841bbdca5c946fc7698105228ba9af1d08",
+    26672700
+  ],
+  "cuda-crt-13-0": [
+    "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/cuda-crt-13-0_13.0.88-1_amd64.deb",
+    "88e7a068c08e5ff55dfa227ee271c33268e035c49e1df5fb588afbbce4bfbd94",
+    82654
+  ],
+  "cuda-cccl-13-0": [
+    "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/cuda-cccl-13-0_13.0.85-1_amd64.deb",
+    "daf5010080632222a57bc8b81fed96f4f23ba78d3aab1adf2db706911c9073c9",
+    1033692
+  ],
+  "cuda-cudart-13-0": [
+    "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/cuda-cudart-13-0_13.0.96-1_amd64.deb",
+    "26379af809e305aa73f3349b5b86101454bd589da0a04d36a5a101e254a29c28",
+    163210
+  ],
+  "cuda-cudart-dev-13-0": [
+    "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/cuda-cudart-dev-13-0_13.0.96-1_amd64.deb",
+    "fb74ece01ea01e6c44335967fae3d47ff60524a5e061037b6be446dcc9ef1ee3",
+    1392632
+  ],
+  "cuda-culibos-dev-13-0": [
+    "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/cuda-culibos-dev-13-0_13.0.85-1_amd64.deb",
+    "2f2f40625b8131e0bf69219ec1b468de7bb5dce86341c37f6093ac14b62cb570",
+    23876
+  ],
+  "cuda-driver-dev-13-0": [
+    "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/cuda-driver-dev-13-0_13.0.96-1_amd64.deb",
+    "a9726490d4797965b56a2e1dedb2c4cffd3f3463e11435fa4c500b3d147af08a",
+    30324
+  ],
+  "libnvvm-13-0": [
+    "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/libnvvm-13-0_13.0.88-1_amd64.deb",
+    "2539ff7ba030f4fbe1093644bff608d1b91256ca34076fc5be7aa579c3b657ff",
+    43650740
+  ],
+  "cuda-nvrtc-13-0": [
+    "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/cuda-nvrtc-13-0_13.0.88-1_amd64.deb",
+    "9320596b97094532d44abd5dd9faafd443dab504ca49688f592a4a49bc811ab9",
+    64120496
+  ],
+  "cuda-nvrtc-dev-13-0": [
+    "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/cuda-nvrtc-dev-13-0_13.0.88-1_amd64.deb",
+    "7d776e6ce183ba2373019e6e110f0025cddfeb4ecc6fadaaf7b400d5e67b8dd1",
+    52456940
+  ],
+  "libnvjitlink-13-0": [
+    "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/libnvjitlink-13-0_13.0.88-1_amd64.deb",
+    "7810f4de790bbdd14cd61c29a01283429a6ee4de1dee491f3b559f987928169c",
+    29353272
+  ],
+  "libnvjitlink-dev-13-0": [
+    "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/libnvjitlink-dev-13-0_13.0.88-1_amd64.deb",
+    "81811bbc6709008c40546edc50451382a6283baf16536d9b14a6d5d04efa4e42",
+    26294884
+  ],
+  "libcurand-dev-13-0": [
+    "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/libcurand-dev-13-0_10.4.0.35-1_amd64.deb",
+    "3a3d4ce2dc681d2bf6ad00e95c051e748402f66030894aec8af1d24f336c5997",
+    43267072
+  ],
+  "libcublas-13-0": [
+    "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/libcublas-13-0_13.1.1.3-1_amd64.deb",
+    "8df3cd900e657b32c7efc3145c277e059f659b700de4f4852093605ed3d55c42",
+    391695952
+  ],
+  "libcublas-dev-13-0": [
+    "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/libcublas-dev-13-0_13.1.1.3-1_amd64.deb",
+    "18460eb9eb0b8e3bedd350ef8d66d7f19377c8e5cfd0ece68fc0d35048f3578a",
+    446960282
+  ],
+  "libcusolver-13-0": [
+    "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/libcusolver-13-0_12.0.4.66-1_amd64.deb",
+    "097768885753f5b34dfc3b725a91a6df219a28e33d8a172d77ed0a7132dba8b5",
+    163061924
+  ],
+  "libcusolver-dev-13-0": [
+    "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/libcusolver-dev-13-0_12.0.4.66-1_amd64.deb",
+    "43cc7f33b92b5e43f6899383b18d56daeb7afb8ebba8744c419537ba3db09a03",
+    103766232
+  ],
+  "libcusparse-13-0": [
+    "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/libcusparse-13-0_12.6.3.3-1_amd64.deb",
+    "0917f7f3d404a86bfdc8c0583b6364192c07d7ce68ad9b3314cf278e370f724c",
+    137754884
+  ]
+}
