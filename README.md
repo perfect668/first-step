@@ -1,3 +1,17 @@
+# SILR × EnJade · M6 H1 掀被与盖回对照
+
+[**标准场景同步视频**](./m6/evidence/media/standard.mp4)　·　[−10 mm 完整抓放](./m6/evidence/media/minus10.mp4)　·　[−20 mm](./m6/evidence/media/minus20.mp4)　·　[+10 mm](./m6/evidence/media/plus10.mp4)　·　[+20 mm 初态超时](./m6/evidence/media/plus20_timeout.png)
+
+[**M6 报告和复跑命令**](./m6/README.md)　·　[配对结果](./m6/evidence/pairs.csv)　·　[松爪前分路](./m6/evidence/branches.csv)　·　[首轮复查记录](./m6/initial/README.md)　·　[下载 M6 审核包](https://github.com/perfect668/first-step/raw/refs/heads/main/M6_review.zip)
+
+M6 比较原版 M5 与只修正抓持平移的规则引导 MPPI。4 对能启动的场景中，A 通过 3 对，B 通过 1 对。−10 mm 的右小腿掀开后覆盖率从 18.19% 降到 12.16%，右大腿误露从 5.90% 降到 4.81%，两组盖回后都是 100%。其余三对没有同时改善掀开和盖回。B 的决策中位数为 1,001.52 ms，超过每步 41.7 ms 的预算。
+
+[![标准场景。M5 完成盖回，MPPI 二次夹空](./m6/evidence/media/standard_stages.png)](./m6/evidence/media/standard.mp4)
+
+解压审核包，打开 `m6/evidence/index.html` 可离线逐帧核对夹爪、覆盖和误露，或在解压目录运行 `python -B m6/verify6.py` 检查数据。首轮发现副本复位不完整，用相同控制参数修复重跑。两轮结果和失败记录分开保留。
+
+---
+
 # SILR × EnJade · M5 珞石 H1 右臂掀被与盖回
 
 **[完整连续视频 · 31.6 秒](./m5/evidence/media/main.mp4)**　·　[抓空](./m5/evidence/media/miss.mp4)　·　[短提放](./m5/evidence/media/short.mp4)　·　[三组结果](./m5/evidence/results.csv)　·　[实验说明和复跑命令](./m5/README.md)　·　[下载 M5 审核包](https://github.com/perfect668/first-step/raw/refs/heads/main/M5_review.zip)

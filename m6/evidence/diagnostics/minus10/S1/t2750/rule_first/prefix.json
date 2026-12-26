@@ -1,0 +1,21 @@
+{
+  "start": 1310,
+  "tick": 2750,
+  "order": [
+    "tick",
+    "phase",
+    "j",
+    "gap",
+    "tip",
+    "goal",
+    "count",
+    "pin_error",
+    "ids",
+    "held_xyz",
+    "q",
+    "v"
+  ],
+  "source": "B/raw.npz",
+  "source_sha256": "86d9baed871127d26fe9f3cc762c5004f35484847cc8c80946b85013fbd56f1d",
+  "original_sha256": "539a29e90bf4f7b0a656a35e7212887b197acbcc83019b410d7dc46fec00d7cb"
+}

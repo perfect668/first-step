@@ -1,0 +1,33 @@
+{
+  "same": true,
+  "started": [
+    true,
+    true
+  ],
+  "comparable": true,
+  "tests": {
+    "raw.npz_q": true,
+    "raw.npz_v": true,
+    "raw.npz_tick": true,
+    "raw.npz_j": true,
+    "raw.npz_tip": true,
+    "raw.npz_gap": true,
+    "raw.npz_count": true,
+    "masks.npz_q": true,
+    "masks.npz_tick": true,
+    "masks.npz_right_calf_gap_m": true,
+    "masks.npz_right_calf_covered": true,
+    "masks.npz_other_calf_covered": true,
+    "masks.npz_right_thigh_covered": true,
+    "masks.npz_left_thigh_covered": true,
+    "masks.npz_trunk_covered": true,
+    "masks.npz_face_covered": true,
+    "mesh.npz": true,
+    "settling0.npz": true,
+    "config.json": true
+  },
+  "initial_hash": [
+    "1d129f3288243b1e2b1bb45f37bb31af385748830b4b9ba9bdcc032a91e46ffe",
+    "1d129f3288243b1e2b1bb45f37bb31af385748830b4b9ba9bdcc032a91e46ffe"
+  ]
+}

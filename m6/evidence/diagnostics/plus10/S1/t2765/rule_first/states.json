@@ -1,0 +1,36 @@
+{
+  "S0": {
+    "tick": 1440,
+    "window": {
+      "rms_mm_s": 2.354318618774414,
+      "max_mm_s": 53.149513244628906,
+      "rms_extent_mm": 0.3403363525867462,
+      "max_extent_mm": 2.0851755142211914
+    },
+    "stable": true,
+    "wait_ticks": 0,
+    "target": {
+      "total": 9400,
+      "covered": 9400,
+      "fraction": 1.0,
+      "projected_cm2": 376.00000000000006
+    }
+  },
+  "S1": {
+    "tick": 3585,
+    "window": {
+      "rms_mm_s": 9.022806167602539,
+      "max_mm_s": 148.3358917236328,
+      "rms_extent_mm": 1.302379846572876,
+      "max_extent_mm": 5.786806583404541
+    },
+    "stable": true,
+    "wait_ticks": 60,
+    "target": {
+      "total": 9400,
+      "covered": 1431,
+      "fraction": 0.15223404255319148,
+      "projected_cm2": 376.00000000000006
+    }
+  }
+}

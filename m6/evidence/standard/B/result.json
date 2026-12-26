@@ -1,0 +1,19 @@
+{
+  "name": "B",
+  "shift_mm": 0,
+  "passed": false,
+  "reasons": [
+    "empty second pinch",
+    "two effective pinches and releases required",
+    "S2 not reached or coverage low"
+  ],
+  "closed": [
+    [
+      1395,
+      1426
+    ],
+    []
+  ],
+  "released": 1,
+  "last": 4200
+}

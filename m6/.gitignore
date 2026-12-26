@@ -1,0 +1,3 @@
+!evidence/**/*.npz
+!evidence/*.npz
+!reset_cases.npz

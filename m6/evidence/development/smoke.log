@@ -1,0 +1,13 @@
+pool 4 1891 6712 dd73cb714ee56204d7f2507a39cd340ec35f256f1ec39187abe4e67dd3761c7d
+{'sync_ms': 12.179938144981861, 'roll_ms': 173.74861799180508, 'status': {'completed': 25, 'error': 0, 'worlds': [{'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}]}, 'sha256': '3a9cb6cc52ecc3dc3e8795ba43f74017e38a8841cbbe1e0b3427a2334d25cb11'}
+{'sync_ms': 3.9547085762023926, 'roll_ms': 172.687747515738, 'status': {'completed': 25, 'error': 0, 'worlds': [{'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}]}, 'sha256': '22926bfcd32ffe1d9f03ae930afc3ff88dfe0be9a820149297610dd078d28923'}
+{'sync_ms': 3.9629200473427773, 'roll_ms': 173.16223680973053, 'status': {'completed': 25, 'error': 0, 'worlds': [{'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}]}, 'sha256': '22926bfcd32ffe1d9f03ae930afc3ff88dfe0be9a820149297610dd078d28923'}
+{'sync_ms': 3.908778540790081, 'roll_ms': 173.05947188287973, 'status': {'completed': 25, 'error': 0, 'worlds': [{'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}, {'remaining': 0, 'completed': 25, 'error': 0, 'failed_frame': 0}]}, 'sha256': '22926bfcd32ffe1d9f03ae930afc3ff88dfe0be9a820149297610dd078d28923'}
+Traceback (most recent call last):
+  File "/root/gpufree-data/silr-enjade/first-step/m6/smoke.py", line 56, in <module>
+    smoke(Path(sys.argv[1]),Path(sys.argv[2]),int(sys.argv[3]))
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/gpufree-data/silr-enjade/first-step/m6/smoke.py", line 50, in smoke
+    assert len(set(row['sha256'] for row in trials))==1
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

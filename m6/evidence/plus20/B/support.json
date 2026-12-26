@@ -1,0 +1,42 @@
+{
+  "pad": {
+    "min_plane_gap_mm": 1.7339306626319297,
+    "tick": 1440,
+    "part": "pad",
+    "triangle": 1650,
+    "inside_frames": 0,
+    "thick_frames": 1,
+    "thickness_proxy_mm": 0.26606933736807026,
+    "mid_surface_depth_mm": 0.0
+  },
+  "pillow": {
+    "min_plane_gap_mm": null,
+    "tick": null,
+    "part": null,
+    "triangle": -1,
+    "inside_frames": 0,
+    "thick_frames": 0,
+    "thickness_proxy_mm": 0.0,
+    "mid_surface_depth_mm": 0.0
+  },
+  "rail": {
+    "min_plane_gap_mm": 2.8348235514166067,
+    "tick": 1440,
+    "part": "right_armrest1",
+    "triangle": 2220,
+    "inside_frames": 0,
+    "thick_frames": 0,
+    "thickness_proxy_mm": 0.0,
+    "mid_surface_depth_mm": 0.0
+  },
+  "body": {
+    "min_plane_gap_mm": 2.899924308841333,
+    "tick": 1440,
+    "part": "14",
+    "triangle": 1539,
+    "inside_frames": 0,
+    "thick_frames": 0,
+    "thickness_proxy_mm": 0.0,
+    "mid_surface_depth_mm": 0.0
+  }
+}

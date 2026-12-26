@@ -1,0 +1,20 @@
+{
+  "name": "pilot1",
+  "shift_mm": 0,
+  "passed": false,
+  "reasons": [
+    "robot surface intersection"
+  ],
+  "closed": [
+    [
+      1395,
+      1426
+    ],
+    [
+      1865,
+      1866
+    ]
+  ],
+  "released": 2,
+  "last": 5290
+}

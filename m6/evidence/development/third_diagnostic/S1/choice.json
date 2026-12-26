@@ -1,0 +1,70 @@
+{
+  "chosen": {
+    "tick": 2770,
+    "row": 128,
+    "release": 2775,
+    "offset": -5,
+    "priority": 3,
+    "delta_target": 0.0008510638297872242,
+    "delta_loss": -0.0002492418892535292,
+    "reference_points": 655,
+    "mixed_points": 663
+  },
+  "options": [
+    {
+      "tick": 2750,
+      "row": 124,
+      "release": 2775,
+      "offset": -25,
+      "priority": 3,
+      "delta_target": 0.000319148936170216,
+      "delta_loss": -0.00037386283388028685,
+      "reference_points": 484,
+      "mixed_points": 487
+    },
+    {
+      "tick": 2755,
+      "row": 125,
+      "release": 2775,
+      "offset": -20,
+      "priority": 3,
+      "delta_target": 0.0018085106382978722,
+      "delta_loss": -0.000913886927262908,
+      "reference_points": 499,
+      "mixed_points": 516
+    },
+    {
+      "tick": 2760,
+      "row": 126,
+      "release": 2775,
+      "offset": -15,
+      "priority": 3,
+      "delta_target": 0.000425531914893619,
+      "delta_loss": -0.00012462094462675766,
+      "reference_points": 550,
+      "mixed_points": 554
+    },
+    {
+      "tick": 2765,
+      "row": 127,
+      "release": 2775,
+      "offset": -10,
+      "priority": 3,
+      "delta_target": 0.000851063829787238,
+      "delta_loss": -0.0002907822041291058,
+      "reference_points": 635,
+      "mixed_points": 643
+    },
+    {
+      "tick": 2770,
+      "row": 128,
+      "release": 2775,
+      "offset": -5,
+      "priority": 3,
+      "delta_target": 0.0008510638297872242,
+      "delta_loss": -0.0002492418892535292,
+      "reference_points": 655,
+      "mixed_points": 663
+    }
+  ]
+}

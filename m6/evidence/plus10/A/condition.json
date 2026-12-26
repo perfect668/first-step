@@ -1,0 +1,42 @@
+{
+  "mode": "A",
+  "shift": 10,
+  "params": {
+    "parent": "6b027b0bcf00e0f098be92989ccf3934863cd8ec",
+    "scenario_seed": 20261225,
+    "noise_seed": 20261226,
+    "shifts_mm": [
+      0,
+      -20,
+      20,
+      -10,
+      10
+    ],
+    "K": 8,
+    "H": 5,
+    "batch": 4,
+    "sigma_m": 0.0025,
+    "temperature": 0.08,
+    "discount": [
+      1,
+      1,
+      1,
+      1,
+      2
+    ],
+    "scale_m": 0.005,
+    "drift_scale_m": 0.025,
+    "stretch_knee": 1.12,
+    "stretch_scale": 0.25,
+    "weight": {
+      "target": 3,
+      "exposure": 6,
+      "action": 0.009,
+      "drift": 0.1,
+      "stretch": 0.1
+    },
+    "tie": 1e-10,
+    "antithetic": true
+  },
+  "seed": 20261226
+}

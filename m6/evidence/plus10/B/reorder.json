@@ -1,0 +1,19 @@
+{
+  "order": [
+    7,
+    2,
+    5,
+    0,
+    3,
+    6,
+    1,
+    4
+  ],
+  "rounds": 129,
+  "warm_tick": 2130,
+  "identical": 129,
+  "max_mm": 0.0,
+  "changed_validity": 0,
+  "weight_max_change": 0.0,
+  "change_peak_mm": 0.0
+}

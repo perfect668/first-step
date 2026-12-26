@@ -1,0 +1,77 @@
+LOCK OK /root/gpufree-data/silr-enjade/results/m6_20261226T095413Z_tD4wB2
+Control-flow tests passed 6 plus numerical normalization
+minus20 B strict edge crossings 178 of 178
+/root/gpufree-data/silr-enjade/results/m6_20261226T095413Z_tD4wB2/standard/A [('S1', -25, 348, 351), ('S1', -5, 540, 548), ('S1', 0, 552, 548), ('S2', -25, 9138, 9282), ('S2', -5, 9357, 9400), ('S2', 0, 9400, 9400)]
+/root/gpufree-data/silr-enjade/results/m6_20261226T095413Z_tD4wB2/standard/B [('S1', -25, 343, 348), ('S1', -5, 565, 574), ('S1', 0, 565, 581), ('S2', -25, 9200, 9290), ('S2', -5, 9400, 9400), ('S2', 0, 9400, 9400)]
+/root/gpufree-data/silr-enjade/results/m6_20261226T095413Z_tD4wB2/minus20/A [('S1', -25, 514, 510), ('S1', -5, 678, 692), ('S1', 0, 705, 703), ('S2', -25, 9311, 9324), ('S2', -5, 9283, 9334), ('S2', 0, 9291, 9334)]
+/root/gpufree-data/silr-enjade/results/m6_20261226T095413Z_tD4wB2/minus20/B [('S1', -25, 484, 488), ('S1', -5, 660, 654), ('S1', 0, 668, 655), ('S2', -25, 9270, 9280), ('S2', -5, 9236, 9263), ('S2', 0, 9242, 9262)]
+/root/gpufree-data/silr-enjade/results/m6_20261226T095413Z_tD4wB2/minus10/A [('S1', -25, 510, 499), ('S1', -5, 1318, 1340), ('S1', 0, 1450, 1406), ('S2', -25, 9279, 9288), ('S2', -5, 9192, 9223), ('S2', 0, 9239, 9249)]
+/root/gpufree-data/silr-enjade/results/m6_20261226T095413Z_tD4wB2/minus10/B [('S1', -25, 427, 425), ('S1', -5, 749, 756), ('S1', 0, 745, 749), ('S2', -25, 9285, 9295), ('S2', -5, 9251, 9248), ('S2', 0, 9230, 9238)]
+/root/gpufree-data/silr-enjade/results/m6_20261226T095413Z_tD4wB2/plus10/A [('S1', -25, 247, 243), ('S1', -5, 888, 861), ('S1', 0, 940, 909)]
+/root/gpufree-data/silr-enjade/results/m6_20261226T095413Z_tD4wB2/plus10/B [('S1', -25, 294, 302), ('S1', -5, 907, 921), ('S1', 0, 1013, 976), ('S2', -25, 8980, 8975), ('S2', -5, 9010, 9014), ('S2', 0, 9019, 9012)]
+S0 1440 1.0 True
+ready 0.0
+lower 1665 [ 0.5558 -0.4257  0.729 ]
+approach 1745 [ 0.5558 -0.3481  0.7291]
+align 1785 [ 0.5558 -0.334   0.729 ]
+narrow 1805 [ 0.5558 -0.3347  0.7293]
+close 1815 [1395 1426] [[ 1.52616589e-02 -1.05581019e-04 -2.07923999e-04]
+ [-1.52679745e-02  6.02808055e-05 -3.70113162e-04]]
+close 1815 [ 0.5558 -0.3344  0.729 ]
+lift_edge 1970 [ 0.5508 -0.3464  0.864 ]
+clear_rim 2130 [ 0.5198 -0.265   1.045 ]
+to_knee 2320 [ 0.4552 -0.0759  1.323 ]
+turn 2515 [0.3555 0.1413 1.2796]
+place 2775 [0.1708 0.3419 0.9951]
+let_go 2815 [0.1708 0.3419 1.0411]
+clear_fold 2970 [0.19  0.26  1.119]
+return 3165 [0.31  0.045 1.155]
+withdraw 3335 [ 0.405 -0.16   1.13 ]
+stand_by 3525 [ 0.455 -0.4    1.026]
+S1 3825 0.10638297872340426 True
+rule_first pairs 803 max speed fraction 0.6577
+rule_first pad 1.5181 0
+rule_first pillow 3.2 0
+rule_first rail 2.6456 0
+rule_first body 2.1276 0
+rule_first stretch 1.624 [1395 1396] 1.076
+rule_first S0 coverage/exposure/face 100.0 0.0 0.0 0.0 0.0 0
+rule_first S1 coverage/exposure/face 10.64 0.0 5.51 0.0 0.29 0
+{'name': 'rule_first', 'shift_mm': 0, 'passed': False, 'reasons': ['two effective pinches and releases required', 'S2 not reached or coverage low'], 'closed': [[1395, 1426]], 'released': 1, 'last': 3825}
+S0 1440 1.0 True
+ready 0.0
+lower 1665 [ 0.5558 -0.4257  0.729 ]
+approach 1745 [ 0.5558 -0.3481  0.7291]
+align 1785 [ 0.5558 -0.334   0.729 ]
+narrow 1805 [ 0.5558 -0.3347  0.7293]
+close 1815 [1395 1426] [[ 1.52616589e-02 -1.05581019e-04 -2.07923999e-04]
+ [-1.52679745e-02  6.02808055e-05 -3.70113162e-04]]
+close 1815 [ 0.5558 -0.3344  0.729 ]
+lift_edge 1970 [ 0.5508 -0.3464  0.864 ]
+clear_rim 2130 [ 0.5198 -0.265   1.045 ]
+to_knee 2320 [ 0.4552 -0.0759  1.323 ]
+turn 2515 [0.3555 0.1413 1.2796]
+place 2775 [0.1708 0.3417 0.995 ]
+let_go 2815 [0.1708 0.3417 1.041 ]
+clear_fold 2970 [0.19  0.26  1.119]
+return 3165 [0.31  0.045 1.155]
+withdraw 3335 [ 0.405 -0.16   1.13 ]
+stand_by 3525 [ 0.455 -0.4    1.026]
+S1 3995 0.10904255319148937 True
+mppi_first pairs 803 max speed fraction 0.6577
+mppi_first pad 1.5181 0
+mppi_first pillow 3.2 0
+mppi_first rail 2.6446 0
+mppi_first body 2.1276 0
+mppi_first stretch 1.624 [1395 1396] 1.076
+mppi_first S0 coverage/exposure/face 100.0 0.0 0.0 0.0 0.0 0
+mppi_first S1 coverage/exposure/face 10.9 0.0 5.38 0.0 0.3 0
+{'name': 'mppi_first', 'shift_mm': 0, 'passed': False, 'reasons': ['two effective pinches and releases required', 'S2 not reached or coverage low'], 'closed': [[1395, 1426]], 'released': 1, 'last': 3995}
+Traceback (most recent call last):
+  File "/root/gpufree-data/silr-enjade/first-step/m6/branch6.py", line 215, in <module>
+    pair(root,name,shift,key)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/root/gpufree-data/silr-enjade/first-step/m6/branch6.py", line 201, in pair
+    assert data['rule_first']['prefix_state']==data['mppi_first']['prefix_state']
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

@@ -1,0 +1,44 @@
+[
+  {
+    "state": "S1",
+    "release": 2775,
+    "offset": -25,
+    "start": 2750,
+    "end": 2775,
+    "predicted": 527,
+    "actual": 529,
+    "delta_points": -2,
+    "release_count": 529,
+    "after25": 832,
+    "end_count": 946,
+    "stable": true
+  },
+  {
+    "state": "S1",
+    "release": 2775,
+    "offset": -5,
+    "start": 2770,
+    "end": 2795,
+    "predicted": 773,
+    "actual": 811,
+    "delta_points": -38,
+    "release_count": 529,
+    "after25": 832,
+    "end_count": 946,
+    "stable": true
+  },
+  {
+    "state": "S1",
+    "release": 2775,
+    "offset": 0,
+    "start": 2775,
+    "end": 2800,
+    "predicted": 840,
+    "actual": 832,
+    "delta_points": 8,
+    "release_count": 529,
+    "after25": 832,
+    "end_count": 946,
+    "stable": true
+  }
+]

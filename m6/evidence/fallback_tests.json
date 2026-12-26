@@ -1,0 +1,43 @@
+{
+  "kind": "posthoc_software_fault_injection",
+  "source": "standard/B, round 0",
+  "checks": [
+    {
+      "test": "no_valid",
+      "reason": "no_valid",
+      "rechecks": 1,
+      "stopped": false
+    },
+    {
+      "test": "one_valid",
+      "reason": "no_contrast",
+      "rechecks": 1,
+      "stopped": false
+    },
+    {
+      "test": "equal_cost",
+      "reason": "no_contrast",
+      "rechecks": 1,
+      "stopped": false
+    },
+    {
+      "test": "mixed_collision",
+      "reason": "mix_collision",
+      "rechecks": 2,
+      "stopped": false
+    },
+    {
+      "test": "mixed_speed",
+      "reason": "mix_speed",
+      "rechecks": 2,
+      "stopped": false
+    },
+    {
+      "test": "rule_also_invalid",
+      "reason": "mix_collision",
+      "rechecks": 2,
+      "stopped": true
+    }
+  ],
+  "extreme_cost_normalization": true
+}

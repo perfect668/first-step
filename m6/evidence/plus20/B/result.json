@@ -1,0 +1,15 @@
+{
+  "name": "B",
+  "shift_mm": 20,
+  "passed": false,
+  "reasons": [
+    "M4 S0 settling timeout",
+    "settling timeout",
+    "two effective pinches and releases required",
+    "S1 not reached or coverage high",
+    "S2 not reached or coverage low"
+  ],
+  "closed": [],
+  "released": 0,
+  "last": 1440
+}

@@ -1,0 +1,78 @@
+begin /root/gpufree-data/silr-enjade/m6-dev/pilot1 0 B 20261226
+S0 1440 1.0 True
+ready 0.0
+planner created 2941.9 ms
+lower 1665 [ 0.5558 -0.4257  0.729 ]
+approach 1745 [ 0.5558 -0.3481  0.7291]
+align 1785 [ 0.5558 -0.334   0.729 ]
+narrow 1805 [ 0.5558 -0.3347  0.7293]
+close 1815 [1395 1426] [[ 1.52616589e-02 -1.05581019e-04 -2.07923999e-04]
+ [-1.52679745e-02  6.02808055e-05 -3.70113162e-04]]
+close 1815 [ 0.5558 -0.3344  0.729 ]
+lift_edge 1970 [ 0.5508 -0.3464  0.864 ]
+clear_rim 2130 [ 0.5198 -0.265   1.045 ]
+iter 1 2130 to_knee ok 8 change_mm 3.212 ms 1578.0 predict 9400 9400 
+iter 11 2180 to_knee ok 8 change_mm 4.366 ms 953.3 predict 9400 9400 
+iter 21 2230 to_knee ok 8 change_mm 2.281 ms 965.8 predict 9400 9389 
+iter 31 2280 to_knee ok 8 change_mm 4.286 ms 961.0 predict 7601 7471 
+to_knee 2320 [ 0.4468 -0.0735  1.3245]
+iter 39 2320 turn ok 8 change_mm 3.495 ms 956.2 predict 5856 5828 
+iter 41 2330 turn ok 8 change_mm 5.549 ms 957.9 predict 5445 5268 
+iter 51 2380 turn ok 8 change_mm 3.894 ms 964.9 predict 4115 4153 
+iter 61 2430 turn ok 8 change_mm 1.991 ms 969.6 predict 3383 3408 
+iter 71 2480 turn ok 8 change_mm 1.9 ms 968.5 predict 2612 2360 
+turn 2515 [0.3703 0.1476 1.2811]
+iter 78 2515 place ok 8 change_mm 5.101 ms 966.4 predict 2359 2181 
+iter 81 2530 place ok 8 change_mm 2.828 ms 977.4 predict 1947 1858 
+iter 91 2580 place ok 8 change_mm 2.161 ms 999.0 predict 1139 1113 
+iter 101 2630 place ok 8 change_mm 3.92 ms 1024.5 predict 822 482 
+iter 111 2680 place ok 7 change_mm 0.83 ms 1018.8 predict 351 348 
+iter 121 2730 place ok 6 change_mm 3.008 ms 1010.4 predict 188 181 
+iter 129 2770 place ok 6 change_mm 3.775 ms 907.4 predict 300 301 
+place 2775 [0.1818 0.3535 1.0179]
+let_go 2815 [0.1818 0.3535 1.0639]
+clear_fold 2970 [0.19  0.26  1.119]
+return 3165 [0.31  0.045 1.155]
+withdraw 3335 [ 0.405 -0.16   1.13 ]
+stand_by 3525 [ 0.455 -0.4    1.026]
+S1 3825 0.046914893617021274 True
+reorient 4025 [ 0.3673 -0.164   1.0447]
+reach_fold 4190 [ 0.3836 -0.0461  0.944 ]
+insert 4250 [ 0.3883 -0.0284  0.9248]
+refine 4255 [ 0.3867 -0.0268  0.9311]
+refine 4260 [ 0.3874 -0.0273  0.9292]
+refine 4265 [ 0.3881 -0.0276  0.9291]
+refine 4270 [ 0.3886 -0.0278  0.9316]
+refine 4275 [ 0.3889 -0.0281  0.9303]
+close 4280 [1865 1866] [[ 0.01521114  0.00086965 -0.00076594]
+ [-0.01458386  0.00095617 -0.00098776]]
+reclose 4280 [ 0.3887 -0.0277  0.9311]
+free_fold 4460 [ 0.4387 -0.0527  1.0911]
+iter 130 4460 spread ok 8 change_mm 3.808 ms 1260.4 predict 1400 1119 
+iter 131 4465 spread ok 8 change_mm 5.378 ms 1033.7 predict 1455 1580 
+iter 141 4515 spread ok 8 change_mm 7.508 ms 1017.2 predict 5470 6460 
+iter 151 4565 spread ok 8 change_mm 3.32 ms 1012.0 predict 5998 6194 
+iter 161 4615 spread ok 8 change_mm 4.12 ms 999.2 predict 5822 5869 
+spread 4655 [ 0.5893 -0.2086  1.1232]
+iter 169 4655 to_foot ok 8 change_mm 2.862 ms 1008.0 predict 7471 7333 
+iter 171 4665 to_foot ok 8 change_mm 4.168 ms 1024.5 predict 7612 7506 
+iter 181 4715 to_foot ok 8 change_mm 2.215 ms 1059.0 predict 8624 8680 
+iter 191 4765 to_foot ok 8 change_mm 6.728 ms 1043.1 predict 9240 9228 
+to_foot 4805 [ 0.7328 -0.32    1.0064]
+release 4835 [ 0.7265 -0.3526  1.0352]
+clear_foot 4935 [ 0.6925 -0.4466  1.0582]
+park 5230 [ 0.4298 -0.5475  0.77  ]
+S2 5290 0.985 True
+pilot1 ['R_gripper_link2', 'shell'] 71 4240 4328 {'free_fold': 48, 'insert': 11, 'reclose': 5, 'refine': 7}
+pilot1 pairs 803 max speed fraction 0.6577
+pilot1 pad 1.6883 0
+pilot1 pillow 3.2 0
+pilot1 rail 2.6609 0
+pilot1 body 2.2434 0
+pilot1 stretch 1.557 [1395 1396] 1.074
+pilot1 stretch 1.511 [1866 1867] 1.056
+pilot1 S0 coverage/exposure/face 100.0 0.0 0.0 0.0 0.0 0
+pilot1 S1 coverage/exposure/face 4.69 0.0 9.38 0.0 0.27 0
+pilot1 S2 coverage/exposure/face 98.5 0.0 0.19 0.0 0.35 0
+{'name': 'pilot1', 'shift_mm': 0, 'passed': False, 'reasons': ['robot surface intersection'], 'closed': [[1395, 1426], [1865, 1866]], 'released': 2, 'last': 5290}
+PILOT_OK

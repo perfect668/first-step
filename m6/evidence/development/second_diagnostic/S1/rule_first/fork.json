@@ -1,0 +1,27 @@
+{
+  "selection": {
+    "tick": 2765,
+    "row": 127,
+    "release": 2775,
+    "offset": -10,
+    "priority": 3,
+    "delta_target": -0.0012765957446808501,
+    "delta_loss": 0.0,
+    "reference_points": 546,
+    "mixed_points": 534
+  },
+  "corrected": false,
+  "prefix_state": {
+    "tick": 2765,
+    "contact": "3242c0519c1e24cb74fbdb703a946d92ccad1b815872765fc68230f7feb9d447",
+    "clock": "929b56b10dd132c2d5a588894503dc31bc24aad8f1f667e9e1a94fb7a0c3e6ed",
+    "state": "86fc186f895098596a749223f5858372c25e48043725136439952a84c7ea09a9",
+    "tool": "b28a87542230238095891ed18d0009f9002a3e1cdb95ed4b2df98df5f6bfd0bc",
+    "n_rows": 1326,
+    "events": 17,
+    "ids": [
+      1395,
+      1426
+    ]
+  }
+}

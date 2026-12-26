@@ -1,0 +1,16 @@
+{
+  "replay": "8df54abae46fe8e916b2353aa02c8fd5eaf093712223fcde0c05aad56b24e05d",
+  "expected": "8df54abae46fe8e916b2353aa02c8fd5eaf093712223fcde0c05aad56b24e05d",
+  "prior_scores": true,
+  "zero_equal": {
+    "raw.npz": true,
+    "events.json": true,
+    "states.json": true,
+    "settling0.npz": true
+  },
+  "checks": 14,
+  "regressions": 11,
+  "warm_endpoint_identical": true,
+  "solo_ms": 119.28498186171055,
+  "four_ms": 170.2255643904209
+}

@@ -1,0 +1,158 @@
+{
+  "S0": {
+    "right_calf": {
+      "total": 9400,
+      "covered": 9400,
+      "fraction": 1.0,
+      "baseline_covered": 9400,
+      "lost": 0,
+      "exposed": 0.0,
+      "median_mm": 45.59646042164456,
+      "p95_mm": 87.92886233782755
+    },
+    "other_calf": {
+      "total": 11991,
+      "covered": 11991,
+      "fraction": 1.0,
+      "baseline_covered": 11991,
+      "lost": 0,
+      "exposed": 0.0
+    },
+    "right_thigh": {
+      "total": 24073,
+      "covered": 24073,
+      "fraction": 1.0,
+      "baseline_covered": 24073,
+      "lost": 0,
+      "exposed": 0.0
+    },
+    "left_thigh": {
+      "total": 24334,
+      "covered": 24334,
+      "fraction": 1.0,
+      "baseline_covered": 24334,
+      "lost": 0,
+      "exposed": 0.0
+    },
+    "trunk": {
+      "total": 63241,
+      "covered": 63159,
+      "fraction": 0.9987033728119417,
+      "baseline_covered": 63159,
+      "lost": 0,
+      "exposed": 0.0
+    },
+    "face": {
+      "total": 10395,
+      "covered": 0,
+      "fraction": 0.0,
+      "baseline_covered": 0,
+      "lost": 0,
+      "exposed": null
+    }
+  },
+  "S1": {
+    "right_calf": {
+      "total": 9400,
+      "covered": 441,
+      "fraction": 0.046914893617021274,
+      "baseline_covered": 9400,
+      "lost": 8959,
+      "exposed": 0.9530851063829787,
+      "median_mm": 18.521557363236795,
+      "p95_mm": 34.58400993473831
+    },
+    "other_calf": {
+      "total": 11991,
+      "covered": 11991,
+      "fraction": 1.0,
+      "baseline_covered": 11991,
+      "lost": 0,
+      "exposed": 0.0
+    },
+    "right_thigh": {
+      "total": 24073,
+      "covered": 21814,
+      "fraction": 0.9061604286960495,
+      "baseline_covered": 24073,
+      "lost": 2259,
+      "exposed": 0.09383957130395049
+    },
+    "left_thigh": {
+      "total": 24334,
+      "covered": 24334,
+      "fraction": 1.0,
+      "baseline_covered": 24334,
+      "lost": 0,
+      "exposed": 0.0
+    },
+    "trunk": {
+      "total": 63241,
+      "covered": 62988,
+      "fraction": 0.9959994307490394,
+      "baseline_covered": 63159,
+      "lost": 171,
+      "exposed": 0.0027074526195791575
+    },
+    "face": {
+      "total": 10395,
+      "covered": 0,
+      "fraction": 0.0,
+      "baseline_covered": 0,
+      "lost": 0,
+      "exposed": null
+    }
+  },
+  "S2": {
+    "right_calf": {
+      "total": 9400,
+      "covered": 9259,
+      "fraction": 0.985,
+      "baseline_covered": 9400,
+      "lost": 141,
+      "exposed": 0.015,
+      "median_mm": 14.823329877542646,
+      "p95_mm": 51.3352999790752
+    },
+    "other_calf": {
+      "total": 11991,
+      "covered": 11991,
+      "fraction": 1.0,
+      "baseline_covered": 11991,
+      "lost": 0,
+      "exposed": 0.0
+    },
+    "right_thigh": {
+      "total": 24073,
+      "covered": 24028,
+      "fraction": 0.9981306858305986,
+      "baseline_covered": 24073,
+      "lost": 45,
+      "exposed": 0.001869314169401404
+    },
+    "left_thigh": {
+      "total": 24334,
+      "covered": 24334,
+      "fraction": 1.0,
+      "baseline_covered": 24334,
+      "lost": 0,
+      "exposed": 0.0
+    },
+    "trunk": {
+      "total": 63241,
+      "covered": 62936,
+      "fraction": 0.9951771793614902,
+      "baseline_covered": 63159,
+      "lost": 223,
+      "exposed": 0.003530771544831299
+    },
+    "face": {
+      "total": 10395,
+      "covered": 0,
+      "fraction": 0.0,
+      "baseline_covered": 0,
+      "lost": 0,
+      "exposed": null
+    }
+  }
+}

@@ -1,0 +1,76 @@
+begin /root/gpufree-data/silr-enjade/results/m6_20261226T103909Z_iJ60Xx/minus10/B -10 B 20261226
+S0 1440 1.0 True
+ready 45.50465393066406
+planner created 2734.2 ms
+lower 1665 [ 0.5535 -0.4327  0.7193]
+approach 1745 [ 0.5534 -0.3547  0.7193]
+align 1785 [ 0.5534 -0.3407  0.7195]
+narrow 1805 [ 0.5534 -0.341   0.7193]
+close 1815 [1395 1426] [[ 1.52632875e-02  1.75156469e-04 -4.30239239e-04]
+ [-1.52473544e-02  8.48316695e-05 -3.22912211e-04]]
+close 1815 [ 0.5535 -0.3413  0.7195]
+lift_edge 1970 [ 0.5485 -0.3533  0.8545]
+clear_rim 2130 [ 0.5175 -0.265   1.045 ]
+iter 1 2130 to_knee ok 8 change_mm 0.019 ms 1583.4 predict 9400 9400 
+iter 11 2180 to_knee ok 8 change_mm 0.049 ms 966.5 predict 9400 9400 
+iter 21 2230 to_knee ok 8 change_mm 0.147 ms 970.4 predict 9393 9393 
+iter 31 2280 to_knee ok 8 change_mm 1.168 ms 956.7 predict 7953 7836 
+to_knee 2320 [ 0.4543 -0.0773  1.3235]
+iter 39 2320 turn ok 8 change_mm 0.894 ms 955.6 predict 6156 6091 
+iter 41 2330 turn ok 8 change_mm 0.816 ms 957.4 predict 5917 5888 
+iter 51 2380 turn ok 8 change_mm 0.237 ms 966.3 predict 4799 4810 
+iter 61 2430 turn ok 8 change_mm 0.29 ms 993.6 predict 4225 4219 
+iter 71 2480 turn ok 8 change_mm 0.262 ms 979.8 predict 3431 3461 
+turn 2515 [0.3539 0.1416 1.2825]
+iter 78 2515 place ok 8 change_mm 0.259 ms 1001.7 predict 3339 3394 
+iter 81 2530 place ok 8 change_mm 0.35 ms 1028.1 predict 2961 2963 
+iter 91 2580 place ok 8 change_mm 0.478 ms 1066.9 predict 1787 1740 
+iter 101 2630 place ok 8 change_mm 0.19 ms 1045.7 predict 688 676 
+iter 111 2680 place ok 8 change_mm 0.457 ms 1047.8 predict 523 535 
+iter 121 2730 place ok 7 change_mm 0.316 ms 1047.8 predict 447 444 
+iter 129 2770 place ok 8 change_mm 0.08 ms 967.0 predict 693 704 
+place 2775 [0.1701 0.3431 0.9972]
+let_go 2815 [0.1701 0.3431 1.0432]
+clear_fold 2970 [0.19  0.26  1.119]
+return 3165 [0.31  0.045 1.155]
+withdraw 3335 [ 0.405 -0.16   1.13 ]
+stand_by 3525 [ 0.455 -0.4    1.026]
+S1 3615 0.12159574468085106 True
+reorient 3815 [ 0.4222 -0.1919  1.0141]
+reach_fold 3980 [ 0.4322 -0.0673  0.9168]
+insert 4040 [ 0.4307 -0.0499  0.9004]
+refine 4045 [ 0.4304 -0.0507  0.9005]
+refine 4050 [ 0.4302 -0.0509  0.9011]
+refine 4055 [ 0.4302 -0.0508  0.8996]
+refine 4060 [ 0.4303 -0.0509  0.8999]
+refine 4065 [ 0.4305 -0.0507  0.8986]
+close 4070 [1861 1862] [[ 1.47783629e-02 -2.60342811e-04 -5.93984635e-05]
+ [-1.50591725e-02  3.09552323e-04 -6.70674879e-04]]
+reclose 4070 [ 0.4306 -0.0508  0.899 ]
+free_fold 4250 [ 0.4806 -0.0758  1.059 ]
+iter 130 4250 spread ok 8 change_mm 1.253 ms 1346.1 predict 1978 1985 
+iter 131 4255 spread ok 8 change_mm 0.413 ms 1065.1 predict 2062 2106 
+iter 141 4305 spread ok 8 change_mm 1.44 ms 1101.5 predict 3012 3300 
+iter 151 4355 spread ok 8 change_mm 0.228 ms 1057.7 predict 4945 4971 
+iter 161 4405 spread ok 8 change_mm 0.215 ms 1093.3 predict 5764 5749 
+spread 4445 [ 0.5946 -0.2026  1.1142]
+iter 169 4445 to_foot ok 8 change_mm 0.444 ms 1117.1 predict 6086 6083 
+iter 171 4455 to_foot ok 8 change_mm 0.095 ms 1151.8 predict 6210 6210 
+iter 181 4505 to_foot ok 8 change_mm 0.217 ms 1150.6 predict 7659 7686 
+iter 191 4555 to_foot ok 8 change_mm 0.727 ms 1137.3 predict 8897 8897 
+to_foot 4600 [ 0.7394 -0.3233  0.998 ]
+release 4630 [ 0.7328 -0.356   1.0266]
+clear_foot 4730 [ 0.6988 -0.45    1.0496]
+park 5025 [ 0.4298 -0.5475  0.77  ]
+S2 5085 1.0 True
+B pairs 803 max speed fraction 0.6577
+B pad 1.6347 0
+B pillow 3.2 0
+B rail 2.6219 0
+B body 2.6181 0
+B stretch 1.546 [1395 1396] 1.07
+B stretch 1.269 [1862 1863] 1.044
+B S0 coverage/exposure/face 100.0 0.0 0.0 0.0 0.0 0
+B S1 coverage/exposure/face 12.16 0.0 4.81 0.0 0.28 0
+B S2 coverage/exposure/face 100.0 0.0 0.0 0.0 0.35 0
+{'name': 'B', 'shift_mm': -10, 'passed': True, 'reasons': [], 'closed': [[1395, 1426], [1861, 1862]], 'released': 2, 'last': 5085}

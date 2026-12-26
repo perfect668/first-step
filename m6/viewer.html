@@ -1,0 +1,469 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>M6 · H1 掀被与盖回对照</title>
+<style>
+:root{--ink:#142d42;--muted:#53697a;--a:#305fa3;--b:#00746b;--red:#aa3c25;--weak:#ecf1f4;--line:#d5e0e5}
+*{box-sizing:border-box}body{margin:0;font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif;color:var(--ink);background:#f5f8fa;font-variant-numeric:tabular-nums}
+a{color:#135ea2;text-decoration:underline;text-decoration-color:#8baeca;text-underline-offset:4px}
+a:hover{text-decoration-thickness:2px}a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid #e8a848;outline-offset:3px}
+.wrap{width:min(1450px,94vw);margin:auto}header{border-bottom:1px solid var(--line);background:white}
+header .wrap,.line,.tab,.jump,.links{display:flex;align-items:center;flex-wrap:wrap;gap:10px}header .wrap{padding:14px 0;gap:20px}h1,h2,h3,p{margin:0}
+h1{font-size:clamp(23px,2.3vw,32px);line-height:1.3;letter-spacing:.02em}h2{font-size:22px;margin-bottom:7px}h3{font-size:17px}
+p,.hint{color:var(--muted)}small{font-size:13px}.brand{background:var(--ink);color:white;border-radius:9px;padding:3px 12px;font-size:19px;font-weight:750}
+.end{margin-left:auto}.tab{margin:19px 0 14px}button,select{font:inherit;font-weight:600;border:1px solid #c7d6e0;padding:6px 13px;border-radius:7px;color:var(--ink);background:white;cursor:pointer}
+button:hover,select:hover{background:#e3eff5}button[aria-pressed=true]{color:white;background:var(--ink);border-color:var(--ink)}
+.tab button{font-size:15px}.tab em{margin-left:10px;color:var(--red);font-size:12px;font-style:normal}.tab [aria-pressed=true] em{color:#ffd29e}
+.card{border:1px solid var(--line);border-radius:14px;background:#fff;padding:19px;margin-bottom:17px;min-width:0}
+.over{display:grid;grid-template-columns:minmax(0,1fr) minmax(295px,332px);gap:19px;align-items:start}
+.wide{width:100%;display:block;border-radius:9px}video{aspect-ratio:16/9;background:#112c3f}img[hidden],[hidden]{display:none!important}
+.scrub{margin:12px 0 3px}#curve{width:100%;height:85px;display:block;cursor:crosshair;touch-action:pan-y}
+.jump{gap:6px;margin-top:9px;font-size:13px}.jump button{padding:4px 8px}.jump strong{width:17px;text-align:center}
+.a{color:var(--a)}.b,.good{color:var(--b)}.bad{color:var(--red)}.muted{color:var(--muted)}.headline{font-size:17px;font-weight:650;line-height:1.55;color:var(--ink);margin-bottom:8px}
+aside .line{justify-content:space-between;border-bottom:1px solid var(--line);padding:0 0 9px;margin-bottom:8px}
+aside .hint{font-size:13px}aside h3{margin-top:16px}.pills{display:flex;flex-wrap:wrap;gap:6px;font-size:13px}
+.pills span{padding:3px 9px;border-radius:5px;background:var(--weak);font-weight:700}
+.scroll{width:100%;overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:14px;white-space:nowrap;margin:6px 0 11px}
+th,td{text-align:right;padding:9px 12px;border-bottom:1px solid #e3eaef}th{font-size:13px;color:var(--muted);background:#f4f7f9}
+th:first-child,td:first-child{text-align:left;padding-left:7px}tr:last-child td{border-bottom:none}tr.active{background:#e9f5f3}
+aside th,aside td{font-size:13px;padding:8px 4px}aside th:first-child,aside td:first-child{padding-left:2px}
+aside table{margin-bottom:6px}aside .links{margin-top:11px;gap:6px 14px;font-size:14px}
+.details{display:grid;grid-template-columns:1fr 1fr;gap:17px;align-items:start}#map{margin:15px auto 0;max-width:1100px}
+#map img{width:100%;display:block}#clock{font-weight:700}.note{border-radius:7px;background:#f2f7fa;padding:9px 12px;margin-top:11px;font-size:14px}
+footer{padding-bottom:36px}details summary{cursor:pointer;font-weight:650}#initial{margin-top:10px}.note.bad{background:#fcf2ef}
+@media(max-width:1010px){.over,.details{grid-template-columns:1fr}aside table{font-size:15px}aside th,aside td{font-size:14px}.over,.details{gap:0}header .wrap{gap:10px}.links.end{margin-left:0}}
+@media(max-width:610px){.wrap{width:94vw}.card{padding:12px}.tab{gap:5px;margin:12px 0}.tab button{padding:6px 8px;font-size:13px}header .hint{display:none}.line{gap:6px}
+header .wrap{padding:10px 0}.brand{font-size:16px;padding:3px 8px}h1{font-size:20px}h2{font-size:19px}.scrub{font-size:13px}body{font-size:14px}.jump{font-size:12px}#time-hint{display:none}.tab em{display:block;margin:0}th,td{padding:7px 9px}}
+.jaw-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-items:center;gap:18px}
+@media(max-width:1100px){.jaw-grid{grid-template-columns:100%}.jaw-grid svg{max-width:600px;min-width:0!important}}
+#settle .line{margin:8px 0}#settle h3{margin:8px 4px 8px 0}#settle button[aria-pressed="true"]{background:#153c50;color:white}
+#readR{font-variant-numeric:tabular-nums}#readR strong{font-size:14px}#readR button{padding:5px 9px;font-size:14px}
+#movie{cursor:pointer}#movie:fullscreen{cursor:auto}
+#timeline .playbar{margin-top:11px;gap:10px;flex-wrap:nowrap}
+.playbar button{min-width:68px;padding:4px 12px;font-size:14px}#play{background:var(--ink);color:white;border-color:var(--ink)}
+#seek{flex:1;min-width:20px;cursor:pointer;accent-color:#00746b;height:21px;margin:0}
+#branches th,#branches td,#forecast th,#forecast td,#online th,#online td{padding:8px}
+#jaw svg,#settle svg{height:auto}#settle svg{max-width:710px}
+#branches h3,#jaw h3,#online h3{margin-top:12px}
+#branches table{font-size:13px}#branches td,#branches th{padding:6px 5px}#branches .fork{font-size:13px;padding:4px 7px}
+#branches .fork b{display:block;font-size:11px;font-weight:550;color:var(--muted)}
+#branches .fork strong{font-weight:600}#branches .arrow{color:#667c8a;margin:0 3px}
+button:disabled{cursor:default;color:#6f8087;opacity:.75}
+@media(max-width:650px){#tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;align-items:stretch}
+#tabs button{min-width:0;font-size:12px;padding:7px 0;white-space:nowrap}#tabs em{display:block;margin:1px 0 0;font-size:11px}
+.playbar button{min-width:48px;padding:5px 8px;font-size:13px}.scrub #clock{font-size:12px} #curve{height:66px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><span class="brand">M6</span><h1>H1 右臂掀被与盖回</h1><span class="hint">EnJade 仿真 · 规则与 MPPI 配对对照</span>
+<div class="links end"><a href="#all">逐场景结果</a><a href="#fork">松爪分析</a><a href="#timing">决策耗时</a></div></div></header>
+<main class="wrap">
+<nav class="tab" id="tabs" aria-label="切换初始偏移"></nav>
+<div class="over"><section class="card">
+<video id="movie" class="wide" tabindex="0" controls muted playsinline preload="auto" aria-label="按相同物理步左右同步播放"></video>
+<img class="wide" id="stop" hidden alt="两组初态未落稳的最后一帧">
+<div id="timeline">
+<div class="line playbar"><button id="play">播放</button><input id="seek" type="range" min="0" max="1" step="1" value="0" aria-label="定位到对应视频帧"><button id="full">全屏</button></div>
+<div class="line scrub"><b class="a" id="ac"></b><b class="b" id="bc"></b><span class="hint" id="time-hint">点击曲线定位</span>
+<span class="end" id="clock"></span></div>
+<svg id="curve" viewBox="0 0 900 88" preserveAspectRatio="none" role="img" aria-label="右小腿覆盖率曲线，从上至下为百分之百到零"></svg>
+<div class="line"><button id="prev" aria-label="后退五个物理步">−5 步</button><button id="next" aria-label="前进五个物理步">+5 步</button>
+<label class="end">播放速度 <select id="speed"><option value="0.25">¼×</option><option value="0.5">½×</option><option value="1" selected>1×</option><option value="2">2×</option></select></label></div>
+<div id="marks"></div></div>
+<p class="note" id="caption"></p></section>
+<aside class="card" aria-live="polite"><div class="line"><h2 id="title"></h2><div class="pills" id="status"></div></div>
+<p class="headline" id="take"></p><div id="side"></div><div id="initial" class="hint"></div>
+<div class="links" id="current"></div></aside></div>
+<section class="card" id="all"><div class="line"><h2>五个初态下的落稳结果</h2><a class="end" href="pairs.csv">下载全量差值表</a></div>
+<p id="counts"></p><div id="pairs"></div><p>Δ 按 B 减 A 计算，覆盖率和误露的差值用百分点表示。掀开后覆盖率越低越好，盖回后越高越好。误露取已到达阶段的四区最大值。缺少 S2 时不计算整轮最大误露差值。</p></section>
+<section class="card"><div class="line"><h2>本场景覆盖图</h2><a class="end" id="mapLink" target="_blank" rel="noopener">查看原图</a></div>
+<p>按本组 S0、S1、S2 事件取帧。蓝绿显示右小腿投影，红色叠加其余区域从初始已覆盖变为露出的采样点。</p>
+<div id="map"><img id="stages" loading="lazy" alt="两组各阶段右小腿覆盖及其他区域新增误露"></div><div id="regions"></div></section>
+<div class="details" id="fork">
+<section class="card"><h2>松爪后还会变化多少</h2><p>R 为松爪。两组在 R 复制状态并将副本速度置零，事后重放 25 个物理步。表中数值均为右小腿覆盖率。</p><div id="forecast"></div><div id="online"></div><div id="settle"></div><a href="release.csv">查看全部预测时点</a></section>
+<section class="card"><h2>只改变临近松爪的第一步</h2><p>从 B 组同一状态出发，比较规则和加权动作。往后两路都用规则，继续撤手并检查落稳。此分析不参与在线决策。</p><div id="branches"></div><a href="branches.csv">下载分支实验表格</a> · <a href="horizons.svg" target="_blank" rel="noopener">查看全部分支的改善与退化</a></section>
+</div>
+<section class="card" id="captureSection"><h2>第二次闭合时，被边在哪里</h2>
+<div id="jaw"></div>
+<p class="hint">数值均为 mm。夹爪局部 x 为 −8 和 +8 的两处边上样本需同时落在 y ∈ [−2, 2]、z ∈ [−12, 0] 内。余量为负表示至少一处越界。表中始终按闭合后的几何范围计算，各组仅在最后一行执行捕获判定，还要检查遮挡和重复候选。</p>
+<a href="capture.csv">查看逐物理步数据</a></section>
+<section class="card" id="timing"><div class="line"><h2>六个操作阶段的决策耗时</h2><a class="end" href="timing.csv">按阶段查看</a><a href="contrast.csv">候选代价极差</a></div>
+<p>单位为毫秒，先列中位数，再列 P95。包含启动后未通过的操作。各项分位数不能直接相加。</p><div id="timeTable"></div><p id="budget"></p></section>
+</main>
+<footer class="wrap"><div class="links"><strong>审核数据</strong>
+<a href="results.csv">十次尝试</a><a href="regions.csv">分区评分</a><a href="pretest/verification.json">基线验证</a><a href="pretest/restoration.json">换批回归测试</a><a href="lock.json">冻结参数</a>
+<a href="runs.json">运行记录</a><a href="raw_sha256.json">原始轨迹校验值</a></div>
+<p>主结果每个偏移各跑一对。另存首轮十次尝试，因复位后跨批次出现差异，修复后用相同参数整轮重跑。使用仿真被面真值和局部几何绑定。投影覆盖不保证贴合，边长比也不能换算为人体受力。</p></footer>
+<script>
+'use strict'
+const D=__PAYLOAD__
+const $=id=>document.getElementById(id),movie=$('movie')
+const num=(v,n=2)=>v==null?'—':v.toFixed(n)
+const pct=v=>v==null?'—':num(v*100)+'%'
+const sign=(v,n=2)=>v==null?'—':(v>0?'+':'')+num(v,n).replace('-','−')
+const pp=v=>v==null?'—':sign(v*100,v!==0&&Math.abs(v)<0.00005?3:2)
+const tag=y=>!y?'标准组':(y>0?'+':'−')+Math.abs(y)+' mm'
+const state=v=>({pass:'通过',failure:'未通过',startup_timeout:'初态超时'})[v]
+const safe=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+const bg=(v,dir=1)=>v==null||v===0?'':(v*dir>0?'bad':'good')
+function tab(headers,rows,hit=-1){
+  return '<div class="scroll"><table><thead><tr>'+headers.map(h=>'<th>'+h+'</th>').join('')+
+  '</tr></thead><tbody>'+rows.map((r,i)=>'<tr'+(hit===i?' class="active"':'')+'>'+r.map(c=>'<td>'+c+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'
+}
+function link(path,name){return '<a href="'+path+'">'+name+'</a>'}
+const badge=(g,t)=>'<b class="'+g.toLowerCase()+'">'+g+' '+t+'</b>'
+function change(v,f,dir=1){return '<strong class="'+bg(v,dir)+'">'+f(v)+'</strong>'}
+function reason(r){
+  const labels={'robot surface intersection':'机器人表面相交','cloth mid-surface penetration':'被面穿透',
+    'settling timeout':'落稳超时','empty second pinch':'二次抓空','S1 not reached or coverage high':'未达到 S1 验收条件',
+    'S2 not reached or coverage low':'未达到 S2 验收条件','two effective pinches and releases required':'未完成两次有效抓放',
+    'no exposed foot edge':'未找到可抓被边','S1 right_thigh exposure':'S1 右大腿误露超限','S2 right_thigh exposure':'S2 右大腿误露超限'}
+  return r.reason.split(' | ').map(s=>labels[s]||(s.startsWith('unreachable pose')?'逆运动学无可行解':safe(s))).join('，')
+}
+let current,events,N=1,frame=0,pending=null
+function refresh(i){
+  if(!events||N<=1)return
+  frame=Math.max(0,Math.min(N-1,i))
+  const tick=1440+5*frame
+  $('seek').value=frame
+  $('seek').setAttribute('aria-valuetext','第 '+tick+' 步')
+  $('clock').textContent=num(frame/24)+' s · 第 '+tick+' 步'
+  const bar=$('cursor')
+  if(bar){bar.setAttribute('x1',900*frame/(N-1));bar.setAttribute('x2',900*frame/(N-1))}
+  for(const g of ['A','B']){
+    const v=events[g].count
+    $(g.toLowerCase()+'c').textContent=g+'  '+pct(v[Math.min(frame,v.length-1)]/9400)+(frame>=v.length?' 末帧':'')
+  }
+}
+function jump(i){
+  if(N<=1)return
+  movie.pause()
+  refresh(i)
+  if(movie.readyState<1){pending=frame;return}
+  movie.currentTime=(frame+.02)/24
+}
+function curve(){
+  let svg='<rect width="900" height="88" fill="#f6f9fa" rx="5"/>'
+  for(let y of [.1,.5,.8])svg+='<line x1="0" x2="900" y1="'+(4+y*80)+'" y2="'+(4+y*80)+'" stroke="#bfced5" stroke-dasharray="4 5"/>'
+  for(const [g,c] of [['A','#305fa3'],['B','#00746b']]){
+    const points=events[g].count.map((n,i)=>(900*i/(N-1)).toFixed(2)+','+(84-80*n/9400).toFixed(2)).join(' ')
+    svg+='<polyline points="'+points+'" stroke="'+c+'" stroke-width="2.5" '+(g==='B'?'stroke-dasharray="7 3"':'')+' fill="none"/>'
+  }
+  $('curve').innerHTML=svg+'<line id="cursor" x1="0" x2="0" y1="0" y2="88" stroke="#132c42" stroke-width="2"/>'
+}
+function controls(rows){
+  const root=$('marks')
+  root.replaceChildren()
+  rows.forEach(r=>{
+    const g=r.group,e=events[g]
+    const dv=document.createElement('div');dv.className='jump'
+    dv.innerHTML='<strong class="'+g.toLowerCase()+'">'+g+'</strong>'
+    for(const [t,name] of [[1440,'S0'],[e.close[0],'夹住'],[e.release[0],'松爪'],[e.release[0]+25,'+25 步'],
+           [r.S1_tick,'S1'],[e.close[1],r.pinches>1?'二次夹住':'二次夹空'],[e.release[1],'盖回松爪'],[e.release[1]+25,'盖回 +25 步'],[r.S2_tick,'S2'],[e.hit,'相交附近']]){
+      if(!t||t>r.last)continue
+      let el=document.createElement('button')
+      el.textContent=name;el.title='第 '+t+' 步'
+      el.onclick=()=>jump(Math.round((t-1440)/5))
+      if(t===e.hit||name==='二次夹空')el.className='bad'
+      dv.append(el)
+    }
+    root.append(dv)
+  })
+}
+function focusPair(p,rows){
+  const [a,b]=rows,ok=p.comparable
+  $('title').textContent=p.y_mm?tag(p.y_mm):'标准初态'
+  $('status').innerHTML=rows.map(r=>'<span class="'+(r.status==='pass'?r.group.toLowerCase():'bad')+'">'+r.group+' '+state(r.status)+'</span>').join('')
+  let txt=[]
+  const metrics=[['S0 覆盖','S0',-1],['S1 覆盖','S1',1],['S2 覆盖','S2',-1],['S1 最大误露','S1_max_loss',1],['S2 最大误露','S2_max_loss',1]]
+  if(ok){
+    if(p.B_minus_A_S1!=null){
+      const delta=Math.round(p.B_minus_A_S1*9400)
+      txt.push('B 掀开后'+(delta===0?'覆盖点数与 A 相同':(delta>0?'多盖住 ':'多露出 ')+Math.abs(delta)+' 个右小腿采样点')+'。')
+    }
+    if(p.B_minus_A_max_loss!=null){
+      let e=p.B_minus_A_max_loss
+      txt.push('最大误露'+(e===0?'持平':(e>0?'升高 ':'降低 ')+num(Math.abs(100*e))+' 个百分点')+'。')
+    }
+    if(!p.both_pass)txt.unshift('本组有未通过的尝试。')
+    if(a.S2==null||b.S2==null)txt.push('未到达 S2 的一侧只显示 S1 误露。')
+    if(p.B_minus_A_max_loss==null&&p.B_minus_A_S1_max_loss!=null){
+      let e=p.B_minus_A_S1_max_loss
+      txt.push('S1 最大误露'+(e===0?'持平':(e>0?'升高 ':'降低 ')+num(Math.abs(100*e))+' 个百分点')+'。')
+    }
+  }else txt.push(p.same_S0?'初态未在 1,440 步内落稳。两组均未开始控制。':'两组初态不同，排除配对差值。')
+  $('take').textContent=txt.join('')
+  let html=tab(['指标','A','B','Δ'],metrics.map(([label,k,dir])=>
+    [label,pct(a[k]),pct(b[k]),change(p['B_minus_A_'+k],pp,dir)]))
+  if(ok){
+    html+='<h3>抓点局部边长比</h3>'+tab(['原长倍数','A','B','Δ'],[
+      ['掀开峰值','S1_local_peak'],['掀开 P99','S1_local_p99'],['盖回峰值','S2_local_peak'],['盖回 P99','S2_local_p99']
+    ].map(([label,k])=>[label,num(a[k],3),num(b[k],3),change(p['B_minus_A_'+k],x=>sign(x,3))]))
+    html+='<div class="hint">以本组实际绑定点的一圈相邻网格边为准，统计闭合到松爪的全部物理步。</div>'
+    if(b.sampled){
+      html+='<h3>B 组控制记录</h3><p>有效候选 '+b.valid+' / '+b.sampled+'<br>改动 '+b.changed+' 步 · 回退 '+b.fallbacks+' 步<br>修正中位数 '+num(b.median_change_mm,3)+' mm<br>决策中位数 '+num(b.total_ms_median,1)+' ms</p>'
+    }
+    for(const r of rows)if(r.status==='failure'){
+       let hits=r.hit_steps?'相交 '+r.hit_steps+' 步，独立复核确认 '+r.strict_crossings+' 次穿过三角面。':''
+       html+='<p class="note bad">'+r.group+' 组'+reason(r)+'。'+hits+'</p>'
+    }
+  }else{
+    html+='<h3>最后 60 步的稳定性</h3>'+tab(['指标','A','B','上限'],[
+       ['速度 RMS','rms_mm_s',10],['位移 RMS','rms_extent_mm',1.5],['最大位移','max_extent_mm',7.5]
+    ].map(([name,k,z])=>[name,...['A','B'].map(g=>'<b class="'+(events[g].window[k]>z?'bad':'')+'">'+num(events[g].window[k])+'</b>'),z]))
+    html+='<p class="hint">速度单位为 mm/s，位移范围单位为 mm。初态超时单列，不计为控制器失败。</p>'
+  }
+  $('side').innerHTML=html
+  $('initial').textContent=p.same_S0?'两组 S0 的位置、速度、姿态与掩码相同。':'两组 S0 存在差异。'
+  const f=p.case+'/'
+  $('current').innerHTML=[link('media/'+p.case+(N>1?'.mp4':'_timeout.png'),N>1?'原视频':'超时帧'),link(f+'pair.json','初态比对'),
+     link(f+'A/events.json','A 事件'),link(f+'B/events.json','B 事件'),
+     ...(N>1?[link(f+'A/executed.csv','A 全程动作'),link(f+'B/executed.csv','B 全程动作')]:[]),...(b.sampled?[link(f+'B/candidates.csv','候选代价'),link(f+'B/commands.csv','实际动作')]:[])].join('')
+}
+function jawChart(data){
+  const values=data.flatMap(t=>[t.minus_z_mm,t.plus_z_mm])
+  if(!values.every(Number.isFinite))return ''
+  const hi=Math.ceil(10*Math.max(.15,...values))/10+.05
+  const lo=Math.floor(10*Math.min(-.2,...values))/10-.05
+  const y=v=>20+128*(hi-v)/(hi-lo),x=i=>56+i*88
+  let z=y(0)
+  let out='<svg viewBox="0 0 534 197" style="display:block;width:100%;min-width:300px;padding:0;margin:0" role="img" aria-label="闭合前六帧的两个被边采样点局部 z 坐标，红区为 z 超出零界面">'+
+    '<rect x="55" y="17" width="442" height="135" fill="#eff7f6"/><rect x="55" y="17" width="442" height="'+(z-17)+'" fill="#ffe9e5"/>'+
+    '<text x="55" y="13" fill="#495d6b" font-size="12">局部 z · mm</text>'+
+    '<text x="454" y="13" fill="#b33c26" font-size="12" text-anchor="end">红区越界</text>'
+  for(const a of [hi,0,lo]){
+    out+='<line x1="54" x2="498" y1="'+y(a)+'" y2="'+y(a)+'" stroke="'+(a===0?'#b33c26':'#d1dfdf')+'" stroke-dasharray="3 4"/>'+
+         '<text x="47" text-anchor="end" y="'+(y(a)+4)+'" fill="#345" font-size="12">'+num(a,2)+'</text>'
+  }
+  for(let i=0;i<6;i++)out+='<text font-size="12.5" x="'+x(i)+'" y="170" text-anchor="middle" fill="#345">'+(i===5?'闭合':i-5)+'</text>'
+  for(const [name,c] of [['minus','#305fa3'],['plus','#00746b']]){
+    const pts=data.map((t,i)=>[x(i),y(t[name+'_z_mm'])])
+    out+='<polyline fill="none" stroke="'+c+'" stroke-width="2" '+(name==='plus'?'stroke-dasharray="6 3"':'')+'points="'+pts.map(p=>p.join(',')).join(' ')+'"/>'
+    for(const [i,[a,b]] of pts.entries()){
+      const title='<title>第 '+data[i].tick+' 步，z = '+num(data[i][name+'_z_mm'],4)+' mm</title>'
+      out+=name==='minus'?'<circle r="3.7" cx="'+a+'" cy="'+b+'" fill="'+c+'">'+title+'</circle>':
+        '<rect x="'+(a-3.4)+'" y="'+(b-3.4)+'" width="6.8" height="6.8" stroke="'+c+'" stroke-width="2" fill="white">'+title+'</rect>'
+    }
+  }
+  return out+'<text fill="#305fa3" x="56" y="192" font-size="12.5">●  x = −8 mm</text>'+
+    '<text fill="#00746b" x="163" y="192" font-size="12.5">□  x = +8 mm</text>'+
+    '<text fill="#526874" x="497" y="192" text-anchor="end" font-size="12.5">距闭合的物理步数</text></svg>'
+}
+function releasePlot(p,rows){
+  const host=$('settle')
+  host.replaceChildren()
+  const stages=['S1','S2'].filter(k=>rows.some(r=>r[k+'_release']!=null&&r[k+'_tick']!=null))
+  if(!stages.length)return
+  const toolbar=document.createElement('div')
+  toolbar.className='line'
+  toolbar.innerHTML='<h3>从各自的松爪时刻对齐实测曲线</h3>'
+  const graph=document.createElement('div')
+  host.append(toolbar,graph)
+  const draw=label=>{
+    for(const b of toolbar.querySelectorAll('button'))b.setAttribute('aria-pressed',String(b.textContent===label))
+    const streams=[]
+    for(const [i,r] of rows.entries()){
+      const start=r[label+'_release'],end=r[label+'_tick']
+      if(start==null||end==null)continue
+      const first=(start-1440)/5
+      const count=events[r.group].count.slice(first,1+(end-1440)/5)
+      streams.push({side:r.group,start,first,count,ink:i?'#00746b':'#305fa3'})
+    }
+    const n=Math.max(...streams.map(s=>s.count.length))-1
+    const all=streams.flatMap(s=>s.count)
+    const lo=Math.max(0,Math.floor(Math.min(...all)/94)-1)
+    const hi=Math.min(100,Math.ceil(Math.max(...all)/94)+1)
+    const x=i=>58+532*i/n,y=value=>155-(value/94-lo)*133/(hi-lo)
+    let svg='<svg viewBox="0 0 616 192" style="display:block;width:100%" role="img" aria-label="各自从松爪到落稳的实测右小腿覆盖率，按仿真步对齐">'
+    for(const v of [hi,(hi+lo)/2,lo]){
+        svg+='<text text-anchor="end" x="49" y="'+(y(v*94)+4)+'" font-size="12" fill="#50687a">'+v+'%</text>'+
+          '<path d="M58 '+y(v*94)+' H590" stroke="#cfdde3"/>'
+    }
+    for(let i=0;i<=4;i++){
+        const t=Math.round(i*n/4)
+        svg+='<text text-anchor="middle" x="'+x(t)+'" y="177" font-size="12" fill="#50687a">'+(t===0?'R':'+'+t*5)+'</text>'
+    }
+    for(const s of streams){
+      const points=s.count.map((v,i)=>x(i).toFixed(2)+','+y(v).toFixed(2)).join(' ')
+      svg+='<polyline stroke="'+s.ink+'" stroke-width="2.2" '+(s.side==='B'?'stroke-dasharray="6 3"':'')+' fill="none" points="'+points+'"/>'+
+        '<circle cx="'+x(s.count.length-1)+'" cy="'+y(s.count.at(-1))+'" r="4" fill="'+s.ink+'"/>'
+    }
+    svg+='<path id="cursorR" stroke="#a03b25" stroke-width="1.6" d="M58 17 V159"/></svg>'
+    graph.innerHTML=svg+'<input aria-label="松爪后物理步数" style="accent-color:#00746b;display:block;width:87%;margin:0 0 8px 9%" id="deltaR" type="range" min="0" max="'+(n*5)+'" value="'+Math.min(25,n*5)+'" step="5">'+
+      '<div class="line" id="readR"></div><p class="hint">实线为 A，虚线为 B。拖动查看松爪后的物理步和覆盖率，点击数值跳转到该组对应的视频帧。每条曲线在本组落稳步结束，点为终值。</p>'
+    const update=()=>{
+      const i=Number($('deltaR').value)/5
+      $('cursorR').setAttribute('d','M'+x(i)+' 17 V159')
+      $('readR').innerHTML='<strong>R+'+i*5+' · '+num(i/24,2)+' s</strong>'
+      for(const s of streams){
+        const b=document.createElement('button')
+        b.style.color=s.ink
+        b.disabled=i>=s.count.length
+        b.textContent=s.side+' '+(b.disabled?'已结束':pct(s.count[i]/9400))
+        b.onclick=()=>{jump(s.first+i);movie.scrollIntoView({block:'center'})}
+        $('readR').append(b)
+      }
+    }
+    $('deltaR').oninput=update
+    update()
+  }
+  for(const k of stages){
+    const el=document.createElement('button')
+    el.textContent=k
+    el.onclick=()=>draw(k)
+    toolbar.append(el)
+  }
+  draw(stages[0])
+}
+function tables(p,i,rows){
+  $('pairs').innerHTML=tab(['初始 Y','A / B','A 掀开','B 掀开','Δ 掀开','A 盖回','B 盖回','Δ 盖回','A 最大误露','B 最大误露','Δ 误露'],
+      D.pairs.map(t=>[tag(t.y_mm),state(t.A)+' / '+state(t.B),
+      ...['S1','S2','max_loss'].flatMap(k=>[pct(t['A_'+k]),pct(t['B_'+k]),change(t['B_minus_A_'+k],pp,k==='S2'?-1:1)])]),i)
+  $('regions').innerHTML=tab(['组别 · 阶段','右小腿覆盖','间隙 P95 · mm','左小腿误露','右大腿误露','左大腿误露','躯干误露','头面覆盖点'],
+      rows.flatMap(r=>['S0','S1','S2'].filter(k=>r[k]!=null).map(k=>[badge(r.group,k+(r[k+'_stable']?'':' 未稳')),pct(r[k]),num(r[k+'_p95_mm']),
+      ...['other_calf','right_thigh','left_thigh','trunk'].map(col=>pct(r[k+'_'+col])),r[k+'_face']])))
+  const fc=D.release.filter(r=>r.case===p.case)
+  const none='<p class="note">没有对应的松爪数据。</p>'
+  $('forecast').innerHTML=fc.length?tab(['阶段','R 实测','+25 预测','+25 实测','落稳'],fc.filter(r=>r.offset===0).map(r=>
+        [badge(r.group,r.state),pct(r.release_count_C),pct(r.predicted_C),pct(r.actual_C),r.stable?pct(r.end_count_C):'未稳'])):none
+  const last=fc.filter(r=>r.group==='B'&&r.offset===-5)
+  $('online').innerHTML=last.length?'<h3>最后一次在线决策</h3><p>从 R−5 推演到 R+20。参考与合成两列是同一未来时点的预测。</p>'+
+      tab(['阶段','参考','合成','R+20 实测','合成预测松爪步','实际 R'],last.map(r=>[r.state,pct(r.online_reference_C),pct(r.online_mixed_C),pct(r.actual_C),r.online_mixed_R??'—',r.release]))+
+      '<p class="hint">预测副本仅在开始时置零布速，提前松爪的判定时刻可能与执行环境不同。</p>':''
+  releasePlot(p,rows)
+  const slots=D.capture.filter(r=>r.case===p.case)
+  $('captureSection').hidden=!slots.length
+  $('jaw').innerHTML=slots.length?['A','B'].map(side=>{
+    const sq=slots.filter(v=>v.group===side)
+    if(!sq.length)return '<p>'+side+' 组未进行第二次闭合。</p>'
+    const last=sq[sq.length-1]
+    const bound=last.bound?'实际抓住 '+safe(last.bound.split(' ').join('、'))+' 号点':'<span class="bad">未抓住</span>'
+    return '<h3>'+side+' 组　选边 '+last.edge+'–'+(last.edge+1)+'　'+bound+'</h3>'+
+      '<div class="jaw-grid">'+tab(['物理步','开度','y (−8)','z (−8)','y (+8)','z (+8)','余量'],
+      sq.map(t=>[t.tick,num(t.aperture_mm,1),num(t.minus_y_mm,3),num(t.minus_z_mm,3),num(t.plus_y_mm,3),num(t.plus_z_mm,3),
+        t.margin_mm==null?'未跨两线':'<span class="'+(t.margin_mm<0?'bad':'good')+'">'+sign(t.margin_mm,3)+'</span>']),5)+jawChart(sq)+'</div>'
+    }).join(''):'<p class="note">没有第二次闭合记录。</p>'
+  const fork=D.branches.filter(r=>r.case===p.case)
+  const verdict=(r,loss)=>{
+    const d=loss?r.single_delta_loss:r.single_delta_C
+    const w=loss?r.mppi_minus_rule_max_loss:r.mppi_minus_rule_settled
+    if(r.single_rule_code||r.single_mppi_code)return '预测未通过检查'
+    if(d==null||w==null)return '缺落稳值'
+    const dir=loss||r.state==='S1'?1:-1
+    if(d===0)return w===0?'都相同':'预测持平'
+    if(w===0)return '落稳持平'
+    if(d*w>0)return d*dir<0?'均改善':'均变差'
+    return '<span class="bad">'+(d*dir<0?'预期改善，落稳变差':'预期变差，落稳改善')+'</span>'
+  }
+  const branchTitle=r=>r.state+' · R'+String(r.offset).replace('-','−')
+  const caution=fork.filter(r=>r.rule_first_reason||r.mppi_first_reason)
+  const note=caution.length?'<p class="note bad">以下分路存在检查失败，数值只供诊断。</p>'+
+    tab(['时点','规则首步','加权首步'],caution.map(r=>[branchTitle(r),
+         r.rule_first_reason?reason({reason:r.rule_first_reason}):'通过',
+         r.mppi_first_reason?reason({reason:r.mppi_first_reason}):'通过'])):''
+  const slot=r=>'<button type="button" class="fork" data-tick="'+r.tick+
+    '" title="查看正式视频中第 '+r.tick+' 步的 B 组状态"><strong>'+branchTitle(r)+'</strong><b>第 '+r.tick+' 步</b></button>'
+  const compare=(r,loss,a,b)=>{
+    const show=x=>x==null?'—':loss?num(x*100,3):Math.round(x*9400)
+    const cl=(a==null||b==null)?'':bg(b-a,loss||r.state==='S1'?1:-1)
+    return show(a)+'<span class="arrow">→</span><b class="'+cl+'">'+show(b)+'</b>'
+  }
+  const titles=['分支起点','25 步预测','25 步实测','落稳实测','预测与落稳']
+  $('branches').innerHTML=fork.length?
+      '<p class="hint">每格为规则首步 → 加权首步。绿色表示改善，红色表示变差。点击起点可定位到正式 B 组视频中的这一帧。</p>'+
+      '<h3>右小腿覆盖点数 · 共 9,400 个点</h3>'+
+      tab(titles,fork.map(r=>[slot(r),compare(r,false,r.single_rule_C,r.single_mppi_C),
+        compare(r,false,r.rule_first_at_forecast_C,r.mppi_first_at_forecast_C),
+        compare(r,false,r.rule_first_settled,r.mppi_first_settled),verdict(r,false)]))+
+      '<h3>四区最大误露 · %</h3>'+
+      tab(titles,fork.map(r=>[slot(r),compare(r,true,r.single_rule_max_loss,r.single_mppi_max_loss),
+        compare(r,true,r.rule_first_at_forecast_max_loss,r.mppi_first_at_forecast_max_loss),
+        compare(r,true,r.rule_first_max_loss,r.mppi_first_max_loss),verdict(r,true)]))+note+
+      '<p class="hint">R 为正式 B 组松爪步。25 步从各行的分支起点算起。列出松爪前最后 5 次决策中没有回退且两种在线预测均有效的修正。这里用仅改首步、后四步按规则的预测，与同一时刻的实测和最终落稳比较。按未舍入值判断方向。相邻行共享执行历史。</p>':none
+  for(const b of $('branches').querySelectorAll('.fork')){
+    b.onclick=()=>{jump((Number(b.dataset.tick)-1440)/5);movie.scrollIntoView({block:'center'})}
+  }
+}
+function choose(i){
+  const p=D.pairs[i],key=p.case,rows=D.results.filter(r=>r.case===key)
+  current=i
+  document.querySelectorAll('#tabs button').forEach((el,j)=>el.setAttribute('aria-pressed',String(i===j)))
+  movie.pause();pending=null
+  events=D.cases[key];N=Math.max(events.A.count.length,events.B.count.length)
+  $('seek').max=N-1
+  $('play').textContent='播放'
+  const src='media/'+key
+  if(N>1){
+    movie.src=src+'.mp4'
+    movie.load()
+    curve();controls(rows);refresh(0)
+  }else{
+    movie.removeAttribute('src');movie.load()
+    $('stop').src=src+'_timeout.png'
+  }
+  movie.hidden=$('timeline').hidden=N<=1
+  $('stop').hidden=N>1
+  $('caption').textContent=N>1?'左侧 A 直接执行 M5 规则，右侧 B 在实际进入的抓持平移阶段增加推演。按仿真时间同步，24 帧/秒。先结束的一侧保持末帧。':'第 1,440 步的真实初态。两组均未进入抓取，保留终帧。'
+  $('stages').src=$('mapLink').href=src+'_stages.png'
+  focusPair(p,rows)
+  tables(p,i,rows)
+}
+const n=D.pairs.filter(t=>t.comparable).length
+const wins=g=>D.pairs.filter(t=>t.comparable&&t[g]==='pass').length
+$('counts').textContent='两组都有相同稳定初态的场景共 '+n+' 个，A 通过 '+wins('A')+' 个，B 通过 '+wins('B')+' 个。这里显示修复副本复位后的整轮对照。'
+const times=D.timing.filter(t=>t.stage==='all')
+$('timeTable').innerHTML=tab(['组别','次数','决策总计','复制与复位','推演','评分','运动学及干涉','参考轨迹','覆盖反馈','其他'],times.map(t=>
+    [badge(t.group,''),t.decisions,...['total','sync','sim','score','kin','path','feedback','other'].map(k=>
+     num(t[k+'_ms_median'])+' / '+num(t[k+'_ms_p95']))]))
+$('budget').textContent='每步预算 41.7 ms。A 有 '+times[0].within_period+' 步达标，B 有 '+times[1].within_period+
+    ' 步达标。B 组的决策中位数比 A 组多 '+num(times[1].total_ms_median-times[0].total_ms_median,1)+' ms。'
+D.pairs.forEach((p,i)=>{
+  const el=document.createElement('button')
+  el.innerHTML=tag(p.y_mm)+(p.comparable?(p.both_pass?'':' <em>有失败</em>'):' <em>初态超时</em>')
+  el.onclick=()=>choose(i);$('tabs').append(el)
+})
+movie.controls=false
+function playPause(){
+  if(N<=1)return
+  if(!movie.paused){movie.pause();return}
+  if(movie.ended||frame>=N-1)movie.currentTime=0
+  movie.play().catch(e=>{if(e.name!=='AbortError')movie.controls=true})
+}
+$('play').onclick=playPause
+$('seek').oninput=e=>jump(Number(e.target.value))
+movie.onclick=()=>{if(!movie.controls)playPause()}
+movie.onkeydown=e=>{
+  if(movie.controls)return
+  if(e.key===' '||e.key==='Enter'){e.preventDefault();playPause()}
+  if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();jump(frame+(e.key==='ArrowLeft'?-1:1))}
+}
+movie.addEventListener('play',()=>{$('play').textContent='暂停'})
+movie.addEventListener('pause',()=>{$('play').textContent=movie.ended?'重播':'播放'})
+movie.addEventListener('ended',()=>{$('play').textContent='重播'})
+$('full').hidden=!movie.requestFullscreen&&!movie.webkitEnterFullscreen
+$('full').onclick=async()=>{
+  try{
+    if(movie.requestFullscreen){await movie.requestFullscreen();movie.controls=true}
+    else if(movie.webkitEnterFullscreen)movie.webkitEnterFullscreen()
+  }catch{movie.controls=true}
+}
+document.addEventListener('fullscreenchange',()=>{movie.controls=document.fullscreenElement===movie})
+$('prev').onclick=()=>jump(frame-1)
+$('next').onclick=()=>jump(frame+1)
+$('curve').onclick=e=>{const r=e.currentTarget.getBoundingClientRect();jump(Math.round((e.clientX-r.left)/r.width*(N-1)))}
+$('speed').onchange=()=>{movie.playbackRate=Number($('speed').value)}
+movie.addEventListener('loadedmetadata',()=>{
+  movie.playbackRate=Number($('speed').value)
+  if(pending!==null){const t=pending;pending=null;jump(t)}
+})
+function update(){if(movie.readyState>=1)refresh(Math.min(N-1,Math.floor(movie.currentTime*24+.0001)))}
+movie.addEventListener('timeupdate',update)
+movie.addEventListener('seeked',update)
+movie.addEventListener('play',function show(){if(!movie.paused&&!movie.ended){update();requestAnimationFrame(show)}})
+choose(0)
+</script>
+</body>
+</html>

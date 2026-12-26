@@ -1,0 +1,65 @@
+{
+  "utc": "2026-12-26T10:39:09Z",
+  "run": "/root/gpufree-data/silr-enjade/results/m6_20261226T103909Z_iJ60Xx",
+  "parent": "6b027b0bcf00e0f098be92989ccf3934863cd8ec",
+  "files": 55,
+  "assets": 135,
+  "enjade": "8d4b3c334b4d2cdac0c2012a9de39143db673485",
+  "care": "28591e5e60e530a984f52b41e1f3969393228e67",
+  "params": {
+    "parent": "6b027b0bcf00e0f098be92989ccf3934863cd8ec",
+    "scenario_seed": 20261225,
+    "noise_seed": 20261226,
+    "shifts_mm": [
+      0,
+      -20,
+      20,
+      -10,
+      10
+    ],
+    "K": 8,
+    "H": 5,
+    "batch": 4,
+    "sigma_m": 0.0025,
+    "temperature": 0.08,
+    "discount": [
+      1,
+      1,
+      1,
+      1,
+      2
+    ],
+    "scale_m": 0.005,
+    "drift_scale_m": 0.025,
+    "stretch_knee": 1.12,
+    "stretch_scale": 0.25,
+    "weight": {
+      "target": 3,
+      "exposure": 6,
+      "action": 0.009,
+      "drift": 0.1,
+      "stretch": 0.1
+    },
+    "tie": 1e-10,
+    "antithetic": true
+  },
+  "hashes": {
+    "base.json": "6cf7709953aed1438a70c1c814c06a2d506a0fb7a8d1325c9a72b5bac079eb55",
+    "m6.json": "18baaaa886bae08c1322716c81eb730b879c00e2c7305909d48e73f73a98ada3",
+    "worlds.py": "b1da4cfb4d321670007ab7a47928edd4bd59e51633fa72de188d9c717995f2f0",
+    "paths.py": "76fbeaaabcc9784e983bf3c110fb9ad67b7437ad8318d7f1be2fa213b8559e06",
+    "cost6.py": "7c377b36cc6858a9e3caa5c9297777155bf004b7fe76fcda8b1af401a171adeb",
+    "roll6.py": "94922b06fcafab9e05128aa9a6c2b1957f0257dc7c24a7ecfb88592faf31a93e",
+    "planner6.py": "bd107866c3252ee17124eeabdf83f637856ce218fc76f8c27b15b7b12e30400c",
+    "run6.py": "d70ffdbd293686e110c2f347d092b31d9fa43d5d5348f184f9ec8bcb3a5e633e",
+    "validate6.py": "30a0fe8dbca0afa4a1acf80108786e11526df55737fb1677acf8a907ae525e51",
+    "smoke.py": "5aaba9130c01eb7c5e05ea8f10a015bce4de58ea2ab013a7f32379e0ead8aedc",
+    "reset6.py": "17c7533fc3019cedd58233e35f09fad3f9127f84047bad0e1382f235425d04d8",
+    "reset_cases.npz": "5dfcf4404be3a2978f429c7fb6eb5f7bd50b3b0fc114149284cd5074f743a58a",
+    "reorder6.py": "5a4612f32df553c6600feb4ee4335002146a6c418a3f3b1120655ec0747353e8",
+    "lock6.py": "36c7dedf4a63de95227279c02cd67011ccc9deb62bedc651d5ea81f597ad16ea",
+    "paired.py": "4208de1632e39539326dfd0cf5c2a1433e32983afd5e1a10468b99604de1ad3e",
+    "prepare.sh": "e6def1a8882f6139398ee6b26df864ad48cd505cd6d24748cdf5efd5a60ebedc",
+    "baseline.sh": "1bd615bb6ae58bf6f69bd4a2a586b444c299c46d0b7c2528c70438626b4fa95d"
+  }
+}

@@ -1,0 +1,43 @@
+Memory 211 272.085624
+largest [(86595952, 'solver.0.body_transition.assembly.coefficients'), (28667592, 'solver.0.body_transition.assembly.metadata'), (12592384, 'solver.0.contact.search_pages.Canonical'), (10485760, 'solver.0.dat.candidates.Geometry'), (10485760, 'batch.0.contact_inputs'), (8388608, 'world.0.contact_history.data'), (8388608, 'solver.0.dat.candidates.Coefficients'), (8388608, 'solver.0.dat.Values'), (8235156, 'solver.0.dat.candidates.I')]
+changed 60
+Original cold vs steady fa0a7b08aefd00c5 00ce090dee24e0ef 3.2248497
+restore cold warm 60
+reduced 64 60 ['world.0.integers', 'world.0.scalars', 'batch.0.contact_inputs', 'world.0.contact_history.keys', 'world.0.contact_history.weights', 'world.0.contact_history.data']
+reduced 32 28 ['solver.0.body_transition.assembly.coefficients', 'solver.0.body_transition.assembly.inverse', 'solver.0.body_transition.assembly.bulk_diagonal', 'solver.0.body_transition.assembly.rhs', 'solver.0.body_transition.assembly.factors', 'solver.0.body_transition.assembly.forces']
+reduced 16 16 ['solver.0.body_transition.assembly.coefficients', 'solver.0.body_transition.assembly.inverse', 'solver.0.body_transition.assembly.bulk_diagonal', 'solver.0.body_transition.assembly.rhs', 'solver.0.body_transition.assembly.factors', 'solver.0.body_transition.assembly.forces']
+reduced 8 8 ['solver.0.body_transition.assembly.coefficients', 'solver.0.body_transition.assembly.inverse', 'solver.0.body_transition.assembly.bulk_diagonal', 'solver.0.body_transition.assembly.rhs', 'solver.0.body_transition.assembly.factors', 'solver.0.body_transition.assembly.forces']
+reduced 4 4 ['solver.0.body_transition.assembly.factors', 'solver.0.body_transition.assembly.forces', 'solver.0.body_transition.assembly.bounds', 'solver.0.body_transition.assembly.partition_prefix']
+reduced 2 2 ['solver.0.body_transition.assembly.bounds', 'solver.0.body_transition.assembly.partition_prefix']
+reduced 1 1 ['solver.0.body_transition.assembly.bounds']
+minimal ['solver.0.body_transition.assembly.bounds']
+buffer solver.0.body_transition.assembly.bounds change ('solver.0.body_transition.assembly.bounds', 59, 4, 181, 188) alone cold
+standard issues [np.int64(98)] alloc 721 1062.054012
+all False 98 orig 0.0 perm 47.096312 repeat 47.096312 9af5f2a70507 481adea0a4b6
+all False 0 orig 15.70189 perm 0.0 repeat 0.0 e55857c8bc0e e55857c8bc0e
+all False 127 orig 4.542351 perm 0.0 repeat 0.0 a634343216aa a634343216aa
+all False 128 orig 4.369497 perm 0.0 repeat 0.0 479cc64bfd4d 479cc64bfd4d
+all False 206 orig 17.219484 perm 0.0 repeat 0.0 116adb88fa71 116adb88fa71
+repeat same 2
+all True 98 orig 0.0 perm 0.0 repeat 0.0 9af5f2a70507 9af5f2a70507
+all True 0 orig 0.0 perm 0.0 repeat 0.0 d8ea833efb10 d8ea833efb10
+all True 127 orig 8.154929 perm 0.0 repeat 0.0 931ee2862458 931ee2862458
+all True 128 orig 5.268276 perm 0.0 repeat 0.0 7f59be97a4cc 7f59be97a4cc
+all True 206 orig 21.490008 perm 0.0 repeat 0.0 84eccc721906 84eccc721906
+repeat same 1
+minus20 issues [np.int64(38), np.int64(48)] alloc 721 1062.054012
+all False 38 orig 3.502131 perm 5.936921 repeat 5.936921 ef75700a5622 67ba0ffa655e
+all False 48 orig 11.015952 perm 11.306167 repeat 11.508226 0dec2779c148 9827caea54d4
+all False 0 orig 7.86069 perm 0.0 repeat 0.0 47b6c7eed6f1 47b6c7eed6f1
+all False 127 orig 13.808668 perm 0.0 repeat 0.0 dbe9fb1b4129 dbe9fb1b4129
+all False 128 orig 5.25701 perm 0.0 repeat 0.0 bb25c435ae3a bb25c435ae3a
+all False 190 orig 15.287161 perm 0.0 repeat 0.0 d758492e9153 d758492e9153
+repeat same 2
+all True 38 orig 3.502131 perm 0.0 repeat 0.0 ef75700a5622 ef75700a5622
+all True 48 orig 13.777196 perm 0.0 repeat 0.0 edf854f42330 edf854f42330
+all True 0 orig 0.0 perm 0.0 repeat 0.0 88f5cf687f96 88f5cf687f96
+all True 127 orig 14.351368 perm 0.0 repeat 0.0 785323b66f4a 785323b66f4a
+all True 128 orig 8.28445 perm 0.0 repeat 0.0 3e2499bac331 3e2499bac331
+all True 190 orig 18.218279 perm 0.0 repeat 0.0 208911128029 208911128029
+repeat same 1
+PROBE_OK

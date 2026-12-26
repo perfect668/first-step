@@ -1,0 +1,77 @@
+{
+  "size": 1,
+  "independent": false,
+  "tick": 2130,
+  "static_hash": "dd73cb714ee56204d7f2507a39cd340ec35f256f1ec39187abe4e67dd3761c7d",
+  "cloth": 1891,
+  "total": 6712,
+  "observed_q": "17b7873e3455ebef78b0372f9856038dc051ad1872bb3deb57154eb73c2ee2b3",
+  "trials": [
+    {
+      "sync_ms": 6.798071786761284,
+      "roll_ms": 120.62232755124569,
+      "status": {
+        "remaining": 0,
+        "completed": 25,
+        "error": 0,
+        "failed_frame": 0
+      },
+      "sha256": "3a9cb6cc52ecc3dc3e8795ba43f74017e38a8841cbbe1e0b3427a2334d25cb11"
+    },
+    {
+      "sync_ms": 2.373921684920788,
+      "roll_ms": 119.40708942711353,
+      "status": {
+        "remaining": 0,
+        "completed": 25,
+        "error": 0,
+        "failed_frame": 0
+      },
+      "sha256": "22926bfcd32ffe1d9f03ae930afc3ff88dfe0be9a820149297610dd078d28923"
+    },
+    {
+      "sync_ms": 1.2833168730139732,
+      "roll_ms": 120.05811836570501,
+      "status": {
+        "remaining": 0,
+        "completed": 25,
+        "error": 0,
+        "failed_frame": 0
+      },
+      "sha256": "22926bfcd32ffe1d9f03ae930afc3ff88dfe0be9a820149297610dd078d28923"
+    },
+    {
+      "sync_ms": 2.0866990089416504,
+      "roll_ms": 119.03905216604471,
+      "status": {
+        "remaining": 0,
+        "completed": 25,
+        "error": 0,
+        "failed_frame": 0
+      },
+      "sha256": "22926bfcd32ffe1d9f03ae930afc3ff88dfe0be9a820149297610dd078d28923"
+    },
+    {
+      "sync_ms": 2.325042150914669,
+      "roll_ms": 119.74662356078625,
+      "status": {
+        "remaining": 0,
+        "completed": 25,
+        "error": 0,
+        "failed_frame": 0
+      },
+      "sha256": "22926bfcd32ffe1d9f03ae930afc3ff88dfe0be9a820149297610dd078d28923"
+    },
+    {
+      "sync_ms": 1.2657949700951576,
+      "roll_ms": 120.27985509485006,
+      "status": {
+        "remaining": 0,
+        "completed": 25,
+        "error": 0,
+        "failed_frame": 0
+      },
+      "sha256": "22926bfcd32ffe1d9f03ae930afc3ff88dfe0be9a820149297610dd078d28923"
+    }
+  ]
+}

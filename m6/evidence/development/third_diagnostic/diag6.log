@@ -1,0 +1,228 @@
+S0 1440 1.0 True
+ready 0.0
+lower 1665 [ 0.5558 -0.4257  0.729 ]
+approach 1745 [ 0.5558 -0.3481  0.7291]
+align 1785 [ 0.5558 -0.334   0.729 ]
+narrow 1805 [ 0.5558 -0.3347  0.7293]
+close 1815 [1395 1426] [[ 1.52616589e-02 -1.05581019e-04 -2.07923999e-04]
+ [-1.52679745e-02  6.02808055e-05 -3.70113162e-04]]
+close 1815 [ 0.5558 -0.3344  0.729 ]
+lift_edge 1970 [ 0.5508 -0.3464  0.864 ]
+clear_rim 2130 [ 0.5198 -0.265   1.045 ]
+to_knee 2320 [ 0.4552 -0.0759  1.323 ]
+turn 2515 [0.3555 0.1413 1.2796]
+place 2775 [0.1708 0.3419 0.9951]
+let_go 2815 [0.1708 0.3419 1.0411]
+clear_fold 2970 [0.19  0.26  1.119]
+return 3165 [0.31  0.045 1.155]
+withdraw 3335 [ 0.405 -0.16   1.13 ]
+stand_by 3525 [ 0.455 -0.4    1.026]
+S1 3825 0.10638297872340426 True
+rule_first pairs 803 max speed fraction 0.6577
+rule_first pad 1.5181 0
+rule_first pillow 3.2 0
+rule_first rail 2.6456 0
+rule_first body 2.1276 0
+rule_first stretch 1.624 [1395 1396] 1.076
+rule_first S0 coverage/exposure/face 100.0 0.0 0.0 0.0 0.0 0
+rule_first S1 coverage/exposure/face 10.64 0.0 5.51 0.0 0.29 0
+{'name': 'rule_first', 'shift_mm': 0, 'passed': False, 'reasons': ['two effective pinches and releases required', 'S2 not reached or coverage low'], 'closed': [[1395, 1426]], 'released': 1, 'last': 3825}
+S0 1440 1.0 True
+ready 0.0
+lower 1665 [ 0.5558 -0.4257  0.729 ]
+approach 1745 [ 0.5558 -0.3481  0.7291]
+align 1785 [ 0.5558 -0.334   0.729 ]
+narrow 1805 [ 0.5558 -0.3347  0.7293]
+close 1815 [1395 1426] [[ 1.52616589e-02 -1.05581019e-04 -2.07923999e-04]
+ [-1.52679745e-02  6.02808055e-05 -3.70113162e-04]]
+close 1815 [ 0.5558 -0.3344  0.729 ]
+lift_edge 1970 [ 0.5508 -0.3464  0.864 ]
+clear_rim 2130 [ 0.5198 -0.265   1.045 ]
+to_knee 2320 [ 0.4552 -0.0759  1.323 ]
+turn 2515 [0.3555 0.1413 1.2796]
+place 2775 [0.1708 0.3417 0.995 ]
+let_go 2815 [0.1708 0.3417 1.041 ]
+clear_fold 2970 [0.19  0.26  1.119]
+return 3165 [0.31  0.045 1.155]
+withdraw 3335 [ 0.405 -0.16   1.13 ]
+stand_by 3525 [ 0.455 -0.4    1.026]
+S1 3995 0.10904255319148937 True
+mppi_first pairs 803 max speed fraction 0.6577
+mppi_first pad 1.5181 0
+mppi_first pillow 3.2 0
+mppi_first rail 2.6446 0
+mppi_first body 2.1276 0
+mppi_first stretch 1.624 [1395 1396] 1.076
+mppi_first S0 coverage/exposure/face 100.0 0.0 0.0 0.0 0.0 0
+mppi_first S1 coverage/exposure/face 10.9 0.0 5.38 0.0 0.3 0
+{'name': 'mppi_first', 'shift_mm': 0, 'passed': False, 'reasons': ['two effective pinches and releases required', 'S2 not reached or coverage low'], 'closed': [[1395, 1426]], 'released': 1, 'last': 3995}
+FORK standard S1 {'tick': 2765, 'row': 127, 'release': 2775, 'offset': -10, 'priority': 3, 'delta_target': -0.0012765957446808501, 'delta_loss': 0.0, 'reference_points': 546, 'mixed_points': 534} [1000, 1025]
+S0 1440 1.0 True
+ready 0.0
+lower 1665 [ 0.5558 -0.4257  0.729 ]
+approach 1745 [ 0.5558 -0.3481  0.7291]
+align 1785 [ 0.5558 -0.334   0.729 ]
+narrow 1805 [ 0.5558 -0.3347  0.7293]
+close 1815 [1395 1426] [[ 1.52616589e-02 -1.05581019e-04 -2.07923999e-04]
+ [-1.52679745e-02  6.02808055e-05 -3.70113162e-04]]
+close 1815 [ 0.5558 -0.3344  0.729 ]
+lift_edge 1970 [ 0.5508 -0.3464  0.864 ]
+clear_rim 2130 [ 0.5198 -0.265   1.045 ]
+to_knee 2320 [ 0.4552 -0.0759  1.323 ]
+turn 2515 [0.3555 0.1413 1.2796]
+place 2775 [0.1708 0.3417 0.995 ]
+let_go 2815 [0.1708 0.3417 1.041 ]
+clear_fold 2970 [0.19  0.26  1.119]
+return 3165 [0.31  0.045 1.155]
+withdraw 3335 [ 0.405 -0.16   1.13 ]
+stand_by 3525 [ 0.455 -0.4    1.026]
+S1 3585 0.10191489361702127 True
+reorient 3785 [ 0.5077 -0.1873  1.0235]
+reach_fold 3950 [ 0.4402 -0.0583  0.9604]
+insert 4010 [ 0.4305 -0.0381  0.951 ]
+refine 4015 [ 0.4308 -0.037   0.9526]
+refine 4020 [ 0.4303 -0.0371  0.9522]
+refine 4025 [ 0.4298 -0.0373  0.9513]
+refine 4030 [ 0.4291 -0.0375  0.9506]
+refine 4035 [ 0.4289 -0.0374  0.9514]
+close 4040 [1866 1867] [[ 0.01471952  0.00052491 -0.00061915]
+ [-0.01507418 -0.0001981  -0.00022587]]
+reclose 4040 [ 0.4296 -0.0374  0.9525]
+free_fold 4220 [ 0.4796 -0.0624  1.1125]
+spread 4415 [ 0.5918 -0.2004  1.1066]
+to_foot 4595 [ 0.7476 -0.3106  0.985 ]
+drape 4610 [ 0.7489 -0.3119  0.983 ]
+release 4640 [ 0.7418 -0.3451  1.0109]
+clear_foot 4740 [ 0.7078 -0.4391  1.0339]
+park 5035 [ 0.4298 -0.5475  0.77  ]
+S2 5095 1.0 True
+rule_first pairs 803 max speed fraction 0.6577
+rule_first pad 1.5181 0
+rule_first pillow 3.2 0
+rule_first rail 2.5508 0
+rule_first body 2.1276 0
+rule_first stretch 1.624 [1395 1396] 1.076
+rule_first stretch 1.679 [1867 1868] 1.054
+rule_first S0 coverage/exposure/face 100.0 0.0 0.0 0.0 0.0 0
+rule_first S1 coverage/exposure/face 10.19 0.0 5.69 0.0 0.28 0
+rule_first S2 coverage/exposure/face 100.0 0.0 0.0 0.0 0.39 0
+{'name': 'rule_first', 'shift_mm': 0, 'passed': True, 'reasons': [], 'closed': [[1395, 1426], [1866, 1867]], 'released': 2, 'last': 5095}
+S0 1440 1.0 True
+ready 0.0
+lower 1665 [ 0.5558 -0.4257  0.729 ]
+approach 1745 [ 0.5558 -0.3481  0.7291]
+align 1785 [ 0.5558 -0.334   0.729 ]
+narrow 1805 [ 0.5558 -0.3347  0.7293]
+close 1815 [1395 1426] [[ 1.52616589e-02 -1.05581019e-04 -2.07923999e-04]
+ [-1.52679745e-02  6.02808055e-05 -3.70113162e-04]]
+close 1815 [ 0.5558 -0.3344  0.729 ]
+lift_edge 1970 [ 0.5508 -0.3464  0.864 ]
+clear_rim 2130 [ 0.5198 -0.265   1.045 ]
+to_knee 2320 [ 0.4552 -0.0759  1.323 ]
+turn 2515 [0.3555 0.1413 1.2796]
+place 2775 [0.1708 0.3417 0.995 ]
+let_go 2815 [0.1708 0.3417 1.041 ]
+clear_fold 2970 [0.19  0.26  1.119]
+return 3165 [0.31  0.045 1.155]
+withdraw 3335 [ 0.405 -0.16   1.13 ]
+stand_by 3525 [ 0.455 -0.4    1.026]
+S1 3585 0.10191489361702127 True
+reorient 3785 [ 0.5077 -0.1873  1.0235]
+reach_fold 3950 [ 0.4402 -0.0583  0.9604]
+insert 4010 [ 0.4305 -0.0381  0.951 ]
+refine 4015 [ 0.4308 -0.037   0.9526]
+refine 4020 [ 0.4303 -0.0371  0.9522]
+refine 4025 [ 0.4298 -0.0373  0.9513]
+refine 4030 [ 0.4291 -0.0375  0.9506]
+refine 4035 [ 0.4289 -0.0374  0.9514]
+close 4040 [1866 1867] [[ 0.01471952  0.00052491 -0.00061915]
+ [-0.01507418 -0.0001981  -0.00022587]]
+reclose 4040 [ 0.4296 -0.0374  0.9525]
+free_fold 4220 [ 0.4796 -0.0624  1.1125]
+spread 4415 [ 0.5918 -0.2004  1.1066]
+to_foot 4595 [ 0.7476 -0.3106  0.985 ]
+drape 4610 [ 0.7488 -0.3116  0.9833]
+release 4640 [ 0.7417 -0.3449  1.0111]
+clear_foot 4740 [ 0.7077 -0.4389  1.0341]
+park 5035 [ 0.4298 -0.5475  0.77  ]
+S2 5160 1.0 True
+mppi_first pairs 803 max speed fraction 0.6577
+mppi_first pad 1.5181 0
+mppi_first pillow 3.2 0
+mppi_first rail 2.5508 0
+mppi_first body 2.1276 0
+mppi_first stretch 1.624 [1395 1396] 1.076
+mppi_first stretch 1.678 [1867 1868] 1.054
+mppi_first S0 coverage/exposure/face 100.0 0.0 0.0 0.0 0.0 0
+mppi_first S1 coverage/exposure/face 10.19 0.0 5.69 0.0 0.28 0
+mppi_first S2 coverage/exposure/face 100.0 0.0 0.0 0.0 0.4 0
+{'name': 'mppi_first', 'shift_mm': 0, 'passed': True, 'reasons': [], 'closed': [[1395, 1426], [1866, 1867]], 'released': 2, 'last': 5160}
+FORK standard S2 {'tick': 4605, 'row': 206, 'release': 4610, 'offset': -5, 'priority': 3, 'delta_target': 0.0, 'delta_loss': -9.499833752909343e-05, 'reference_points': 9400, 'mixed_points': 9400} [9400, 9400]
+S0 1440 1.0 True
+ready 54.099761962890625
+lower 1665 [ 0.5522 -0.4378  0.7094]
+approach 1745 [ 0.5518 -0.3608  0.7092]
+align 1785 [ 0.5516 -0.3464  0.7088]
+narrow 1805 [ 0.5516 -0.3473  0.7089]
+close 1815 [1395 1426] [[ 1.52583390e-02 -7.88567009e-05 -2.51153653e-04]
+ [-1.53047431e-02 -6.82199431e-06 -3.01644690e-04]]
+close 1815 [ 0.5516 -0.3471  0.7087]
+lift_edge 1970 [ 0.5466 -0.3591  0.8437]
+clear_rim 2130 [ 0.5156 -0.265   1.045 ]
+to_knee 2320 [ 0.4546 -0.0792  1.3249]
+turn 2515 [0.3567 0.1428 1.2828]
+Traceback (most recent call last):
+  File "/root/gpufree-data/silr-enjade/first-step/m6/branch6.py", line 245, in <module>
+    pair(root,name,shift,key)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/root/gpufree-data/silr-enjade/first-step/m6/branch6.py", line 227, in pair
+    data[label] = execute(base/'B',output/label,shift,key,selection,corrected)
+                  ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/gpufree-data/silr-enjade/first-step/m6/branch6.py", line 183, in execute
+    policy.full(s)
+    ~~~~~~~~~~~^^^
+  File "/root/gpufree-data/silr-enjade/first-step/m5/policy.py", line 117, in full
+    s.play(phase,cmd)
+    ~~~~~~^^^^^^^^^^^
+  File "/root/gpufree-data/silr-enjade/first-step/m6/run6.py", line 84, in play
+    super().play(phase,commands,close,release,until)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/gpufree-data/silr-enjade/first-step/m5/episode.py", line 113, in play
+    for step in commands:
+                ^^^^^^^^
+  File "/root/gpufree-data/silr-enjade/first-step/m6/run6.py", line 56, in corrected
+    cmd,timing = self.controller.decide(self,path,idx,k.build_ms)
+                 ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/gpufree-data/silr-enjade/first-step/m6/branch6.py", line 166, in decide
+    single_move_prediction(s,path,idx,self.source,self.choice,s.out.parent)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/gpufree-data/silr-enjade/first-step/m6/branch6.py", line 97, in single_move_prediction
+    np.testing.assert_array_equal(q[j,-2],rec['q'][0])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/root/gpufree-data/silr-enjade/enjade/.build-env/lib/python3.13/site-packages/numpy/testing/_private/utils.py", line 1128, in assert_array_equal
+    assert_array_compare(operator.__eq__, actual, desired, err_msg=err_msg,
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         verbose=verbose, header='Arrays are not equal',
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         strict=strict)
+                         ^^^^^^^^^^^^^^
+  File "/root/gpufree-data/silr-enjade/enjade/.build-env/lib/python3.13/site-packages/numpy/testing/_private/utils.py", line 988, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+Mismatched elements: 28352 / 28365 (100%)
+First 5 mismatches are at indices:
+ [0, 0, 0]: -0.7616206407546997 (ACTUAL), -0.7616828680038452 (DESIRED)
+ [0, 0, 1]: -0.32022741436958313 (ACTUAL), -0.3202389180660248 (DESIRED)
+ [0, 0, 2]: 0.7132404446601868 (ACTUAL), 0.7133092284202576 (DESIRED)
+ [0, 1, 0]: -0.7664830684661865 (ACTUAL), -0.7665335536003113 (DESIRED)
+ [0, 1, 1]: -0.312400758266449 (ACTUAL), -0.3124585747718811 (DESIRED)
+Max absolute difference among violations: 0.00405252
+Max relative difference among violations: 1.8622941
+ ACTUAL: memmap([[[-0.761621, -0.320227,  0.71324 ],
+         [-0.766483, -0.312401,  0.741803],
+         [-0.771328, -0.301489,  0.769392],...
+ DESIRED: array([[[-0.761683, -0.320239,  0.713309],
+        [-0.766534, -0.312459,  0.741885],
+        [-0.771364, -0.301458,  0.769437],...

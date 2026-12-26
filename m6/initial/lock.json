@@ -1,0 +1,62 @@
+{
+  "utc": "2026-12-26T09:54:13Z",
+  "run": "/root/gpufree-data/silr-enjade/results/m6_20261226T095413Z_tD4wB2",
+  "parent": "6b027b0bcf00e0f098be92989ccf3934863cd8ec",
+  "files": 55,
+  "assets": 135,
+  "enjade": "8d4b3c334b4d2cdac0c2012a9de39143db673485",
+  "care": "28591e5e60e530a984f52b41e1f3969393228e67",
+  "params": {
+    "parent": "6b027b0bcf00e0f098be92989ccf3934863cd8ec",
+    "scenario_seed": 20261225,
+    "noise_seed": 20261226,
+    "shifts_mm": [
+      0,
+      -20,
+      20,
+      -10,
+      10
+    ],
+    "K": 8,
+    "H": 5,
+    "batch": 4,
+    "sigma_m": 0.0025,
+    "temperature": 0.08,
+    "discount": [
+      1,
+      1,
+      1,
+      1,
+      2
+    ],
+    "scale_m": 0.005,
+    "drift_scale_m": 0.025,
+    "stretch_knee": 1.12,
+    "stretch_scale": 0.25,
+    "weight": {
+      "target": 3,
+      "exposure": 6,
+      "action": 0.009,
+      "drift": 0.1,
+      "stretch": 0.1
+    },
+    "tie": 1e-10,
+    "antithetic": true
+  },
+  "hashes": {
+    "base.json": "6cf7709953aed1438a70c1c814c06a2d506a0fb7a8d1325c9a72b5bac079eb55",
+    "m6.json": "18baaaa886bae08c1322716c81eb730b879c00e2c7305909d48e73f73a98ada3",
+    "worlds.py": "08e2b112723bb5c82bdd78d44f3106c51158662c5bd08d6da2a6617065a1bf92",
+    "paths.py": "76fbeaaabcc9784e983bf3c110fb9ad67b7437ad8318d7f1be2fa213b8559e06",
+    "cost6.py": "7c377b36cc6858a9e3caa5c9297777155bf004b7fe76fcda8b1af401a171adeb",
+    "roll6.py": "94922b06fcafab9e05128aa9a6c2b1957f0257dc7c24a7ecfb88592faf31a93e",
+    "planner6.py": "c12798cb43f39c4474cebe4b4b223906085066cc1c59f25b5da90952ecfbecb7",
+    "run6.py": "d70ffdbd293686e110c2f347d092b31d9fa43d5d5348f184f9ec8bcb3a5e633e",
+    "validate6.py": "68d06b681890dd7758149bf667d6da9e103292889a8f779a3890f215369d5a87",
+    "smoke.py": "5aaba9130c01eb7c5e05ea8f10a015bce4de58ea2ab013a7f32379e0ead8aedc",
+    "lock6.py": "d456065f5c727bd683b376f611d2ed719c80a9cfee106be79c1ac7f19ed45ebf",
+    "paired.py": "d3ad9d84589fb6a86fd5995dd4d1c0a4ba10ec910f8947d6983382493b48cc7d",
+    "prepare.sh": "e6def1a8882f6139398ee6b26df864ad48cd505cd6d24748cdf5efd5a60ebedc",
+    "baseline.sh": "6f78809a4ea783a7d048426e0d63bdb69bf362ac65d6cb8b5a6220ab3d8c8d06"
+  }
+}

@@ -1,0 +1,31 @@
+begin /root/gpufree-data/silr-enjade/results/m6_20261226T103909Z_iJ60Xx/plus10/A 10 A 20261226
+S0 1440 1.0 True
+ready 47.271339416503906
+lower 1665 [ 0.5543 -0.4182  0.7369]
+approach 1745 [ 0.5544 -0.34    0.7368]
+align 1785 [ 0.5544 -0.3266  0.7372]
+narrow 1805 [ 0.5545 -0.3265  0.7369]
+close 1815 [1395 1426] [[ 0.01523687  0.00018258 -0.00043888]
+ [-0.01521264  0.00019433 -0.00048661]]
+close 1815 [ 0.5545 -0.3266  0.737 ]
+lift_edge 1970 [ 0.5495 -0.3386  0.872 ]
+clear_rim 2130 [ 0.5185 -0.265   1.045 ]
+to_knee 2320 [ 0.454 -0.086  1.324]
+turn 2515 [0.35  0.135 1.278]
+place 2775 [0.165 0.345 0.994]
+let_go 2815 [0.165 0.345 1.04 ]
+clear_fold 2970 [0.19  0.26  1.119]
+return 3165 [0.31  0.045 1.155]
+withdraw 3335 [ 0.405 -0.16   1.13 ]
+stand_by 3525 [ 0.455 -0.4    1.026]
+S1 3585 0.13117021276595744 True
+stopped no exposed foot edge
+A pairs 803 max speed fraction 0.6577
+A pad 1.6721 0
+A pillow 3.2 0
+A rail 2.6532 0
+A body 2.4672 0
+A stretch 1.6 [1395 1396] 1.074
+A S0 coverage/exposure/face 100.0 0.0 0.0 0.0 0.0 0
+A S1 coverage/exposure/face 13.12 0.0 4.9 0.0 0.29 0
+{'name': 'A', 'shift_mm': 10, 'passed': False, 'reasons': ['no exposed foot edge', 'two effective pinches and releases required', 'S2 not reached or coverage low'], 'closed': [[1395, 1426]], 'released': 1, 'last': 3585}

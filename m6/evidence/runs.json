@@ -1,0 +1,268 @@
+[
+  {
+    "mode": "A",
+    "case": "standard",
+    "y_mm": 0,
+    "seed": 20261226,
+    "start_utc": "2026-12-26T10:41:45Z",
+    "returncode": 0,
+    "end_utc": "2026-12-26T10:42:28Z",
+    "result": {
+      "name": "A",
+      "shift_mm": 0,
+      "passed": true,
+      "reasons": [],
+      "closed": [
+        [
+          1395,
+          1426
+        ],
+        [
+          1865,
+          1866
+        ]
+      ],
+      "released": 2,
+      "last": 5230
+    }
+  },
+  {
+    "mode": "B",
+    "case": "standard",
+    "y_mm": 0,
+    "seed": 20261226,
+    "start_utc": "2026-12-26T10:42:28Z",
+    "returncode": 0,
+    "end_utc": "2026-12-26T10:45:18Z",
+    "result": {
+      "name": "B",
+      "shift_mm": 0,
+      "passed": false,
+      "reasons": [
+        "empty second pinch",
+        "two effective pinches and releases required",
+        "S2 not reached or coverage low"
+      ],
+      "closed": [
+        [
+          1395,
+          1426
+        ],
+        []
+      ],
+      "released": 1,
+      "last": 4200
+    }
+  },
+  {
+    "mode": "A",
+    "case": "minus20",
+    "y_mm": -20,
+    "seed": 20261226,
+    "start_utc": "2026-12-26T10:45:18Z",
+    "returncode": 0,
+    "end_utc": "2026-12-26T10:46:04Z",
+    "result": {
+      "name": "A",
+      "shift_mm": -20,
+      "passed": true,
+      "reasons": [],
+      "closed": [
+        [
+          1395,
+          1426
+        ],
+        [
+          1866,
+          1867
+        ]
+      ],
+      "released": 2,
+      "last": 5595
+    }
+  },
+  {
+    "mode": "B",
+    "case": "minus20",
+    "y_mm": -20,
+    "seed": 20261226,
+    "start_utc": "2026-12-26T10:46:04Z",
+    "returncode": 0,
+    "end_utc": "2026-12-26T10:48:53Z",
+    "result": {
+      "name": "B",
+      "shift_mm": -20,
+      "passed": false,
+      "reasons": [
+        "empty second pinch",
+        "two effective pinches and releases required",
+        "S2 not reached or coverage low"
+      ],
+      "closed": [
+        [
+          1395,
+          1426
+        ],
+        []
+      ],
+      "released": 1,
+      "last": 4040
+    }
+  },
+  {
+    "mode": "A",
+    "case": "plus20",
+    "y_mm": 20,
+    "seed": 20261226,
+    "start_utc": "2026-12-26T10:48:54Z",
+    "returncode": 0,
+    "end_utc": "2026-12-26T10:49:06Z",
+    "result": {
+      "name": "A",
+      "shift_mm": 20,
+      "passed": false,
+      "reasons": [
+        "M4 S0 settling timeout",
+        "settling timeout",
+        "two effective pinches and releases required",
+        "S1 not reached or coverage high",
+        "S2 not reached or coverage low"
+      ],
+      "closed": [],
+      "released": 0,
+      "last": 1440
+    }
+  },
+  {
+    "mode": "B",
+    "case": "plus20",
+    "y_mm": 20,
+    "seed": 20261226,
+    "start_utc": "2026-12-26T10:49:06Z",
+    "returncode": 0,
+    "end_utc": "2026-12-26T10:49:19Z",
+    "result": {
+      "name": "B",
+      "shift_mm": 20,
+      "passed": false,
+      "reasons": [
+        "M4 S0 settling timeout",
+        "settling timeout",
+        "two effective pinches and releases required",
+        "S1 not reached or coverage high",
+        "S2 not reached or coverage low"
+      ],
+      "closed": [],
+      "released": 0,
+      "last": 1440
+    }
+  },
+  {
+    "mode": "A",
+    "case": "minus10",
+    "y_mm": -10,
+    "seed": 20261226,
+    "start_utc": "2026-12-26T10:49:19Z",
+    "returncode": 0,
+    "end_utc": "2026-12-26T10:50:05Z",
+    "result": {
+      "name": "A",
+      "shift_mm": -10,
+      "passed": true,
+      "reasons": [],
+      "closed": [
+        [
+          1395,
+          1426
+        ],
+        [
+          1863,
+          1864
+        ]
+      ],
+      "released": 2,
+      "last": 5450
+    }
+  },
+  {
+    "mode": "B",
+    "case": "minus10",
+    "y_mm": -10,
+    "seed": 20261226,
+    "start_utc": "2026-12-26T10:50:05Z",
+    "returncode": 0,
+    "end_utc": "2026-12-26T10:54:23Z",
+    "result": {
+      "name": "B",
+      "shift_mm": -10,
+      "passed": true,
+      "reasons": [],
+      "closed": [
+        [
+          1395,
+          1426
+        ],
+        [
+          1861,
+          1862
+        ]
+      ],
+      "released": 2,
+      "last": 5085
+    }
+  },
+  {
+    "mode": "A",
+    "case": "plus10",
+    "y_mm": 10,
+    "seed": 20261226,
+    "start_utc": "2026-12-26T10:54:23Z",
+    "returncode": 0,
+    "end_utc": "2026-12-26T10:54:53Z",
+    "result": {
+      "name": "A",
+      "shift_mm": 10,
+      "passed": false,
+      "reasons": [
+        "no exposed foot edge",
+        "two effective pinches and releases required",
+        "S2 not reached or coverage low"
+      ],
+      "closed": [
+        [
+          1395,
+          1426
+        ]
+      ],
+      "released": 1,
+      "last": 3585
+    }
+  },
+  {
+    "mode": "B",
+    "case": "plus10",
+    "y_mm": 10,
+    "seed": 20261226,
+    "start_utc": "2026-12-26T10:54:53Z",
+    "returncode": 0,
+    "end_utc": "2026-12-26T10:57:36Z",
+    "result": {
+      "name": "B",
+      "shift_mm": 10,
+      "passed": false,
+      "reasons": [
+        "no exposed foot edge",
+        "two effective pinches and releases required",
+        "S2 not reached or coverage low"
+      ],
+      "closed": [
+        [
+          1395,
+          1426
+        ]
+      ],
+      "released": 1,
+      "last": 3675
+    }
+  }
+]

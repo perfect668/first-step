@@ -1,0 +1,58 @@
+{
+  "selection": {
+    "tick": 2750,
+    "row": 124,
+    "release": 2775,
+    "offset": -25,
+    "priority": 3,
+    "delta_target": 0.0006382978723404251,
+    "delta_loss": -8.308062975118102e-05,
+    "reference_points": 527,
+    "mixed_points": 533
+  },
+  "corrected": true,
+  "prefix_state": {
+    "tick": 2750,
+    "clock": "a2dfcfc45029ac43fdecf2f9858c755b836a70790c94b9b14643c409fbb5287e",
+    "state": "8f68a7e3b40d5f22ebe71190f25baefd939bbbce79e8bddec549a2be6ca990a6",
+    "tool": "4d542bde7d47561fd16d7f05ee09e59e90ef2770dfa0b1ebb94e3924c99aa962",
+    "n_rows": 1311,
+    "events": 17,
+    "active_count": 582,
+    "contact": {
+      "keys": "e4c9ab7f69760a41fa2e1d8ccd5ba007aaeb602eb27050da05c632a52886fe18",
+      "ids": "c2385da92fe6726768a0639752b6028d186d482756caa8c135319e02496f2ada",
+      "weights": "9bb710b190ed58dce546eda63c4e843336089f040647f91c25b54da3234e45bd",
+      "normals": "275e653fdfa60aadd07bf4a4cdaa035c774a388592e66af7fe2bd2ee72c0b192",
+      "params": "cd717281c1cf4e3ff7de407069675a3ef7cd0ecc6a44335908193bd34c2daac0",
+      "slip": "2cdff03ca96af79d8d912803010f504166e24c21b3ab772dbbddcfc31786c5cd",
+      "position": "2d4215b210f3c626c94635d0ddb05a5dfca4d719bb9fee9b2a0180bd948e1fa4",
+      "lam": "9bf3f2faca96fc49943e930a92edd490931882dc105a1231e41afb9eb37f8b0f",
+      "stiffness": "5cd39eef469d113df7215a011a13fc0e062c06509e0a07182d6920227eb3116f",
+      "mesh_keys": "e4c9ab7f69760a41fa2e1d8ccd5ba007aaeb602eb27050da05c632a52886fe18",
+      "mesh_weights": "9bb710b190ed58dce546eda63c4e843336089f040647f91c25b54da3234e45bd",
+      "mesh_ids": "c2385da92fe6726768a0639752b6028d186d482756caa8c135319e02496f2ada",
+      "mesh_data": "61ebd3c3c8f64bcb620c0b4ee0459538be1c3f57482edd9136122d694b3eeb6c",
+      "mesh_state": "d0a0e2a84b95adf77bcb2218b6bd66a5bf234726e4ac788766c523ce858f752e"
+    },
+    "ids": [
+      1395,
+      1426
+    ]
+  },
+  "buffer_hashes": {
+    "control": "5a0db8c33789a4ab1743ae50db77b6f431c47792f1231ec8482c5a06c8f30535",
+    "rows": "8ca170920ed69d0111d5ae0938e667d656b67b29d272265dba63be40e24932cb",
+    "seen": "1b5474c5c1c17e6be03273594f9617dbfae166da0ef93d821e1693a993ec590f",
+    "state": "524ff730e579e2c382804a6af4c2f9985e9898179c6dfdf945acd52893dfcbdf",
+    "previous": "3fd9467a97ed628db698ce18940128b04183d1989037dc88dd81de0592bd3eb0",
+    "numeric_counts": "cb3610e76086c7158d4d325abf14648f2cf808301a0cb927aa9a9719973368b3",
+    "corner_masks": "0fb35880bd0b62ed0581768702cd9e929e20e3c09961894a3e32f1da2269fdb0",
+    "ids": "adce20ace877e1cb0941084ab90353d7e4030793c97aec8a5d603c01dd800eab",
+    "keys": "72a5348cf0340ac85b972433cf37a393836963a022bbabf8643f971e79461439",
+    "data": "f0dd2881e3efb2c6789fa80c5dc83e06ebe8882675c366146406319332f0babe",
+    "weights": "707c2a0e3f3ff9bfa9a22136ce611a67c044450bc500b8074cd0e3b139debe4c",
+    "aggregate": "2c1281dcac3d3154f47eec00c700b4f570e914e164a173519eb72231ddd73bcb",
+    "slots": "4b99fcd3ab15ccaa41832309e889f913af11209fd77f804ed9b63aa982460077"
+  }
+}

@@ -1,0 +1,48 @@
+begin /root/gpufree-data/silr-enjade/results/m6_20261226T103909Z_iJ60Xx/plus10/B 10 B 20261226
+S0 1440 1.0 True
+ready 47.271339416503906
+planner created 2780.1 ms
+lower 1665 [ 0.5543 -0.4182  0.7369]
+approach 1745 [ 0.5544 -0.34    0.7368]
+align 1785 [ 0.5544 -0.3266  0.7372]
+narrow 1805 [ 0.5545 -0.3265  0.7369]
+close 1815 [1395 1426] [[ 0.01523687  0.00018258 -0.00043888]
+ [-0.01521264  0.00019433 -0.00048661]]
+close 1815 [ 0.5545 -0.3266  0.737 ]
+lift_edge 1970 [ 0.5495 -0.3386  0.872 ]
+clear_rim 2130 [ 0.5185 -0.265   1.045 ]
+iter 1 2130 to_knee ok 8 change_mm 0.013 ms 1550.7 predict 9400 9400 
+iter 11 2180 to_knee ok 8 change_mm 0.044 ms 965.3 predict 9400 9400 
+iter 21 2230 to_knee ok 8 change_mm 0.185 ms 939.0 predict 9399 9398 
+iter 31 2280 to_knee ok 8 change_mm 1.367 ms 967.2 predict 7740 7604 
+to_knee 2320 [ 0.4558 -0.0748  1.3217]
+iter 39 2320 turn ok 8 change_mm 0.493 ms 926.1 predict 5791 5776 
+iter 41 2330 turn ok 8 change_mm 0.814 ms 929.4 predict 5438 5438 
+iter 51 2380 turn ok 8 change_mm 0.584 ms 972.1 predict 4595 4615 
+iter 61 2430 turn ok 8 change_mm 0.411 ms 967.3 predict 3477 3481 
+iter 71 2480 turn ok 8 change_mm 0.166 ms 974.9 predict 2847 2847 
+turn 2515 [0.3554 0.1421 1.277 ]
+iter 78 2515 place ok 8 change_mm 0.458 ms 1000.9 predict 2223 2201 
+iter 81 2530 place ok 8 change_mm 0.26 ms 992.0 predict 2255 2309 
+iter 91 2580 place ok 8 change_mm 0.175 ms 1035.0 predict 1268 1274 
+iter 101 2630 place ok 8 change_mm 0.349 ms 1057.7 predict 625 608 
+iter 111 2680 place ok 8 change_mm 0.471 ms 1059.0 predict 373 383 
+iter 121 2730 place ok 7 change_mm 0.329 ms 1058.6 predict 292 293 
+iter 129 2770 place ok 8 change_mm 0.082 ms 956.2 predict 958 955 
+place 2775 [0.1702 0.3421 0.995 ]
+let_go 2815 [0.1702 0.3421 1.041 ]
+clear_fold 2970 [0.19  0.26  1.119]
+return 3165 [0.31  0.045 1.155]
+withdraw 3335 [ 0.405 -0.16   1.13 ]
+stand_by 3525 [ 0.455 -0.4    1.026]
+S1 3675 0.13840425531914893 True
+stopped no exposed foot edge
+B pairs 803 max speed fraction 0.6577
+B pad 1.6393 0
+B pillow 3.2 0
+B rail 2.6082 0
+B body 2.5245 0
+B stretch 1.582 [1395 1396] 1.072
+B S0 coverage/exposure/face 100.0 0.0 0.0 0.0 0.0 0
+B S1 coverage/exposure/face 13.84 0.0 5.36 0.0 0.31 0
+{'name': 'B', 'shift_mm': 10, 'passed': False, 'reasons': ['no exposed foot edge', 'two effective pinches and releases required', 'S2 not reached or coverage low'], 'closed': [[1395, 1426]], 'released': 1, 'last': 3675}

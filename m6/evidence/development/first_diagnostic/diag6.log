@@ -1,0 +1,79 @@
+LOCK OK /root/gpufree-data/silr-enjade/results/m6_20261226T095413Z_tD4wB2
+Control-flow tests passed 6 plus numerical normalization
+minus20 B strict edge crossings 178 of 178
+/root/gpufree-data/silr-enjade/results/m6_20261226T095413Z_tD4wB2/standard/A [('S1', -25, 349, 351), ('S1', -5, 566, 548), ('S1', 0, 554, 548), ('S2', -25, 9162, 9282), ('S2', -5, 9387, 9400), ('S2', 0, 9400, 9400)]
+/root/gpufree-data/silr-enjade/results/m6_20261226T095413Z_tD4wB2/standard/B [('S1', -25, 347, 348), ('S1', -5, 573, 574), ('S1', 0, 567, 581), ('S2', -25, 9193, 9290), ('S2', -5, 9400, 9400), ('S2', 0, 9400, 9400)]
+/root/gpufree-data/silr-enjade/results/m6_20261226T095413Z_tD4wB2/minus20/A [('S1', -25, 516, 510), ('S1', -5, 692, 692), ('S1', 0, 687, 703), ('S2', -25, 9290, 9324), ('S2', -5, 9289, 9334), ('S2', 0, 9303, 9334)]
+/root/gpufree-data/silr-enjade/results/m6_20261226T095413Z_tD4wB2/minus20/B [('S1', -25, 490, 488), ('S1', -5, 655, 654), ('S1', 0, 653, 655), ('S2', -25, 9274, 9280), ('S2', -5, 9235, 9263), ('S2', 0, 9229, 9262)]
+/root/gpufree-data/silr-enjade/results/m6_20261226T095413Z_tD4wB2/minus10/A [('S1', -25, 502, 499), ('S1', -5, 1356, 1340), ('S1', 0, 1433, 1406), ('S2', -25, 9297, 9288), ('S2', -5, 9210, 9223), ('S2', 0, 9250, 9249)]
+/root/gpufree-data/silr-enjade/results/m6_20261226T095413Z_tD4wB2/minus10/B [('S1', -25, 424, 425), ('S1', -5, 747, 756), ('S1', 0, 744, 749), ('S2', -25, 9280, 9295), ('S2', -5, 9238, 9248), ('S2', 0, 9206, 9238)]
+/root/gpufree-data/silr-enjade/results/m6_20261226T095413Z_tD4wB2/plus10/A [('S1', -25, 254, 243), ('S1', -5, 825, 861), ('S1', 0, 923, 909)]
+/root/gpufree-data/silr-enjade/results/m6_20261226T095413Z_tD4wB2/plus10/B [('S1', -25, 304, 302), ('S1', -5, 921, 921), ('S1', 0, 1038, 976), ('S2', -25, 8989, 8975), ('S2', -5, 9002, 9014), ('S2', 0, 8996, 9012)]
+S0 1440 1.0 True
+ready 0.0
+lower 1665 [ 0.5558 -0.4257  0.729 ]
+approach 1745 [ 0.5558 -0.3481  0.7291]
+align 1785 [ 0.5558 -0.334   0.729 ]
+narrow 1805 [ 0.5558 -0.3347  0.7293]
+close 1815 [1395 1426] [[ 1.52616589e-02 -1.05581019e-04 -2.07923999e-04]
+ [-1.52679745e-02  6.02808055e-05 -3.70113162e-04]]
+close 1815 [ 0.5558 -0.3344  0.729 ]
+lift_edge 1970 [ 0.5508 -0.3464  0.864 ]
+clear_rim 2130 [ 0.5198 -0.265   1.045 ]
+to_knee 2320 [ 0.4552 -0.0759  1.323 ]
+turn 2515 [0.3555 0.1413 1.2796]
+Traceback (most recent call last):
+  File "/root/gpufree-data/silr-enjade/first-step/m6/branch6.py", line 213, in <module>
+    pair(root,name,shift,key)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/root/gpufree-data/silr-enjade/first-step/m6/branch6.py", line 198, in pair
+    data[label] = execute(base/'B',output/label,shift,key,selection,corrected)
+                  ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/gpufree-data/silr-enjade/first-step/m6/branch6.py", line 154, in execute
+    policy.full(s)
+    ~~~~~~~~~~~^^^
+  File "/root/gpufree-data/silr-enjade/first-step/m5/policy.py", line 117, in full
+    s.play(phase,cmd)
+    ~~~~~~^^^^^^^^^^^
+  File "/root/gpufree-data/silr-enjade/first-step/m6/run6.py", line 84, in play
+    super().play(phase,commands,close,release,until)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/gpufree-data/silr-enjade/first-step/m5/episode.py", line 113, in play
+    for step in commands:
+                ^^^^^^^^
+  File "/root/gpufree-data/silr-enjade/first-step/m6/run6.py", line 56, in corrected
+    cmd,timing = self.controller.decide(self,path,idx,k.build_ms)
+                 ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/gpufree-data/silr-enjade/first-step/m6/branch6.py", line 137, in decide
+    single_move_prediction(s,path,idx,self.source,self.choice,s.out.parent)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/gpufree-data/silr-enjade/first-step/m6/branch6.py", line 95, in single_move_prediction
+    np.testing.assert_array_equal(q[j,-2],rec['q'][0])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/root/gpufree-data/silr-enjade/enjade/.build-env/lib/python3.13/site-packages/numpy/testing/_private/utils.py", line 1128, in assert_array_equal
+    assert_array_compare(operator.__eq__, actual, desired, err_msg=err_msg,
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         verbose=verbose, header='Arrays are not equal',
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         strict=strict)
+                         ^^^^^^^^^^^^^^
+  File "/root/gpufree-data/silr-enjade/enjade/.build-env/lib/python3.13/site-packages/numpy/testing/_private/utils.py", line 988, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+Mismatched elements: 28342 / 28365 (99.9%)
+First 5 mismatches are at indices:
+ [0, 0, 0]: -0.7716206312179565 (ACTUAL), -0.7715856432914734 (DESIRED)
+ [0, 0, 1]: -0.31753936409950256 (ACTUAL), -0.31777217984199524 (DESIRED)
+ [0, 0, 2]: 0.7373625040054321 (ACTUAL), 0.737464964389801 (DESIRED)
+ [0, 1, 0]: -0.7758547067642212 (ACTUAL), -0.7758333683013916 (DESIRED)
+ [0, 1, 1]: -0.30449578166007996 (ACTUAL), -0.3045004606246948 (DESIRED)
+Max absolute difference among violations: 0.00336081
+Max relative difference among violations: 109.790245
+ ACTUAL: memmap([[[-0.771621, -0.317539,  0.737363],
+         [-0.775855, -0.304496,  0.764065],
+         [-0.780076, -0.286283,  0.787625],...
+ DESIRED: array([[[-0.771586, -0.317772,  0.737465],
+        [-0.775833, -0.3045  ,  0.764052],
+        [-0.780066, -0.286316,  0.787634],...

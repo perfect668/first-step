@@ -1,0 +1,83 @@
+{
+  "size": 1,
+  "independent": false,
+  "tick": 2130,
+  "static_hash": "dd73cb714ee56204d7f2507a39cd340ec35f256f1ec39187abe4e67dd3761c7d",
+  "cloth": 1891,
+  "total": 6712,
+  "observed_q": "17b7873e3455ebef78b0372f9856038dc051ad1872bb3deb57154eb73c2ee2b3",
+  "trials": [
+    {
+      "sync_ms": 2.9400018975138664,
+      "roll_ms": 121.34598940610886,
+      "status": {
+        "remaining": 0,
+        "completed": 25,
+        "error": 0,
+        "failed_frame": 0
+      },
+      "sha256": "3a9cb6cc52ecc3dc3e8795ba43f74017e38a8841cbbe1e0b3427a2334d25cb11",
+      "max_difference_from_previous_m": 0.0
+    },
+    {
+      "sync_ms": 2.0884713158011436,
+      "roll_ms": 118.85531060397625,
+      "status": {
+        "remaining": 0,
+        "completed": 25,
+        "error": 0,
+        "failed_frame": 0
+      },
+      "sha256": "3a9cb6cc52ecc3dc3e8795ba43f74017e38a8841cbbe1e0b3427a2334d25cb11",
+      "max_difference_from_previous_m": 0.0
+    },
+    {
+      "sync_ms": 1.234881579875946,
+      "roll_ms": 119.6033088490367,
+      "status": {
+        "remaining": 0,
+        "completed": 25,
+        "error": 0,
+        "failed_frame": 0
+      },
+      "sha256": "3a9cb6cc52ecc3dc3e8795ba43f74017e38a8841cbbe1e0b3427a2334d25cb11",
+      "max_difference_from_previous_m": 0.0
+    },
+    {
+      "sync_ms": 1.21291633695364,
+      "roll_ms": 119.28498186171055,
+      "status": {
+        "remaining": 0,
+        "completed": 25,
+        "error": 0,
+        "failed_frame": 0
+      },
+      "sha256": "3a9cb6cc52ecc3dc3e8795ba43f74017e38a8841cbbe1e0b3427a2334d25cb11",
+      "max_difference_from_previous_m": 0.0
+    },
+    {
+      "sync_ms": 2.109893597662449,
+      "roll_ms": 118.61696001142263,
+      "status": {
+        "remaining": 0,
+        "completed": 25,
+        "error": 0,
+        "failed_frame": 0
+      },
+      "sha256": "3a9cb6cc52ecc3dc3e8795ba43f74017e38a8841cbbe1e0b3427a2334d25cb11",
+      "max_difference_from_previous_m": 0.0
+    },
+    {
+      "sync_ms": 1.3076430186629295,
+      "roll_ms": 119.77711319923401,
+      "status": {
+        "remaining": 0,
+        "completed": 25,
+        "error": 0,
+        "failed_frame": 0
+      },
+      "sha256": "3a9cb6cc52ecc3dc3e8795ba43f74017e38a8841cbbe1e0b3427a2334d25cb11",
+      "max_difference_from_previous_m": 0.0
+    }
+  ]
+}

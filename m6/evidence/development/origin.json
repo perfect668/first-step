@@ -1,0 +1,17 @@
+{
+  "root": "/root/gpufree-data/silr-enjade/m6-dev",
+  "sha256": {
+    "pilot1/raw.npz": "86b3f989eccf618ecf86d350899493184cf719d4be12cb7c0dbcf141e5d6dca4",
+    "pilot1/decisions.npz": "d7f70bf70ae0c670eb06bc97c0d6c614cf9ba5841c67d718a6f66663b10269a3",
+    "pilot1/predicted_q.npy": "34bb55f569c05bfb1f01f55a5d6e02c1299867c3f36c98b8c1297f62b60df1e2",
+    "pilot1/events.json": "6f81106a245101c06cfe636cb81806991e4c2a0bdab94937700a57e80a2a304f",
+    "pilot1/masks.npz": "a937f44011ea6775e022bff78c911845bb991016e42a42b72ed838cc45f275e6",
+    "pilot1/timing.json": "c8db3766cb1220aacb748586cd7a25e45fc07d58d85a5930960866ffa065e254",
+    "pilot2/raw.npz": "faf0b786327cfadea3be5eab6f57c82b27a9c13526333cfc0c89e0c8824bd641",
+    "pilot2/decisions.npz": "06ab54ddf900985c5a09e33fd4773aecf5971807a2315ead91e620e2db14c90d",
+    "pilot2/predicted_q.npy": "95c2bcf645a97c32c8da56e9d52f0a0d7fb2fbc12f5f8903ce81da0187c1f7ae",
+    "pilot2/events.json": "773f6b921e6459a7d73df63e8375ad0561f66aa158d4b82b36d7ac3c1b6a53da",
+    "pilot2/masks.npz": "624b57b2be3432b4e5bce7aee7539601afbd54d485d6c087d47b91bc3f78e93d",
+    "pilot2/timing.json": "516c40f10cf07d9ce143299edc4b0fabcfabc712b3d1fa483c8f4b0dcb129030"
+  }
+}

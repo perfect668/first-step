@@ -1,0 +1,53 @@
+begin /root/gpufree-data/silr-enjade/m6-dev/zero 0 zero 20261226
+S0 1440 1.0 True
+ready 0.0
+lower 1665 [ 0.5558 -0.4257  0.729 ]
+approach 1745 [ 0.5558 -0.3481  0.7291]
+align 1785 [ 0.5558 -0.334   0.729 ]
+narrow 1805 [ 0.5558 -0.3347  0.7293]
+close 1815 [1395 1426] [[ 1.52616589e-02 -1.05581019e-04 -2.07923999e-04]
+ [-1.52679745e-02  6.02808055e-05 -3.70113162e-04]]
+close 1815 [ 0.5558 -0.3344  0.729 ]
+lift_edge 1970 [ 0.5508 -0.3464  0.864 ]
+clear_rim 2130 [ 0.5198 -0.265   1.045 ]
+Traceback (most recent call last):
+  File "/root/gpufree-data/silr-enjade/first-step/m6/run6.py", line 132, in <module>
+    main()
+    ~~~~^^
+  File "/root/gpufree-data/silr-enjade/first-step/m6/run6.py", line 125, in main
+    run(args.out,args.shift,args.mode,params,args.seed)
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/gpufree-data/silr-enjade/first-step/m6/run6.py", line 108, in run
+    policy.full(s)
+    ~~~~~~~~~~~^^^
+  File "/root/gpufree-data/silr-enjade/first-step/m5/policy.py", line 116, in full
+    for phase,cmd in k.curve(knots):
+                     ~~~~~~~^^^^^^^
+  File "/root/gpufree-data/silr-enjade/first-step/m6/paths.py", line 74, in curve
+    np.testing.assert_array_equal(self.shadow.at.j,self.at.j)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/gpufree-data/silr-enjade/enjade/.build-env/lib/python3.13/site-packages/numpy/testing/_private/utils.py", line 1128, in assert_array_equal
+    assert_array_compare(operator.__eq__, actual, desired, err_msg=err_msg,
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         verbose=verbose, header='Arrays are not equal',
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         strict=strict)
+                         ^^^^^^^^^^^^^^
+  File "/root/gpufree-data/silr-enjade/enjade/.build-env/lib/python3.13/site-packages/numpy/testing/_private/utils.py", line 988, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+Mismatched elements: 5 / 11 (45.5%)
+Mismatch at indices:
+ [6]: 0.2599282264261678 (ACTUAL), 0.25992822642616803 (DESIRED)
+ [7]: 1.780682395416509 (ACTUAL), 1.7806823954165092 (DESIRED)
+ [8]: -0.6698888704217482 (ACTUAL), -0.669888870421748 (DESIRED)
+ [9]: -0.15936098666629353 (ACTUAL), -0.15936098666629345 (DESIRED)
+ [10]: 1.087885167206329 (ACTUAL), 1.0878851672063292 (DESIRED)
+Max absolute difference among violations: 2.22044605e-16
+Max relative difference among violations: 8.5425353e-16
+ ACTUAL: array([-0.52    , -0.650796, -0.4     ,  0.      ,  0.987727,  0.565842,
+        0.259928,  1.780682, -0.669889, -0.159361,  1.087885])
+ DESIRED: array([-0.52    , -0.650796, -0.4     ,  0.      ,  0.987727,  0.565842,
+        0.259928,  1.780682, -0.669889, -0.159361,  1.087885])
