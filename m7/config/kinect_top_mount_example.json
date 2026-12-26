@@ -1,0 +1,38 @@
+{
+  "version": "kinect_top-mount-example",
+  "devices": {
+    "kinect_top": {
+      "mount": {
+        "parent": "bed",
+        "T_parent_rgb": [
+          [
+            -1,
+            0,
+            0,
+            -0.075
+          ],
+          [
+            0,
+            1,
+            0,
+            -0.14
+          ],
+          [
+            0,
+            0,
+            -1,
+            2.82
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "source": "M7 overhead framing, head on image right and feet left. Height, planar offset and tilt unmeasured.",
+        "status": "provisional"
+      }
+    }
+  }
+}

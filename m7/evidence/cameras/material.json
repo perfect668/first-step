@@ -1,0 +1,148 @@
+{
+  "appearance": {
+    "version": "white-arms-v2",
+    "source": "User reference for M7. Visual materials only, original H1 meshes and contact geometry.",
+    "arm": [
+      242,
+      243,
+      241
+    ],
+    "adapter": [
+      23,
+      24,
+      26
+    ],
+    "gripper": [
+      19,
+      20,
+      22
+    ]
+  },
+  "links": {
+    "L_adapter": [
+      23,
+      24,
+      26
+    ],
+    "L_gripper_base": [
+      19,
+      20,
+      22
+    ],
+    "L_gripper_link1": [
+      19,
+      20,
+      22
+    ],
+    "L_gripper_link2": [
+      19,
+      20,
+      22
+    ],
+    "R_adapter": [
+      23,
+      24,
+      26
+    ],
+    "R_gripper_base": [
+      19,
+      20,
+      22
+    ],
+    "R_gripper_link1": [
+      19,
+      20,
+      22
+    ],
+    "R_gripper_link2": [
+      19,
+      20,
+      22
+    ],
+    "AR5-5_07L_base": [
+      242,
+      243,
+      241
+    ],
+    "AR5-5_07L_link1": [
+      242,
+      243,
+      241
+    ],
+    "AR5-5_07L_link2": [
+      242,
+      243,
+      241
+    ],
+    "AR5-5_07L_link3": [
+      242,
+      243,
+      241
+    ],
+    "AR5-5_07L_link4": [
+      242,
+      243,
+      241
+    ],
+    "AR5-5_07L_link5": [
+      242,
+      243,
+      241
+    ],
+    "AR5-5_07L_link6": [
+      242,
+      243,
+      241
+    ],
+    "AR5-5_07L_link7": [
+      242,
+      243,
+      241
+    ],
+    "AR5-5_07R_base": [
+      242,
+      243,
+      241
+    ],
+    "AR5-5_07R_link1": [
+      242,
+      243,
+      241
+    ],
+    "AR5-5_07R_link2": [
+      242,
+      243,
+      241
+    ],
+    "AR5-5_07R_link3": [
+      242,
+      243,
+      241
+    ],
+    "AR5-5_07R_link4": [
+      242,
+      243,
+      241
+    ],
+    "AR5-5_07R_link5": [
+      242,
+      243,
+      241
+    ],
+    "AR5-5_07R_link6": [
+      242,
+      243,
+      241
+    ],
+    "AR5-5_07R_link7": [
+      242,
+      243,
+      241
+    ]
+  },
+  "matched": 16,
+  "frames": 9544,
+  "depth_equal": true,
+  "labels_equal": true,
+  "poses_equal": true
+}

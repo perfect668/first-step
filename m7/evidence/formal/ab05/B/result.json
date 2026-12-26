@@ -1,0 +1,18 @@
+{
+  "name": "B",
+  "shift_mm": -12.6975,
+  "passed": true,
+  "reasons": [],
+  "closed": [
+    [
+      1395,
+      1426
+    ],
+    [
+      1866,
+      1867
+    ]
+  ],
+  "released": 2,
+  "last": 5595
+}

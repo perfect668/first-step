@@ -1,0 +1,16 @@
+{
+  "network": 213,
+  "executed": 213,
+  "max_forward_m": 0.0,
+  "point_digest": "571b9e2f872b68a84d634d0bc1c11f645804435c95d07a8bc2463bf3b86567ff",
+  "decisions": 213,
+  "full_five": 205,
+  "network_calls": 1044,
+  "future_inputs": 831,
+  "updated_shape": 831,
+  "different_actions": 831,
+  "examples": [
+    62,
+    169
+  ]
+}

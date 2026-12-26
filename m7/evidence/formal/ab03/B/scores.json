@@ -1,0 +1,106 @@
+{
+  "S0": {
+    "right_calf": {
+      "total": 9400,
+      "covered": 9400,
+      "fraction": 1.0,
+      "baseline_covered": 9400,
+      "lost": 0,
+      "exposed": 0.0,
+      "median_mm": 45.957767369542154,
+      "p95_mm": 88.43369360336382
+    },
+    "other_calf": {
+      "total": 11991,
+      "covered": 11991,
+      "fraction": 1.0,
+      "baseline_covered": 11991,
+      "lost": 0,
+      "exposed": 0.0
+    },
+    "right_thigh": {
+      "total": 24073,
+      "covered": 24073,
+      "fraction": 1.0,
+      "baseline_covered": 24073,
+      "lost": 0,
+      "exposed": 0.0
+    },
+    "left_thigh": {
+      "total": 24334,
+      "covered": 24334,
+      "fraction": 1.0,
+      "baseline_covered": 24334,
+      "lost": 0,
+      "exposed": 0.0
+    },
+    "trunk": {
+      "total": 63241,
+      "covered": 62772,
+      "fraction": 0.9925839249853734,
+      "baseline_covered": 62772,
+      "lost": 0,
+      "exposed": 0.0
+    },
+    "face": {
+      "total": 10395,
+      "covered": 0,
+      "fraction": 0.0,
+      "baseline_covered": 0,
+      "lost": 0,
+      "exposed": null
+    }
+  },
+  "S1": {
+    "right_calf": {
+      "total": 9400,
+      "covered": 1224,
+      "fraction": 0.1302127659574468,
+      "baseline_covered": 9400,
+      "lost": 8176,
+      "exposed": 0.8697872340425532,
+      "median_mm": 14.626214493786371,
+      "p95_mm": 40.219396351913744
+    },
+    "other_calf": {
+      "total": 11991,
+      "covered": 11991,
+      "fraction": 1.0,
+      "baseline_covered": 11991,
+      "lost": 0,
+      "exposed": 0.0
+    },
+    "right_thigh": {
+      "total": 24073,
+      "covered": 22855,
+      "fraction": 0.9494038964815353,
+      "baseline_covered": 24073,
+      "lost": 1218,
+      "exposed": 0.05059610351846467
+    },
+    "left_thigh": {
+      "total": 24334,
+      "covered": 24334,
+      "fraction": 1.0,
+      "baseline_covered": 24334,
+      "lost": 0,
+      "exposed": 0.0
+    },
+    "trunk": {
+      "total": 63241,
+      "covered": 62575,
+      "fraction": 0.9894688572286966,
+      "baseline_covered": 62772,
+      "lost": 197,
+      "exposed": 0.003138341935894985
+    },
+    "face": {
+      "total": 10395,
+      "covered": 0,
+      "fraction": 0.0,
+      "baseline_covered": 0,
+      "lost": 0,
+      "exposed": null
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "version": "orbbec_head-sdk-example",
+  "devices": {
+    "orbbec_head": {
+      "rgb": {
+        "width": 1280,
+        "height": 720,
+        "fps": 30,
+        "fx": 596.80965513,
+        "fy": 599.14061365,
+        "cx": 639.5,
+        "cy": 359.5,
+        "distortion": {
+          "model": "brown_conrady",
+          "coefficients": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "time_offset_s": 0,
+        "latency_s": 0,
+        "status": "provisional",
+        "source": "Orbbec Gemini 330 Datasheet v1.6 pp.27,31,53, RGB 16:9 HFOV 94 VFOV 62. Pinhole estimate, not per-device intrinsics. https://www.orbbec.com/wp-content/uploads/2025/06/Gemini-330-series-Datasheet-V1.6.pdf"
+      },
+      "depth": {
+        "width": 1280,
+        "height": 800,
+        "fps": 30,
+        "fx": 640,
+        "fy": 627.87423085,
+        "cx": 639.5,
+        "cy": 399.5,
+        "distortion": {
+          "model": "brown_conrady",
+          "coefficients": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "time_offset_s": 0,
+        "latency_s": 0,
+        "status": "provisional",
+        "source": "Orbbec v1.6 pp.27,31,37,53, 16:10 depth HFOV 90 VFOV 65 at 2m. Minimum Z based on 256 disparity setting. Upper limit, depth scale, distortion and latency provisional.",
+        "unit_m": 0.001,
+        "range_m": [
+          0.25,
+          5.5
+        ],
+        "invalid": 0,
+        "format": "uint16_z_mm",
+        "noise_sigma_mm": 0,
+        "dropout_probability": 0
+      },
+      "stereo": {
+        "T_rgb_depth": [
+          [
+            1,
+            0,
+            0,
+            0.032
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "status": "provisional",
+        "source": "Assume 32 mm along RGB X, parallel axes. Independent intrinsics, no D2C. SDK measurement required."
+      }
+    }
+  }
+}

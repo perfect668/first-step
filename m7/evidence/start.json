@@ -1,0 +1,12 @@
+{
+  "utc": "2026-12-26T14:45:10Z",
+  "root": "/root/gpufree-data/silr-enjade/results/m7_20261226T1444Z",
+  "base": {
+    "parent": "d2879f3e8750e3969747d5a4b840fb361785c171",
+    "prior": "87b57edf550357ab2a0fcb170c842fed8553e4e75735747f167c9784605c46d3",
+    "split": "dad19e2e2eeb38f2a05c79508ca4f79fa6caa261f5c5894b519c25be97d91f62",
+    "assets": 135,
+    "enjade": "8d4b3c334b4d2cdac0c2012a9de39143db673485",
+    "care": "28591e5e60e530a984f52b41e1f3969393228e67"
+  }
+}

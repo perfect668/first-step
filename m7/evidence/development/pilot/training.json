@@ -1,0 +1,58 @@
+{
+  "settings": {
+    "name": "pilot",
+    "steps": 4000,
+    "save": [
+      2000
+    ],
+    "seed": 20261227,
+    "batch": 256,
+    "lr": 0.0015,
+    "beta": 0.35,
+    "cloth": 0.08,
+    "dagger": [],
+    "blind": false,
+    "pilot": true
+  },
+  "training": [
+    {
+      "id": "tr00",
+      "source": "A",
+      "path": "/root/gpufree-data/silr-enjade/results/m7_20261226T1444Z/teacher/tr00",
+      "n": 205,
+      "s0": "c6f1f72c08cdb610777963949b6930fc8c2bf2c0c9e02d3fcdaf6f3d289e3ee5",
+      "frames_sha256": "68c897529ae34fca99a9588aa4e69d332c3af4fb6b6125b21ed52236f16371f4",
+      "steps_sha256": "9e93cc3d247ecfbe503513eb93e1ecebc0eaa4b11c5182c602ed47f496d54d53"
+    }
+  ],
+  "validation": [],
+  "order": "4de2a4e162f0bccf46c205527a4dae941e9e2e7b4a1322b631199438357e1253",
+  "normalized": "e22650dac7e37819cad9b1fe8bb9f26e1f8d57ff267c4f232507f668f7067947",
+  "indices": "453e90ad2e5a004bf5dd23670a84d0a14380e4d7d054c8a1de197226c50d5936",
+  "counts": {
+    "remove": 129,
+    "cover": 76
+  },
+  "n_parameters": 283907,
+  "hardware": "NVIDIA L40",
+  "torch": "2.7.1+cu128",
+  "numpy": "1.26.4",
+  "python": "3.11.18 (main, Dec  1 2026, 15:54:26) [Clang 23.1.3 ]",
+  "initial": "b6f15418dc5bc158f174ce76751231fec4f3b04d5b0420c45b643cb48320b616",
+  "code": {
+    "features7.py": "b447ffdfaafcfd3399f48b6122dc87dfa74d6bb8019bc894df74d5d99710c97b",
+    "data7.py": "11ed411e7c74200181bf40bbbcc390344ce55c3a7533cf5f704433a14c2a5a27",
+    "train7.py": "b1e870c621324fb1c7279a4bb93d546a4c4fab9df205ee8fde5b8ed6bda016ed"
+  },
+  "checkpoints": {
+    "2000": {
+      "sha256": "99aba79d87b05b17a121e1e335c7553cbf9a0294841611eac5f978b978d24195",
+      "export_max_m": 2.3841857915013476e-09
+    },
+    "4000": {
+      "sha256": "0aea9f59b82ae6633c4e8dcf246a63a9103780322626180c492a9a709e950e15",
+      "export_max_m": 1.7881393431923298e-09
+    }
+  },
+  "seconds": 7.0359183913096786
+}

@@ -1,0 +1,18 @@
+{
+  "name": "C",
+  "shift_mm": -8.563,
+  "passed": false,
+  "reasons": [
+    "no exposed foot edge",
+    "two effective pinches and releases required",
+    "S2 not reached or coverage low"
+  ],
+  "closed": [
+    [
+      1395,
+      1426
+    ]
+  ],
+  "released": 1,
+  "last": 3600
+}

@@ -1,0 +1,54 @@
+{
+  "condition": {
+    "scene": {
+      "id": "ab04",
+      "split": "comparison",
+      "x_mm": -6.1551,
+      "y_mm": -8.563,
+      "yaw_deg": -0.2905,
+      "seed": 2976173,
+      "source": "stratified"
+    },
+    "group": "C",
+    "model_sha256": "acb66825c628ae98d3915f74966e5abf0d8043a92e7abfcd750c91a4e8627e9f"
+  },
+  "start": "2026-12-26T17:27:50Z",
+  "end": "2026-12-26T17:32:18Z",
+  "elapsed_s": 268.1186296194792,
+  "result": {
+    "name": "C",
+    "shift_mm": -8.563,
+    "passed": false,
+    "reasons": [
+      "no exposed foot edge",
+      "two effective pinches and releases required",
+      "S2 not reached or coverage low"
+    ],
+    "closed": [
+      [
+        1395,
+        1426
+      ]
+    ],
+    "released": 1,
+    "last": 3600
+  },
+  "samples": 129,
+  "initial": {
+    "vertices": 1891,
+    "faces": 3600,
+    "edges": 5490,
+    "rest_max_m": 6.290841869649455e-08,
+    "length_max_m": 9.726572690327284e-08,
+    "rest": "59ffffa2c5ae355f0450b3297eff54b3a38a456e0a1254fbb05a7c1cb898e9ac",
+    "topology": "d2531e5451a913804cbff011cd1f74753ed7a4df12b58a17c1ea931380a3d8c9",
+    "q": "9aac97724c901f5594ddbbd319716268fa1d8d48dd2738a46fb6a45686a5b709",
+    "v": "90e6908844627cbf205857cbf76bd31d572b87f142fdc350f609d4461044ecce",
+    "window": "c653f272e71aadd707ada84d3a0a8d0825cf7e1bb670f258936d0656098470d6",
+    "static": "dd73cb714ee56204d7f2507a39cd340ec35f256f1ec39187abe4e67dd3761c7d",
+    "pose": "5f1b789cab8685a0f330cc2747686cc86a172fdac57c281206b795f41301b79a",
+    "baseline_max_mm": 61.486446380615234,
+    "masks": "714c8287092cd9e48f1da8308ff2e0588e7f9fedfa1ce343af0f4968ce7186f6"
+  },
+  "log_hash": "d547cff64e4502c495b74b38d8c28ca94ba9dfe8209904ab5237392a3463007d"
+}

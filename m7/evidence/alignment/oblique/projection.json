@@ -1,0 +1,187 @@
+{
+  "source": "/root/gpufree-data/silr-enjade/results/m7_20261226T1444Z/teacher/tr00",
+  "frames": "68c897529ae34fca99a9588aa4e69d332c3af4fb6b6125b21ed52236f16371f4",
+  "camera": {
+    "eye": [
+      0.82,
+      0.72,
+      2.25
+    ],
+    "target": [
+      0.12,
+      -0.025,
+      0.82
+    ],
+    "fovy_deg": 60
+  },
+  "width_height": [
+    392,
+    392
+  ],
+  "K": [
+    [
+      339.4819582835,
+      0.0,
+      195.5
+    ],
+    [
+      0.0,
+      339.4819582835,
+      195.5
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "world_to_camera": [
+    [
+      -0.7287741048448708,
+      0.6847541924716908,
+      0.0,
+      0.1045717473931767
+    ],
+    [
+      0.5570533217753068,
+      0.5928638924608621,
+      -0.5815530944937461,
+      0.4248487361833566
+    ],
+    [
+      -0.3982209195994779,
+      -0.42382083585944436,
+      -0.8135084500389336,
+      2.4620861684779722
+    ]
+  ],
+  "rows": [
+    {
+      "frame": 0,
+      "tick": 1440,
+      "time_s": 12.0,
+      "phase": "S0",
+      "rgb": "02e9b87ca58a00eaa2e15d00640bb553f72bfc1abd7ed9c7e955a85a4f2f20d7",
+      "data": "e9fd72f5191cb3f7757a0a1e58f1b179c6a8f9927d36b601e097f58e9b1a61e5",
+      "pixels": 38844,
+      "triangles": 3110,
+      "median_abs_mm": 6.94696687952856e-05,
+      "p99_abs_mm": 0.0002926169063632854,
+      "max_abs_mm": 0.0036177619737731703,
+      "max_outside_px": 6.129896596259339e-06
+    },
+    {
+      "frame": 75,
+      "tick": 1815,
+      "time_s": 15.125,
+      "phase": "close",
+      "rgb": "9ae7b905083b19fbef66919d45ac9a7f8a0f33cda7c811e564bdd12930b709c6",
+      "data": "34bbce4c80377f66b32807070a2a5981f9b5a62c0d58be070c060682f5bea921",
+      "pixels": 38821,
+      "triangles": 3121,
+      "median_abs_mm": 6.911904026907223e-05,
+      "p99_abs_mm": 0.00029382176798264963,
+      "max_abs_mm": 0.0030515190752034016,
+      "max_outside_px": 8.038873388460929e-14
+    },
+    {
+      "frame": 176,
+      "tick": 2320,
+      "time_s": 19.333333333333332,
+      "phase": "to_knee",
+      "rgb": "f09cb22d5e48dd2d6cda76315542ae87ee52be6e84a1e50eaf71d08ffd987c96",
+      "data": "e39a707d8314aecea01711ef5821271359042fb30440ebf1b2558b041ec6d792",
+      "pixels": 40522,
+      "triangles": 3066,
+      "median_abs_mm": 6.934611451736572e-05,
+      "p99_abs_mm": 0.0002820648516532744,
+      "max_abs_mm": 0.00608182032801885,
+      "max_outside_px": 8.038873388460929e-14
+    },
+    {
+      "frame": 267,
+      "tick": 2775,
+      "time_s": 23.125,
+      "phase": "place",
+      "rgb": "d53bb48610a58081e8dda6a91591ca63901efc9354b3c4e31f7b018bf5bdf955",
+      "data": "efc72b5bf6387e338ee4d96795af3a3f880fc9749befa823ed50b2f21fd16027",
+      "pixels": 28008,
+      "triangles": 2238,
+      "median_abs_mm": 7.02226863324995e-05,
+      "p99_abs_mm": 0.00028351385203073676,
+      "max_abs_mm": 0.0020357296064421604,
+      "max_outside_px": 8.038873388460929e-14
+    },
+    {
+      "frame": 456,
+      "tick": 3720,
+      "time_s": 31.0,
+      "phase": "settle_S1",
+      "rgb": "63f0eabb041c0e49886de4bc71c9a6873d736aa9dc94cb97d354086b29ffff6e",
+      "data": "74537704e20abe8bf9656412eae7efb632d7b00733035537487e478c4b64edd5",
+      "pixels": 31994,
+      "triangles": 2468,
+      "median_abs_mm": 6.868721946773348e-05,
+      "p99_abs_mm": 0.0002843949897335385,
+      "max_abs_mm": 0.006016813639320162,
+      "max_outside_px": 8.038873388460929e-14
+    },
+    {
+      "frame": 547,
+      "tick": 4175,
+      "time_s": 34.791666666666664,
+      "phase": "reclose",
+      "rgb": "6e8124211be04f11ef9bc7d49ead04bd20d7640bfcfb613802f364e335bd3ceb",
+      "data": "19272acccc308a096d809a54f5c39f4ec391bc6f3350f7e1e7156b842ed349f0",
+      "pixels": 31968,
+      "triangles": 2468,
+      "median_abs_mm": 6.801985574789171e-05,
+      "p99_abs_mm": 0.00028784588630648145,
+      "max_abs_mm": 0.0014667795764644609,
+      "max_outside_px": 1.3306384839020907e-06
+    },
+    {
+      "frame": 622,
+      "tick": 4550,
+      "time_s": 37.916666666666664,
+      "phase": "spread",
+      "rgb": "b82d9d8a5bb18ce8e90ecdf80c593c3aeff747a5f81878aeb2d6df5d7fbe90b8",
+      "data": "a70e920876b874b4821df2c531031aaeb4c8c7a94ae9a75767db489d74b38a69",
+      "pixels": 35613,
+      "triangles": 2629,
+      "median_abs_mm": 6.963707321894219e-05,
+      "p99_abs_mm": 0.0002854684165498609,
+      "max_abs_mm": 0.14035677589241402,
+      "max_outside_px": 8.038873388460929e-14
+    },
+    {
+      "frame": 659,
+      "tick": 4735,
+      "time_s": 39.458333333333336,
+      "phase": "drape",
+      "rgb": "d5d8ec07d2e4a5b754679ce4b655488ed8409d8d1ca6de7d3342b56bb74ffda7",
+      "data": "d04bf35020ca524fc90b685ba77487649b6cf64b405cf9fc987ce5b8f1374b19",
+      "pixels": 37220,
+      "triangles": 2829,
+      "median_abs_mm": 6.860944834485849e-05,
+      "p99_abs_mm": 0.0002788138391940361,
+      "max_abs_mm": 0.00223912778074542,
+      "max_outside_px": 8.038873388460929e-14
+    },
+    {
+      "frame": 758,
+      "tick": 5230,
+      "time_s": 43.583333333333336,
+      "phase": "settle_S2",
+      "rgb": "1e5e1230f5158306bdf323e751d06eebbad8def211c77ba2fd4da6d48843f418",
+      "data": "442dab8943a809a0404531c4fa863d0c9e8a81e446b64608d14a85e16ec3a42b",
+      "pixels": 36611,
+      "triangles": 2832,
+      "median_abs_mm": 6.80331284641511e-05,
+      "p99_abs_mm": 0.00028645649519099003,
+      "max_abs_mm": 0.002958757642668175,
+      "max_outside_px": 3.4790321678794536e-07
+    }
+  ],
+  "format": "RGB8; metres along forward +Z, +X right, +Y down; pixel (0,0) at first centre. face is the visible material triangle, -1 on background or obstructed by the robot."
+}

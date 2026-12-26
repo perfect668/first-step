@@ -1,0 +1,314 @@
+[
+  {
+    "key": "tr00",
+    "source": "raw",
+    "original": "8df54abae46fe8e916b2353aa02c8fd5eaf093712223fcde0c05aad56b24e05d",
+    "ticks": 3791
+  },
+  {
+    "key": "tr01",
+    "source": "M6_A_same_sha256",
+    "original": "f48f41957d25f3651f358b7db737ebd9f38ab2c5f8ae6f6d51dbc1edac0e1bb1",
+    "ticks": 4011
+  },
+  {
+    "key": "tr02",
+    "source": "M6_A_same_sha256",
+    "original": "8bd7ec3893ce014d55a24a1b9901b4d6a53dd01f51a22cf0ec370654a2a47e58",
+    "ticks": 4156
+  },
+  {
+    "key": "tr03",
+    "source": "verified_motion_replay",
+    "original": "50029bed8764fe0bc6a1e0ef743de078d833c13e5c3f0f3597aa880633f73a7e",
+    "ticks": 3621
+  },
+  {
+    "key": "tr04",
+    "source": "verified_motion_replay",
+    "original": "46ac08baff088d8ed97a64a69c1d980943f104ffbde35a09472219e7cbec4a47",
+    "ticks": 376
+  },
+  {
+    "key": "tr05",
+    "source": "verified_motion_replay",
+    "original": "7c6219c07e533ade933479985786c83b446e5af93dd375394e5cb49e930306df",
+    "ticks": 2216
+  },
+  {
+    "key": "tr06",
+    "source": "verified_motion_replay",
+    "original": "741aeb0687206520b8809ac564f45d9d4689e1f849663262f6726232d47db460",
+    "ticks": 376
+  },
+  {
+    "key": "tr07",
+    "source": "verified_motion_replay",
+    "original": "a3c9cf8e97c17b85d931b69a3e5509ea241cecf8e72d9da871feb36de46eb44e",
+    "ticks": 3746
+  },
+  {
+    "key": "tr08",
+    "source": "verified_motion_replay",
+    "original": "91be65c6cc9a74248ef168e530b7b27baf2739ffe16fdf420ed5f8e8691bda0d",
+    "ticks": 2746
+  },
+  {
+    "key": "tr09",
+    "source": "verified_motion_replay",
+    "original": "d776d0e92f2878c3629f9d591f62a7348b7fa9160c702a8ba28b86604f102e28",
+    "ticks": 2236
+  },
+  {
+    "key": "tr10",
+    "source": "single_frame",
+    "original": "3b04c334b619f294cd0af87b5b3edd2765d9f4ed49266c78a088331995a52cb9",
+    "ticks": 1
+  },
+  {
+    "key": "tr11",
+    "source": "verified_motion_replay",
+    "original": "f7787c2fe9a32c2546c5b32795548478c19589f2d8ec40f59b8b9ba22fce7f3e",
+    "ticks": 3616
+  },
+  {
+    "key": "tr12",
+    "source": "verified_motion_replay",
+    "original": "00f581c8c9b613bf511bbd12f2d6a010605ad7c85d0ceb12a1ec9e41b20b4ba3",
+    "ticks": 376
+  },
+  {
+    "key": "tr13",
+    "source": "verified_motion_replay",
+    "original": "aa9093308caa6ce4a5b8e01ce6738a5d04f46f8b8f68779285eed08037458306",
+    "ticks": 376
+  },
+  {
+    "key": "tr14",
+    "source": "verified_motion_replay",
+    "original": "1ed2bcf6ea69ee2e82390134df532650af1a83d0858d97b1225e54605893bd65",
+    "ticks": 3646
+  },
+  {
+    "key": "tr15",
+    "source": "verified_motion_replay",
+    "original": "93ec370d9c4e3e026154cf91ea244f9ad77339d9fe73e8bdf58d2b650051b9cd",
+    "ticks": 3806
+  },
+  {
+    "key": "tr16",
+    "source": "single_frame",
+    "original": "a8539c74ace3d5ef3fad9b74055d9b29d0b4e3185c491c64a219b05a21648175",
+    "ticks": 1
+  },
+  {
+    "key": "tr17",
+    "source": "verified_motion_replay",
+    "original": "760a62a13bedcca0089ba8a0bb2a56e0696ad4b649409fd5975d61188ca7350e",
+    "ticks": 3736
+  },
+  {
+    "key": "tr18",
+    "source": "verified_motion_replay",
+    "original": "191f4934e5a11b1f6f3536b6bf5bafc7be6250eb77fb72119566bed8a0e1cabe",
+    "ticks": 3136
+  },
+  {
+    "key": "tr19",
+    "source": "verified_motion_replay",
+    "original": "a58feae9fc3f70bbc32e944e3a39076a08419a4e7e1c2e8cd463ec13ebdf89dd",
+    "ticks": 376
+  },
+  {
+    "key": "tr20",
+    "source": "verified_motion_replay",
+    "original": "191af58c8711e576e9e2b442695e9368eeec50a36b8d88c3d123959446778140",
+    "ticks": 2291
+  },
+  {
+    "key": "tr21",
+    "source": "verified_motion_replay",
+    "original": "8735abae4accc2e194926ea4281a08061064ae3c9517bdb799c29e78a9704a0f",
+    "ticks": 2601
+  },
+  {
+    "key": "tr22",
+    "source": "verified_motion_replay",
+    "original": "b2208a11f1cbc6ea2c2f8376fbca7a9dfb067eec9b912bfd84babc63d6ad21c4",
+    "ticks": 4041
+  },
+  {
+    "key": "tr23",
+    "source": "verified_motion_replay",
+    "original": "7acddf69f31c41ee6f1b885c370f329c6e5f5f288a34225a08eba54f9145ad53",
+    "ticks": 2311
+  },
+  {
+    "key": "extra00",
+    "source": "verified_motion_replay",
+    "original": "606f0fc08ca64672a758c09a8578ed5ca9dc8fe3e1f34baa551de16dfd146e8e",
+    "ticks": 2826
+  },
+  {
+    "key": "extra01",
+    "source": "verified_motion_replay",
+    "original": "79fdbb119031a5325fc4e1a92058ff82012e283f91538bed17955ad8311b1ec9",
+    "ticks": 376
+  },
+  {
+    "key": "extra02",
+    "source": "verified_motion_replay",
+    "original": "d62d9717e109a835b0d23fe92dd0abc97a426856fc9191f7fb83335712b63a04",
+    "ticks": 3611
+  },
+  {
+    "key": "extra03",
+    "source": "verified_motion_replay",
+    "original": "6261cf28874e3f9c0c6710341955bd2d7c37f6f4ec47f2e324cb1853cb54c1fb",
+    "ticks": 2746
+  },
+  {
+    "key": "extra04",
+    "source": "verified_motion_replay",
+    "original": "7a078408ad5427d1a41d43a3c9b49e4b015d0ea03ab74fd1f930796bccbd2804",
+    "ticks": 3616
+  },
+  {
+    "key": "extra05",
+    "source": "verified_motion_replay",
+    "original": "61dc3871553f8a1d0c8acb99c38b8712b68fb7e8dac43b181e44baa1391dfbe3",
+    "ticks": 2146
+  },
+  {
+    "key": "extra06",
+    "source": "verified_motion_replay",
+    "original": "cb3eeb09fb3dba117fab8b53810203d4f2e550eb595532225318d4976ed86d0c",
+    "ticks": 3676
+  },
+  {
+    "key": "extra07",
+    "source": "verified_motion_replay",
+    "original": "96f48b33410dfcb89ed53c8ec80d958bf80d47fd2be54b933fabec19483501d5",
+    "ticks": 3981
+  },
+  {
+    "key": "extra08",
+    "source": "verified_motion_replay",
+    "original": "fca98b3e8779b13b30b25689a4efc7ecc4d7fde68abe985038c7d34a85fd2182",
+    "ticks": 3656
+  },
+  {
+    "key": "extra09",
+    "source": "verified_motion_replay",
+    "original": "5f6a3fee1f5e8b7b43f6bb3a24b77bf9912436fef723cd0f1d28d6a08cb9dd72",
+    "ticks": 3656
+  },
+  {
+    "key": "extra10",
+    "source": "verified_motion_replay",
+    "original": "b005ab5c19fa3be3265c8b07baf54b8b52d746cf8f5cd434e5ad65774b4b4e16",
+    "ticks": 3746
+  },
+  {
+    "key": "extra11",
+    "source": "verified_motion_replay",
+    "original": "25772c3dbc3a5bdcadd3d5cd5a9655bcba71036da211eb9a645b3190b87c7737",
+    "ticks": 3716
+  },
+  {
+    "key": "extra12",
+    "source": "verified_motion_replay",
+    "original": "c28fc7dfe908ab0580d4e7a16abc81d1d7b8e8d6dd51541fa8e0892985b1bc09",
+    "ticks": 3691
+  },
+  {
+    "key": "extra13",
+    "source": "verified_motion_replay",
+    "original": "4854a0c52e6bab875a65effa599bf7a15b1c14bf48de8a2efa47bb83281360bf",
+    "ticks": 4161
+  },
+  {
+    "key": "extra14",
+    "source": "verified_motion_replay",
+    "original": "d4867dd79f39d04df32d61f079e53e8a1995c6496dbbf3414d6a0eee48602a1c",
+    "ticks": 2646
+  },
+  {
+    "key": "extra15",
+    "source": "verified_motion_replay",
+    "original": "7aaf947df272828ff4ac84360ddc4b97de65335b30ed29952c4d7bd7e38a16cc",
+    "ticks": 3981
+  },
+  {
+    "key": "extra16",
+    "source": "recorded",
+    "original": "93949bcfea1b9fed421a4cdf88497c67d36c083b14199b59e3e775750a60572c",
+    "ticks": 3706
+  },
+  {
+    "key": "extra17",
+    "source": "recorded",
+    "original": "645cb38841a6db1f39d582696ef5ea8b9192701044cb53863b7abd290c057c4a",
+    "ticks": 4421
+  },
+  {
+    "key": "extra18",
+    "source": "recorded",
+    "original": "85bcc47566b08a5fa5c97163139e9238076c73d5e6093242103238d080c70fb4",
+    "ticks": 3681
+  },
+  {
+    "key": "extra19",
+    "source": "recorded",
+    "original": "0c86012d7c6c31792be9205a37d589e3093792e9cde1541cf63ccb7670b48a52",
+    "ticks": 2366
+  },
+  {
+    "key": "extra20",
+    "source": "recorded",
+    "original": "d364ea9507c574b232bfd1207c404fd17dbca8e9c65ab5790bc500b67fa4ba76",
+    "ticks": 2146
+  },
+  {
+    "key": "extra21",
+    "source": "recorded",
+    "original": "1820ba337a2029a5004ff797f21ba1de76b954914ff3bfb291a8e800816d8af9",
+    "ticks": 376
+  },
+  {
+    "key": "extra22",
+    "source": "recorded",
+    "original": "dc560c40481c22664175a1b31c9a0b53c7eda37702fb2773c6c58845693ff34c",
+    "ticks": 3506
+  },
+  {
+    "key": "extra23",
+    "source": "recorded",
+    "original": "65db46ef87d9f5a3c39b96aa56ae1a533d3ae8301ebac4d9465463683f6329d0",
+    "ticks": 3631
+  },
+  {
+    "key": "va00",
+    "source": "verified_motion_replay",
+    "original": "45a42ecd590857eecb423c56900038f6fa08ea9b78d21d11fca6582eace31948",
+    "ticks": 3881
+  },
+  {
+    "key": "va01",
+    "source": "verified_motion_replay",
+    "original": "1054a69513b61cde6fb35b86c8e5b4d06cdbb25f31dda59a14ce44f0e9a434e2",
+    "ticks": 3716
+  },
+  {
+    "key": "va02",
+    "source": "verified_motion_replay",
+    "original": "30d1f4b97f8a53a19f7807bb34015845affada8b110bee73e86fb705be56f3c3",
+    "ticks": 3621
+  },
+  {
+    "key": "va03",
+    "source": "verified_motion_replay",
+    "original": "fc4f1c6e0387541f1d0fc1d2227c67f8695a05ebccecf549771c33814c176ba3",
+    "ticks": 4111
+  }
+]

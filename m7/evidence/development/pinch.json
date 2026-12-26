@@ -1,0 +1,44 @@
+[
+  {
+    "grasp": 1,
+    "tick": 1815,
+    "variant": "实际闭合",
+    "screen": true,
+    "center_mm": 0.28900180428506717
+  },
+  {
+    "grasp": 1,
+    "tick": 1815,
+    "variant": "原位再进 2 mm",
+    "screen": false,
+    "center_mm": 2.2890018042850526
+  },
+  {
+    "grasp": 1,
+    "tick": 1815,
+    "variant": "重新居中至 1 mm",
+    "screen": true,
+    "center_mm": 1.0000000000000255
+  },
+  {
+    "grasp": 2,
+    "tick": 4175,
+    "variant": "实际闭合",
+    "screen": true,
+    "center_mm": 0.512711642887915
+  },
+  {
+    "grasp": 2,
+    "tick": 4175,
+    "variant": "原位再进 2 mm",
+    "screen": false,
+    "center_mm": 2.5127116428878944
+  },
+  {
+    "grasp": 2,
+    "tick": 4175,
+    "variant": "重新居中至 1 mm",
+    "screen": true,
+    "center_mm": 1.000000000000018
+  }
+]

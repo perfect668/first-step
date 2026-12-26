@@ -1,0 +1,96 @@
+{
+  "focal": {
+    "tick": 2132,
+    "pictures": [
+      {
+        "offset": [
+          32,
+          140
+        ],
+        "size": [
+          752,
+          423
+        ]
+      },
+      {
+        "offset": [
+          816,
+          140
+        ],
+        "size": [
+          752,
+          423
+        ]
+      },
+      {
+        "offset": [
+          32,
+          675
+        ],
+        "size": [
+          752,
+          423
+        ]
+      },
+      {
+        "offset": [
+          816,
+          675
+        ],
+        "size": [
+          752,
+          423
+        ]
+      }
+    ],
+    "difference": "clip(max_channel(abs(a-b))/48,0,1)"
+  },
+  "registered": {
+    "kinect_top": {
+      "rgb": {
+        "offset": [
+          32,
+          146
+        ],
+        "size": [
+          752,
+          423
+        ]
+      },
+      "overlay": {
+        "offset": [
+          816,
+          146
+        ],
+        "size": [
+          752,
+          423
+        ]
+      },
+      "valid": 62749
+    },
+    "orbbec_head": {
+      "rgb": {
+        "offset": [
+          32,
+          652
+        ],
+        "size": [
+          752,
+          423
+        ]
+      },
+      "overlay": {
+        "offset": [
+          816,
+          652
+        ],
+        "size": [
+          752,
+          423
+        ]
+      },
+      "valid": 430637
+    }
+  }
+}

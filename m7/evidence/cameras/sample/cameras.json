@@ -1,0 +1,304 @@
+{
+  "schema": "m7.rgbd.1",
+  "version": "rig-v2",
+  "clock_hz": 120,
+  "control_hz": 24,
+  "seed": 2026122607,
+  "convention": "T_A_B maps B to A. bed = M4 world. Metres. Optical axes right,down,forward. Integer pixel centres.",
+  "head_joints": {
+    "Neck_joint": -0.01016072422866826,
+    "Head_joint": 0.06428765399724941,
+    "status": "provisional",
+    "source": "CareSpace assets/h1/reference.json torso, H1 controller07 snapshot 2026-12-08. Fixed throughout M5/M7. No head encoder time series."
+  },
+  "render": {
+    "near_clip_m": 0.02,
+    "background_rgb": [
+      223,
+      232,
+      236
+    ],
+    "color_codec": "libx264",
+    "crf": 16,
+    "preset": "veryfast",
+    "pixel_format": "yuv420p",
+    "keyframe_interval": 48,
+    "depth_codec": "zstd-predict16",
+    "depth_block": 16,
+    "depth_zstd_level": 4,
+    "shadow_px": 1536,
+    "light": [
+      -0.42,
+      0.28,
+      1
+    ],
+    "color_noise_sd": 0,
+    "cloth_diffuse": [
+      250,
+      177,
+      48
+    ],
+    "material": "M4 draw.cc surface + wardrobe.py, per-vertex normals, UV = undeformed grid, clipped pinhole optical-Z buffer, H1 links and AGX, absolute-pose CAD, shadow map. No overlays.",
+    "h1_finish": {
+      "version": "white-arms-v2",
+      "source": "User reference for M7. Visual materials only, original H1 meshes and contact geometry.",
+      "arm": [
+        242,
+        243,
+        241
+      ],
+      "adapter": [
+        23,
+        24,
+        26
+      ],
+      "gripper": [
+        19,
+        20,
+        22
+      ]
+    }
+  },
+  "devices": {
+    "kinect_top": {
+      "model": "Kinect V2",
+      "enabled": true,
+      "mount": {
+        "parent": "bed",
+        "T_parent_rgb": [
+          [
+            -1,
+            0,
+            0,
+            -0.075
+          ],
+          [
+            0,
+            1,
+            0,
+            -0.14
+          ],
+          [
+            0,
+            0,
+            -1,
+            2.82
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "source": "M7 overhead framing, head on image right and feet left. Height, planar offset and tilt unmeasured.",
+        "status": "provisional"
+      },
+      "stereo": {
+        "T_rgb_depth": [
+          [
+            1,
+            0,
+            0,
+            0.052
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "status": "provisional",
+        "source": "Separate optical centres, assumed 52 mm translation along RGB X. Replace with device SDK measurement."
+      },
+      "rgb": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 30,
+        "fx": 1080,
+        "fy": 1080,
+        "cx": 959.5,
+        "cy": 539.5,
+        "distortion": {
+          "model": "brown_conrady",
+          "coefficients": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "time_offset_s": 0,
+        "latency_s": 0,
+        "status": "provisional",
+        "source": "M7 lab profile. Temporary pinhole, centred principal point, zero distortion and delay."
+      },
+      "depth": {
+        "width": 512,
+        "height": 424,
+        "fps": 30,
+        "fx": 365,
+        "fy": 365,
+        "cx": 255.5,
+        "cy": 211.5,
+        "distortion": {
+          "model": "brown_conrady",
+          "coefficients": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "time_offset_s": 0,
+        "latency_s": 0,
+        "status": "provisional",
+        "source": "M7 lab profile. Temporary depth pinhole with independent optics. Range, timing and mm scale unmeasured.",
+        "unit_m": 0.001,
+        "range_m": [
+          0.5,
+          4.5
+        ],
+        "invalid": 0,
+        "format": "uint16_z_mm",
+        "noise_sigma_mm": 0,
+        "dropout_probability": 0
+      }
+    },
+    "orbbec_head": {
+      "model": "Orbbec Gemini 335L",
+      "enabled": true,
+      "mount": {
+        "parent": "Head_link",
+        "T_parent_rgb": [
+          [
+            -0.0692633813916,
+            -0.9170066490336,
+            0.39281215564995,
+            0.090776970144
+          ],
+          [
+            -0.98480716809713,
+            -1.46513804e-06,
+            -0.17365149484631,
+            -0.042752320961
+          ],
+          [
+            0.15924015091272,
+            -0.39887191631652,
+            -0.90307461968061,
+            0.070568612396
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "source": "CareSpace carespace/sensors.py controller07 Head_link nominal bracket estimate, then local Rx(-16 deg) Ry(+10 deg) for fixed working aim. Not a measured 335L transform.",
+        "status": "provisional"
+      },
+      "stereo": {
+        "T_rgb_depth": [
+          [
+            1,
+            0,
+            0,
+            0.032
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "status": "provisional",
+        "source": "Assume 32 mm along RGB X, parallel axes. Independent intrinsics, no D2C. SDK measurement required."
+      },
+      "rgb": {
+        "width": 1280,
+        "height": 720,
+        "fps": 30,
+        "fx": 596.80965513,
+        "fy": 599.14061365,
+        "cx": 639.5,
+        "cy": 359.5,
+        "distortion": {
+          "model": "brown_conrady",
+          "coefficients": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "time_offset_s": 0,
+        "latency_s": 0,
+        "status": "provisional",
+        "source": "Orbbec Gemini 330 Datasheet v1.6 pp.27,31,53, RGB 16:9 HFOV 94 VFOV 62. Pinhole estimate, not per-device intrinsics. https://www.orbbec.com/wp-content/uploads/2025/06/Gemini-330-series-Datasheet-V1.6.pdf"
+      },
+      "depth": {
+        "width": 1280,
+        "height": 800,
+        "fps": 30,
+        "fx": 640,
+        "fy": 627.87423085,
+        "cx": 639.5,
+        "cy": 399.5,
+        "distortion": {
+          "model": "brown_conrady",
+          "coefficients": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "time_offset_s": 0,
+        "latency_s": 0,
+        "status": "provisional",
+        "source": "Orbbec v1.6 pp.27,31,37,53, 16:10 depth HFOV 90 VFOV 65 at 2m. Minimum Z based on 256 disparity setting. Upper limit, depth scale, distortion and latency provisional.",
+        "unit_m": 0.001,
+        "range_m": [
+          0.25,
+          5.5
+        ],
+        "invalid": 0,
+        "format": "uint16_z_mm",
+        "noise_sigma_mm": 0,
+        "dropout_probability": 0
+      }
+    }
+  }
+}

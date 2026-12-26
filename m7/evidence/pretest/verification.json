@@ -1,0 +1,213 @@
+{
+  "utc": "2026-12-26T17:01:28Z",
+  "key": "va02",
+  "model": {
+    "name": "online",
+    "step": 6500,
+    "sha256": "acb66825c628ae98d3915f74966e5abf0d8043a92e7abfcd750c91a4e8627e9f",
+    "key": "online6500",
+    "weight": "training/online/step6500.npz",
+    "validation": {
+      "initialized": 4,
+      "first_grab": 4,
+      "uncovered": 4,
+      "found": 4,
+      "closed2": 4,
+      "grabbed2": 4,
+      "effective": 3,
+      "recovered": 3,
+      "passed": 3,
+      "no_grasp": 0,
+      "no_regrasp": 0,
+      "empty": 0,
+      "empty2": 0,
+      "collision": 0,
+      "timeout": 0,
+      "timeout_s0": 0,
+      "ik_failure": 1,
+      "speed_or_limit": 0,
+      "prediction_refused": 0,
+      "attempts": 4,
+      "S2_recorded": 3,
+      "S1_recorded": 4,
+      "first_failures": {
+        "ik": 1
+      },
+      "S1": {
+        "n": 4,
+        "mean": 0.13058510638297874,
+        "median": 0.135,
+        "p95": 0.16549999999999998,
+        "max": 0.16872340425531915
+      },
+      "S2": {
+        "n": 3,
+        "mean": 1.0,
+        "median": 1.0,
+        "p95": 1.0,
+        "max": 1.0
+      },
+      "S1_release_offset_mm": {
+        "n": 4,
+        "mean": 5.4488322853292415,
+        "median": 5.556247483293118,
+        "p95": 6.519137335102422,
+        "max": 6.584683107257552
+      },
+      "S2_release_offset_mm": {
+        "n": 3,
+        "mean": 33.661735100022355,
+        "median": 38.33072677008861,
+        "p95": 43.49124250286121,
+        "max": 44.06463313983595
+      },
+      "margin_mm": {
+        "n": 4,
+        "mean": 0.431401573791373,
+        "median": 0.43333366365006926,
+        "p95": 0.6010292579777118,
+        "max": 0.620569129631287
+      },
+      "S1_local_peak": {
+        "n": 4,
+        "mean": 1.5712999535060865,
+        "median": 1.5804053574157773,
+        "p95": 1.6033132890742807,
+        "max": 1.6073231997999748
+      },
+      "S2_local_peak": {
+        "n": 4,
+        "mean": 1.5461457985920177,
+        "median": 1.5692413682672894,
+        "p95": 1.666050673631373,
+        "max": 1.6747343580849618
+      },
+      "S1_at_release": {
+        "n": 4,
+        "mean": 0.041489361702127664,
+        "median": 0.038829787234042554,
+        "p95": 0.06511170212765957,
+        "max": 0.06819148936170213
+      },
+      "S2_at_release": {
+        "n": 3,
+        "mean": 0.9920567375886525,
+        "median": 0.9907446808510638,
+        "p95": 0.9965851063829787,
+        "max": 0.9972340425531915
+      }
+    },
+    "val_error_mm": {
+      "all": 0.31849057138077586,
+      "remove": 0.08135555911992275,
+      "cover": 0.7404273518173283,
+      "to_knee": 0.05358057089217629,
+      "turn": 0.06205024424019231,
+      "place": 0.11613165206153522,
+      "spread": 0.47924126322733496,
+      "to_foot": 1.044494738534037
+    },
+    "rank": [
+      3,
+      3,
+      4,
+      0,
+      7,
+      -17.540076348769144,
+      -0.31849057138077586,
+      -6500
+    ],
+    "utc": "2026-12-26T16:19:29Z"
+  },
+  "comparisons": {
+    "B": {
+      "check": {
+        "network": 206,
+        "executed": 206,
+        "max_forward_m": 0.0,
+        "point_digest": "4cc9ab47906a764317d340054106d753ab06ccfedf397a9d51d9cb9f098d0446"
+      },
+      "passed": true,
+      "hash": "3e33eb6c6a596ed647abce71fcd9413b8243faf91248037708c9e141c7e617ed"
+    },
+    "Z": {
+      "check": {
+        "network": 206,
+        "executed": 206,
+        "max_forward_m": 0.0,
+        "point_digest": "4cc9ab47906a764317d340054106d753ab06ccfedf397a9d51d9cb9f098d0446",
+        "decisions": 206,
+        "full_five": 200,
+        "network_calls": 1015,
+        "future_inputs": 809,
+        "updated_shape": 809,
+        "different_actions": 809,
+        "examples": [
+          62,
+          166
+        ]
+      },
+      "passed": true,
+      "hash": "3e33eb6c6a596ed647abce71fcd9413b8243faf91248037708c9e141c7e617ed"
+    },
+    "C": {
+      "check": {
+        "network": 196,
+        "executed": 196,
+        "max_forward_m": 0.0,
+        "point_digest": "82dc93226f4df291678e66b2732e004ba78de9cfe0ce046e00da17b1e3815c84",
+        "decisions": 196,
+        "full_five": 191,
+        "network_calls": 969,
+        "future_inputs": 773,
+        "updated_shape": 773,
+        "different_actions": 773,
+        "examples": [
+          62,
+          162
+        ]
+      },
+      "passed": true,
+      "hash": "9ba3f11c3a03b021e767aa555f53797ef0388f16f06315d019ef9cefdaa6da4e"
+    }
+  },
+  "code": {
+    "base7.json": "87b57edf550357ab2a0fcb170c842fed8553e4e75735747f167c9784605c46d3",
+    "split.json": "dad19e2e2eeb38f2a05c79508ca4f79fa6caa261f5c5894b519c25be97d91f62",
+    "split7.py": "f83213a7c7ee30f2c7b91d90d2f34e34297e9b15239d025aa459522ac40cf424",
+    "protocol7.json": "0c47f861946214e3523633aab881ae436f2469b2f500c8d58c6d20d43307fe70",
+    "common7.py": "f56d5abe2041d8db19b6e92c92ec40a31ac6b7188a8c31a8fd85dd9125b2d884",
+    "lock7.py": "155772e8a676f5f1d921425917c94eda1905996ac533b2ac794aa6bcd52ac6dd",
+    "scene7.py": "6cd37c4135b62388b55402e9e2191e2a5ec3c67deeec974832168003d978a8c1",
+    "record7.py": "4f99633c4890003a0c6a676b757467528526d953a479cf8b5df202cf41c8d30c",
+    "features7.py": "b447ffdfaafcfd3399f48b6122dc87dfa74d6bb8019bc894df74d5d99710c97b",
+    "data7.py": "11ed411e7c74200181bf40bbbcc390344ce55c3a7533cf5f704433a14c2a5a27",
+    "train7.py": "b1e870c621324fb1c7279a4bb93d546a4c4fab9df205ee8fde5b8ed6bda016ed",
+    "expert7.py": "f94c4c0dd4edfa9baa09824e4901bb2f1a5b072c7dde1ca232ec9e0aba638ab8",
+    "kin7.py": "2ce9c6957482297672c37f7488f4cdc32fce2f6c3371102cdc03866a2db8d5fb",
+    "student7.py": "0d17f2ae1f80e16c7d7881b5ac432e104570c4eba4cfe31f12f6c51e6e21310b",
+    "refine7.py": "e30e290b5d1e3be2d4bbe50bda3e6d4094e569736e25d932dcdf3e9e3280777c",
+    "run7.py": "6eac024806f8c8685bd067e920141fbc8b7a60b5e87616d988469c7f119e80be",
+    "series7.py": "02b285f3d8645ee0e6646073c0bbb923840f25d22f0064a5769496c6f1c9238a",
+    "tune7.py": "f93147513d6dc2c794f7cd96072e13245916754ad8a032e99bb214c15ac01cea",
+    "select7.py": "816c97030e7d489389396730d8e6b11564c72f0fa06b9b96d4fd5434526059e3",
+    "config/regularized.json": "40fb338272baf7700114f2feb20137ef0000d4a208868a63c2ec95fa17ee4a5d",
+    "freeze7.py": "6824af6a5c935bfc68c37eecd7e274ff66f780cd5d78cc4cf96e7c4587b590bb",
+    "measure7.py": "d7e44efb7426105a0479f82836119f153a9fd12849daaadb55d0b0086f1be296",
+    "trace7.py": "78a35f93ff7b67578c9303cb22e114ed4fef7bf18d6489a93463d3107de931ea",
+    "prepare7.sh": "d9697a0a31d0539ae646a8777ae63b6b8211b7b25234f5c84ee03649cc222ae7",
+    "env7.sh": "369198bf3ac7ce6caacf71dc1dc4478850522ede3f62e8543220b21122dbd8d0",
+    "clock7.py": "a3354f73c98eb4a5df918838bb20f07037a33043e02ed900e8813d0de6e3649b"
+  },
+  "passed_zero": true,
+  "order": [
+    7,
+    2,
+    5,
+    0,
+    3,
+    6,
+    1,
+    4
+  ]
+}

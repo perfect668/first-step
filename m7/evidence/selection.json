@@ -1,0 +1,252 @@
+{
+  "utc": "2026-12-26T16:27:50Z",
+  "protocol": "0c47f861946214e3523633aab881ae436f2469b2f500c8d58c6d20d43307fe70",
+  "recipe": "40fb338272baf7700114f2feb20137ef0000d4a208868a63c2ec95fa17ee4a5d",
+  "selected": "online",
+  "options": {
+    "online": {
+      "name": "online",
+      "step": 6500,
+      "sha256": "acb66825c628ae98d3915f74966e5abf0d8043a92e7abfcd750c91a4e8627e9f",
+      "key": "online6500",
+      "weight": "training/online/step6500.npz",
+      "validation": {
+        "initialized": 4,
+        "first_grab": 4,
+        "uncovered": 4,
+        "found": 4,
+        "closed2": 4,
+        "grabbed2": 4,
+        "effective": 3,
+        "recovered": 3,
+        "passed": 3,
+        "no_grasp": 0,
+        "no_regrasp": 0,
+        "empty": 0,
+        "empty2": 0,
+        "collision": 0,
+        "timeout": 0,
+        "timeout_s0": 0,
+        "ik_failure": 1,
+        "speed_or_limit": 0,
+        "prediction_refused": 0,
+        "attempts": 4,
+        "S2_recorded": 3,
+        "S1_recorded": 4,
+        "first_failures": {
+          "ik": 1
+        },
+        "S1": {
+          "n": 4,
+          "mean": 0.13058510638297874,
+          "median": 0.135,
+          "p95": 0.16549999999999998,
+          "max": 0.16872340425531915
+        },
+        "S2": {
+          "n": 3,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0,
+          "max": 1.0
+        },
+        "S1_release_offset_mm": {
+          "n": 4,
+          "mean": 5.4488322853292415,
+          "median": 5.556247483293118,
+          "p95": 6.519137335102422,
+          "max": 6.584683107257552
+        },
+        "S2_release_offset_mm": {
+          "n": 3,
+          "mean": 33.661735100022355,
+          "median": 38.33072677008861,
+          "p95": 43.49124250286121,
+          "max": 44.06463313983595
+        },
+        "margin_mm": {
+          "n": 4,
+          "mean": 0.431401573791373,
+          "median": 0.43333366365006926,
+          "p95": 0.6010292579777118,
+          "max": 0.620569129631287
+        },
+        "S1_local_peak": {
+          "n": 4,
+          "mean": 1.5712999535060865,
+          "median": 1.5804053574157773,
+          "p95": 1.6033132890742807,
+          "max": 1.6073231997999748
+        },
+        "S2_local_peak": {
+          "n": 4,
+          "mean": 1.5461457985920177,
+          "median": 1.5692413682672894,
+          "p95": 1.666050673631373,
+          "max": 1.6747343580849618
+        },
+        "S1_at_release": {
+          "n": 4,
+          "mean": 0.041489361702127664,
+          "median": 0.038829787234042554,
+          "p95": 0.06511170212765957,
+          "max": 0.06819148936170213
+        },
+        "S2_at_release": {
+          "n": 3,
+          "mean": 0.9920567375886525,
+          "median": 0.9907446808510638,
+          "p95": 0.9965851063829787,
+          "max": 0.9972340425531915
+        }
+      },
+      "val_error_mm": {
+        "all": 0.31849057138077586,
+        "remove": 0.08135555911992275,
+        "cover": 0.7404273518173283,
+        "to_knee": 0.05358057089217629,
+        "turn": 0.06205024424019231,
+        "place": 0.11613165206153522,
+        "spread": 0.47924126322733496,
+        "to_foot": 1.044494738534037
+      },
+      "rank": [
+        3,
+        3,
+        4,
+        0,
+        7,
+        -17.540076348769144,
+        -0.31849057138077586,
+        -6500
+      ],
+      "utc": "2026-12-26T16:19:29Z"
+    },
+    "regular": {
+      "name": "regular",
+      "step": 14000,
+      "sha256": "b03a7cf735349d5981ebb22944b8465bf972d2ab7a96d7e7bc475ecf5679ef46",
+      "key": "regular14000",
+      "weight": "training/regular/step14000.npz",
+      "validation": {
+        "initialized": 4,
+        "first_grab": 4,
+        "uncovered": 4,
+        "found": 4,
+        "closed2": 4,
+        "grabbed2": 2,
+        "effective": 2,
+        "recovered": 2,
+        "passed": 1,
+        "no_grasp": 0,
+        "no_regrasp": 0,
+        "empty": 2,
+        "empty2": 2,
+        "collision": 2,
+        "timeout": 0,
+        "timeout_s0": 0,
+        "ik_failure": 0,
+        "speed_or_limit": 0,
+        "prediction_refused": 0,
+        "attempts": 4,
+        "S2_recorded": 2,
+        "S1_recorded": 4,
+        "first_failures": {
+          "empty2": 1,
+          "robot_collision": 2
+        },
+        "S1": {
+          "n": 4,
+          "mean": 0.13547872340425532,
+          "median": 0.14117021276595745,
+          "p95": 0.1768404255319149,
+          "max": 0.18159574468085107
+        },
+        "S2": {
+          "n": 2,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0,
+          "max": 1.0
+        },
+        "S1_release_offset_mm": {
+          "n": 4,
+          "mean": 3.784146381354521,
+          "median": 3.601728144350375,
+          "p95": 5.134140633830646,
+          "max": 5.3969239179647746
+        },
+        "S2_release_offset_mm": {
+          "n": 2,
+          "mean": 19.623654634272512,
+          "median": 19.623654634272512,
+          "p95": 23.436362263943746,
+          "max": 23.85999644501833
+        },
+        "margin_mm": {
+          "n": 4,
+          "mean": 0.025502003026648574,
+          "median": -0.01807121761814097,
+          "p95": 0.4101615434325399,
+          "max": 0.440149861355368
+        },
+        "S1_local_peak": {
+          "n": 4,
+          "mean": 1.592008979857214,
+          "median": 1.5836662106074826,
+          "p95": 1.6538916474981622,
+          "max": 1.66467403210923
+        },
+        "S2_local_peak": {
+          "n": 2,
+          "mean": 1.6066146513107489,
+          "median": 1.6066146513107489,
+          "p95": 1.641869349892995,
+          "max": 1.6457865386243558
+        },
+        "S1_at_release": {
+          "n": 4,
+          "mean": 0.03981382978723404,
+          "median": 0.03792553191489362,
+          "p95": 0.06407446808510638,
+          "max": 0.06691489361702127
+        },
+        "S2_at_release": {
+          "n": 2,
+          "mean": 0.9911702127659574,
+          "median": 0.9911702127659574,
+          "p95": 0.9914574468085107,
+          "max": 0.9914893617021276
+        }
+      },
+      "val_error_mm": {
+        "all": 0.3495455804069422,
+        "remove": 0.06426276426738865,
+        "cover": 0.8571522463655962,
+        "to_knee": 0.05105177483433591,
+        "turn": 0.0478891532757087,
+        "place": 0.086197157096841,
+        "spread": 0.6018938946897279,
+        "to_foot": 1.1543186856300396
+      },
+      "rank": [
+        1,
+        2,
+        4,
+        -2,
+        6,
+        -9.063982465660517,
+        -0.3495455804069422,
+        -14000
+      ],
+      "utc": "2026-12-26T16:27:45Z"
+    }
+  },
+  "closed_loop_validation": [
+    "va00",
+    "va01",
+    "va02",
+    "va03"
+  ],
+  "comment": "Development additional fit after observing higher nominal cover error. Same labeled rows. Compare closed-loop validation with the original lexicographic ranking."
+}

@@ -1,0 +1,92 @@
+{
+  "version": "kinect_top-sdk-example",
+  "devices": {
+    "kinect_top": {
+      "rgb": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 30,
+        "fx": 1080,
+        "fy": 1080,
+        "cx": 959.5,
+        "cy": 539.5,
+        "distortion": {
+          "model": "brown_conrady",
+          "coefficients": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "time_offset_s": 0,
+        "latency_s": 0,
+        "status": "provisional",
+        "source": "M7 lab profile. Temporary pinhole, centred principal point, zero distortion and delay."
+      },
+      "depth": {
+        "width": 512,
+        "height": 424,
+        "fps": 30,
+        "fx": 365,
+        "fy": 365,
+        "cx": 255.5,
+        "cy": 211.5,
+        "distortion": {
+          "model": "brown_conrady",
+          "coefficients": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "time_offset_s": 0,
+        "latency_s": 0,
+        "status": "provisional",
+        "source": "M7 lab profile. Temporary depth pinhole with independent optics. Range, timing and mm scale unmeasured.",
+        "unit_m": 0.001,
+        "range_m": [
+          0.5,
+          4.5
+        ],
+        "invalid": 0,
+        "format": "uint16_z_mm",
+        "noise_sigma_mm": 0,
+        "dropout_probability": 0
+      },
+      "stereo": {
+        "T_rgb_depth": [
+          [
+            1,
+            0,
+            0,
+            0.052
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "status": "provisional",
+        "source": "Separate optical centres, assumed 52 mm translation along RGB X. Replace with device SDK measurement."
+      }
+    }
+  }
+}

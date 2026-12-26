@@ -1,0 +1,8 @@
+evidence/** -text
+models/** -text
+*.npz binary
+*.py text eol=lf
+*.sh text eol=lf
+*.json text eol=lf
+# Preserve the byte-exact scene list sealed before comparison.
+split.json -text -eol whitespace=cr-at-eol

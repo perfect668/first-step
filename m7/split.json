@@ -1,0 +1,716 @@
+{
+  "parent": "d2879f3e8750e3969747d5a4b840fb361785c171",
+  "latin_hypercube_seed": 2026122607,
+  "limits": [
+    12.0,
+    13.0,
+    0.65
+  ],
+  "canonical_seed": 20261225,
+  "scenes": [
+    {
+      "id": "tr00",
+      "split": "train",
+      "x_mm": 0.0,
+      "y_mm": 0.0,
+      "yaw_deg": 0.0,
+      "seed": 1285099767,
+      "source": "M6 train only"
+    },
+    {
+      "id": "tr01",
+      "split": "train",
+      "x_mm": 0.0,
+      "y_mm": -10.0,
+      "yaw_deg": 0.0,
+      "seed": 1647216026,
+      "source": "M6 train only"
+    },
+    {
+      "id": "tr02",
+      "split": "train",
+      "x_mm": 0.0,
+      "y_mm": -20.0,
+      "yaw_deg": 0.0,
+      "seed": 1740194668,
+      "source": "M6 train only"
+    },
+    {
+      "id": "tr03",
+      "split": "train",
+      "x_mm": -3.1628,
+      "y_mm": -4.4302,
+      "yaw_deg": -0.4954,
+      "seed": 1361969784,
+      "source": "stratified"
+    },
+    {
+      "id": "tr04",
+      "split": "train",
+      "x_mm": -7.2869,
+      "y_mm": -3.6714,
+      "yaw_deg": 0.0739,
+      "seed": 497204587,
+      "source": "stratified"
+    },
+    {
+      "id": "tr05",
+      "split": "train",
+      "x_mm": 11.8231,
+      "y_mm": 8.7302,
+      "yaw_deg": 0.5118,
+      "seed": 798051444,
+      "source": "stratified"
+    },
+    {
+      "id": "tr06",
+      "split": "train",
+      "x_mm": 4.8866,
+      "y_mm": 3.0778,
+      "yaw_deg": 0.3252,
+      "seed": 1929470319,
+      "source": "stratified"
+    },
+    {
+      "id": "tr07",
+      "split": "train",
+      "x_mm": 6.8651,
+      "y_mm": 11.6666,
+      "yaw_deg": 0.5635,
+      "seed": 904063679,
+      "source": "stratified"
+    },
+    {
+      "id": "tr08",
+      "split": "train",
+      "x_mm": 0.437,
+      "y_mm": 5.4831,
+      "yaw_deg": -0.1361,
+      "seed": 1412842765,
+      "source": "stratified"
+    },
+    {
+      "id": "tr09",
+      "split": "train",
+      "x_mm": -9.9409,
+      "y_mm": -12.1289,
+      "yaw_deg": 0.6159,
+      "seed": 2105313950,
+      "source": "stratified"
+    },
+    {
+      "id": "tr10",
+      "split": "train",
+      "x_mm": -9.6298,
+      "y_mm": -9.5718,
+      "yaw_deg": 0.2101,
+      "seed": 997166080,
+      "source": "stratified"
+    },
+    {
+      "id": "tr11",
+      "split": "train",
+      "x_mm": -11.1511,
+      "y_mm": 12.4313,
+      "yaw_deg": -0.1867,
+      "seed": 1009799180,
+      "source": "stratified"
+    },
+    {
+      "id": "tr12",
+      "split": "train",
+      "x_mm": 2.9844,
+      "y_mm": 9.7585,
+      "yaw_deg": 0.454,
+      "seed": 1713479882,
+      "source": "stratified"
+    },
+    {
+      "id": "tr13",
+      "split": "train",
+      "x_mm": -0.8247,
+      "y_mm": -8.1526,
+      "yaw_deg": 0.1226,
+      "seed": 1289636945,
+      "source": "stratified"
+    },
+    {
+      "id": "tr14",
+      "split": "train",
+      "x_mm": -7.8524,
+      "y_mm": 1.5377,
+      "yaw_deg": 0.3494,
+      "seed": 723266745,
+      "source": "stratified"
+    },
+    {
+      "id": "tr15",
+      "split": "train",
+      "x_mm": -5.3187,
+      "y_mm": -5.7743,
+      "yaw_deg": -0.0658,
+      "seed": 1665506252,
+      "source": "stratified"
+    },
+    {
+      "id": "tr16",
+      "split": "train",
+      "x_mm": 9.0363,
+      "y_mm": -6.9542,
+      "yaw_deg": -0.3572,
+      "seed": 1931729789,
+      "source": "stratified"
+    },
+    {
+      "id": "tr17",
+      "split": "train",
+      "x_mm": 5.3968,
+      "y_mm": -10.5984,
+      "yaw_deg": -0.3291,
+      "seed": 2081906767,
+      "source": "stratified"
+    },
+    {
+      "id": "tr18",
+      "split": "train",
+      "x_mm": 10.5325,
+      "y_mm": -2.383,
+      "yaw_deg": -0.6359,
+      "seed": 1413125369,
+      "source": "stratified"
+    },
+    {
+      "id": "tr19",
+      "split": "train",
+      "x_mm": 8.2299,
+      "y_mm": 6.299,
+      "yaw_deg": -0.4304,
+      "seed": 1994095142,
+      "source": "stratified"
+    },
+    {
+      "id": "tr20",
+      "split": "train",
+      "x_mm": 0.9288,
+      "y_mm": 3.1195,
+      "yaw_deg": -0.2681,
+      "seed": 289631758,
+      "source": "stratified"
+    },
+    {
+      "id": "tr21",
+      "split": "train",
+      "x_mm": -4.5802,
+      "y_mm": 7.1206,
+      "yaw_deg": -0.0012,
+      "seed": 245612596,
+      "source": "stratified"
+    },
+    {
+      "id": "tr22",
+      "split": "train",
+      "x_mm": -2.2343,
+      "y_mm": -0.9199,
+      "yaw_deg": 0.2503,
+      "seed": 1073545613,
+      "source": "stratified"
+    },
+    {
+      "id": "tr23",
+      "split": "train",
+      "x_mm": 2.0545,
+      "y_mm": -0.3477,
+      "yaw_deg": -0.5867,
+      "seed": 1485830174,
+      "source": "stratified"
+    },
+    {
+      "id": "va00",
+      "split": "validation",
+      "x_mm": 1.2517,
+      "y_mm": -5.7502,
+      "yaw_deg": -0.3983,
+      "seed": 448211369,
+      "source": "stratified"
+    },
+    {
+      "id": "va01",
+      "split": "validation",
+      "x_mm": 8.4592,
+      "y_mm": 5.4243,
+      "yaw_deg": 0.1346,
+      "seed": 684324039,
+      "source": "stratified"
+    },
+    {
+      "id": "va02",
+      "split": "validation",
+      "x_mm": -3.5531,
+      "y_mm": 12.1563,
+      "yaw_deg": 0.4356,
+      "seed": 990955181,
+      "source": "stratified"
+    },
+    {
+      "id": "va03",
+      "split": "validation",
+      "x_mm": -11.538,
+      "y_mm": -12.2737,
+      "yaw_deg": -0.1198,
+      "seed": 404375216,
+      "source": "stratified"
+    },
+    {
+      "id": "ab00",
+      "split": "comparison",
+      "x_mm": -2.9591,
+      "y_mm": 7.326,
+      "yaw_deg": 0.6496,
+      "seed": 342341210,
+      "source": "stratified"
+    },
+    {
+      "id": "ab01",
+      "split": "comparison",
+      "x_mm": 7.9334,
+      "y_mm": -0.3895,
+      "yaw_deg": 0.3342,
+      "seed": 1761790341,
+      "source": "stratified"
+    },
+    {
+      "id": "ab02",
+      "split": "comparison",
+      "x_mm": -9.0953,
+      "y_mm": 3.0097,
+      "yaw_deg": -0.606,
+      "seed": 1277171682,
+      "source": "stratified"
+    },
+    {
+      "id": "ab03",
+      "split": "comparison",
+      "x_mm": 11.1607,
+      "y_mm": 9.0372,
+      "yaw_deg": 0.0345,
+      "seed": 1583539297,
+      "source": "stratified"
+    },
+    {
+      "id": "ab04",
+      "split": "comparison",
+      "x_mm": -6.1551,
+      "y_mm": -8.563,
+      "yaw_deg": -0.2905,
+      "seed": 2976173,
+      "source": "stratified"
+    },
+    {
+      "id": "ab05",
+      "split": "comparison",
+      "x_mm": 3.4542,
+      "y_mm": -12.6975,
+      "yaw_deg": -0.1758,
+      "seed": 1201057444,
+      "source": "stratified"
+    },
+    {
+      "id": "m9_00",
+      "split": "reserve_M9",
+      "x_mm": -2.9302,
+      "y_mm": -12.9279,
+      "yaw_deg": -0.2205,
+      "seed": 1785640073,
+      "source": "stratified"
+    },
+    {
+      "id": "m9_01",
+      "split": "reserve_M9",
+      "x_mm": 0.8865,
+      "y_mm": -1.4404,
+      "yaw_deg": -0.6417,
+      "seed": 1067034652,
+      "source": "stratified"
+    },
+    {
+      "id": "m9_02",
+      "split": "reserve_M9",
+      "x_mm": 5.1386,
+      "y_mm": 10.8467,
+      "yaw_deg": -0.1643,
+      "seed": 1985891571,
+      "source": "stratified"
+    },
+    {
+      "id": "m9_03",
+      "split": "reserve_M9",
+      "x_mm": 11.6479,
+      "y_mm": 6.1168,
+      "yaw_deg": -0.4518,
+      "seed": 930295768,
+      "source": "stratified"
+    },
+    {
+      "id": "m9_04",
+      "split": "reserve_M9",
+      "x_mm": 9.0608,
+      "y_mm": -3.3764,
+      "yaw_deg": 0.4805,
+      "seed": 653908921,
+      "source": "stratified"
+    },
+    {
+      "id": "m9_05",
+      "split": "reserve_M9",
+      "x_mm": -10.0007,
+      "y_mm": 5.1372,
+      "yaw_deg": 0.3235,
+      "seed": 755701683,
+      "source": "stratified"
+    },
+    {
+      "id": "m9_06",
+      "split": "reserve_M9",
+      "x_mm": -11.4366,
+      "y_mm": -5.6787,
+      "yaw_deg": -0.0914,
+      "seed": 1640970419,
+      "source": "stratified"
+    },
+    {
+      "id": "m9_07",
+      "split": "reserve_M9",
+      "x_mm": -6.0738,
+      "y_mm": -8.9778,
+      "yaw_deg": 0.4204,
+      "seed": 181888538,
+      "source": "stratified"
+    },
+    {
+      "id": "m9_08",
+      "split": "reserve_M9",
+      "x_mm": -5.8958,
+      "y_mm": 8.4008,
+      "yaw_deg": -0.3504,
+      "seed": 420424724,
+      "source": "stratified"
+    },
+    {
+      "id": "m9_09",
+      "split": "reserve_M9",
+      "x_mm": -3.6203,
+      "y_mm": 9.8579,
+      "yaw_deg": 0.6463,
+      "seed": 700533483,
+      "source": "stratified"
+    },
+    {
+      "id": "m9_10",
+      "split": "reserve_M9",
+      "x_mm": -8.4459,
+      "y_mm": 0.2774,
+      "yaw_deg": 0.1239,
+      "seed": 1880320347,
+      "source": "stratified"
+    },
+    {
+      "id": "m9_11",
+      "split": "reserve_M9",
+      "x_mm": 8.0102,
+      "y_mm": -6.7124,
+      "yaw_deg": -0.532,
+      "seed": 1835168622,
+      "source": "stratified"
+    },
+    {
+      "id": "m9_12",
+      "split": "reserve_M9",
+      "x_mm": 2.5083,
+      "y_mm": 12.4491,
+      "yaw_deg": 0.2285,
+      "seed": 1759150404,
+      "source": "stratified"
+    },
+    {
+      "id": "m9_13",
+      "split": "reserve_M9",
+      "x_mm": -1.4051,
+      "y_mm": -0.0071,
+      "yaw_deg": 0.1658,
+      "seed": 465824368,
+      "source": "stratified"
+    },
+    {
+      "id": "m9_14",
+      "split": "reserve_M9",
+      "x_mm": 2.3245,
+      "y_mm": 3.3539,
+      "yaw_deg": -0.0403,
+      "seed": 1808665257,
+      "source": "stratified"
+    },
+    {
+      "id": "m9_15",
+      "split": "reserve_M9",
+      "x_mm": -0.2844,
+      "y_mm": -9.1439,
+      "yaw_deg": 0.0645,
+      "seed": 684042845,
+      "source": "stratified"
+    },
+    {
+      "id": "m9_16",
+      "split": "reserve_M9",
+      "x_mm": 10.4468,
+      "y_mm": -4.7005,
+      "yaw_deg": -0.4667,
+      "seed": 903742831,
+      "source": "stratified"
+    },
+    {
+      "id": "m9_17",
+      "split": "reserve_M9",
+      "x_mm": -7.2336,
+      "y_mm": 1.4677,
+      "yaw_deg": -0.3244,
+      "seed": 2066119620,
+      "source": "stratified"
+    },
+    {
+      "id": "m9_18",
+      "split": "reserve_M9",
+      "x_mm": 7.1672,
+      "y_mm": 6.8314,
+      "yaw_deg": 0.3621,
+      "seed": 1962872957,
+      "source": "stratified"
+    },
+    {
+      "id": "m9_19",
+      "split": "reserve_M9",
+      "x_mm": 4.3222,
+      "y_mm": -11.5258,
+      "yaw_deg": 0.5222,
+      "seed": 1939962035,
+      "source": "stratified"
+    },
+    {
+      "id": "extra00",
+      "split": "train_reserve",
+      "x_mm": -7.8298,
+      "y_mm": -3.1294,
+      "yaw_deg": -0.1311,
+      "seed": 1894895235,
+      "source": "stratified"
+    },
+    {
+      "id": "extra01",
+      "split": "train_reserve",
+      "x_mm": -8.4891,
+      "y_mm": -10.5368,
+      "yaw_deg": -0.0556,
+      "seed": 1318624543,
+      "source": "stratified"
+    },
+    {
+      "id": "extra02",
+      "split": "train_reserve",
+      "x_mm": -4.6274,
+      "y_mm": 5.0053,
+      "yaw_deg": 0.0276,
+      "seed": 459815817,
+      "source": "stratified"
+    },
+    {
+      "id": "extra03",
+      "split": "train_reserve",
+      "x_mm": 0.3552,
+      "y_mm": -4.2226,
+      "yaw_deg": -0.3012,
+      "seed": 1624858627,
+      "source": "stratified"
+    },
+    {
+      "id": "extra04",
+      "split": "train_reserve",
+      "x_mm": 2.2276,
+      "y_mm": -8.374,
+      "yaw_deg": -0.3585,
+      "seed": 517074465,
+      "source": "stratified"
+    },
+    {
+      "id": "extra05",
+      "split": "train_reserve",
+      "x_mm": 3.4063,
+      "y_mm": 2.0496,
+      "yaw_deg": 0.3016,
+      "seed": 1658293978,
+      "source": "stratified"
+    },
+    {
+      "id": "extra06",
+      "split": "train_reserve",
+      "x_mm": -0.8178,
+      "y_mm": -8.9845,
+      "yaw_deg": 0.1015,
+      "seed": 150543200,
+      "source": "stratified"
+    },
+    {
+      "id": "extra07",
+      "split": "train_reserve",
+      "x_mm": 5.4466,
+      "y_mm": -11.7135,
+      "yaw_deg": -0.63,
+      "seed": 644546944,
+      "source": "stratified"
+    },
+    {
+      "id": "extra08",
+      "split": "train_reserve",
+      "x_mm": 9.6721,
+      "y_mm": 6.9208,
+      "yaw_deg": -0.5041,
+      "seed": 445660154,
+      "source": "stratified"
+    },
+    {
+      "id": "extra09",
+      "split": "train_reserve",
+      "x_mm": -2.0764,
+      "y_mm": 6.3721,
+      "yaw_deg": -0.0514,
+      "seed": 1050776317,
+      "source": "stratified"
+    },
+    {
+      "id": "extra10",
+      "split": "train_reserve",
+      "x_mm": 6.2238,
+      "y_mm": 9.1839,
+      "yaw_deg": 0.3741,
+      "seed": 1045004855,
+      "source": "stratified"
+    },
+    {
+      "id": "extra11",
+      "split": "train_reserve",
+      "x_mm": 10.4958,
+      "y_mm": -0.6,
+      "yaw_deg": 0.1645,
+      "seed": 906141652,
+      "source": "stratified"
+    },
+    {
+      "id": "extra12",
+      "split": "train_reserve",
+      "x_mm": 11.9255,
+      "y_mm": 3.0374,
+      "yaw_deg": 0.6019,
+      "seed": 575778900,
+      "source": "stratified"
+    },
+    {
+      "id": "extra13",
+      "split": "train_reserve",
+      "x_mm": -10.5706,
+      "y_mm": -4.3343,
+      "yaw_deg": 0.1473,
+      "seed": 1699681839,
+      "source": "stratified"
+    },
+    {
+      "id": "extra14",
+      "split": "train_reserve",
+      "x_mm": 1.5247,
+      "y_mm": -12.0684,
+      "yaw_deg": 0.4483,
+      "seed": 1890361521,
+      "source": "stratified"
+    },
+    {
+      "id": "extra15",
+      "split": "train_reserve",
+      "x_mm": 8.8687,
+      "y_mm": 3.3311,
+      "yaw_deg": -0.5863,
+      "seed": 622021742,
+      "source": "stratified"
+    },
+    {
+      "id": "extra16",
+      "split": "train_reserve",
+      "x_mm": -9.1917,
+      "y_mm": -1.122,
+      "yaw_deg": 0.5939,
+      "seed": 356675085,
+      "source": "stratified"
+    },
+    {
+      "id": "extra17",
+      "split": "train_reserve",
+      "x_mm": -11.8046,
+      "y_mm": -6.0865,
+      "yaw_deg": -0.4128,
+      "seed": 1085503653,
+      "source": "stratified"
+    },
+    {
+      "id": "extra18",
+      "split": "train_reserve",
+      "x_mm": -3.0649,
+      "y_mm": -7.3611,
+      "yaw_deg": -0.1946,
+      "seed": 2136182315,
+      "source": "stratified"
+    },
+    {
+      "id": "extra19",
+      "split": "train_reserve",
+      "x_mm": 7.6603,
+      "y_mm": 11.2405,
+      "yaw_deg": 0.5392,
+      "seed": 731957146,
+      "source": "stratified"
+    },
+    {
+      "id": "extra20",
+      "split": "train_reserve",
+      "x_mm": 4.0912,
+      "y_mm": 10.1161,
+      "yaw_deg": -0.2211,
+      "seed": 1177417595,
+      "source": "stratified"
+    },
+    {
+      "id": "extra21",
+      "split": "train_reserve",
+      "x_mm": -5.6089,
+      "y_mm": 8.271,
+      "yaw_deg": -0.4767,
+      "seed": 918260617,
+      "source": "stratified"
+    },
+    {
+      "id": "extra22",
+      "split": "train_reserve",
+      "x_mm": -6.0881,
+      "y_mm": 0.3044,
+      "yaw_deg": 0.2493,
+      "seed": 677057176,
+      "source": "stratified"
+    },
+    {
+      "id": "extra23",
+      "split": "train_reserve",
+      "x_mm": -1.8148,
+      "y_mm": 12.7006,
+      "yaw_deg": 0.3917,
+      "seed": 1471128157,
+      "source": "stratified"
+    }
+  ],
+  "supplement": "If fewer than 12 usable full cover demonstrations, add training reserve in order in blocks of 8, at most 24.",
+  "note": "Explicit rigid transforms fully define the deterministic drop. No other randomized geometry. Per-case seeds set independent noise streams."
+}

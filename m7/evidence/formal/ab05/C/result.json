@@ -1,0 +1,22 @@
+{
+  "name": "C",
+  "shift_mm": -12.6975,
+  "passed": false,
+  "reasons": [
+    "unreachable pose [ 0.65108644 -0.35530435  0.97188825] residual [ 1.15516575e-03  8.40170807e-05  1.01437882e-03  4.03310656e-03\n -1.52466579e-03 -4.46696823e-03]",
+    "robot surface intersection",
+    "S2 not reached or coverage low"
+  ],
+  "closed": [
+    [
+      1395,
+      1426
+    ],
+    [
+      1867,
+      1868
+    ]
+  ],
+  "released": 2,
+  "last": 4795
+}

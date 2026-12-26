@@ -1,0 +1,58 @@
+{
+  "condition": {
+    "scene": {
+      "id": "ab05",
+      "split": "comparison",
+      "x_mm": 3.4542,
+      "y_mm": -12.6975,
+      "yaw_deg": -0.1758,
+      "seed": 1201057444,
+      "source": "stratified"
+    },
+    "group": "C",
+    "model_sha256": "acb66825c628ae98d3915f74966e5abf0d8043a92e7abfcd750c91a4e8627e9f"
+  },
+  "start": "2026-12-26T17:33:47Z",
+  "end": "2026-12-26T17:41:36Z",
+  "elapsed_s": 468.8236628090963,
+  "result": {
+    "name": "C",
+    "shift_mm": -12.6975,
+    "passed": false,
+    "reasons": [
+      "unreachable pose [ 0.65108644 -0.35530435  0.97188825] residual [ 1.15516575e-03  8.40170807e-05  1.01437882e-03  4.03310656e-03\n -1.52466579e-03 -4.46696823e-03]",
+      "robot surface intersection",
+      "S2 not reached or coverage low"
+    ],
+    "closed": [
+      [
+        1395,
+        1426
+      ],
+      [
+        1867,
+        1868
+      ]
+    ],
+    "released": 2,
+    "last": 4795
+  },
+  "samples": 231,
+  "initial": {
+    "vertices": 1891,
+    "faces": 3600,
+    "edges": 5490,
+    "rest_max_m": 8.093964631861184e-08,
+    "length_max_m": 9.72605679327998e-08,
+    "rest": "c2fd386e5c3dc9537c24e62d4e5ec2bddcad4098665755c352a6831d3cb0be5a",
+    "topology": "d2531e5451a913804cbff011cd1f74753ed7a4df12b58a17c1ea931380a3d8c9",
+    "q": "97b42b564602d03e118f327991c014f756b2543d4407df9f9b78e8c11f1f5072",
+    "v": "0d07ecd53bf8aabcd8304bdff48dada2632f71d2c5ab78a9f273f38c97799b54",
+    "window": "350fb0ef1adc37785326baa577ee19d5d3b3622aec31a42abf81308db826e063",
+    "static": "dd73cb714ee56204d7f2507a39cd340ec35f256f1ec39187abe4e67dd3761c7d",
+    "pose": "5f1b789cab8685a0f330cc2747686cc86a172fdac57c281206b795f41301b79a",
+    "baseline_max_mm": 48.70427322387695,
+    "masks": "40bafd2c75f5e5b3c3bb07d365c505666ec0b53241ce12d5d94707fa6a01d02d"
+  },
+  "log_hash": "56384625f9039d1453a0305967131e7ccca62ed67a62604f5e10ad605859074a"
+}

@@ -1,0 +1,127 @@
+{
+  "verified": "2026-12-26T16:12:07Z",
+  "episode": "teacher/tr00",
+  "folder": "/root/gpufree-data/silr-enjade/results/m7_20261226T1444Z_rgbd/rig-v2/control/teacher/tr00",
+  "mode": "control",
+  "frames": 759,
+  "raw_bytes": 8704041984,
+  "bytes": 124993701,
+  "bpp_frame": 164682.08300395258,
+  "wall_fps": 1.3751905840564862,
+  "render_fps": 1.4850065040743519,
+  "seconds": {
+    "initialize": 4.0355483898893,
+    "render": 511.1088725319132,
+    "encode_write": 17.72265202458948,
+    "flush_decode_check": 18.92698710784316,
+    "wall": 551.9234997676685
+  },
+  "duration_s": 31.625,
+  "streams": {
+    "kinect_top_rgb": {
+      "fps": 24,
+      "expected": 759,
+      "missing": 0,
+      "clock_error_max_s": 0.0,
+      "controls": 759,
+      "missing_at_control": 0,
+      "max_age_s": 0.0,
+      "mean_age_s": 0.0,
+      "frames": 759,
+      "decoded": 759,
+      "shape": [
+        1080,
+        1920
+      ],
+      "codec": "H.264",
+      "pre_encode_sha256": "fdd25e08b4e2aee53c15278efe0bb48becba500e4f954c658774c53e33df9c96",
+      "pts_max_s": 3.333333342681044e-07,
+      "bytes": 14186936,
+      "file": "observations/kinect_top_rgb.mp4"
+    },
+    "kinect_top_depth": {
+      "fps": 24,
+      "expected": 759,
+      "missing": 0,
+      "clock_error_max_s": 0.0,
+      "controls": 759,
+      "missing_at_control": 0,
+      "max_age_s": 0.0,
+      "mean_age_s": 0.0,
+      "frames": 759,
+      "decoded": 759,
+      "shape": [
+        424,
+        512
+      ],
+      "codec": "zstd-predict16",
+      "raw_sha256": "6de168880b254fc1b4f0bc06baf68067de5592f3ca91d1e43b4d968fd909389d",
+      "bytes": 9799692,
+      "file": "observations/kinect_top_depth.zst"
+    },
+    "orbbec_head_rgb": {
+      "fps": 24,
+      "expected": 759,
+      "missing": 0,
+      "clock_error_max_s": 0.0,
+      "controls": 759,
+      "missing_at_control": 0,
+      "max_age_s": 0.0,
+      "mean_age_s": 0.0,
+      "frames": 759,
+      "decoded": 759,
+      "shape": [
+        720,
+        1280
+      ],
+      "codec": "H.264",
+      "pre_encode_sha256": "26553db2e63e06ed6e0a1aaf560d775b3337aea702d79313961fc454335b0847",
+      "pts_max_s": 3.333333342681044e-07,
+      "bytes": 20234946,
+      "file": "observations/orbbec_head_rgb.mp4"
+    },
+    "orbbec_head_depth": {
+      "fps": 24,
+      "expected": 759,
+      "missing": 0,
+      "clock_error_max_s": 0.0,
+      "controls": 759,
+      "missing_at_control": 0,
+      "max_age_s": 0.0,
+      "mean_age_s": 0.0,
+      "frames": 759,
+      "decoded": 759,
+      "shape": [
+        800,
+        1280
+      ],
+      "codec": "zstd-predict16",
+      "raw_sha256": "37af371002f24f41336ffe7bdff3b019d4691bfa2e3b80a557853407a3d2d936",
+      "bytes": 79544322,
+      "file": "observations/orbbec_head_depth.zst"
+    }
+  },
+  "receipt": "6dc837524ff107a4e023f2cd428b4c7810539a3df383146b1be023f86e334849",
+  "synthetic_schedule_test": {
+    "kinect_top_rgb": {
+      "frames": 243,
+      "no_arrival": 0,
+      "oldest_s": 0.02500000000000213
+    },
+    "kinect_top_depth": {
+      "frames": 194,
+      "no_arrival": 1,
+      "oldest_s": 0.04166666666666785
+    },
+    "orbbec_head_rgb": {
+      "frames": 121,
+      "no_arrival": 1,
+      "oldest_s": 0.08566666666666833
+    },
+    "orbbec_head_depth": {
+      "frames": 243,
+      "no_arrival": 0,
+      "oldest_s": 0.02500000000000213
+    }
+  }
+}

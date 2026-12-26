@@ -1,0 +1,13 @@
+{
+  "version": "head-focal-105-v2",
+  "devices": {
+    "orbbec_head": {
+      "rgb": {
+        "fx": 626.6501378865,
+        "fy": 629.0976443325,
+        "source": "Replacement exercise only. Head RGB focal lengths multiplied by 1.05.",
+        "status": "provisional"
+      }
+    }
+  }
+}

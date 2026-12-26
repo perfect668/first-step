@@ -1,0 +1,987 @@
+[
+  {
+    "condition": {
+      "scene": {
+        "id": "ab00",
+        "split": "comparison",
+        "x_mm": -2.9591,
+        "y_mm": 7.326,
+        "yaw_deg": 0.6496,
+        "seed": 342341210,
+        "source": "stratified"
+      },
+      "group": "A",
+      "model_sha256": null
+    },
+    "start": "2026-12-26T17:01:39Z",
+    "end": "2026-12-26T17:01:55Z",
+    "elapsed_s": 16.183838182128966,
+    "result": {
+      "name": "A",
+      "shift_mm": 7.326,
+      "passed": false,
+      "reasons": [
+        "empty first pinch",
+        "two effective pinches and releases required",
+        "S1 not reached or coverage high",
+        "S2 not reached or coverage low"
+      ],
+      "closed": [
+        []
+      ],
+      "released": 0,
+      "last": 1815
+    },
+    "samples": 0,
+    "initial": {
+      "vertices": 1891,
+      "faces": 3600,
+      "edges": 5490,
+      "rest_max_m": 6.146768782855361e-08,
+      "length_max_m": 1.0813513888485726e-07,
+      "rest": "28826c8c75db256c9af9dbdf0b7e5f17278b39cd7ea815a5e990079706858603",
+      "topology": "d2531e5451a913804cbff011cd1f74753ed7a4df12b58a17c1ea931380a3d8c9",
+      "q": "4252f7728c68a79d03c260a904923f60fc159828cfc53817ed9ac57de7e6853f",
+      "v": "affa8519c27fb359f87c454d5715e157c66a22d626722ae512c54a56f55f2bb2",
+      "window": "2070c3beb2fa515364082d756c1caa6ffca2b97e4ceaf83cc68c8ea67a4945e5",
+      "static": "dd73cb714ee56204d7f2507a39cd340ec35f256f1ec39187abe4e67dd3761c7d",
+      "pose": "5f1b789cab8685a0f330cc2747686cc86a172fdac57c281206b795f41301b79a",
+      "baseline_max_mm": 77.77926635742188,
+      "masks": "e465c71d5ddd471ffc1b293cf26eebe7f148e8fe5a88d39e66644da407ee84d4"
+    },
+    "log_hash": "1a0f423ed4de14a56543d45954736bbe80f68639e16fc6812199bde04bda31a0"
+  },
+  {
+    "condition": {
+      "scene": {
+        "id": "ab00",
+        "split": "comparison",
+        "x_mm": -2.9591,
+        "y_mm": 7.326,
+        "yaw_deg": 0.6496,
+        "seed": 342341210,
+        "source": "stratified"
+      },
+      "group": "B",
+      "model_sha256": "acb66825c628ae98d3915f74966e5abf0d8043a92e7abfcd750c91a4e8627e9f"
+    },
+    "start": "2026-12-26T17:01:55Z",
+    "end": "2026-12-26T17:02:11Z",
+    "elapsed_s": 15.857294681482017,
+    "result": {
+      "name": "B",
+      "shift_mm": 7.326,
+      "passed": false,
+      "reasons": [
+        "empty first pinch",
+        "two effective pinches and releases required",
+        "S1 not reached or coverage high",
+        "S2 not reached or coverage low"
+      ],
+      "closed": [
+        []
+      ],
+      "released": 0,
+      "last": 1815
+    },
+    "samples": 0,
+    "initial": {
+      "vertices": 1891,
+      "faces": 3600,
+      "edges": 5490,
+      "rest_max_m": 6.146768782855361e-08,
+      "length_max_m": 1.0813513888485726e-07,
+      "rest": "28826c8c75db256c9af9dbdf0b7e5f17278b39cd7ea815a5e990079706858603",
+      "topology": "d2531e5451a913804cbff011cd1f74753ed7a4df12b58a17c1ea931380a3d8c9",
+      "q": "4252f7728c68a79d03c260a904923f60fc159828cfc53817ed9ac57de7e6853f",
+      "v": "affa8519c27fb359f87c454d5715e157c66a22d626722ae512c54a56f55f2bb2",
+      "window": "2070c3beb2fa515364082d756c1caa6ffca2b97e4ceaf83cc68c8ea67a4945e5",
+      "static": "dd73cb714ee56204d7f2507a39cd340ec35f256f1ec39187abe4e67dd3761c7d",
+      "pose": "5f1b789cab8685a0f330cc2747686cc86a172fdac57c281206b795f41301b79a",
+      "baseline_max_mm": 77.77926635742188,
+      "masks": "e465c71d5ddd471ffc1b293cf26eebe7f148e8fe5a88d39e66644da407ee84d4"
+    },
+    "log_hash": "b41ee1abff5caede2a27cd9bf82482f43b3efd3e48db30bf3fd32beaf3cb3346"
+  },
+  {
+    "condition": {
+      "scene": {
+        "id": "ab00",
+        "split": "comparison",
+        "x_mm": -2.9591,
+        "y_mm": 7.326,
+        "yaw_deg": 0.6496,
+        "seed": 342341210,
+        "source": "stratified"
+      },
+      "group": "C",
+      "model_sha256": "acb66825c628ae98d3915f74966e5abf0d8043a92e7abfcd750c91a4e8627e9f"
+    },
+    "start": "2026-12-26T17:02:11Z",
+    "end": "2026-12-26T17:02:30Z",
+    "elapsed_s": 19.270469489507377,
+    "result": {
+      "name": "C",
+      "shift_mm": 7.326,
+      "passed": false,
+      "reasons": [
+        "empty first pinch",
+        "two effective pinches and releases required",
+        "S1 not reached or coverage high",
+        "S2 not reached or coverage low"
+      ],
+      "closed": [
+        []
+      ],
+      "released": 0,
+      "last": 1815
+    },
+    "samples": 0,
+    "initial": {
+      "vertices": 1891,
+      "faces": 3600,
+      "edges": 5490,
+      "rest_max_m": 6.146768782855361e-08,
+      "length_max_m": 1.0813513888485726e-07,
+      "rest": "28826c8c75db256c9af9dbdf0b7e5f17278b39cd7ea815a5e990079706858603",
+      "topology": "d2531e5451a913804cbff011cd1f74753ed7a4df12b58a17c1ea931380a3d8c9",
+      "q": "4252f7728c68a79d03c260a904923f60fc159828cfc53817ed9ac57de7e6853f",
+      "v": "affa8519c27fb359f87c454d5715e157c66a22d626722ae512c54a56f55f2bb2",
+      "window": "2070c3beb2fa515364082d756c1caa6ffca2b97e4ceaf83cc68c8ea67a4945e5",
+      "static": "dd73cb714ee56204d7f2507a39cd340ec35f256f1ec39187abe4e67dd3761c7d",
+      "pose": "5f1b789cab8685a0f330cc2747686cc86a172fdac57c281206b795f41301b79a",
+      "baseline_max_mm": 77.77926635742188,
+      "masks": "e465c71d5ddd471ffc1b293cf26eebe7f148e8fe5a88d39e66644da407ee84d4"
+    },
+    "log_hash": "aa30b137d879de15f10eab037fc42974eda5e923ebd1e9c1d64d96f777383f29"
+  },
+  {
+    "condition": {
+      "scene": {
+        "id": "ab01",
+        "split": "comparison",
+        "x_mm": 7.9334,
+        "y_mm": -0.3895,
+        "yaw_deg": 0.3342,
+        "seed": 1761790341,
+        "source": "stratified"
+      },
+      "group": "A",
+      "model_sha256": null
+    },
+    "start": "2026-12-26T17:02:30Z",
+    "end": "2026-12-26T17:03:15Z",
+    "elapsed_s": 45.010985975153744,
+    "result": {
+      "name": "A",
+      "shift_mm": -0.3895,
+      "passed": true,
+      "reasons": [],
+      "closed": [
+        [
+          1395,
+          1426
+        ],
+        [
+          1863,
+          1864
+        ]
+      ],
+      "released": 2,
+      "last": 5220
+    },
+    "samples": 219,
+    "initial": {
+      "vertices": 1891,
+      "faces": 3600,
+      "edges": 5490,
+      "rest_max_m": 6.733893676003078e-08,
+      "length_max_m": 1.1083045338422526e-07,
+      "rest": "cfaa0cb668bb05846fa3fd6a86de4a67d36080b3a00be9f01485b0c519e9bb9b",
+      "topology": "d2531e5451a913804cbff011cd1f74753ed7a4df12b58a17c1ea931380a3d8c9",
+      "q": "df14807d2006a5e4ce1423f3255e85f05c8224a3e44d79184ce60290b089a9fa",
+      "v": "b0d0b77ceb0424f2d50e024b83e7104a9d198b1f03171cd0e364054ade195502",
+      "window": "686b4d20c1ff03af47491c6b2439346d84f9c3c1feaecfc3e2ab73f70839fae2",
+      "static": "dd73cb714ee56204d7f2507a39cd340ec35f256f1ec39187abe4e67dd3761c7d",
+      "pose": "5f1b789cab8685a0f330cc2747686cc86a172fdac57c281206b795f41301b79a",
+      "baseline_max_mm": 72.0666275024414,
+      "masks": "9c9d0f1bb9a0c07b1456ab9794cd43f4e8c40d8cbae228f47e9f7bb4837b8f7c"
+    },
+    "log_hash": "8349bc57bb0d8ed420973346f7c3d3584330498097a74ec41efb0ee44cb40ab7"
+  },
+  {
+    "condition": {
+      "scene": {
+        "id": "ab01",
+        "split": "comparison",
+        "x_mm": 7.9334,
+        "y_mm": -0.3895,
+        "yaw_deg": 0.3342,
+        "seed": 1761790341,
+        "source": "stratified"
+      },
+      "group": "B",
+      "model_sha256": "acb66825c628ae98d3915f74966e5abf0d8043a92e7abfcd750c91a4e8627e9f"
+    },
+    "start": "2026-12-26T17:03:15Z",
+    "end": "2026-12-26T17:03:59Z",
+    "elapsed_s": 43.97909369599074,
+    "result": {
+      "name": "B",
+      "shift_mm": -0.3895,
+      "passed": false,
+      "reasons": [
+        "robot surface intersection"
+      ],
+      "closed": [
+        [
+          1395,
+          1426
+        ],
+        [
+          1860,
+          1861
+        ]
+      ],
+      "released": 2,
+      "last": 5060
+    },
+    "samples": 200,
+    "initial": {
+      "vertices": 1891,
+      "faces": 3600,
+      "edges": 5490,
+      "rest_max_m": 6.733893676003078e-08,
+      "length_max_m": 1.1083045338422526e-07,
+      "rest": "cfaa0cb668bb05846fa3fd6a86de4a67d36080b3a00be9f01485b0c519e9bb9b",
+      "topology": "d2531e5451a913804cbff011cd1f74753ed7a4df12b58a17c1ea931380a3d8c9",
+      "q": "df14807d2006a5e4ce1423f3255e85f05c8224a3e44d79184ce60290b089a9fa",
+      "v": "b0d0b77ceb0424f2d50e024b83e7104a9d198b1f03171cd0e364054ade195502",
+      "window": "686b4d20c1ff03af47491c6b2439346d84f9c3c1feaecfc3e2ab73f70839fae2",
+      "static": "dd73cb714ee56204d7f2507a39cd340ec35f256f1ec39187abe4e67dd3761c7d",
+      "pose": "5f1b789cab8685a0f330cc2747686cc86a172fdac57c281206b795f41301b79a",
+      "baseline_max_mm": 72.0666275024414,
+      "masks": "9c9d0f1bb9a0c07b1456ab9794cd43f4e8c40d8cbae228f47e9f7bb4837b8f7c"
+    },
+    "log_hash": "f5d0d11456dcf7753c40deb2fe4cafc14fb998b78ae717b098a81536f2195fbe"
+  },
+  {
+    "condition": {
+      "scene": {
+        "id": "ab01",
+        "split": "comparison",
+        "x_mm": 7.9334,
+        "y_mm": -0.3895,
+        "yaw_deg": 0.3342,
+        "seed": 1761790341,
+        "source": "stratified"
+      },
+      "group": "C",
+      "model_sha256": "acb66825c628ae98d3915f74966e5abf0d8043a92e7abfcd750c91a4e8627e9f"
+    },
+    "start": "2026-12-26T17:03:59Z",
+    "end": "2026-12-26T17:11:32Z",
+    "elapsed_s": 452.587663766928,
+    "result": {
+      "name": "C",
+      "shift_mm": -0.3895,
+      "passed": false,
+      "reasons": [
+        "unreachable pose [ 0.67439416 -0.34943195  0.96829346] residual [ 1.79660111e-04  1.18349673e-05  1.58117295e-04  5.67681940e-04\n -4.46826238e-04 -6.11631006e-04]",
+        "robot surface intersection",
+        "S2 not reached or coverage low"
+      ],
+      "closed": [
+        [
+          1395,
+          1426
+        ],
+        [
+          1867,
+          1868
+        ]
+      ],
+      "released": 2,
+      "last": 5110
+    },
+    "samples": 231,
+    "initial": {
+      "vertices": 1891,
+      "faces": 3600,
+      "edges": 5490,
+      "rest_max_m": 6.733893676003078e-08,
+      "length_max_m": 1.1083045338422526e-07,
+      "rest": "cfaa0cb668bb05846fa3fd6a86de4a67d36080b3a00be9f01485b0c519e9bb9b",
+      "topology": "d2531e5451a913804cbff011cd1f74753ed7a4df12b58a17c1ea931380a3d8c9",
+      "q": "df14807d2006a5e4ce1423f3255e85f05c8224a3e44d79184ce60290b089a9fa",
+      "v": "b0d0b77ceb0424f2d50e024b83e7104a9d198b1f03171cd0e364054ade195502",
+      "window": "686b4d20c1ff03af47491c6b2439346d84f9c3c1feaecfc3e2ab73f70839fae2",
+      "static": "dd73cb714ee56204d7f2507a39cd340ec35f256f1ec39187abe4e67dd3761c7d",
+      "pose": "5f1b789cab8685a0f330cc2747686cc86a172fdac57c281206b795f41301b79a",
+      "baseline_max_mm": 72.0666275024414,
+      "masks": "9c9d0f1bb9a0c07b1456ab9794cd43f4e8c40d8cbae228f47e9f7bb4837b8f7c"
+    },
+    "log_hash": "b4edb8b53da06dd5922c804cfb768f8bed53dcc5ca6cf4fb69c87dc4179f2ed5"
+  },
+  {
+    "condition": {
+      "scene": {
+        "id": "ab02",
+        "split": "comparison",
+        "x_mm": -9.0953,
+        "y_mm": 3.0097,
+        "yaw_deg": -0.606,
+        "seed": 1277171682,
+        "source": "stratified"
+      },
+      "group": "A",
+      "model_sha256": null
+    },
+    "start": "2026-12-26T17:11:32Z",
+    "end": "2026-12-26T17:12:17Z",
+    "elapsed_s": 44.76718409918249,
+    "result": {
+      "name": "A",
+      "shift_mm": 3.0097,
+      "passed": false,
+      "reasons": [
+        "robot surface intersection"
+      ],
+      "closed": [
+        [
+          1426,
+          1457
+        ],
+        [
+          1864,
+          1865
+        ]
+      ],
+      "released": 2,
+      "last": 5045
+    },
+    "samples": 197,
+    "initial": {
+      "vertices": 1891,
+      "faces": 3600,
+      "edges": 5490,
+      "rest_max_m": 7.793839507108657e-08,
+      "length_max_m": 1.1035868530129278e-07,
+      "rest": "eedd0474af3aede03f0e78503975baf33f05fa5c2752871b3dc939936d59864a",
+      "topology": "d2531e5451a913804cbff011cd1f74753ed7a4df12b58a17c1ea931380a3d8c9",
+      "q": "daceaff1e12451959b26ccf0cf8611498d2b65bcfc6affcc5821c3b4ade6529b",
+      "v": "be4fb62d6ba92261e0e7b827d04002e204085cf4ce82e9676414f11fc897dda5",
+      "window": "864f81a760443b3e7313173bdcd7ba5d0c9dcfe97c1d63e1641e223752a2ccfc",
+      "static": "dd73cb714ee56204d7f2507a39cd340ec35f256f1ec39187abe4e67dd3761c7d",
+      "pose": "5f1b789cab8685a0f330cc2747686cc86a172fdac57c281206b795f41301b79a",
+      "baseline_max_mm": 71.42329406738281,
+      "masks": "714c8287092cd9e48f1da8308ff2e0588e7f9fedfa1ce343af0f4968ce7186f6"
+    },
+    "log_hash": "9415d40cfda63ca06cae19ff41e14581c1dc13bd379c450e28ea429c48115853"
+  },
+  {
+    "condition": {
+      "scene": {
+        "id": "ab02",
+        "split": "comparison",
+        "x_mm": -9.0953,
+        "y_mm": 3.0097,
+        "yaw_deg": -0.606,
+        "seed": 1277171682,
+        "source": "stratified"
+      },
+      "group": "B",
+      "model_sha256": "acb66825c628ae98d3915f74966e5abf0d8043a92e7abfcd750c91a4e8627e9f"
+    },
+    "start": "2026-12-26T17:12:17Z",
+    "end": "2026-12-26T17:13:07Z",
+    "elapsed_s": 49.57805027067661,
+    "result": {
+      "name": "B",
+      "shift_mm": 3.0097,
+      "passed": true,
+      "reasons": [],
+      "closed": [
+        [
+          1426,
+          1457
+        ],
+        [
+          1863,
+          1864
+        ]
+      ],
+      "released": 2,
+      "last": 5550
+    },
+    "samples": 215,
+    "initial": {
+      "vertices": 1891,
+      "faces": 3600,
+      "edges": 5490,
+      "rest_max_m": 7.793839507108657e-08,
+      "length_max_m": 1.1035868530129278e-07,
+      "rest": "eedd0474af3aede03f0e78503975baf33f05fa5c2752871b3dc939936d59864a",
+      "topology": "d2531e5451a913804cbff011cd1f74753ed7a4df12b58a17c1ea931380a3d8c9",
+      "q": "daceaff1e12451959b26ccf0cf8611498d2b65bcfc6affcc5821c3b4ade6529b",
+      "v": "be4fb62d6ba92261e0e7b827d04002e204085cf4ce82e9676414f11fc897dda5",
+      "window": "864f81a760443b3e7313173bdcd7ba5d0c9dcfe97c1d63e1641e223752a2ccfc",
+      "static": "dd73cb714ee56204d7f2507a39cd340ec35f256f1ec39187abe4e67dd3761c7d",
+      "pose": "5f1b789cab8685a0f330cc2747686cc86a172fdac57c281206b795f41301b79a",
+      "baseline_max_mm": 71.42329406738281,
+      "masks": "714c8287092cd9e48f1da8308ff2e0588e7f9fedfa1ce343af0f4968ce7186f6"
+    },
+    "log_hash": "40d8d9cf13d8e0c669fa4fc4150ed41ee9ce6cb5f290ef422cf35a0dbe93d50a"
+  },
+  {
+    "condition": {
+      "scene": {
+        "id": "ab02",
+        "split": "comparison",
+        "x_mm": -9.0953,
+        "y_mm": 3.0097,
+        "yaw_deg": -0.606,
+        "seed": 1277171682,
+        "source": "stratified"
+      },
+      "group": "C",
+      "model_sha256": "acb66825c628ae98d3915f74966e5abf0d8043a92e7abfcd750c91a4e8627e9f"
+    },
+    "start": "2026-12-26T17:13:07Z",
+    "end": "2026-12-26T17:20:31Z",
+    "elapsed_s": 444.10353634599596,
+    "result": {
+      "name": "C",
+      "shift_mm": 3.0097,
+      "passed": true,
+      "reasons": [],
+      "closed": [
+        [
+          1426,
+          1457
+        ],
+        [
+          1864,
+          1865
+        ]
+      ],
+      "released": 2,
+      "last": 6325
+    },
+    "samples": 213,
+    "initial": {
+      "vertices": 1891,
+      "faces": 3600,
+      "edges": 5490,
+      "rest_max_m": 7.793839507108657e-08,
+      "length_max_m": 1.1035868530129278e-07,
+      "rest": "eedd0474af3aede03f0e78503975baf33f05fa5c2752871b3dc939936d59864a",
+      "topology": "d2531e5451a913804cbff011cd1f74753ed7a4df12b58a17c1ea931380a3d8c9",
+      "q": "daceaff1e12451959b26ccf0cf8611498d2b65bcfc6affcc5821c3b4ade6529b",
+      "v": "be4fb62d6ba92261e0e7b827d04002e204085cf4ce82e9676414f11fc897dda5",
+      "window": "864f81a760443b3e7313173bdcd7ba5d0c9dcfe97c1d63e1641e223752a2ccfc",
+      "static": "dd73cb714ee56204d7f2507a39cd340ec35f256f1ec39187abe4e67dd3761c7d",
+      "pose": "5f1b789cab8685a0f330cc2747686cc86a172fdac57c281206b795f41301b79a",
+      "baseline_max_mm": 71.42329406738281,
+      "masks": "714c8287092cd9e48f1da8308ff2e0588e7f9fedfa1ce343af0f4968ce7186f6"
+    },
+    "log_hash": "b19e8dd6bf104d8bbe3d610978571b0c0980dcd154511e787a5fba959d2df626"
+  },
+  {
+    "condition": {
+      "scene": {
+        "id": "ab03",
+        "split": "comparison",
+        "x_mm": 11.1607,
+        "y_mm": 9.0372,
+        "yaw_deg": 0.0345,
+        "seed": 1583539297,
+        "source": "stratified"
+      },
+      "group": "A",
+      "model_sha256": null
+    },
+    "start": "2026-12-26T17:20:32Z",
+    "end": "2026-12-26T17:21:10Z",
+    "elapsed_s": 37.83254540339112,
+    "result": {
+      "name": "A",
+      "shift_mm": 9.0372,
+      "passed": false,
+      "reasons": [
+        "empty second pinch",
+        "robot surface intersection",
+        "two effective pinches and releases required",
+        "S2 not reached or coverage low"
+      ],
+      "closed": [
+        [
+          1395,
+          1426
+        ],
+        []
+      ],
+      "released": 1,
+      "last": 4335
+    },
+    "samples": 129,
+    "initial": {
+      "vertices": 1891,
+      "faces": 3600,
+      "edges": 5490,
+      "rest_max_m": 6.098810445553937e-08,
+      "length_max_m": 1.1377308922408402e-07,
+      "rest": "b241c3f886a1c3c53e35a28454776450e6d3ef62dda75f2710780370aa8c1fd3",
+      "topology": "d2531e5451a913804cbff011cd1f74753ed7a4df12b58a17c1ea931380a3d8c9",
+      "q": "0a54214d5648fed420fe2d4f16afa8f6a35c654b48cdeb6182d00b9c1dbcdf6e",
+      "v": "8cff19ad0faa512d4dbe7f42b050ffc921d3ee2fab1c7818b5e997b4a1040d2f",
+      "window": "4daf226e599c3483a551fdc89c219f1a1fd0cc5b88c3227368dca0b2f2c69caa",
+      "static": "dd73cb714ee56204d7f2507a39cd340ec35f256f1ec39187abe4e67dd3761c7d",
+      "pose": "5f1b789cab8685a0f330cc2747686cc86a172fdac57c281206b795f41301b79a",
+      "baseline_max_mm": 65.04161834716797,
+      "masks": "cd958c7b9c4e05e6395de8b36cb3973b9d46d11de2542efaa38dc85693422628"
+    },
+    "log_hash": "1fe5952fd5c2715e05b6637043d0e0bf8134281634874cd36e5f31b82f90945b"
+  },
+  {
+    "condition": {
+      "scene": {
+        "id": "ab03",
+        "split": "comparison",
+        "x_mm": 11.1607,
+        "y_mm": 9.0372,
+        "yaw_deg": 0.0345,
+        "seed": 1583539297,
+        "source": "stratified"
+      },
+      "group": "B",
+      "model_sha256": "acb66825c628ae98d3915f74966e5abf0d8043a92e7abfcd750c91a4e8627e9f"
+    },
+    "start": "2026-12-26T17:21:10Z",
+    "end": "2026-12-26T17:21:50Z",
+    "elapsed_s": 40.34742757771164,
+    "result": {
+      "name": "B",
+      "shift_mm": 9.0372,
+      "passed": false,
+      "reasons": [
+        "empty second pinch",
+        "two effective pinches and releases required",
+        "S2 not reached or coverage low"
+      ],
+      "closed": [
+        [
+          1395,
+          1426
+        ],
+        []
+      ],
+      "released": 1,
+      "last": 4710
+    },
+    "samples": 129,
+    "initial": {
+      "vertices": 1891,
+      "faces": 3600,
+      "edges": 5490,
+      "rest_max_m": 6.098810445553937e-08,
+      "length_max_m": 1.1377308922408402e-07,
+      "rest": "b241c3f886a1c3c53e35a28454776450e6d3ef62dda75f2710780370aa8c1fd3",
+      "topology": "d2531e5451a913804cbff011cd1f74753ed7a4df12b58a17c1ea931380a3d8c9",
+      "q": "0a54214d5648fed420fe2d4f16afa8f6a35c654b48cdeb6182d00b9c1dbcdf6e",
+      "v": "8cff19ad0faa512d4dbe7f42b050ffc921d3ee2fab1c7818b5e997b4a1040d2f",
+      "window": "4daf226e599c3483a551fdc89c219f1a1fd0cc5b88c3227368dca0b2f2c69caa",
+      "static": "dd73cb714ee56204d7f2507a39cd340ec35f256f1ec39187abe4e67dd3761c7d",
+      "pose": "5f1b789cab8685a0f330cc2747686cc86a172fdac57c281206b795f41301b79a",
+      "baseline_max_mm": 65.04161834716797,
+      "masks": "cd958c7b9c4e05e6395de8b36cb3973b9d46d11de2542efaa38dc85693422628"
+    },
+    "log_hash": "d96b4c0a9916157c883bf66c15c94deb6942b3aa56e173cce212ab854ba2e5c6"
+  },
+  {
+    "condition": {
+      "scene": {
+        "id": "ab03",
+        "split": "comparison",
+        "x_mm": 11.1607,
+        "y_mm": 9.0372,
+        "yaw_deg": 0.0345,
+        "seed": 1583539297,
+        "source": "stratified"
+      },
+      "group": "C",
+      "model_sha256": "acb66825c628ae98d3915f74966e5abf0d8043a92e7abfcd750c91a4e8627e9f"
+    },
+    "start": "2026-12-26T17:21:50Z",
+    "end": "2026-12-26T17:26:29Z",
+    "elapsed_s": 278.40938296727836,
+    "result": {
+      "name": "C",
+      "shift_mm": 9.0372,
+      "passed": false,
+      "reasons": [
+        "empty second pinch",
+        "two effective pinches and releases required",
+        "S1 not reached or coverage high",
+        "S2 not reached or coverage low"
+      ],
+      "closed": [
+        [
+          1395,
+          1426
+        ],
+        []
+      ],
+      "released": 1,
+      "last": 5060
+    },
+    "samples": 129,
+    "initial": {
+      "vertices": 1891,
+      "faces": 3600,
+      "edges": 5490,
+      "rest_max_m": 6.098810445553937e-08,
+      "length_max_m": 1.1377308922408402e-07,
+      "rest": "b241c3f886a1c3c53e35a28454776450e6d3ef62dda75f2710780370aa8c1fd3",
+      "topology": "d2531e5451a913804cbff011cd1f74753ed7a4df12b58a17c1ea931380a3d8c9",
+      "q": "0a54214d5648fed420fe2d4f16afa8f6a35c654b48cdeb6182d00b9c1dbcdf6e",
+      "v": "8cff19ad0faa512d4dbe7f42b050ffc921d3ee2fab1c7818b5e997b4a1040d2f",
+      "window": "4daf226e599c3483a551fdc89c219f1a1fd0cc5b88c3227368dca0b2f2c69caa",
+      "static": "dd73cb714ee56204d7f2507a39cd340ec35f256f1ec39187abe4e67dd3761c7d",
+      "pose": "5f1b789cab8685a0f330cc2747686cc86a172fdac57c281206b795f41301b79a",
+      "baseline_max_mm": 65.04161834716797,
+      "masks": "cd958c7b9c4e05e6395de8b36cb3973b9d46d11de2542efaa38dc85693422628"
+    },
+    "log_hash": "6f3ea806bf9c8658cdd1302dcca3f8c6406bb975e8a08653a41795538d8ee22f"
+  },
+  {
+    "condition": {
+      "scene": {
+        "id": "ab04",
+        "split": "comparison",
+        "x_mm": -6.1551,
+        "y_mm": -8.563,
+        "yaw_deg": -0.2905,
+        "seed": 2976173,
+        "source": "stratified"
+      },
+      "group": "A",
+      "model_sha256": null
+    },
+    "start": "2026-12-26T17:26:29Z",
+    "end": "2026-12-26T17:27:01Z",
+    "elapsed_s": 31.640680252574384,
+    "result": {
+      "name": "A",
+      "shift_mm": -8.563,
+      "passed": false,
+      "reasons": [
+        "no exposed foot edge",
+        "two effective pinches and releases required",
+        "S2 not reached or coverage low"
+      ],
+      "closed": [
+        [
+          1395,
+          1426
+        ]
+      ],
+      "released": 1,
+      "last": 3625
+    },
+    "samples": 129,
+    "initial": {
+      "vertices": 1891,
+      "faces": 3600,
+      "edges": 5490,
+      "rest_max_m": 6.290841869649455e-08,
+      "length_max_m": 9.726572690327284e-08,
+      "rest": "59ffffa2c5ae355f0450b3297eff54b3a38a456e0a1254fbb05a7c1cb898e9ac",
+      "topology": "d2531e5451a913804cbff011cd1f74753ed7a4df12b58a17c1ea931380a3d8c9",
+      "q": "9aac97724c901f5594ddbbd319716268fa1d8d48dd2738a46fb6a45686a5b709",
+      "v": "90e6908844627cbf205857cbf76bd31d572b87f142fdc350f609d4461044ecce",
+      "window": "c653f272e71aadd707ada84d3a0a8d0825cf7e1bb670f258936d0656098470d6",
+      "static": "dd73cb714ee56204d7f2507a39cd340ec35f256f1ec39187abe4e67dd3761c7d",
+      "pose": "5f1b789cab8685a0f330cc2747686cc86a172fdac57c281206b795f41301b79a",
+      "baseline_max_mm": 61.486446380615234,
+      "masks": "714c8287092cd9e48f1da8308ff2e0588e7f9fedfa1ce343af0f4968ce7186f6"
+    },
+    "log_hash": "4e777f5ecc2a84bd227ec7edfe6b7ee3e28e3e840452ac1ffaa014630c475f0e"
+  },
+  {
+    "condition": {
+      "scene": {
+        "id": "ab04",
+        "split": "comparison",
+        "x_mm": -6.1551,
+        "y_mm": -8.563,
+        "yaw_deg": -0.2905,
+        "seed": 2976173,
+        "source": "stratified"
+      },
+      "group": "B",
+      "model_sha256": "acb66825c628ae98d3915f74966e5abf0d8043a92e7abfcd750c91a4e8627e9f"
+    },
+    "start": "2026-12-26T17:27:01Z",
+    "end": "2026-12-26T17:27:50Z",
+    "elapsed_s": 48.81552253942937,
+    "result": {
+      "name": "B",
+      "shift_mm": -8.563,
+      "passed": false,
+      "reasons": [
+        "robot surface intersection"
+      ],
+      "closed": [
+        [
+          1395,
+          1426
+        ],
+        [
+          1864,
+          1865
+        ]
+      ],
+      "released": 2,
+      "last": 5495
+    },
+    "samples": 210,
+    "initial": {
+      "vertices": 1891,
+      "faces": 3600,
+      "edges": 5490,
+      "rest_max_m": 6.290841869649455e-08,
+      "length_max_m": 9.726572690327284e-08,
+      "rest": "59ffffa2c5ae355f0450b3297eff54b3a38a456e0a1254fbb05a7c1cb898e9ac",
+      "topology": "d2531e5451a913804cbff011cd1f74753ed7a4df12b58a17c1ea931380a3d8c9",
+      "q": "9aac97724c901f5594ddbbd319716268fa1d8d48dd2738a46fb6a45686a5b709",
+      "v": "90e6908844627cbf205857cbf76bd31d572b87f142fdc350f609d4461044ecce",
+      "window": "c653f272e71aadd707ada84d3a0a8d0825cf7e1bb670f258936d0656098470d6",
+      "static": "dd73cb714ee56204d7f2507a39cd340ec35f256f1ec39187abe4e67dd3761c7d",
+      "pose": "5f1b789cab8685a0f330cc2747686cc86a172fdac57c281206b795f41301b79a",
+      "baseline_max_mm": 61.486446380615234,
+      "masks": "714c8287092cd9e48f1da8308ff2e0588e7f9fedfa1ce343af0f4968ce7186f6"
+    },
+    "log_hash": "ed76c2956265f793b03204791717dcad20b30539acc68fdd9598f5574bb0810a"
+  },
+  {
+    "condition": {
+      "scene": {
+        "id": "ab04",
+        "split": "comparison",
+        "x_mm": -6.1551,
+        "y_mm": -8.563,
+        "yaw_deg": -0.2905,
+        "seed": 2976173,
+        "source": "stratified"
+      },
+      "group": "C",
+      "model_sha256": "acb66825c628ae98d3915f74966e5abf0d8043a92e7abfcd750c91a4e8627e9f"
+    },
+    "start": "2026-12-26T17:27:50Z",
+    "end": "2026-12-26T17:32:18Z",
+    "elapsed_s": 268.1186296194792,
+    "result": {
+      "name": "C",
+      "shift_mm": -8.563,
+      "passed": false,
+      "reasons": [
+        "no exposed foot edge",
+        "two effective pinches and releases required",
+        "S2 not reached or coverage low"
+      ],
+      "closed": [
+        [
+          1395,
+          1426
+        ]
+      ],
+      "released": 1,
+      "last": 3600
+    },
+    "samples": 129,
+    "initial": {
+      "vertices": 1891,
+      "faces": 3600,
+      "edges": 5490,
+      "rest_max_m": 6.290841869649455e-08,
+      "length_max_m": 9.726572690327284e-08,
+      "rest": "59ffffa2c5ae355f0450b3297eff54b3a38a456e0a1254fbb05a7c1cb898e9ac",
+      "topology": "d2531e5451a913804cbff011cd1f74753ed7a4df12b58a17c1ea931380a3d8c9",
+      "q": "9aac97724c901f5594ddbbd319716268fa1d8d48dd2738a46fb6a45686a5b709",
+      "v": "90e6908844627cbf205857cbf76bd31d572b87f142fdc350f609d4461044ecce",
+      "window": "c653f272e71aadd707ada84d3a0a8d0825cf7e1bb670f258936d0656098470d6",
+      "static": "dd73cb714ee56204d7f2507a39cd340ec35f256f1ec39187abe4e67dd3761c7d",
+      "pose": "5f1b789cab8685a0f330cc2747686cc86a172fdac57c281206b795f41301b79a",
+      "baseline_max_mm": 61.486446380615234,
+      "masks": "714c8287092cd9e48f1da8308ff2e0588e7f9fedfa1ce343af0f4968ce7186f6"
+    },
+    "log_hash": "d547cff64e4502c495b74b38d8c28ca94ba9dfe8209904ab5237392a3463007d"
+  },
+  {
+    "condition": {
+      "scene": {
+        "id": "ab05",
+        "split": "comparison",
+        "x_mm": 3.4542,
+        "y_mm": -12.6975,
+        "yaw_deg": -0.1758,
+        "seed": 1201057444,
+        "source": "stratified"
+      },
+      "group": "A",
+      "model_sha256": null
+    },
+    "start": "2026-12-26T17:32:19Z",
+    "end": "2026-12-26T17:32:58Z",
+    "elapsed_s": 39.205176626332104,
+    "result": {
+      "name": "A",
+      "shift_mm": -12.6975,
+      "passed": false,
+      "reasons": [
+        "no exposed foot edge",
+        "two effective pinches and releases required",
+        "S2 not reached or coverage low"
+      ],
+      "closed": [
+        [
+          1395,
+          1426
+        ]
+      ],
+      "released": 1,
+      "last": 4495
+    },
+    "samples": 129,
+    "initial": {
+      "vertices": 1891,
+      "faces": 3600,
+      "edges": 5490,
+      "rest_max_m": 8.093964631861184e-08,
+      "length_max_m": 9.72605679327998e-08,
+      "rest": "c2fd386e5c3dc9537c24e62d4e5ec2bddcad4098665755c352a6831d3cb0be5a",
+      "topology": "d2531e5451a913804cbff011cd1f74753ed7a4df12b58a17c1ea931380a3d8c9",
+      "q": "97b42b564602d03e118f327991c014f756b2543d4407df9f9b78e8c11f1f5072",
+      "v": "0d07ecd53bf8aabcd8304bdff48dada2632f71d2c5ab78a9f273f38c97799b54",
+      "window": "350fb0ef1adc37785326baa577ee19d5d3b3622aec31a42abf81308db826e063",
+      "static": "dd73cb714ee56204d7f2507a39cd340ec35f256f1ec39187abe4e67dd3761c7d",
+      "pose": "5f1b789cab8685a0f330cc2747686cc86a172fdac57c281206b795f41301b79a",
+      "baseline_max_mm": 48.70427322387695,
+      "masks": "40bafd2c75f5e5b3c3bb07d365c505666ec0b53241ce12d5d94707fa6a01d02d"
+    },
+    "log_hash": "aeb3839b623e44a6bf5cabb4d5ae17229cc699d21c1bd1b8945cd9ab12a18155"
+  },
+  {
+    "condition": {
+      "scene": {
+        "id": "ab05",
+        "split": "comparison",
+        "x_mm": 3.4542,
+        "y_mm": -12.6975,
+        "yaw_deg": -0.1758,
+        "seed": 1201057444,
+        "source": "stratified"
+      },
+      "group": "B",
+      "model_sha256": "acb66825c628ae98d3915f74966e5abf0d8043a92e7abfcd750c91a4e8627e9f"
+    },
+    "start": "2026-12-26T17:32:58Z",
+    "end": "2026-12-26T17:33:47Z",
+    "elapsed_s": 49.344836700707674,
+    "result": {
+      "name": "B",
+      "shift_mm": -12.6975,
+      "passed": true,
+      "reasons": [],
+      "closed": [
+        [
+          1395,
+          1426
+        ],
+        [
+          1866,
+          1867
+        ]
+      ],
+      "released": 2,
+      "last": 5595
+    },
+    "samples": 213,
+    "initial": {
+      "vertices": 1891,
+      "faces": 3600,
+      "edges": 5490,
+      "rest_max_m": 8.093964631861184e-08,
+      "length_max_m": 9.72605679327998e-08,
+      "rest": "c2fd386e5c3dc9537c24e62d4e5ec2bddcad4098665755c352a6831d3cb0be5a",
+      "topology": "d2531e5451a913804cbff011cd1f74753ed7a4df12b58a17c1ea931380a3d8c9",
+      "q": "97b42b564602d03e118f327991c014f756b2543d4407df9f9b78e8c11f1f5072",
+      "v": "0d07ecd53bf8aabcd8304bdff48dada2632f71d2c5ab78a9f273f38c97799b54",
+      "window": "350fb0ef1adc37785326baa577ee19d5d3b3622aec31a42abf81308db826e063",
+      "static": "dd73cb714ee56204d7f2507a39cd340ec35f256f1ec39187abe4e67dd3761c7d",
+      "pose": "5f1b789cab8685a0f330cc2747686cc86a172fdac57c281206b795f41301b79a",
+      "baseline_max_mm": 48.70427322387695,
+      "masks": "40bafd2c75f5e5b3c3bb07d365c505666ec0b53241ce12d5d94707fa6a01d02d"
+    },
+    "log_hash": "f7e01902829b3c5332c50204ed8da3eb00c59a038e2f0b068350f175b50e745c"
+  },
+  {
+    "condition": {
+      "scene": {
+        "id": "ab05",
+        "split": "comparison",
+        "x_mm": 3.4542,
+        "y_mm": -12.6975,
+        "yaw_deg": -0.1758,
+        "seed": 1201057444,
+        "source": "stratified"
+      },
+      "group": "C",
+      "model_sha256": "acb66825c628ae98d3915f74966e5abf0d8043a92e7abfcd750c91a4e8627e9f"
+    },
+    "start": "2026-12-26T17:33:47Z",
+    "end": "2026-12-26T17:41:36Z",
+    "elapsed_s": 468.8236628090963,
+    "result": {
+      "name": "C",
+      "shift_mm": -12.6975,
+      "passed": false,
+      "reasons": [
+        "unreachable pose [ 0.65108644 -0.35530435  0.97188825] residual [ 1.15516575e-03  8.40170807e-05  1.01437882e-03  4.03310656e-03\n -1.52466579e-03 -4.46696823e-03]",
+        "robot surface intersection",
+        "S2 not reached or coverage low"
+      ],
+      "closed": [
+        [
+          1395,
+          1426
+        ],
+        [
+          1867,
+          1868
+        ]
+      ],
+      "released": 2,
+      "last": 4795
+    },
+    "samples": 231,
+    "initial": {
+      "vertices": 1891,
+      "faces": 3600,
+      "edges": 5490,
+      "rest_max_m": 8.093964631861184e-08,
+      "length_max_m": 9.72605679327998e-08,
+      "rest": "c2fd386e5c3dc9537c24e62d4e5ec2bddcad4098665755c352a6831d3cb0be5a",
+      "topology": "d2531e5451a913804cbff011cd1f74753ed7a4df12b58a17c1ea931380a3d8c9",
+      "q": "97b42b564602d03e118f327991c014f756b2543d4407df9f9b78e8c11f1f5072",
+      "v": "0d07ecd53bf8aabcd8304bdff48dada2632f71d2c5ab78a9f273f38c97799b54",
+      "window": "350fb0ef1adc37785326baa577ee19d5d3b3622aec31a42abf81308db826e063",
+      "static": "dd73cb714ee56204d7f2507a39cd340ec35f256f1ec39187abe4e67dd3761c7d",
+      "pose": "5f1b789cab8685a0f330cc2747686cc86a172fdac57c281206b795f41301b79a",
+      "baseline_max_mm": 48.70427322387695,
+      "masks": "40bafd2c75f5e5b3c3bb07d365c505666ec0b53241ce12d5d94707fa6a01d02d"
+    },
+    "log_hash": "56384625f9039d1453a0305967131e7ccca62ed67a62604f5e10ad605859074a"
+  }
+]

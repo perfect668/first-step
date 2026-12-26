@@ -1,0 +1,52 @@
+{
+  "condition": {
+    "scene": {
+      "id": "ab00",
+      "split": "comparison",
+      "x_mm": -2.9591,
+      "y_mm": 7.326,
+      "yaw_deg": 0.6496,
+      "seed": 342341210,
+      "source": "stratified"
+    },
+    "group": "A",
+    "model_sha256": null
+  },
+  "start": "2026-12-26T17:01:39Z",
+  "end": "2026-12-26T17:01:55Z",
+  "elapsed_s": 16.183838182128966,
+  "result": {
+    "name": "A",
+    "shift_mm": 7.326,
+    "passed": false,
+    "reasons": [
+      "empty first pinch",
+      "two effective pinches and releases required",
+      "S1 not reached or coverage high",
+      "S2 not reached or coverage low"
+    ],
+    "closed": [
+      []
+    ],
+    "released": 0,
+    "last": 1815
+  },
+  "samples": 0,
+  "initial": {
+    "vertices": 1891,
+    "faces": 3600,
+    "edges": 5490,
+    "rest_max_m": 6.146768782855361e-08,
+    "length_max_m": 1.0813513888485726e-07,
+    "rest": "28826c8c75db256c9af9dbdf0b7e5f17278b39cd7ea815a5e990079706858603",
+    "topology": "d2531e5451a913804cbff011cd1f74753ed7a4df12b58a17c1ea931380a3d8c9",
+    "q": "4252f7728c68a79d03c260a904923f60fc159828cfc53817ed9ac57de7e6853f",
+    "v": "affa8519c27fb359f87c454d5715e157c66a22d626722ae512c54a56f55f2bb2",
+    "window": "2070c3beb2fa515364082d756c1caa6ffca2b97e4ceaf83cc68c8ea67a4945e5",
+    "static": "dd73cb714ee56204d7f2507a39cd340ec35f256f1ec39187abe4e67dd3761c7d",
+    "pose": "5f1b789cab8685a0f330cc2747686cc86a172fdac57c281206b795f41301b79a",
+    "baseline_max_mm": 77.77926635742188,
+    "masks": "e465c71d5ddd471ffc1b293cf26eebe7f148e8fe5a88d39e66644da407ee84d4"
+  },
+  "log_hash": "1a0f423ed4de14a56543d45954736bbe80f68639e16fc6812199bde04bda31a0"
+}

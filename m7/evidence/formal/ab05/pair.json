@@ -1,0 +1,27 @@
+{
+  "case": "ab05",
+  "start_identical": true,
+  "initial": {
+    "vertices": 1891,
+    "faces": 3600,
+    "edges": 5490,
+    "rest_max_m": 8.093964631861184e-08,
+    "length_max_m": 9.72605679327998e-08,
+    "rest": "c2fd386e5c3dc9537c24e62d4e5ec2bddcad4098665755c352a6831d3cb0be5a",
+    "topology": "d2531e5451a913804cbff011cd1f74753ed7a4df12b58a17c1ea931380a3d8c9",
+    "q": "97b42b564602d03e118f327991c014f756b2543d4407df9f9b78e8c11f1f5072",
+    "v": "0d07ecd53bf8aabcd8304bdff48dada2632f71d2c5ab78a9f273f38c97799b54",
+    "window": "350fb0ef1adc37785326baa577ee19d5d3b3622aec31a42abf81308db826e063",
+    "static": "dd73cb714ee56204d7f2507a39cd340ec35f256f1ec39187abe4e67dd3761c7d",
+    "pose": "5f1b789cab8685a0f330cc2747686cc86a172fdac57c281206b795f41301b79a",
+    "baseline_max_mm": 48.70427322387695,
+    "masks": "40bafd2c75f5e5b3c3bb07d365c505666ec0b53241ce12d5d94707fa6a01d02d"
+  },
+  "comparable": true,
+  "lock": "46259596334ad1508c8eb9dbac848739d61986ea2997fb9cec486e606b82b85a",
+  "order": [
+    "A",
+    "B",
+    "C"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "fixed_before_validation": true,
+  "default": {
+    "steps": 6500,
+    "save": [
+      3500
+    ],
+    "cloth": 0.04,
+    "seed": 20261227,
+    "batch": 256,
+    "beta": 0.35,
+    "lr": 0.0015
+  },
+  "rank": [
+    "full passes",
+    "effective paired grasps and releases",
+    "S1 successes",
+    "fewer contacts (episodes)",
+    "more comparable releases",
+    "smaller paired release position error",
+    "smaller held-out Cartesian error",
+    "earlier training step"
+  ],
+  "development_only": "Extra comparisons or rounds allowed on training and validation if the policy fails. No case from the 6-way paired series or M9 used to train, tune, or select.",
+  "blind": "Re-run the selected online recipe with identical ordered rows, split, draw indices, initialization, loss, and training duration. Evaluate directly at the selected step.",
+  "noise_order": [
+    7,
+    2,
+    5,
+    0,
+    3,
+    6,
+    1,
+    4
+  ],
+  "prior": "Network on new simulated cloth and hand at each held step. Candidate still held after the prior opened uses zero nominal translation plus that step's noise. Separate native withdrawal after unbinding.",
+  "evaluation": {
+    "from": "../m6/m6.json",
+    "no_cost_veto": true,
+    "protocol": "fixed M5",
+    "warmup": "separate",
+    "zero": "complete trial and trace",
+    "failure": "retain all first attempts"
+  }
+}

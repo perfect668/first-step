@@ -1,0 +1,190 @@
+{
+  "episode": "teacher/tr00",
+  "scene": {
+    "id": "tr00",
+    "split": "train",
+    "x_mm": 0.0,
+    "y_mm": 0.0,
+    "yaw_deg": 0.0,
+    "seed": 1285099767,
+    "source": "M6 train only"
+  },
+  "group": "A",
+  "version": "rig-v2",
+  "mode": "control",
+  "request_tick": 2130,
+  "request_s": 17.75,
+  "available": false,
+  "original": "8df54abae46fe8e916b2353aa02c8fd5eaf093712223fcde0c05aad56b24e05d",
+  "streams": {
+    "kinect_top_rgb": {
+      "frame": 138,
+      "source_frame": 426,
+      "state": 138,
+      "tick": 2130,
+      "exposure_s": 17.75,
+      "arrival_s": 17.75,
+      "age_s": 0.0
+    },
+    "kinect_top_depth": {
+      "frame": 138,
+      "source_frame": 426,
+      "state": 138,
+      "tick": 2130,
+      "exposure_s": 17.75,
+      "arrival_s": 17.75,
+      "age_s": 0.0
+    },
+    "orbbec_head_rgb": {
+      "frame": 138,
+      "source_frame": 426,
+      "state": 138,
+      "tick": 2130,
+      "exposure_s": 17.75,
+      "arrival_s": 17.75,
+      "age_s": 0.0
+    },
+    "orbbec_head_depth": {
+      "frame": 138,
+      "source_frame": 426,
+      "state": 138,
+      "tick": 2130,
+      "exposure_s": 17.75,
+      "arrival_s": 17.75,
+      "age_s": 0.0
+    }
+  },
+  "labels": {
+    "2130": {
+      "prefix": "",
+      "frame": 138,
+      "phase": "clear_rim",
+      "has_next": true,
+      "phase_next": "to_knee",
+      "terminal": false,
+      "cloth_sha256": "17b7873e3455ebef78b0372f9856038dc051ad1872bb3deb57154eb73c2ee2b3"
+    }
+  },
+  "registration": {
+    "kinect_top_depth_in_rgb_m": {
+      "unit": "m",
+      "invalid": "NaN",
+      "frame": "kinect_top_rgb",
+      "method": "unproject raw Z, T_rgb_depth, nearest positive optical Z at rounded RGB pixel",
+      "valid": 62749,
+      "K": [
+        [
+          1080.0,
+          0.0,
+          959.5
+        ],
+        [
+          0.0,
+          1080.0,
+          539.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "T_rgb_depth": [
+        [
+          1,
+          0,
+          0,
+          0.052
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "distortion": {
+        "model": "brown_conrady",
+        "coefficients": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "orbbec_head_depth_in_rgb_m": {
+      "unit": "m",
+      "invalid": "NaN",
+      "frame": "orbbec_head_rgb",
+      "method": "unproject raw Z, T_rgb_depth, nearest positive optical Z at rounded RGB pixel",
+      "valid": 430637,
+      "K": [
+        [
+          596.80965513,
+          0.0,
+          639.5
+        ],
+        [
+          0.0,
+          599.14061365,
+          359.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "T_rgb_depth": [
+        [
+          1,
+          0,
+          0,
+          0.032
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "distortion": {
+        "model": "brown_conrady",
+        "coefficients": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  }
+}

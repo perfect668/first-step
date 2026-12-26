@@ -1,0 +1,33 @@
+{
+  "samples": 129,
+  "command_fk_max_m": 9.396317059863427e-09,
+  "per_stage": {
+    "to_knee": 38,
+    "turn": 39,
+    "place": 52,
+    "spread": 0,
+    "to_foot": 0,
+    "drape": 0
+  },
+  "first": 1440,
+  "last": 3600,
+  "stride": 5,
+  "frames": 433,
+  "source": "12389b6eb38ad4cfd0c11d18e4bbe218b54be198d70acb806deadefe65030db7",
+  "full_raw": true,
+  "camera": {
+    "eye": [
+      0.42,
+      -1.3,
+      1.58
+    ],
+    "target": [
+      0.29,
+      -0.07,
+      0.84
+    ],
+    "fovy_deg": 55
+  },
+  "hz": 120,
+  "frames_sha256": "be539f26ea0cee65f1bb501c66c6e3d84385bbfca53ae3aa4d6112900b223a09"
+}

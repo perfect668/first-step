@@ -1,0 +1,38 @@
+{
+  "version": "orbbec_head-mount-example",
+  "devices": {
+    "orbbec_head": {
+      "mount": {
+        "parent": "Head_link",
+        "T_parent_rgb": [
+          [
+            -0.0692633813916,
+            -0.9170066490336,
+            0.39281215564995,
+            0.090776970144
+          ],
+          [
+            -0.98480716809713,
+            -0.00000146513804,
+            -0.17365149484631,
+            -0.042752320961
+          ],
+          [
+            0.15924015091272,
+            -0.39887191631652,
+            -0.90307461968061,
+            0.070568612396
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "source": "CareSpace carespace/sensors.py controller07 Head_link nominal bracket estimate, then local Rx(-16 deg) Ry(+10 deg) for fixed working aim. Not a measured 335L transform.",
+        "status": "provisional"
+      }
+    }
+  }
+}

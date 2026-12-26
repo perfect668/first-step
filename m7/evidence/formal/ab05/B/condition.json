@@ -1,0 +1,14 @@
+{
+  "scene": {
+    "id": "ab05",
+    "split": "comparison",
+    "x_mm": 3.4542,
+    "y_mm": -12.6975,
+    "yaw_deg": -0.1758,
+    "seed": 1201057444,
+    "source": "stratified"
+  },
+  "group": "B",
+  "model_sha256": "acb66825c628ae98d3915f74966e5abf0d8043a92e7abfcd750c91a4e8627e9f",
+  "source": "6eac024806f8c8685bd067e920141fbc8b7a60b5e87616d988469c7f119e80be"
+}

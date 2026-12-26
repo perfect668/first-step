@@ -1,0 +1,18 @@
+{
+  "name": "C",
+  "shift_mm": 12.1563,
+  "passed": true,
+  "reasons": [],
+  "closed": [
+    [
+      1395,
+      1426
+    ],
+    [
+      1863,
+      1864
+    ]
+  ],
+  "released": 2,
+  "last": 5155
+}

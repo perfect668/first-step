@@ -1,3 +1,17 @@
+# SILR × EnJade · M7 H1 动作网络、MPPI 与双相机
+
+[**双相机四格视频**](./m7/evidence/media/rgbd.mp4)　·　[**三组同步对照**](./m7/evidence/media/ab02.mp4)　·　[失败慢放](./m7/evidence/media/failures.mp4)　·　[全部 18 轮数据](./m7/evidence/results.csv)
+
+[**M7 完整报告**](./m7/README.md)　·　[模型与在线纠偏](./m7/TRAINING.md)　·　[夹爪实际夹入深度](./m7/GRIP.md)　·　[双机数据与换标定](./m7/CAMERAS.md)　·　[复跑与独立核验](./m7/REPRODUCE.md)
+
+6 个新初态全部可配对，原版规则通过 **1/6**，网络直跑 **2/6**，同一网络加入 MPPI 后 **1/6**。在线纠偏使验证通过数从 1/4 增至 3/4。去掉显式被面输入后为 2/4，样本不足以确认被面输入带来稳定收益。双机已采集 92,042 个控制时刻，四路无缺帧。相机没有参与控制，光学和安装参数待实测。
+
+[![六组 H1 掀被与盖回对照](./m7/evidence/comparison.png)](./m7/README.md)
+
+下载 [M7 离线审核包](https://github.com/perfect668/first-step/raw/refs/heads/main/M7_review.zip)，解压后打开 `m7/evidence/index.html`。在本地网页可按物理步定位画面，查看闭合剖面、碰撞时段和 24 Hz 控制回放。要复算数值，可另将[训练记录](https://github.com/perfect668/first-step/raw/refs/heads/main/M7_records.zip)与[正式轨迹摘要](https://github.com/perfect668/first-step/raw/refs/heads/main/M7_traces.zip)解压至同一目录，再运行 `python -B m7/verify7.py`。
+
+---
+
 # SILR × EnJade · M6 H1 掀被与盖回对照
 
 [**标准场景同步视频**](./m6/evidence/media/standard.mp4)　·　[−10 mm 完整抓放](./m6/evidence/media/minus10.mp4)　·　[−20 mm](./m6/evidence/media/minus20.mp4)　·　[+10 mm](./m6/evidence/media/plus10.mp4)　·　[+20 mm 初态超时](./m6/evidence/media/plus20_timeout.png)

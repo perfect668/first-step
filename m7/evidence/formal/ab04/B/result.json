@@ -1,0 +1,20 @@
+{
+  "name": "B",
+  "shift_mm": -8.563,
+  "passed": false,
+  "reasons": [
+    "robot surface intersection"
+  ],
+  "closed": [
+    [
+      1395,
+      1426
+    ],
+    [
+      1864,
+      1865
+    ]
+  ],
+  "released": 2,
+  "last": 5495
+}
