@@ -1,3 +1,13 @@
+# SILR × EnJade · M5 珞石 H1 右臂掀被与盖回
+
+**[完整连续视频 · 31.6 秒](./m5/evidence/media/main.mp4)**　·　[抓空](./m5/evidence/media/miss.mp4)　·　[短提放](./m5/evidence/media/short.mp4)　·　[三组结果](./m5/evidence/results.csv)　·　[实验说明和复跑命令](./m5/README.md)　·　[下载 M5 审核包](https://github.com/perfect668/first-step/raw/refs/heads/main/M5_review.zip)
+
+[![右小腿的初始、掀开和盖回状态](./m5/evidence/media/compare.png)](./m5/evidence/media/main.mp4)
+
+标准场景两次夹取均有效，松爪撤手后右小腿覆盖率从 100.00% 降至 9.03%，再恢复到 100.00%。最大非目标误露为右大腿 5.87%。第二次抓点来自掀开后实际外露的被边。−20 mm 开发检查通过，[+20 mm 初态超时](./m5/evidence/media/timeout.png)。仿真采用局部几何夹持，盖回后仍有局部架空。解压审核包后打开 `m5/evidence/index.html` 可离线定位视频事件和检查逐区数据。
+
+---
+
 # SILR × EnJade · M4 珞石 H1 床边铺被仿真
 
 **[主场景同步视频](./m4/evidence/media/settle.mp4)**　·　**[假人碰撞开关对照](./m4/evidence/media/support.mp4)**　·　[灰白格病号服](./m4/evidence/media/gown.png)　·　[右臂预抓位](./m4/evidence/media/reach.png)　·　[结果和复跑命令](./m4/README.md)　·　[下载 M4 审核包](https://github.com/perfect668/first-step/raw/refs/heads/main/M4_review.zip)

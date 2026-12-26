@@ -1,0 +1,6 @@
+evidence/** -text
+examples/** -text
+*.npz binary
+*.sh text eol=lf
+*.py text eol=lf
+*.cc text eol=lf

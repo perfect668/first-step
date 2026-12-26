@@ -1,0 +1,36 @@
+{
+  "b01": {
+    "file": "/root/gpufree-data/silr-enjade/m5-dev/b01/raw.npz",
+    "sha256": "8df54abae46fe8e916b2353aa02c8fd5eaf093712223fcde0c05aad56b24e05d",
+    "identical_arrays": [
+      "tick",
+      "phase",
+      "j",
+      "gap",
+      "tip",
+      "goal",
+      "count",
+      "pin_error",
+      "ids",
+      "held_xyz",
+      "q",
+      "v"
+    ]
+  },
+  "f20": {
+    "file": "/root/gpufree-data/silr-enjade/m5-dev/f20/raw.npz",
+    "sha256": "62dc1cdbebe8fc8c59f74e5825afaa386c7623de1c527903db5675aa8aeaee24",
+    "identical_arrays": [
+      "tick",
+      "phase",
+      "j",
+      "gap",
+      "tip",
+      "goal",
+      "count",
+      "pin_error",
+      "q",
+      "v"
+    ]
+  }
+}

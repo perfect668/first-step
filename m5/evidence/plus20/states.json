@@ -1,0 +1,19 @@
+{
+  "S0": {
+    "tick": 1440,
+    "window": {
+      "rms_mm_s": 4.202202796936035,
+      "max_mm_s": 69.55741882324219,
+      "rms_extent_mm": 0.8816140294075012,
+      "max_extent_mm": 8.098323822021484
+    },
+    "stable": false,
+    "wait_ticks": 1440,
+    "target": {
+      "total": 9400,
+      "covered": 9400,
+      "fraction": 1.0,
+      "projected_cm2": 376.00000000000006
+    }
+  }
+}

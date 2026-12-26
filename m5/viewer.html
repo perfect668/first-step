@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>M5 · H1 右臂掀被与盖回</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f7f7;color:#18313b;font:16px/1.65 system-ui,"Microsoft YaHei",sans-serif}
+main{max-width:1240px;margin:auto;padding:22px 3% 54px}header,nav,.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}header,.row{justify-content:space-between}
+h1{margin:.3em 0;font-size:clamp(23px,3.5vw,34px)}h2{font-size:21px;margin:30px 0 10px}p{margin:.5em 0 1em}
+a{color:#076963;text-underline-offset:4px}nav a{font-size:14px;margin-left:10px}
+video,img{width:100%;display:block;height:auto;border-radius:8px}video{background:#142c39;aspect-ratio:16/9}
+button{font:inherit;font-size:15px;background:white;border:1px solid #bfd0d4;color:#18313b;padding:6px 14px;border-radius:7px;cursor:pointer}
+button:hover,button[aria-pressed=true]{background:#056e68;color:white;border-color:#056e68}button:focus-visible,a:focus-visible{outline:3px solid #fcba58}
+.clip{margin:8px 0 16px}.card{background:white;padding:14px;border-radius:12px;border:1px solid #dae6e6}
+#jumps, .note{margin-top:12px}.note,small{color:#49616c;font-size:14px}output{font-variant-numeric:tabular-nums;font-size:15px;color:#056e68;font-weight:650}
+table{width:100%;text-align:right;border-collapse:collapse;font-variant-numeric:tabular-nums;white-space:nowrap}td,th{padding:10px 14px;border-bottom:1px solid #e2e9e9}td:first-child,th:first-child,td:last-child,th:last-child{text-align:left}
+.pass{color:#046558}.stop{color:#ad3929}.scroll{overflow:auto}.links{display:flex;gap:18px;flex-wrap:wrap;margin:1em 0}details{margin:16px 0}summary{cursor:pointer;font-weight:bold}
+</style>
+<main>
+<header><h1>H1 右臂掀被与盖回</h1><nav><a href="#score">逐回合结果</a><a href="#states">覆盖叠图</a><a href="#failed">失败样例</a></nav></header>
+<div class="row clip"><nav id="clips"></nav><small>M5　/　EnJade · 120 Hz　/　回放 24 帧每秒</small></div>
+<div class="card">
+<video id="video" controls playsinline preload="metadata" aria-label="同步仿真回放"></video>
+<nav id="jumps" aria-label="定位关键帧"></nav>
+<div class="row note"><output id="read"></output><a id="direct" href="media/main.mp4">直接打开视频</a></div>
+</div>
+<p class="note">点选事件即可暂停到对应画面。时间从 S0 算起。松爪按钮定位到最后一个闭合时刻，下一物理步已解除绑定。俯视图只叠加右小腿的被面投影，蓝色为覆盖，绿色为露出。</p>
+<h2 id="score">固定规则下的三次开发检查</h2>
+<div class="card scroll">
+<table><thead><tr><th>初始 Y 偏移</th><th>有效夹取</th><th>初始覆盖</th><th>掀开落稳</th><th>盖回落稳</th><th>最大误露</th><th>结果</th></tr></thead><tbody id="rows"></tbody></table>
+</div>
+<p class="note">通过要求包括两次有效夹取与释放、撤手后落稳、右小腿覆盖至少 90% → 至多 20% → 至少 90%、四个非目标区误露各不超过 10%、头面无遮盖且无明显穿模。未落稳的初态仅列末帧读数。三次开发检查不能估计泛化成功率。</p>
+<h2 id="states">标准场景的三个时刻</h2>
+<a href="media/compare.png"><img loading="lazy" src="media/compare.png" alt="S0、S1、S2 右小腿近景与俯视覆盖投影"></a>
+<div class="links">
+<a href="media/S0.png">S0 初始</a><a href="media/S1.png">S1 掀开</a><a href="media/S2.png">S2 盖回</a>
+<a href="results.csv">逐回合结果</a><a href="regions.csv">逐区域分子与分母</a><a href="timeline.csv">事件时间表</a><a href="main/events.json">两次抓取记录</a>
+</div>
+<p id="gap"></p>
+<p>夹指与被面采用局部几何夹持。两处材料采样约束同一条线性网格边，松爪后恢复自由。没有模拟夹持力、滑移或机器人对被子的双向动力接触。关节和碰撞检查按物理步进行。</p>
+<h2 id="failed">失败样例</h2>
+<section id="timeout" hidden><a href="media/timeout.png"><img id="diag" loading="lazy" alt="初态没有落稳的材料点与最后半秒的轨迹"></a></section>
+<details open><summary>开发早期的单点抓取</summary>
+<a href="media/early.png"><img loading="lazy" src="media/early.png" alt="1271 号点单点夹持后，松手时被子滑回"></a>
+</details>
+</main>
+<script>
+'use strict'
+const data=/*RESULTS*/null
+const el=id=>document.getElementById(id)
+const video=el('video')
+const labels={main:'标准回合',miss:'抓空测试',short:'短提放',plus20:'偏移 +20 mm',minus20:'偏移 −20 mm'}
+const stages={S0:'初始',S1:'掀开落稳',S2:'盖回落稳',end:'落稳'}
+const pct=n=>n==null?'—':n.toFixed(2)+'%'
+let current
+function button(text,handler){
+ const b=document.createElement('button')
+ b.type='button'
+ b.textContent=text
+ b.onclick=handler
+ return b
+}
+function display(t){
+ const i=Math.min(current.ticks.length-1,Math.max(0,Math.floor(t*24+.0001)))
+ el('read').textContent='物理步 '+current.ticks[i]+'　·　绑定 '+current.bound[i]+' 点　·　右小腿覆盖 '+pct(100*current.counts[i]/current.total)
+}
+function openMovie(key){
+ video.pause()
+ current=data.videos[key]
+ el('direct').href='media/'+key+'.mp4'
+ video.src=el('direct').href
+ for(const b of el('clips').children)b.setAttribute('aria-pressed',String(b.dataset.key===key))
+ el('jumps').replaceChildren()
+ let n=0
+ for(const e of current.labels){
+   if(e.event==='close') n++
+   const mark=e.event==='state'?stages[e.label]:(e.event==='close'?'闭合 ':'松爪 ')+n
+   el('jumps').append(button(mark+' · '+e.seconds.toFixed(2)+' s',()=>{
+     video.pause()
+     video.currentTime=(e.frame_index+.25)/24
+     display(video.currentTime)
+   }))
+ }
+ display(0)
+}
+if(data){
+ for(const key of Object.keys(labels))if(data.videos[key]){
+   const btn=button(labels[key],()=>openMovie(key))
+   btn.dataset.key=key
+   el('clips').append(btn)
+ }
+ video.addEventListener('timeupdate',()=>display(video.currentTime))
+ video.addEventListener('seeked',()=>display(video.currentTime))
+ openMovie('main')
+ for(const r of data.results){
+   const tr=document.createElement('tr')
+   const text=[(r.y_mm>0?'+':'')+r.y_mm+' mm',r.effective_pinches,pct(r.S0_pct)+(r.S0_stable?'':' *'),pct(r.S1_pct),pct(r.S2_pct),pct(r.max_loss_pct),r.passed?'通过':(!r.S0_stable?'* 初态超时':'未通过')]
+   for(const item of text){const td=document.createElement('td');td.textContent=item;tr.append(td)}
+   tr.lastChild.className=r.passed?'pass':'stop'
+   el('rows').append(tr)
+   if(r.case==='plus20'&&!r.S0_stable){el('timeout').hidden=false;el('diag').src='media/timeout.png'}
+ }
+ const s=data.results[0]
+ const gap=k=>[s[k+'_median_mm'],s[k+'_p95_mm']].map(v=>v.toFixed(2)).join(' / ')
+ el('gap').textContent='在已覆盖的右小腿采样点中，最近一层被面的垂直间隙中位数和 P95 从 '+gap('S0')+' mm 变为 '+gap('S2')+' mm。盖回后仍有局部架空。'
+}
+</script>
+</html>

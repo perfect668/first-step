@@ -1,0 +1,114 @@
+RESULTS /root/gpufree-data/silr-enjade/results/m5_20261226T085123Z_9EVjCB
+Trial miss
+S0 1440 1.0 True
+ready 0.0
+lower 1665 [ 0.4183 -0.5048  0.7353]
+approach 1745 [ 0.4183 -0.4272  0.7356]
+align 1785 [ 0.4183 -0.4132  0.7356]
+narrow 1805 [ 0.4183 -0.4136  0.7355]
+close 1815 [] []
+close 1815 [ 0.4183 -0.4134  0.7354]
+lift 1875 [ 0.4183 -0.4134  0.7854]
+hold 1920 [ 0.4183 -0.4134  0.7854]
+open 1930 [ 0.4183 -0.4474  0.7854]
+withdraw 2000 [ 0.4183 -0.5184  0.8034]
+park 2225 [ 0.4298 -0.5475  0.77  ]
+end 2285 1.0 True
+elapsed 13.53
+miss pairs 803 max speed fraction 0.6577
+miss pad 1.6883 0
+miss pillow 3.2 0
+miss rail 2.7569 0
+miss body 2.7722 0
+miss stretch 1.093 [1623 1624] 1.036
+miss S0 coverage/exposure/face 100.0 0.0 0.0 0.0 0.0 0
+miss end coverage/exposure/face 100.0 0.0 0.0 0.0 0.03 0
+{'name': 'miss', 'shift_mm': 0, 'passed': True, 'reasons': [], 'closed': [[]], 'released': 1, 'last': 2285}
+Trial short
+S0 1440 1.0 True
+ready 0.0
+lower 1665 [ 0.5558 -0.4257  0.729 ]
+approach 1745 [ 0.5558 -0.3481  0.7291]
+align 1785 [ 0.5558 -0.334   0.729 ]
+narrow 1805 [ 0.5558 -0.3347  0.7293]
+close 1815 [1395 1426] [[ 1.52616589e-02 -1.05581019e-04 -2.07923999e-04]
+ [-1.52679745e-02  6.02808055e-05 -3.70113162e-04]]
+close 1815 [ 0.5558 -0.3344  0.729 ]
+lift 1875 [ 0.5558 -0.3344  0.779 ]
+hold 1920 [ 0.5558 -0.3344  0.779 ]
+open 1930 [ 0.5558 -0.3684  0.779 ]
+withdraw 2000 [ 0.5558 -0.4394  0.797 ]
+park 2225 [ 0.4298 -0.5475  0.77  ]
+end 2285 1.0 True
+elapsed 13.69
+short pairs 803 max speed fraction 0.6577
+short pad 1.6717 0
+short pillow 3.2 0
+short rail 2.7561 0
+short body 2.7747 0
+short stretch 1.093 [1623 1624] 1.036
+short S0 coverage/exposure/face 100.0 0.0 0.0 0.0 0.0 0
+short end coverage/exposure/face 100.0 0.0 0.0 0.0 0.03 0
+{'name': 'short', 'shift_mm': 0, 'passed': True, 'reasons': [], 'closed': [[1395, 1426]], 'released': 1, 'last': 2285}
+Trial main
+S0 1440 1.0 True
+ready 0.0
+lower 1665 [ 0.5558 -0.4257  0.729 ]
+approach 1745 [ 0.5558 -0.3481  0.7291]
+align 1785 [ 0.5558 -0.334   0.729 ]
+narrow 1805 [ 0.5558 -0.3347  0.7293]
+close 1815 [1395 1426] [[ 1.52616589e-02 -1.05581019e-04 -2.07923999e-04]
+ [-1.52679745e-02  6.02808055e-05 -3.70113162e-04]]
+close 1815 [ 0.5558 -0.3344  0.729 ]
+lift_edge 1970 [ 0.5508 -0.3464  0.864 ]
+clear_rim 2130 [ 0.5198 -0.265   1.045 ]
+to_knee 2320 [ 0.454 -0.086  1.324]
+turn 2515 [0.35  0.135 1.278]
+place 2775 [0.165 0.345 0.994]
+let_go 2815 [0.165 0.345 1.04 ]
+clear_fold 2970 [0.19  0.26  1.119]
+return 3165 [0.31  0.045 1.155]
+withdraw 3335 [ 0.405 -0.16   1.13 ]
+stand_by 3525 [ 0.455 -0.4    1.026]
+S1 3720 0.09031914893617021 True
+reorient 3920 [ 0.4591 -0.1787  1.0654]
+reach_fold 4085 [ 0.4089 -0.0559  0.9782]
+insert 4145 [ 0.3985 -0.0371  0.9611]
+refine 4150 [ 0.3998 -0.0376  0.9585]
+refine 4155 [ 0.3994 -0.0372  0.9589]
+refine 4160 [ 0.4    -0.0373  0.959 ]
+refine 4165 [ 0.4008 -0.0372  0.9597]
+refine 4170 [ 0.4014 -0.0371  0.9598]
+close 4175 [1865 1866] [[ 0.01534442  0.00014257 -0.00048307]
+ [-0.01443827  0.00014451 -0.0005406 ]]
+reclose 4175 [ 0.4018 -0.0374  0.959 ]
+free_fold 4355 [ 0.4518 -0.0624  1.119 ]
+spread 4550 [ 0.595 -0.185  1.111]
+to_foot 4730 [ 0.745 -0.315  0.99 ]
+drape 4735 [ 0.7451 -0.3152  0.9898]
+release 4765 [ 0.7381 -0.3482  1.018 ]
+clear_foot 4865 [ 0.7041 -0.4422  1.041 ]
+park 5160 [ 0.4298 -0.5475  0.77  ]
+S2 5230 1.0 True
+elapsed 33.55
+main pairs 803 max speed fraction 0.6577
+main pad 1.6883 0
+main pillow 3.2 0
+main rail 2.2613 0
+main body 2.3571 0
+main stretch 1.605 [1395 1396] 1.074
+main stretch 1.484 [1866 1867] 1.048
+main S0 coverage/exposure/face 100.0 0.0 0.0 0.0 0.0 0
+main S1 coverage/exposure/face 9.03 0.0 5.87 0.0 0.28 0
+main S2 coverage/exposure/face 100.0 0.0 0.0 0.0 0.38 0
+{'name': 'main', 'shift_mm': 0, 'passed': True, 'reasons': [], 'closed': [[1395, 1426], [1865, 1866]], 'released': 2, 'last': 5230}
+Trial plus20
+Traceback (most recent call last):
+  File "/root/gpufree-data/silr-enjade/first-step/m5/episode.py", line 173, in <module>
+    s = Episode(args.out,args.shift)
+  File "/root/gpufree-data/silr-enjade/first-step/m5/episode.py", line 31, in __init__
+    self.env = e = reset(c,record=True)
+                   ~~~~~^^^^^^^^^^^^^^^
+  File "/root/gpufree-data/silr-enjade/first-step/m4/simulation.py", line 142, in reset
+    raise RuntimeError(("S0 failed to settle",env.check))
+RuntimeError: ('S0 failed to settle', {'rms_mm_s': 4.202202796936035, 'max_mm_s': 69.55741882324219, 'rms_extent_mm': 0.8816140294075012, 'max_extent_mm': 8.098323822021484})
