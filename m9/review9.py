@@ -94,8 +94,11 @@ def render(folder,output,partial=False):
         if 'end_ticks' not in f:continue
         assert all(f['condition']+'/'+f['case']+'/'+g in rows for g in GROUPS)
         files[f['condition']+'/'+f['case']]=dict(name=path.name,slow=(path.parent/(path.stem+'_close.mp4')).exists(),
-            observation=(path.parent/(path.stem+'_observation.mp4')).exists())
+            observation=(path.parent/(path.stem+'_observation.mp4')).exists(),
+            reclose=(path.parent/(path.stem+'_reclose.mp4')).exists(),
+            edge=(path.parent/(path.stem+'_edge.mp4')).exists())
     data=dict(stats=stats,placement=placements,files=files,partial=partial,phase=phase,rows=rows,effects=effects,
+        alignment=(folder/'alignment.png').exists(),contact=('normal/m9_10' in files and (folder/'contact/section.jpg').exists()),
         outcomes={'/'.join([r['test'],r['key'],r['pair']]):[r['outcome'],r['neither_net']] for r in pairs})
     raw=json.dumps(data,ensure_ascii=False,separators=(',',':'),allow_nan=False).replace('<',r'\u003c')
     template=(HERE/'review9.template.html').read_text(encoding='utf8')

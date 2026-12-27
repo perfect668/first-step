@@ -84,6 +84,8 @@ def run(is_test=False):
     assert frozen()==sha(Z/'evidence/freeze.json')
     from bundle9 import release
     with lock(Z/'locks/bundle.lock'):release(target,is_test)
+    from alignment9 import run as compare_grips
+    compare_grips(target,is_test,True)
     films=media(target)
     print('FILMS',films,flush=True)
     from verify9 import verify

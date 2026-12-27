@@ -345,6 +345,8 @@ def verify(folder,partial,server):
     bank={}
     from gates9 import gates
     gates(folder)
+    from alignment9 import run as compare_grips
+    compare_grips(folder,partial)
     received=[]
     err=totalcmd=totalimg=totalframes=0
     if not partial:assert set(cameras)==set(episodes) and len(episodes)==160
@@ -447,6 +449,36 @@ def verify(folder,partial,server):
             assert int(meta['nb_frames'])==1+(item['last']-item['first'])//item['stride']
             for g,src in zip(GROUPS,item['source']):
                 assert src==files[item['condition']+'/'+item['case']+'/'+g+'/frames.npz']['sha256']
+        elif item.get('paired_push'):
+            assert len(item['source'])==2
+            a,b=[t+'/'+item['case']+'/'+item['group'] for t in TESTS]
+            for name,source in zip((a,b),item['source']):
+                assert set(source)=={'q120.zst','motion.npz','push.json','complete.json'}
+                for k,v in source.items():assert files[name+'/'+k]['sha256']==v
+            n=int(meta['nb_frames'])
+            assert n==item['last']-item['first']+1 and (item['step_hz'],item['display_hz'])==(120,24)
+            push=bank[b]['push']
+            assert item['sites']==push['spec']['ids'] and push['complete']
+            loc=np.asarray(item['positions_m'])
+            assert loc.shape==(2,n,len(item['sites']),3)
+            delta=(loc[1]-loc[0])*1000
+            offset=item['origin']-item['first']
+            assert np.all(delta[:offset+1]==0.)
+            avg=np.linalg.norm(delta,axis=2).mean(axis=1)
+            height=delta[:,:,2].mean(axis=1)
+            assert np.allclose(avg,item['mean_separation_mm'],atol=2.e-5)
+            assert np.allclose(height,item['vertical_mm'],atol=2.e-5)
+            for log in push['trace']:
+                j=log['tick']-item['first']
+                close(item['load_N'][j],sum(log['load_N']))
+                close(item['surface_travel_mm'][j],log['stroke']*1000.)
+            with zipfile.ZipFile(folder/'witness.zip') as data:
+                rel='impact/'+item['case']+'_'+item['group']+'.npz'
+                with np.load(io.BytesIO(data.read(rel)),allow_pickle=False) as seq:
+                    cut=slice(0,n-offset)
+                    assert np.array_equal(np.arange(item['origin'],item['last']+1),seq['tick'][cut])
+                    assert np.allclose(seq['patch'][cut],avg[offset:],atol=2.e-5)
+                    assert np.allclose(seq['axial'][cut],height[offset:],atol=2.e-5)
         elif 'matched_crop' in item:
             rel='/'.join((item['condition'],item['case'],item['group']))
             v={int(a['tick']):a for a in timeline[rel]}
@@ -456,6 +488,30 @@ def verify(folder,partial,server):
             assert item['ticks']==[int(a['tick']) for a in actions[rel]]
             for k,values in zip(('truth_count','used_count','raw_count'),item['coverage_pct']):
                 for t,val in zip(item['ticks'],values):close(int(v[t][k])/94,val)
+        elif 'reclose' in item:
+            assert int(meta['nb_frames'])==item['last']-item['first']+1
+            assert item['step_hz']==120 and item['display_hz']==24
+            assert [s['g'] for s in item['jaw']]==['C','D']
+            for s in item['jaw']:
+                rel='normal/'+item['case']+'/'+s['g']
+                for k,h in s['files'].items():assert h==files[rel+'/'+k]['sha256']
+                r=grasps[rel][1]
+                assert int(r['close_tick'])==item['reclose']
+                assert [int(r['edge']),int(r['next'])]==s['ids']
+                assert bank[rel]['closes'][1]['ids']==s['actual']
+                assert bank[rel]['estimated_closes'][1]['ids']==s['claim']
+                a,b=[np.asarray(s[k]) for k in ('real','used')]
+                close(float(np.linalg.norm((a-b).mean(axis=0))),r['close_mid_mm'],1.e-5)
+                for prefix,m in [('true',a),('est',b)]:
+                    u,v=m
+                    close(r[prefix+'_span_mm'],abs(v[0]-u[0]),1.e-5)
+                    spans=int(min(u[0],v[0])<=-8 and max(u[0],v[0])>=8)
+                    assert spans==int(r[prefix+'_spans'])
+                    if spans:
+                        for x,sign in ((-8,'minus'),(8,'plus')):
+                            vals=u+(v-u)*(x-u[0])/(v[0]-u[0])
+                            close(vals[1],r[prefix+'_depth_'+sign+'_mm'],1.e-5)
+                            close(vals[2],r[prefix+'_y_'+sign+'_mm'],1.e-5)
         elif 'close' in item:
             assert int(meta['nb_frames'])==item['last']-item['first']+1
             assert item['source_hz']==120 and item['display_hz']==24

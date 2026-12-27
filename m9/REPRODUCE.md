@@ -8,6 +8,8 @@
 python -B m9/integrity9.py
 python -B m9/summary9.py
 python -B m9/verify9.py
+python -B m9/alignment9.py
+python -B m9/contact9.py m9/evidence/contact
 python -B m9/report9.py
 python -B m9/review9.py
 ```
@@ -16,6 +18,8 @@ python -B m9/review9.py
 
 - [summary9.py](summary9.py) 从 CSV 重算分组、配对、误判矩阵、动作、时延、下一步误差和受扰差值摘要，逐项与存档比较。加 `--json` 可输出全部数字。
 - [verify9.py](verify9.py) 从 `witness.zip` 内各回合保存的原始完成收据、位掩码、61 步落稳统计量、抓放事件、碰撞与限位记录复核原评分。还重算 M7 前向输出、噪声、8 条候选的全局权重、回退与真正的下发指令，再检查提前松手、每步观测、视频来源和施扰时间序列。不同 NumPy 与 BLAS 允许很小的前向舍入误差。视觉图像和物理碰撞的完整重算需要服务器原始数据。
+- [alignment9.py](alignment9.py) 在同一初态的甲乙和丙丁内分别核对两个首抓记录，重算最浅点、最深点、法向偏移和余量。只有重新出图时才需 Pillow 及中文字体。命令行加 `--build` 会将图和表写回指定目录。复画请指定证据目录的副本。
+- [contact9.py](contact9.py) 给出目录时，按夹口坐标复求三角形相交线段，核对剖面与床坐标。无参数时在原服务器从 m9_10 乙组的逐步几何记录提取，再用 [section9.py](section9.py) 作图。
 - [review9.py](review9.py) 从同一套数据生成本地页面。右小腿覆盖率来自 9,400 条投影射线，观测时刻以外不补估计。每相邻两帧为 5 个物理步，即 1/24 秒仿真时间。视频中状态角标表示**最近到达**的检查点，覆盖数字随执行轨迹变化。各组先结束的保持末帧。多组时长要按相同物理时钟比较。
 
 ## 一次性运行与服务器目录
@@ -92,6 +96,9 @@ cd /root/gpufree-data/silr-enjade
 source first-step/m9/env9.sh
 python "$N/film9.py" normal/m9_00 --workers 4
 python "$N/film9.py" normal/m9_03 --workers 4
+python "$N/film9.py" normal/m9_10 --workers 4
+python "$N/film9.py" normal/m9_17 --workers 4
+python "$N/reclose9.py" --workers 2
 python "$N/slow9.py" normal/m9_00 --groups AC --workers 4
 python "$N/perception9.py" --workers 3
 ```

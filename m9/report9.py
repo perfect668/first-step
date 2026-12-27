@@ -141,6 +141,23 @@ def inspect(s,a,eps,observed,cmd,grips):
          n(r['S2_pct']),{'0':'否','1':'是','':'—'}[r['S2_safe']]] for r in affected))
     s.add('检查按物理步去重。提前松手需同时满足 x > 690 mm 与覆盖率 ≥ 98.7%。真值首次只在实际存在的观测窗口中回查，提前松手后不假设未来。松手步记录开始张开的命令时刻，下一物理步起解除约束。最终 S2 覆盖线为 90%。')
 
+def alignment(s,folder,t):
+    if not (folder/'alignment.csv').exists():return
+    pairs=[r for r in readrows(folder/'alignment.csv') if r['test']==t]
+    if not pairs:return
+    s.add('### 首抓时夹口内的两处样点')
+    rows=[]
+    for label,kind in [('甲乙实际','truth'),('丙丁估计','estimate'),('丙丁实际','observed')]:
+        x=[r for r in pairs if r[kind+'_margin_mm']!='']
+        count=lambda k:sum(int(r[kind+'_'+k]) for r in x)
+        values=lambda k:[float(r[kind+'_'+k]) for r in x]
+        rows.append([label,rate(len(x),len(pairs)),*[count(k) for k in ('too_shallow','too_deep','off_axis')],
+                     sum(int(r[kind+'_off_axis'])*int(r[kind+'_too_shallow']) for r in x),
+                     *[n(distribution(values(k))['median'],3) for k in ('shallow_mm','deep_mm','off_mm','margin_mm')]])
+    s.table(['读取位置','两点均可测','浅于入口','深于上限','法向越界','过浅且越界','最浅点 mm','最深点 mm','法向最大偏移 mm','余量 mm'],rows)
+    s.add('甲乙、丙丁分别逐项比对首抓记录，每个初态每种感知只计一次。检查所选材料边在夹口横向 ±8 mm 的两个样点。后四列为中位数。余量取到入口、深度上限和两侧法向边界距离的最小值。负值代表至少一个条件不满足。实际绑定还要查遮挡、歧义和单点退路。[逐初态余量](evidence/alignment.csv)。')
+    if t=='normal':s.add('![视觉估计与真实被边相对夹口的位置](evidence/alignment.png)')
+
 def rulebook(s,eps,states,contacts):
     s.add('### 独立验收项')
     bad=sorted({e['key'] for e in eps if e['S0_stable']=='0'})
@@ -239,6 +256,7 @@ def generate(folder,output,partial=False):
         s.add('## '+TEST[t])
         paired(s,stats[t],e,pairs,t)
         inspect(s,stats[t],e,sub(observed),sub(cmd),sub(grips))
+        alignment(s,folder,t)
         rulebook(s,e,sub(states),sub(contacts))
         times(s,stats[t],e)
     if 'impact' in stats:disturbance(s,folder,stats)

@@ -106,6 +106,9 @@ tr:hover td{background:#f5faf9}
 .signal{background:#e8f4f0;color:#006151;font-weight:650}
 .lost{background:#fff0e8;color:#9b3b25;font-weight:650}
 .more{font-size:14px;cursor:pointer;padding:7px 0;font-weight:650}
+.study img{display:block;width:100%;height:auto;margin:8px auto 14px}
+.study button{font-size:14px}
+.study p{margin:6px 0 12px}
 .meta{font-size:13px;line-height:1.5;color:var(--muted)}
 .fm{font-family:Consolas,"Cascadia Mono",monospace}
 [hidden]{display:none!important}
@@ -145,7 +148,7 @@ th,td{padding:8px 10px}.links{padding:9px 12px}.time{padding:10px}.time input{fl
 <div class="card tight" id="movieCard">
 <div class="row head"><h2>同初态连续回放</h2><select id="film" aria-label="选择已导出视频"></select></div>
 <div class="movie"><video id="video" controls playsinline preload="metadata" aria-label="同一初态的甲乙丙丁执行仿真"></video></div>
-<div class="links"><a id="openVideo" target="_blank" rel="noopener">打开原片</a><a id="slow" target="_blank" rel="noopener">首抓 5 倍慢放</a><a id="vision" target="_blank" rel="noopener">夹空后的视觉估计</a><span>24 帧/秒 · 先结束的组保留末帧</span></div>
+<div class="links"><a id="openVideo" target="_blank" rel="noopener">打开原片</a><a id="slow" target="_blank" rel="noopener">首抓 5 倍慢放</a><a id="vision" target="_blank" rel="noopener">夹空后的视觉估计</a><a id="reclose" hidden target="_blank" rel="noopener">丙丁重抓 5 倍慢放</a><a id="edge" hidden target="_blank" rel="noopener">同组受扰与无扰慢放</a><span>24 帧/秒 · 先结束的组保留末帧</span></div>
 </div>
 <aside class="rows">
 <div class="card">
@@ -198,6 +201,15 @@ th,td{padding:8px 10px}.links{padding:9px 12px}.time{padding:10px}.time input{fl
 <div class="row"><h2 id="setTitle">全组统计</h2><span class="cut">每组独立计数</span></div>
 <div class="card rows push">
 <div><h3>从空爪到最终验收</h3><div class="twrap" id="stageTable"></div><p class="note">阶段列为通过数 / 到达数。整轮始终用该组全部已完成回合作分母。目标覆盖 S0 ≥ 90%、S1 ≤ 20%、S2 ≥ 90%。状态合格还需落稳、头面未盖以及各保护区新增误露 ≤ 10%。整轮另查抓放、相交与运动限制。</p></div>
+<details class="study" hidden id="alignmentStudy"><summary class="more">首抓的两处样点在哪里？　正常组</summary>
+<p>浅绿底标出每项允许的范围。看同一行的绿圈和红点，可以比较视觉估计与执行世界的差别。<a target="_blank" rel="noopener" href="evidence/alignment.csv">逐初态数据</a></p>
+<a target="_blank" rel="noopener" href="evidence/alignment.png"><img alt="首抓闭合时的夹入深度及法向偏移" loading="lazy" data-photo="evidence/alignment.png"></a>
+</details>
+<details class="study" hidden id="intersectionStudy"><summary class="more">被子盖好了，为什么仍然失败？　正常组 10 · 乙</summary>
+<p>三次覆盖与落稳都合格。重抓插入时夹指和被面相交 9 步，盖回后松手时另有 2 步相交。松手时的相交落在两个 24 Hz 视频帧之间，剖面取自 120 Hz 物理记录。<a target="_blank" rel="noopener" href="evidence/contact/contact.csv">11 步数据</a></p>
+<button id="jumpContact" type="button">看第 5385 步的插入位置</button>
+<a target="_blank" rel="noopener" href="evidence/contact/section.jpg"><img alt="插入和盖回松手时夹指与被面的相交截面" loading="lazy" data-photo="evidence/contact/section.jpg"></a>
+</details>
 <div><h3>动作网络与推演</h3><div class="twrap" id="active"></div><p class="note">接管按实际网络调用统计，含空爪误判后的调用。修正计入实际下发且改变网络原指令的步。回退为改用网络原动作，拒绝下发另计。</p></div>
 <div><h3>墙钟耗时</h3><div class="twrap" id="timing"></div><p class="note">每格为中位数 / P95，单位 ms。前两列取实际观测，其余取相应控制步。各项可能嵌套。24 Hz 是仿真控制频率，实时预算为每步 41.7 ms。</p></div>
 <div hidden id="pushSection"><h3>受扰与无扰的同组差异</h3><div class="twrap" id="pushTable"></div><div class="twrap" id="pushDetail"></div>
@@ -367,6 +379,12 @@ function setMovie(j){
    $('openVideo').href=$v.src;
    $('slow').hidden=!f.slow;
    $('vision').hidden=!f.observation;
+   $('reclose').hidden=!f.reclose;
+   if(f.reclose)$('reclose').href='evidence/media/'+f.name.replace('.mp4','_reclose.mp4');
+   else $('reclose').removeAttribute('href');
+   $('edge').hidden=!f.edge;
+   if(f.edge)$('edge').href='evidence/media/'+f.name.replace('.mp4','_edge.mp4');
+   else $('edge').removeAttribute('href');
    $('vision').href='evidence/media/'+f.name.replace('.mp4','_observation.mp4');
    $('slow').href='evidence/media/'+f.name.replace('.mp4','_close.mp4');
    $('problem').hidden=true;
@@ -445,5 +463,16 @@ if($v.requestVideoFrameCallback){
  function draw(_,f){if(filmKey===join())go(Math.round(f.mediaTime*24));$v.requestVideoFrameCallback(draw);}
  $v.requestVideoFrameCallback(draw);
 }
+for (const [id,ok] of [['alignmentStudy',D.alignment],['intersectionStudy',D.contact]]) {
+  const pane=$(id),img=pane.querySelector('img');
+  pane.hidden=!ok;
+  if(ok)img.src=img.dataset.photo;
+}
+$('jumpContact').onclick=()=>{
+ $v.pause();
+ setTest('normal','m9_10');
+ go((5385-1440)/5,true,true);
+ $v.scrollIntoView({block:'center'});
+};
 setTest('normal','m9_00');
 </script></body></html>
