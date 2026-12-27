@@ -1,7 +1,7 @@
 """Generate the formal result tables without touching trajectories or training data."""
 from collections import Counter,defaultdict
 from pathlib import Path
-import argparse,hashlib,json,math
+import argparse,hashlib,json,math,zipfile
 from summary9 import HERE,readrows,summary,TESTS,GROUPS,PAIRS,COLS,distribution
 
 CN=dict(zip(GROUPS,'甲乙丙丁'))
@@ -169,6 +169,41 @@ def inspect(s,a,eps,observed,cmd,grips):
          n(r['S2_pct']),{'0':'否','1':'是','':'—'}[r['S2_safe']]] for r in affected))
     s.add('检查按物理步去重。提前松手需同时满足 x > 690 mm 与覆盖率 ≥ 98.7%。真值首次只在实际存在的观测窗口中回查，提前松手后不假设未来。松手步记录开始张开的命令时刻，下一物理步起解除约束。最终 S2 覆盖线为 90%。')
 
+def pinch_modes(s,folder,t,grips):
+    selected=[r for r in grips if r['test']==t and r.get('actual','')!='']
+    items=[];special=[];stats=[]
+    with zipfile.ZipFile(folder/'witness.zip') as bank:
+        for r in selected:
+            rel='/'.join([r[k] for k in ('test','key','group')])
+            proof=json.loads(bank.read(rel+'/witness.json'))
+            i=int(r['grasp'])-1
+            hit=proof['closes'][i]
+            est=proof['estimated_closes'][i]
+            assert hit['method']==r['true_method'] and est['method']==r['est_method']
+            assert ' '.join(map(str,hit['ids']))==r['true_ids'] and ' '.join(map(str,est['ids']))==r['est_ids']
+            values=[-1000*p[2] for p in hit['samples_m']]
+            actual=hit['method']
+            if actual=='vertex':
+                assert len(values)==1
+                special.append([name(r),i+1,r['close_tick'],r['true_ids'],n(values[0],3),
+                    n(hit['samples_m'][0][1]*1000,3),r['est_ids'] or '空','边' if est['method']=='linear_edge' else '点' if est['ids'] else '空'])
+            if actual=='linear_edge':
+                assert len(values)==2
+                assert abs(abs(hit['samples_m'][0][0]-hit['samples_m'][1][0])-.016)<1.e-8
+            items.append((r['group'],i,actual,est['method'],
+                     hit['ids']!=est['ids'] and bool(hit['ids']) and bool(est['ids']),min(values) if len(values)==2 else None))
+    for g in GROUPS:
+        for i in (0,1):
+            use=[r for r in items if r[0]==g and r[1]==i]
+            if not use:continue
+            stats.append([arm(g),i+1,len(use),*[sum(r[2]==mode for r in use) for mode in ('linear_edge','vertex','empty')],
+                sum(r[2]=='vertex' and r[3]=='linear_edge' for r in use),sum(r[4] for r in use),summarize([r[5] for r in use],3)])
+    s.add('### 夹口内的实际约束')
+    s.table(['组别','第几抓','闭合','双点边抓','单顶点','空爪','单点估作双点','均判有但材料点不同','双点中较浅值 mm'],stats)
+    s.add('按真实闭合事件计数。双点在同一条材料边上横向相距 16 mm，最后一列给两点较浅值的中位数 / P95。单顶点按原有退路计为抓住。几何绑定没有测量摩擦、真实夹力或织物强度，无法推断抗滑脱或破损风险。')
+    if special:
+        s.table(['实际单点回合','第几抓','物理步','材料点','夹入深度 mm','法向偏移 mm','估计点','估计方式'],special)
+
 def alignment(s,folder,t):
     if not (folder/'alignment.csv').exists():return
     pairs=[r for r in readrows(folder/'alignment.csv') if r['test']==t]
@@ -284,6 +319,7 @@ def generate(folder,output,partial=False):
         s.add('## '+TEST[t])
         paired(s,stats[t],e,pairs,t)
         inspect(s,stats[t],e,sub(observed),sub(cmd),sub(grips))
+        pinch_modes(s,folder,t,grips)
         alignment(s,folder,t)
         rulebook(s,e,sub(states),sub(contacts))
         times(s,stats[t],e)
