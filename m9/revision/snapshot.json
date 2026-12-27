@@ -1,9 +1,9 @@
 {
-  "now": "2026-12-28T05:28:01+08:00",
+  "now": "2026-12-28T06:04:58+08:00",
   "issues": [],
   "state": "active",
-  "running": "supplement/s92_0040/stock",
-  "batches": 11,
+  "running": "supplement/s92_0060/fit",
+  "batches": 16,
   "debt": {
     "development": {
       "unmeasured": [],
@@ -15,25 +15,24 @@
       "unmeasured": [],
       "incomplete": [],
       "pending": [
-        "supplement/s92_0040/fit",
-        "supplement/s92_0041/stock",
-        "supplement/s92_0041/fit",
-        "supplement/s92_0042/stock",
-        "supplement/s92_0042/fit",
-        "supplement/s92_0043/stock",
-        "supplement/s92_0043/fit"
+        "supplement/s92_0061/stock",
+        "supplement/s92_0061/fit",
+        "supplement/s92_0062/stock",
+        "supplement/s92_0062/fit",
+        "supplement/s92_0063/stock",
+        "supplement/s92_0063/fit"
       ],
       "active": [
-        "supplement/s92_0040/stock"
+        "supplement/s92_0060/fit"
       ]
     }
   },
   "deadline": "2026-12-28T08:00:00+08:00",
   "seal": "f7c43e52be245b25ea531527ddbb9712fcf12930eff48e17dd073c6b3e0bdef9",
   "capacity": {
-    "sample": 94,
-    "mean_s": 56.92,
-    "median_s": 68.15,
+    "sample": 135,
+    "mean_s": 55.49,
+    "median_s": 68.05,
     "bound_s": 198
   },
   "verified_all_server_bytes": false,

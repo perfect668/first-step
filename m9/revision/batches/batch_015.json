@@ -1,0 +1,44 @@
+{
+  "index": 15,
+  "start": "2026-12-28T06:04:35+08:00",
+  "epoch": 1798409075.6992772,
+  "rows": [
+    {
+      "id": "s92_0060",
+      "split": "supplement_M92",
+      "x_mm": 7.609,
+      "y_mm": -5.7277,
+      "yaw_deg": -0.2451,
+      "seed": 994058972,
+      "source": "stratified"
+    },
+    {
+      "id": "s92_0061",
+      "split": "supplement_M92",
+      "x_mm": -4.8932,
+      "y_mm": 8.0373,
+      "yaw_deg": 0.1104,
+      "seed": 2017863306,
+      "source": "stratified"
+    },
+    {
+      "id": "s92_0062",
+      "split": "supplement_M92",
+      "x_mm": 1.6439,
+      "y_mm": -0.2424,
+      "yaw_deg": 0.5404,
+      "seed": 634822810,
+      "source": "stratified"
+    },
+    {
+      "id": "s92_0063",
+      "split": "supplement_M92",
+      "x_mm": 2.8044,
+      "y_mm": -3.6747,
+      "yaw_deg": 0.0427,
+      "seed": 2068689640,
+      "source": "stratified"
+    }
+  ],
+  "stream": "8b26d23e82a1d7a8333a73a3eb6d834b977d93d15261ade724b9d904e4e3d8e7"
+}
