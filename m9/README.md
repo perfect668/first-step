@@ -12,6 +12,8 @@
 
 ## 先看结果
 
+[离线晨报与 11 段录像](morning.html) · [开发与新增初态配对](revision/pairs.csv) · [首抓定位对照](revision/RESULTS.md)
+
 [正常组四组同屏](evidence/media/m9_00.mp4) · [视觉组真正抓住的一轮](evidence/media/m9_17.mp4) · [重抓慢放](evidence/media/m9_17_reclose.mp4) · [受扰组四组同屏](evidence/media/disturb_m9_17.mp4) · [逐步复盘页](review.html) · [完整结果](RESULTS.md)
 
 [逐回合 CSV](evidence/episodes.csv) · [逐初态配对](evidence/pairs.csv) · [施扰前后配对](evidence/impact.csv) · [10 份录像及其来源](evidence/media) · [封存凭据](completed_m9.json)

@@ -1,2 +1,3 @@
 batch,complete,pairs,physical_fail,stock_first,fit_first,first_gain,first_loss,first_both_pass,first_both_fail,stock_passed,fit_passed,passed_gain,passed_loss,passed_both_pass,passed_both_fail
-1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+1,8,4,8,0,1,1,0,0,3,0,0,0,0,0,4
+2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
