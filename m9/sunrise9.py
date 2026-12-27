@@ -96,7 +96,13 @@ def paired(v,rr,pp):
             ds=[p['delta_'+name] for p in have]
             metrics[name]=dict(n=len(ds),delta=median(ds),lower=sum(a<0 for a in ds),higher=sum(a>0 for a in ds),
                       **{m:median(float(p[m+'_'+name]) for p in have) for m in MODES})
-        summaries[c]=dict(pairs=len(work),counts=totals,matched=outcomes,geometry=metrics,
+        calls={m:{name:sum(int(p[m+'_'+name]) for p in matched)
+                      for name in ('network','network_held')} for m in MODES}
+        for m in MODES:
+            assert calls[m]['network_held']<=calls[m]['network']
+            if v[c]['by_mode'][m]['n']==len(work):
+                for k,num in calls[m].items():assert v[c]['by_mode'][m][k]==num
+        summaries[c]=dict(pairs=len(work),counts=totals,matched=outcomes,geometry=metrics,network=calls,
                            same_edge=sum(p['stock_pinch_edge']==p['fit_pinch_edge']!='' for p in matched))
     return items,summaries
 
@@ -247,12 +253,19 @@ def report(base,s,v,stages,main,branches,stats,events,tables):
     assert int(loss['stock_first_hit'])==5076 and int(loss['fit_first_hit'])==1814
     fall=next(x for x in csvrows(base/'revision/episodes.csv') if x['key']=='s92_0009' and x['mode']=='fit')
     assert fall['S1_stable']=='0' and fall['S1_target']=='1'
+    depth=extra['geometry']['pinch_true_shallow_mm']
+    def net(m):
+        z=extra['network'][m]
+        total=z['network'];held=z['network_held']
+        return f"{held}/{total}（{held/total:.1%}）" if total else '未调用'
     part3=['## 单项改动只影响第一次抓取的局部定位',
        '以丙组为基准，沿被边和相邻内侧各取 6 个材料点，分别拟合局部直线。仅在首抓选边和跟踪时启用。夹持判断、执行几何、动作网络、重抓、评分和预算都不变。7 个旧初态完成后锁定改版，再按原铺放分布预生成新初态。所有后续批次用同一开关，均从空爪开始。',
        grid(counts),
        '误报表示实际夹空却判断夹住，漏报表示实际夹住却判断夹空。相交列只作事后诊断。先统计真实夹住且判断正确，再分别要求直到闭合或整条轨迹都没有记录到相交。原验收规则不变。',
        grid(geom),
        '各格为原版与拟合版中位数，只用该指标两边都有记录的配对。法向是跟踪角误差，后面三列取闭合时所选被边两个采样位置的真实几何。最浅夹入为负表示有样点在夹口外。法向偏移需在 ±2 mm 内，夹入深度需在 0 至 12 mm 内，还需满足跨度与遮挡等条件。',
+       f"新初态里，可以在两条轨迹上同时测量夹入深度的有 {depth['n']} 对。其中 {depth['higher']} 对最浅样点进入更深，{depth['lower']} 对更浅。先逐对相减再取中位数，变化为 {depth['delta']:+.3f} mm。最浅值仍为负的，原版有 {b['shallow']} 次，改版有 {a['shallow']} 次。这些数据用于解释首抓结果，没有改变评分标准。",
+       f"对照真实夹持看网络调用次数，原版实际持被时调用占 {net('stock')}，拟合版占 {net('fit')}。这里的分母为网络调用步数，包括未下发的请求。每条轨迹的步数不同，不能将这个比例当作回合成功率。",
        f"新初态有 {extra['same_edge']}/{n} 对选中相同首抓边段。首抓新增 {ids(pairs['first']['gain'])}，失去 {ids(pairs['first']['loss'])}。整轮救回 {ids(pairs['passed']['gain'])}，变差 {ids(pairs['passed']['loss'])}。",
        '**看第一对出现首抓改善的初态。** [s92_0003 慢放](diagnosis/media/s92_0003.mp4) 中原版法向偏离 2.21 mm，改版 1.51 mm。两组闭合前都已相交，改版实际夹住后将右小腿覆盖降到 19.49%。重抓时一个样点仍在夹口外 5.34 mm，另一个偏离 10.71 mm。视觉把空爪判成夹住，S2 覆盖只回到 25.64%。',
        f"**也有阶段退步。** 新初态的 S1 合格新增 {ids(pairs['s1']['gain'])}，失去 {ids(pairs['s1']['loss'])}。例如 `s92_0009` 两版都夹住了，但改版首次相交从第 5076 步提前至第 1814 步，掀开后覆盖降到 {float(fall['S1_pct']):.2f}%，仍因未及时落稳失去 S1 合格。两版都没有通过整轮。",
