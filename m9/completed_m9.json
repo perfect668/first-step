@@ -1,0 +1,31 @@
+{
+  "status": "verified",
+  "time": "2026-12-28T03:41:40+08:00",
+  "seal": "ac867b73ecebcbebabdec4304766865af8f8426f41db98e558e82144a4dbdf81",
+  "tables": {
+    "name": "tables_m9.tgz",
+    "bytes": 37936423,
+    "sha256": "2ddb78309462b9d4239dff91b3a0fb028888d5a646bb1f069fe4262c4ec9b5bd"
+  },
+  "media": [
+    "disturb_m9_00.mp4",
+    "disturb_m9_00_edge.mp4",
+    "disturb_m9_17.mp4",
+    "m9_00.mp4",
+    "m9_00_close.mp4",
+    "m9_00_observation.mp4",
+    "m9_03.mp4",
+    "m9_10.mp4",
+    "m9_17.mp4",
+    "m9_17_reclose.mp4"
+  ],
+  "integrity": {
+    "files": 157,
+    "bytes": 148520093,
+    "sha256": "8948f21651680a60e277319af5f4f77102998b67a183c3b8024c2232aa787390"
+  },
+  "report": "d5f3d52b8a03ff7e7adb2ff979c2d2b4f51fa436ed81569e707bdd83f6e75c36",
+  "review": "bc5a6dcf40fa92204490cf02b8aca0ecd0384d3f45b0fb40aa83389ac6cd58ef",
+  "episodes": 160,
+  "summaries": "4dab5ad73d366289990e5f9088f443ad797adafb53cc451e1a7672dc7d314c85"
+}

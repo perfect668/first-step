@@ -1,0 +1,35 @@
+{
+  "root": "/root/gpufree-data/silr-enjade/results/m9_20261227T1439Z",
+  "entries": 12420,
+  "inputs": {
+    "weights": {
+      "path": "/root/gpufree-data/silr-enjade/results/m8_20261227T0544Z/weights/visual.pt",
+      "bytes": 16573479,
+      "sha256": "aca05f6e3bf656cf56ef7faa3518d48720275a9f69ce53ab89bd74340ff405f6"
+    },
+    "dino": {
+      "path": "/root/gpufree-data/silr-enjade/results/m8_20261227T0544Z/weights/dinov2_vits14_pretrain.pth",
+      "bytes": 88283115,
+      "sha256": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9"
+    },
+    "policy": {
+      "path": "/root/gpufree-data/silr-enjade/first-step/m7/models/online.npz",
+      "bytes": 1058537,
+      "sha256": "acb66825c628ae98d3915f74966e5abf0d8043a92e7abfcd750c91a4e8627e9f"
+    },
+    "calibration": {
+      "path": "/root/gpufree-data/silr-enjade/results/m8_20261227T0544Z/calibration.json",
+      "bytes": 1021,
+      "sha256": "8f6fbe8e7fbe829cb6c54f9ba1d450c1f98cc68344d516385ae8f4fed0337305"
+    }
+  },
+  "stored_rgbd_blocks": 714,
+  "libraries": {
+    "/root/gpufree-data/silr-enjade/results/m9_20261227T1439Z/lib/separate9.so": "297614f4ad917d673c109f4f938a042f6f928bed55b9233df3727b82d730cf81",
+    "/root/gpufree-data/silr-enjade/results/m7_20261226T1444Z/lib/depth.so": "ba68973a606ffb969103d693e1105303865ef3e6be02b27fefc677cb7460bd65",
+    "/root/gpufree-data/silr-enjade/results/m7_20261226T1444Z/lib/intersect.so": "d0ec5687d222b4f965f8c9bc06fe9ad8231998c5db6c687b845cc677d7925c49",
+    "/root/gpufree-data/silr-enjade/results/m7_20261226T1444Z/lib/vertical.so": "ef1114fef8136994d7ea6259b5b9a5900b530aabbbd8d288369b3b11aa89258c"
+  },
+  "server_files_sha": "75963a491118104f7821ebbea7fa04e20c27dd5ec8748a16c3eb56b2404501bf",
+  "receipt": "per-file SHA-256, relative to root"
+}
