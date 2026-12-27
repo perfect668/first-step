@@ -101,6 +101,10 @@ python "$N/film9.py" normal/m9_17 --workers 4
 python "$N/reclose9.py" --workers 2
 python "$N/slow9.py" normal/m9_00 --groups AC --workers 4
 python "$N/perception9.py" --workers 3
+python "$N/film9.py" disturb/m9_00 --workers 4
+python "$N/pushview9.py" --workers 4
 ```
+
+后两条生成受扰影片，存放在 `$Z/media/disturb`。正式导出时为该目录的文件添加 `disturb_` 前缀。重抓慢放的第一次离线渲染触及时间上限，已校验前 198 帧并接续剩余 85 帧。两段按同一时钟无损拼接，逐帧核对时间戳与连续解码。这次中断只涉及影片编码，仿真和验收记录完整。独立重建时可以一次生成全部 283 帧。
 
 服务器的 `bundle9.py --preview` 可从完成标记生成独立的 `$Z/preview`。无该参数时要求 160 个执行结果、80 个扰动配对和全部相机索引均已存在才可交付。正式目录封存后请在副本上重新打包。

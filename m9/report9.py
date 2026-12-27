@@ -65,6 +65,22 @@ def paired(s,a,rows,pairs,t):
         show.append(row)
     s.table(['初态','甲','乙','丙','丁',*[kin(x) for x in PAIRS]],show)
     s.add('“*” 表示甲乙或丙丁在该对中都没有进入网络阶段，整轮胜负无法说明 MPPI 效果。丁对丙与乙对甲只改变是否使用推演。丙对甲与丁对乙只改变感知。编号均指 m9_00 至 m9_19。')
+    s.add('### 推演在哪些阶段改变了结果')
+    stage_rows=[]
+    for comp in ('D-C','B-A'):
+        cases=[k for k in keys if (k,comp[0]) in by and (k,comp[2]) in by]
+        if not cases:continue
+        for col,title in zip(QUAL,TITLE):
+            movement={k:(by[k,comp[2]][col],by[k,comp[0]][col]) for k in cases}
+            diff=lambda before,after:[k for k,p in movement.items() if p==(before,after)]
+            up=diff('0','1');new=diff('','1')
+            down=diff('1','0');lost=diff('1','')
+            nup=len(up)+len(new);ndown=len(down)+len(lost)
+            if col=='passed':
+                assert nup==len(a['pairs'][comp]['gain']) and ndown==len(a['pairs'][comp]['loss'])
+            stage_rows.append([kin(comp),title,nup,ndown,nup-ndown,ids(up),ids(new),ids(down),ids(lost)])
+    s.table(['对照','阶段','新增','损失','净变化','未过→通过','未到→通过','通过→未过','通过→未到'],stage_rows)
+    s.add('最后四列列出初态编号。同一行区分两组都到达后的判定变化和能否到达的变化。阶段进步可能随后又失败。只有最后的整轮通过变化才计为推演救回或弄差。')
     out=[]
     for comp in ('C-A','D-B'):
         for k,title in zip(['first','S1_safe','rescan','second','S2_safe','passed'],['首抓','S1 合格','找到重抓点','重抓','S2 合格','整轮']):
@@ -124,6 +140,18 @@ def inspect(s,a,eps,observed,cmd,grips):
         s.add(arm(g)+' 的下发回退为 '+blocks[0]+'。未下发的原因为 '+blocks[1]+'。')
     s.table(['推演','完整先验步','求解错误条次','修正 mm','当步误差 mm','下一步 mm','下一步 64 点 mm','下一步覆盖差 pp'],rows)
     s.add('连续量为中位数 / P95。误差针对选中的第一步推演与下一次实际执行状态，回退时用原动作的第一步。求解错误按各步、各候选、先验与混合轨迹分别计次，可能多于实际控制步。初始估计误差和动力学误差都会影响下一步误差。')
+    holding=[]
+    for g in 'BD':
+        for flag in ('1','0'):
+            x=[r for r in cmd if r['group']==g and r['held']==flag]
+            if not x:continue
+            measured=[r for r in x if r.get('next_mm')]
+            holding.append([arm(g),'实际持被' if flag=='1' else '实际空爪',len({r['key'] for r in x}),len(x),
+                sum(int(r['corrected']) for r in x),sum(int(r['fallback']) for r in x),sum(int(r['fatal']) for r in x),
+                len(measured),summarize([r['correction_mm'] for r in x],4),
+                summarize([r['frame_mm'] for r in measured]),summarize([r['next_mm'] for r in measured])])
+    s.table(['组别','实际状态','回合','请求步','修正步','回退','拒绝','可比步','修正 mm','当步误差 mm','下一步误差 mm'],holding)
+    s.add('同一回合可在两次夹取后进入不同的实际状态，因此回合数可能重叠。误差列只取有下一步配对值的时刻。空爪时的推演不能回答怎样改善真正持被时的控制。')
     s.add('### 提前松手与最终验收')
     affected=[r for r in eps if int(r['distinct_checks'])]
     def cause(r):
