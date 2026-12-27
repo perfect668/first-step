@@ -1,0 +1,30 @@
+{
+  "treatment": "f7c43e52be245b25ea531527ddbb9712fcf12930eff48e17dd073c6b3e0bdef9",
+  "closure": "original capture at both actual and RGB-estimated jaw",
+  "development": {
+    "tr00/stock": "415c855588dc6c8f0336c4b848115a72ce583e7eb9693c1476de2430f57742b5",
+    "tr00/fit": "c64e076fa552c2f52ae965545c0ed79c9234bdd15753d112590aec83375e94f3",
+    "ab00/stock": "2c7a6315b551707ee8094e957c05e15305613834473ba6b879e03af33f756f89",
+    "ab00/fit": "9dc9d7248d08cb151120e0806a2a4f53192350bf478f344fb6ff1be7d2a742b5",
+    "ab01/stock": "193b5aa19d3ba67b43f465e53d355feb3a7f5e7dcdbbb0dfb704300bafe15de2",
+    "ab01/fit": "1917ff797d4ac748578b90d4424830faf787138aa48208dc2869208ba28f02c9",
+    "ab02/stock": "261f45215d72176bf87bd3b941183c2206c79bed5a93f37cfd8bed3ad15c57d5",
+    "ab02/fit": "112d77327cd7f87c9b9189f805be7d4f1dc39308c182dcf096e1ea315ce30400",
+    "ab03/stock": "56e2aa28ee9f8a2580da49ed09a6c974c60e3fafddd3d88dd83828e6c4f996db",
+    "ab03/fit": "4cde5124aede4853019cea7b6241051464d54b70229d7a6e198572ff6ecf4f55",
+    "ab04/stock": "895105af98859d34458442786b35da93d1cb96e5256526aef8bd5bc815d5766c",
+    "ab04/fit": "0e0c874e3bde85e66492c7f92267e2ef7c4792859cabedd80b82b4d545bce6b0",
+    "ab05/stock": "c75f0a9149cac0cedef9185f089c1a2cbb5e3910c25a406ec37ee26ccf37d069",
+    "ab05/fit": "444eb0e4f8b0ffdacb73b956a4c2776b161772b023b5d31bfdd4183fd8508710"
+  },
+  "seed": 20261228092,
+  "block": 20,
+  "batch": 4,
+  "block0": "a7bc5a647b896d1d99512795106ee24120f6fab50f1f729e108ad556cc0b45cb",
+  "rule": "In deterministic order until the absolute dispatch fence. Finish both members when possible. No selection.",
+  "start_review": "2026-12-28T07:40:00+08:00",
+  "last_dispatch": "2026-12-28T07:50:00+08:00",
+  "deadline": "2026-12-28T08:00:00+08:00",
+  "time": "2026-12-28T04:09:12+08:00",
+  "epoch": 1798402152.1422293
+}

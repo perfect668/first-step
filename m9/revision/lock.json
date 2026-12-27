@@ -1,0 +1,122 @@
+{
+  "utc8": "2026-12-28T04:02:18+08:00",
+  "epoch": 1798401738.8634944,
+  "formal": "ac867b73ecebcbebabdec4304766865af8f8426f41db98e558e82144a4dbdf81",
+  "sources": {
+    "localfit9.py": "43a2aa5bc5e430800fdec9b4ef7f143c3efd7541b1a4c418dd621dfb41a7c733",
+    "stream9.py": "a735bf961bf0f5dd349091584941e8997f8d35e677eb4bcfe89df9729e3b4f66",
+    "variant9.py": "5207873a96547f02b69e7dd32de309b1a194fcaaefd6caa712b2cee24eb31b55",
+    "fitchecks9.py": "ddb4d9cb399d213177c6f4b8478cb4402501084aa9dd33c7bbc0a3b656e928b5"
+  },
+  "treatment": "First-pick near_plan only. 6x2 independent material line fits. Original geometry elsewhere.",
+  "design": {
+    "current_frame": "top RGB",
+    "arm": "C",
+    "mppi": false,
+    "disturb": false,
+    "original": "stock",
+    "variant": "fit",
+    "from_empty": true,
+    "order": [
+      "stock",
+      "fit"
+    ]
+  },
+  "records": [
+    {
+      "id": "tr00",
+      "split": "train",
+      "x_mm": 0.0,
+      "y_mm": 0.0,
+      "yaw_deg": 0.0,
+      "seed": 1285099767,
+      "source": "M6 train only"
+    },
+    {
+      "id": "ab00",
+      "split": "comparison",
+      "x_mm": -2.9591,
+      "y_mm": 7.326,
+      "yaw_deg": 0.6496,
+      "seed": 342341210,
+      "source": "stratified"
+    },
+    {
+      "id": "ab01",
+      "split": "comparison",
+      "x_mm": 7.9334,
+      "y_mm": -0.3895,
+      "yaw_deg": 0.3342,
+      "seed": 1761790341,
+      "source": "stratified"
+    },
+    {
+      "id": "ab02",
+      "split": "comparison",
+      "x_mm": -9.0953,
+      "y_mm": 3.0097,
+      "yaw_deg": -0.606,
+      "seed": 1277171682,
+      "source": "stratified"
+    },
+    {
+      "id": "ab03",
+      "split": "comparison",
+      "x_mm": 11.1607,
+      "y_mm": 9.0372,
+      "yaw_deg": 0.0345,
+      "seed": 1583539297,
+      "source": "stratified"
+    },
+    {
+      "id": "ab04",
+      "split": "comparison",
+      "x_mm": -6.1551,
+      "y_mm": -8.563,
+      "yaw_deg": -0.2905,
+      "seed": 2976173,
+      "source": "stratified"
+    },
+    {
+      "id": "ab05",
+      "split": "comparison",
+      "x_mm": 3.4542,
+      "y_mm": -12.6975,
+      "yaw_deg": -0.1758,
+      "seed": 1201057444,
+      "source": "stratified"
+    }
+  ],
+  "diagnosis": {
+    "branches.json": "6468312e988064ff3255dcca60711626d1b92b6d5cf1b5867748754f52dccdf3",
+    "branch_summary.json": "6d75f791c4e7182f3cf8f5252bfbe53b887eb3901ac7b91768207685c690f8e4",
+    "branch_pairs.csv": "2b29b761216d491725a76f9172ace4d2107cb153b5148b80618074f5ad8218ce"
+  },
+  "baselines": {
+    "tr00": "43c3a240cdfbf3d49eda5703987f481ecfa3fed5fbb54f4d1b52a9897e90aa4e",
+    "ab00": "15b757bb0bd47c77737308f83824fd98784de7e7359bb6f6cd589a562a1c6c2f",
+    "ab01": "177f1522c759fd74f56a490dc6e0b742b7675045f5dacc652ca66f85c5508b6a",
+    "ab02": "3e966680a5445672a4f4d1c2834d00eae79651c20b9e38f99745c2578f9878cb",
+    "ab03": "9632b3d21c04e94ded28df1fb370ad453c4c4c1268c6f3c6b9917e140a59acc3",
+    "ab04": "e03b6dad3bc18899f3510ac8b8a21bd71b6cbd6a893008209e5052deeb4737bf",
+    "ab05": "c6ca5288d6bd81ff922dc26b95f9a492506c8f6c9bd52336e15d0e77d964985d"
+  },
+  "models": {
+    "weights": "aca05f6e3bf656cf56ef7faa3518d48720275a9f69ce53ab89bd74340ff405f6",
+    "dino": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+    "policy": "acb66825c628ae98d3915f74966e5abf0d8043a92e7abfcd750c91a4e8627e9f",
+    "calibration": "8f6fbe8e7fbe829cb6c54f9ba1d450c1f98cc68344d516385ae8f4fed0337305"
+  },
+  "checked": "4f0cb2d3b10cf124599e1440acce502f10a959fedf8744d69acde5190e4d791b",
+  "schedule": {
+    "seed": 20261228092,
+    "strata": 20,
+    "batch": 4,
+    "limits": [
+      12.0,
+      13.0,
+      0.65
+    ],
+    "old_sha": "dad19e2e2eeb38f2a05c79508ca4f79fa6caa261f5c5894b519c25be97d91f62"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "time": "2026-12-28T03:56:58+08:00",
+  "epoch": 1798401418.0665884,
+  "observed": [
+    "tr00",
+    "ab00",
+    "ab01",
+    "ab02",
+    "ab03",
+    "ab05"
+  ],
+  "original_measurements": "9a0a806349fd8bece99fa574e311db94a4bb6a5a0acae199b574cbbad6b46596",
+  "algorithm": "43a2aa5bc5e430800fdec9b4ef7f143c3efd7541b1a4c418dd621dfb41a7c733",
+  "protocol": "separate linear regression per strip; 6x2, first_pick only",
+  "same_frame_alternative": "Shared slope for first and second strips; diagnostic only.",
+  "held_back_dev": "ab04",
+  "unique_trajectories_since_choice": 0
+}

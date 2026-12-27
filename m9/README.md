@@ -8,7 +8,7 @@
 
 同一时刻的完整相机输出与在线顶视原始图在 [22 个抽查帧](evidence/development/same_tick.csv) 上逐像素相同。可查看 [丙、丁三步实测](evidence/development/paired.json)、[隐藏数据替换试验](evidence/development/hidden.json)、[静止指令推演](evidence/development/stationary.csv) 和 [松手时钟](evidence/development/windows.csv)。
 
-[M9.1 首个失败环节与开发集抓取对照](DIAGNOSIS.md)
+[M9.1 首个失败环节与开发集抓取对照](DIAGNOSIS.md) · [M9.2 单项改动与接续命令](REVISION.md) · [首抓三栏慢放](diagnosis/media/ab01_first.mp4)
 
 ## 先看结果
 

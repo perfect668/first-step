@@ -1,0 +1,387 @@
+{
+  "development": {
+    "complete": 14,
+    "pairs": 7,
+    "physical_fail": 14,
+    "first_gain": [],
+    "first_loss": [],
+    "first_both_pass": [],
+    "first_both_fail": [
+      "tr00",
+      "ab00",
+      "ab01",
+      "ab02",
+      "ab03",
+      "ab04",
+      "ab05"
+    ],
+    "passed_gain": [],
+    "passed_loss": [],
+    "passed_both_pass": [],
+    "passed_both_fail": [
+      "tr00",
+      "ab00",
+      "ab01",
+      "ab02",
+      "ab03",
+      "ab04",
+      "ab05"
+    ],
+    "by_mode": {
+      "stock": {
+        "n": 7,
+        "first": 0,
+        "est_first": 5,
+        "first_false_pos": 5,
+        "first_false_neg": 0,
+        "S1_safe": 0,
+        "rescan": 0,
+        "second": 0,
+        "S2_safe": 0,
+        "passed": 0,
+        "network": 579,
+        "network_held": 0,
+        "observations": 621,
+        "targets_checked": 35
+      },
+      "fit": {
+        "n": 7,
+        "first": 0,
+        "est_first": 5,
+        "first_false_pos": 5,
+        "first_false_neg": 0,
+        "S1_safe": 0,
+        "rescan": 0,
+        "second": 0,
+        "S2_safe": 0,
+        "passed": 0,
+        "network": 581,
+        "network_held": 0,
+        "observations": 623,
+        "targets_checked": 35
+      }
+    },
+    "details": {
+      "stock": {
+        "stages": {
+          "first": {
+            "passed": 0,
+            "reached": 7
+          },
+          "S1_target": {
+            "passed": 0,
+            "reached": 0
+          },
+          "S1_safe": {
+            "passed": 0,
+            "reached": 0
+          },
+          "rescan": {
+            "passed": 0,
+            "reached": 0
+          },
+          "second": {
+            "passed": 0,
+            "reached": 0
+          },
+          "S2_target": {
+            "passed": 0,
+            "reached": 0
+          },
+          "S2_safe": {
+            "passed": 0,
+            "reached": 0
+          },
+          "passed": {
+            "passed": 0,
+            "reached": 7
+          }
+        },
+        "binding": {
+          "vertex": [],
+          "linear_edge": []
+        },
+        "median": {
+          "track_mid_mm": {
+            "n": 7,
+            "value": 5.550712456738599
+          },
+          "track_normal_deg": {
+            "n": 7,
+            "value": 1.3053882579487774
+          },
+          "true_shallow_mm": {
+            "n": 7,
+            "value": -3.7197639251917347
+          },
+          "true_max_offset_mm": {
+            "n": 7,
+            "value": 3.451545981290831
+          },
+          "true_margin_mm": {
+            "n": 7,
+            "value": -3.7197639251917347
+          }
+        },
+        "intersection": 1,
+        "blocked": 1,
+        "no_candidate": 0,
+        "shallow": 6,
+        "outside": 6
+      },
+      "fit": {
+        "stages": {
+          "first": {
+            "passed": 0,
+            "reached": 7
+          },
+          "S1_target": {
+            "passed": 0,
+            "reached": 0
+          },
+          "S1_safe": {
+            "passed": 0,
+            "reached": 0
+          },
+          "rescan": {
+            "passed": 0,
+            "reached": 0
+          },
+          "second": {
+            "passed": 0,
+            "reached": 0
+          },
+          "S2_target": {
+            "passed": 0,
+            "reached": 0
+          },
+          "S2_safe": {
+            "passed": 0,
+            "reached": 0
+          },
+          "passed": {
+            "passed": 0,
+            "reached": 7
+          }
+        },
+        "binding": {
+          "vertex": [],
+          "linear_edge": []
+        },
+        "median": {
+          "track_mid_mm": {
+            "n": 7,
+            "value": 5.12554004523321
+          },
+          "track_normal_deg": {
+            "n": 7,
+            "value": 1.3971972068885619
+          },
+          "true_shallow_mm": {
+            "n": 7,
+            "value": -3.3321454139947058
+          },
+          "true_max_offset_mm": {
+            "n": 7,
+            "value": 3.4322438162898483
+          },
+          "true_margin_mm": {
+            "n": 7,
+            "value": -3.3321454139947058
+          }
+        },
+        "intersection": 1,
+        "blocked": 1,
+        "no_candidate": 0,
+        "shallow": 6,
+        "outside": 6
+      }
+    }
+  },
+  "supplement": {
+    "complete": 0,
+    "pairs": 0,
+    "physical_fail": 0,
+    "first_gain": [],
+    "first_loss": [],
+    "first_both_pass": [],
+    "first_both_fail": [],
+    "passed_gain": [],
+    "passed_loss": [],
+    "passed_both_pass": [],
+    "passed_both_fail": [],
+    "by_mode": {
+      "stock": {
+        "n": 0,
+        "first": 0,
+        "est_first": 0,
+        "first_false_pos": 0,
+        "first_false_neg": 0,
+        "S1_safe": 0,
+        "rescan": 0,
+        "second": 0,
+        "S2_safe": 0,
+        "passed": 0,
+        "network": 0,
+        "network_held": 0,
+        "observations": 0,
+        "targets_checked": 0
+      },
+      "fit": {
+        "n": 0,
+        "first": 0,
+        "est_first": 0,
+        "first_false_pos": 0,
+        "first_false_neg": 0,
+        "S1_safe": 0,
+        "rescan": 0,
+        "second": 0,
+        "S2_safe": 0,
+        "passed": 0,
+        "network": 0,
+        "network_held": 0,
+        "observations": 0,
+        "targets_checked": 0
+      }
+    },
+    "details": {
+      "stock": {
+        "stages": {
+          "first": {
+            "passed": 0,
+            "reached": 0
+          },
+          "S1_target": {
+            "passed": 0,
+            "reached": 0
+          },
+          "S1_safe": {
+            "passed": 0,
+            "reached": 0
+          },
+          "rescan": {
+            "passed": 0,
+            "reached": 0
+          },
+          "second": {
+            "passed": 0,
+            "reached": 0
+          },
+          "S2_target": {
+            "passed": 0,
+            "reached": 0
+          },
+          "S2_safe": {
+            "passed": 0,
+            "reached": 0
+          },
+          "passed": {
+            "passed": 0,
+            "reached": 0
+          }
+        },
+        "binding": {
+          "vertex": [],
+          "linear_edge": []
+        },
+        "median": {
+          "track_mid_mm": {
+            "n": 0,
+            "value": null
+          },
+          "track_normal_deg": {
+            "n": 0,
+            "value": null
+          },
+          "true_shallow_mm": {
+            "n": 0,
+            "value": null
+          },
+          "true_max_offset_mm": {
+            "n": 0,
+            "value": null
+          },
+          "true_margin_mm": {
+            "n": 0,
+            "value": null
+          }
+        },
+        "intersection": 0,
+        "blocked": 0,
+        "no_candidate": 0,
+        "shallow": 0,
+        "outside": 0
+      },
+      "fit": {
+        "stages": {
+          "first": {
+            "passed": 0,
+            "reached": 0
+          },
+          "S1_target": {
+            "passed": 0,
+            "reached": 0
+          },
+          "S1_safe": {
+            "passed": 0,
+            "reached": 0
+          },
+          "rescan": {
+            "passed": 0,
+            "reached": 0
+          },
+          "second": {
+            "passed": 0,
+            "reached": 0
+          },
+          "S2_target": {
+            "passed": 0,
+            "reached": 0
+          },
+          "S2_safe": {
+            "passed": 0,
+            "reached": 0
+          },
+          "passed": {
+            "passed": 0,
+            "reached": 0
+          }
+        },
+        "binding": {
+          "vertex": [],
+          "linear_edge": []
+        },
+        "median": {
+          "track_mid_mm": {
+            "n": 0,
+            "value": null
+          },
+          "track_normal_deg": {
+            "n": 0,
+            "value": null
+          },
+          "true_shallow_mm": {
+            "n": 0,
+            "value": null
+          },
+          "true_max_offset_mm": {
+            "n": 0,
+            "value": null
+          },
+          "true_margin_mm": {
+            "n": 0,
+            "value": null
+          }
+        },
+        "intersection": 0,
+        "blocked": 0,
+        "no_candidate": 0,
+        "shallow": 0,
+        "outside": 0
+      }
+    }
+  },
+  "records": 14,
+  "file_count": 444,
+  "file_bytes": 317714184
+}
