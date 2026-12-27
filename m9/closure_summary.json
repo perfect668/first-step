@@ -529,92 +529,92 @@
         "fit": {
           "before_or_at_close": 3,
           "blocked": 2,
-          "closed": 13,
+          "closed": 22,
           "first": 2,
           "fn": 0,
-          "fp": 4,
+          "fp": 11,
           "held_and_recognized": 2,
           "held_no_hit_to_close": 0,
           "held_recognized_clean_trajectory": 0,
           "held_recognized_no_hit": 0,
           "missed_regrip": 1,
-          "over": 9,
+          "over": 16,
           "passed": 0,
-          "reported": 6,
+          "reported": 13,
           "rescan": 2,
           "s1": 1,
           "s2": 0,
           "second": 0,
           "segment": 2,
-          "shallow": 10,
-          "shallow_and_over": 8,
+          "shallow": 19,
+          "shallow_and_over": 15,
           "single": 0
         },
         "stock": {
           "before_or_at_close": 2,
           "blocked": 2,
-          "closed": 13,
+          "closed": 22,
           "first": 1,
           "fn": 0,
-          "fp": 7,
+          "fp": 14,
           "held_and_recognized": 1,
           "held_no_hit_to_close": 1,
           "held_recognized_clean_trajectory": 0,
           "held_recognized_no_hit": 1,
           "missed_regrip": 1,
-          "over": 10,
+          "over": 18,
           "passed": 0,
-          "reported": 8,
+          "reported": 15,
           "rescan": 1,
           "s1": 1,
           "s2": 0,
           "second": 0,
           "segment": 1,
-          "shallow": 10,
-          "shallow_and_over": 8,
+          "shallow": 19,
+          "shallow_and_over": 16,
           "single": 0
         }
       },
       "geometry": {
         "pinch_track_mid_mm": {
-          "delta": -0.072013429,
-          "fit": 4.4153899014398,
-          "higher": 6,
-          "lower": 7,
-          "n": 13,
-          "stock": 4.679654838729547
+          "delta": -0.231707995,
+          "fit": 5.184627162697042,
+          "higher": 9,
+          "lower": 13,
+          "n": 22,
+          "stock": 5.297938579344782
         },
         "pinch_track_normal_deg": {
-          "delta": -0.800398651,
-          "fit": 1.4550723338792548,
-          "higher": 4,
-          "lower": 9,
-          "n": 13,
-          "stock": 2.4586771604499162
+          "delta": -0.42038144,
+          "fit": 1.657495632123903,
+          "higher": 9,
+          "lower": 13,
+          "n": 22,
+          "stock": 2.4123646068350997
         },
         "pinch_true_margin_mm": {
-          "delta": 0.080618855,
-          "fit": -2.7737524033552385,
-          "higher": 8,
-          "lower": 5,
-          "n": 13,
-          "stock": -2.926059071318935
+          "delta": 0.085311323,
+          "fit": -3.621338649482129,
+          "higher": 14,
+          "lower": 8,
+          "n": 22,
+          "stock": -3.6992275585540906
         },
         "pinch_true_max_offset_mm": {
-          "delta": -0.026937236,
-          "fit": 2.083553484772898,
-          "higher": 5,
-          "lower": 8,
-          "n": 13,
-          "stock": 2.3868167321758236
+          "delta": -0.16127861300000002,
+          "fit": 3.2210415242454786,
+          "higher": 8,
+          "lower": 14,
+          "n": 22,
+          "stock": 3.3155199028155247
         },
         "pinch_true_shallow_mm": {
-          "delta": 0.120862969,
-          "fit": -2.7737524033552385,
-          "higher": 9,
-          "lower": 4,
-          "n": 13,
-          "stock": -2.926059071318935
+          "delta": 0.19868310649999998,
+          "fit": -3.621338649482129,
+          "higher": 16,
+          "lower": 6,
+          "n": 22,
+          "stock": -3.6992275585540906
         }
       },
       "matched": {
@@ -630,7 +630,16 @@
             "s92_0008",
             "s92_0010",
             "s92_0011",
-            "s92_0012"
+            "s92_0012",
+            "s92_0013",
+            "s92_0014",
+            "s92_0015",
+            "s92_0016",
+            "s92_0017",
+            "s92_0018",
+            "s92_0019",
+            "s92_0020",
+            "s92_0021"
           ],
           "both_pass": [
             "s92_0009"
@@ -654,7 +663,16 @@
             "s92_0009",
             "s92_0010",
             "s92_0011",
-            "s92_0012"
+            "s92_0012",
+            "s92_0013",
+            "s92_0014",
+            "s92_0015",
+            "s92_0016",
+            "s92_0017",
+            "s92_0018",
+            "s92_0019",
+            "s92_0020",
+            "s92_0021"
           ],
           "both_pass": [],
           "gain": [],
@@ -665,11 +683,20 @@
             "s92_0006",
             "s92_0009",
             "s92_0011",
-            "s92_0012"
+            "s92_0012",
+            "s92_0014",
+            "s92_0020"
           ],
           "both_pass": [
             "s92_0007",
-            "s92_0008"
+            "s92_0008",
+            "s92_0013",
+            "s92_0015",
+            "s92_0016",
+            "s92_0017",
+            "s92_0018",
+            "s92_0019",
+            "s92_0021"
           ],
           "gain": [
             "s92_0002",
@@ -696,7 +723,16 @@
             "s92_0008",
             "s92_0010",
             "s92_0011",
-            "s92_0012"
+            "s92_0012",
+            "s92_0013",
+            "s92_0014",
+            "s92_0015",
+            "s92_0016",
+            "s92_0017",
+            "s92_0018",
+            "s92_0019",
+            "s92_0020",
+            "s92_0021"
           ],
           "both_pass": [],
           "gain": [],
@@ -718,7 +754,16 @@
             "s92_0009",
             "s92_0010",
             "s92_0011",
-            "s92_0012"
+            "s92_0012",
+            "s92_0013",
+            "s92_0014",
+            "s92_0015",
+            "s92_0016",
+            "s92_0017",
+            "s92_0018",
+            "s92_0019",
+            "s92_0020",
+            "s92_0021"
           ],
           "both_pass": [],
           "gain": [],
@@ -737,7 +782,16 @@
             "s92_0008",
             "s92_0010",
             "s92_0011",
-            "s92_0012"
+            "s92_0012",
+            "s92_0013",
+            "s92_0014",
+            "s92_0015",
+            "s92_0016",
+            "s92_0017",
+            "s92_0018",
+            "s92_0019",
+            "s92_0020",
+            "s92_0021"
           ],
           "both_pass": [],
           "gain": [],
@@ -759,7 +813,16 @@
             "s92_0009",
             "s92_0010",
             "s92_0011",
-            "s92_0012"
+            "s92_0012",
+            "s92_0013",
+            "s92_0014",
+            "s92_0015",
+            "s92_0016",
+            "s92_0017",
+            "s92_0018",
+            "s92_0019",
+            "s92_0020",
+            "s92_0021"
           ],
           "both_pass": [],
           "gain": [],
@@ -777,7 +840,16 @@
             "s92_0008",
             "s92_0010",
             "s92_0011",
-            "s92_0012"
+            "s92_0012",
+            "s92_0013",
+            "s92_0014",
+            "s92_0015",
+            "s92_0016",
+            "s92_0017",
+            "s92_0018",
+            "s92_0019",
+            "s92_0020",
+            "s92_0021"
           ],
           "both_pass": [],
           "gain": [
@@ -801,7 +873,16 @@
             "s92_0009",
             "s92_0010",
             "s92_0011",
-            "s92_0012"
+            "s92_0012",
+            "s92_0013",
+            "s92_0014",
+            "s92_0015",
+            "s92_0016",
+            "s92_0017",
+            "s92_0018",
+            "s92_0019",
+            "s92_0020",
+            "s92_0021"
           ],
           "both_pass": [],
           "gain": [],
@@ -821,41 +902,61 @@
             "s92_0009",
             "s92_0010",
             "s92_0011",
-            "s92_0012"
+            "s92_0012",
+            "s92_0013",
+            "s92_0014",
+            "s92_0015",
+            "s92_0016",
+            "s92_0017",
+            "s92_0018",
+            "s92_0019",
+            "s92_0020",
+            "s92_0021"
           ],
           "both_pass": [],
           "gain": [],
           "loss": []
         }
       },
-      "pairs": 13,
-      "same_edge": 12
+      "pairs": 22,
+      "same_edge": 21
     }
   },
   "schedule": {
-    "batch_count": 4,
+    "batch_count": 6,
     "counts": {
       "active": 1,
       "incomplete": 0,
-      "pending": 4,
+      "pending": 3,
       "unmeasured": 0
     },
     "deadline": "2026-12-28T08:00:00+08:00",
-    "dispatched_placements": 16,
+    "dispatched_placements": 24,
     "full_server_rehash": false,
-    "next_id": "s92_0013",
+    "next_id": "s92_0022",
     "queue_closed": false,
     "reserve": [
-      "s92_0016",
-      "s92_0017",
-      "s92_0018",
-      "s92_0019"
+      "s92_0024",
+      "s92_0025",
+      "s92_0026",
+      "s92_0027",
+      "s92_0028",
+      "s92_0029",
+      "s92_0030",
+      "s92_0031",
+      "s92_0032",
+      "s92_0033",
+      "s92_0034",
+      "s92_0035",
+      "s92_0036",
+      "s92_0037",
+      "s92_0038",
+      "s92_0039"
     ],
-    "snapshot": "2026-12-28T04:34:26+08:00",
+    "snapshot": "2026-12-28T04:51:11+08:00",
     "unfinished": [
-      "s92_0013",
-      "s92_0014",
-      "s92_0015"
+      "s92_0022",
+      "s92_0023"
     ]
   },
   "sha256": {
@@ -864,10 +965,10 @@
     "diagnosis/media/s92_0003.json": "40ebf730fea07577ca9ab5c7319fb50d4d07e3c85780afe08b2b77d8c17bbb8d",
     "evidence/SHA256SUMS": "8948f21651680a60e277319af5f4f77102998b67a183c3b8024c2232aa787390",
     "evidence/summary.json": "4dab5ad73d366289990e5f9088f443ad797adafb53cc451e1a7672dc7d314c85",
-    "revision/SHA256SUMS": "9d3706c127b561af162e0dc7e5c095b07303a6c13fc5e78436de10e136c9f4d5",
-    "revision/episodes.csv": "9b2f04752f0557e0c992d5c5ec7e35775d139f1bb91dcf54b0f91cc8fe6572f8",
-    "revision/pairs.csv": "cfc4f7d64cf1a248ee9792e311ab7d949e7a2da1c13019a70ef43e8700bcf1f3",
-    "revision/snapshot.json": "9f57bb7e140308c80e4289edc4b9080b55088af81f3f2100bc599635e7d90460",
-    "revision/summary.json": "2d9eec5d3568c1fcb0dd1ff19ae41ba9b79e36fa5451152b10ac22c959abfe6e"
+    "revision/SHA256SUMS": "a94571a00cff26a103af39b4178a8927d6f315bc9f81fb28b70644ac3734763f",
+    "revision/episodes.csv": "13c343a3c7729b0bdcee929f2f37c7d88d28ae1616a363d092057833e6504fbf",
+    "revision/pairs.csv": "bb79845a89992969ca558dca083d85681ba1ba511287d3658cf74a120ab8a96c",
+    "revision/snapshot.json": "cb08c2890b9317faadd312c7feb03f884c9a72c7d7ae4d68e532023af5850aad",
+    "revision/summary.json": "73dbefd780d7ace064986ebf0bec133629c31d8b73b797fa4245488cba45ae62"
   }
 }

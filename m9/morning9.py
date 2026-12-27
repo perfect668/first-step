@@ -39,7 +39,7 @@ def case(p,alt=False):
         return [[round(b[name+'_depth_'+pos+'_mm'],4),round(b[name+'_y_'+pos+'_mm'],4)]
                for pos in ('minus','plus')]
     return dict(**{k:b.get(k) for k in ['found','closed','edge','adjacent','bound','predicted','track_mid_mm',
-            'track_normal_deg','close_tick','hit_ticks','method','true_ids','est_ids','truth_blocked',
+            'track_normal_deg','close_tick','hit_ticks','method','est_method','true_ids','est_ids','truth_blocked',
             'true_shallow_mm','true_max_offset_mm','true_margin_mm','close_mid_mm']},
             truth=samples('true','capture'),estimate=samples('est','inferred'),**more)
 
@@ -63,7 +63,8 @@ def collect(root):
             b,f=[items[k][m] for m in MODES]
             change=('empty','up','down','both')[b['bound']*2+f['bound']]
             wrong=any(a['closed'] and a['predicted']!=a['bound'] for a in (b,f))
-            pairs.append(dict(key=k,b=b,f=f,change=change,wrong=wrong))
+            mismatch=any(a['bound'] and a['predicted'] and a['true_ids']!=a['est_ids'] for a in (b,f))
+            pairs.append(dict(key=k,b=b,f=f,change=change,wrong=wrong,mismatch=mismatch))
         assert len(pairs)==(stats[group]['pairs'] if group in stats else ref['stages'][group]['pairs'])
         details[group]=pairs
     clips=[]

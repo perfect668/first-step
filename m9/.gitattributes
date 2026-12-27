@@ -11,6 +11,7 @@ diagnosis/** -text
 revision/** -text
 night/** -text
 closure_pairs.csv -text
+closure_belief.csv -text
 progress.json -text
 handoff_receipt.json -text
 *.npz binary

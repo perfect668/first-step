@@ -1,9 +1,9 @@
 {
-  "now": "2026-12-28T04:34:26+08:00",
+  "now": "2026-12-28T04:51:11+08:00",
   "issues": [],
   "state": "active",
-  "running": "supplement/s92_0013/fit",
-  "batches": 4,
+  "running": "supplement/s92_0022/stock",
+  "batches": 6,
   "debt": {
     "development": {
       "unmeasured": [],
@@ -15,22 +15,21 @@
       "unmeasured": [],
       "incomplete": [],
       "pending": [
-        "supplement/s92_0014/stock",
-        "supplement/s92_0014/fit",
-        "supplement/s92_0015/stock",
-        "supplement/s92_0015/fit"
+        "supplement/s92_0022/fit",
+        "supplement/s92_0023/stock",
+        "supplement/s92_0023/fit"
       ],
       "active": [
-        "supplement/s92_0013/fit"
+        "supplement/s92_0022/stock"
       ]
     }
   },
   "deadline": "2026-12-28T08:00:00+08:00",
   "seal": "f7c43e52be245b25ea531527ddbb9712fcf12930eff48e17dd073c6b3e0bdef9",
   "capacity": {
-    "sample": 41,
-    "mean_s": 54.52,
-    "median_s": 68.05,
+    "sample": 58,
+    "mean_s": 55.31,
+    "median_s": 68.06,
     "bound_s": 198
   },
   "verified_all_server_bytes": false,

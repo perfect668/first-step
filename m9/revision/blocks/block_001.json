@@ -1,0 +1,189 @@
+{
+  "index": 1,
+  "generated": "2026-12-28T04:48:05+08:00",
+  "epoch": 1798404485.4131615,
+  "stream": "8b26d23e82a1d7a8333a73a3eb6d834b977d93d15261ade724b9d904e4e3d8e7",
+  "rows": [
+    {
+      "id": "s92_0020",
+      "split": "supplement_M92",
+      "x_mm": 3.5785,
+      "y_mm": -8.9662,
+      "yaw_deg": 0.2335,
+      "seed": 1820666638,
+      "source": "stratified"
+    },
+    {
+      "id": "s92_0021",
+      "split": "supplement_M92",
+      "x_mm": -7.8125,
+      "y_mm": 9.3909,
+      "yaw_deg": -0.0911,
+      "seed": 317303276,
+      "source": "stratified"
+    },
+    {
+      "id": "s92_0022",
+      "split": "supplement_M92",
+      "x_mm": -1.6073,
+      "y_mm": -7.586,
+      "yaw_deg": -0.2525,
+      "seed": 1340916876,
+      "source": "stratified"
+    },
+    {
+      "id": "s92_0023",
+      "split": "supplement_M92",
+      "x_mm": 1.7729,
+      "y_mm": 10.4436,
+      "yaw_deg": -0.191,
+      "seed": 328229663,
+      "source": "stratified"
+    },
+    {
+      "id": "s92_0024",
+      "split": "supplement_M92",
+      "x_mm": -10.2325,
+      "y_mm": -11.4775,
+      "yaw_deg": -0.3996,
+      "seed": 546924829,
+      "source": "stratified"
+    },
+    {
+      "id": "s92_0025",
+      "split": "supplement_M92",
+      "x_mm": -0.3805,
+      "y_mm": 2.3957,
+      "yaw_deg": 0.1791,
+      "seed": 2062801282,
+      "source": "stratified"
+    },
+    {
+      "id": "s92_0026",
+      "split": "supplement_M92",
+      "x_mm": -11.7487,
+      "y_mm": -1.0523,
+      "yaw_deg": 0.488,
+      "seed": 77695415,
+      "source": "stratified"
+    },
+    {
+      "id": "s92_0027",
+      "split": "supplement_M92",
+      "x_mm": -2.4625,
+      "y_mm": 12.1847,
+      "yaw_deg": 0.4323,
+      "seed": 394995064,
+      "source": "stratified"
+    },
+    {
+      "id": "s92_0028",
+      "split": "supplement_M92",
+      "x_mm": -4.9895,
+      "y_mm": -11.8175,
+      "yaw_deg": -0.3369,
+      "seed": 2103583259,
+      "source": "stratified"
+    },
+    {
+      "id": "s92_0029",
+      "split": "supplement_M92",
+      "x_mm": 4.6916,
+      "y_mm": -2.616,
+      "yaw_deg": -0.2635,
+      "seed": 890145191,
+      "source": "stratified"
+    },
+    {
+      "id": "s92_0030",
+      "split": "supplement_M92",
+      "x_mm": 6.2919,
+      "y_mm": 4.1639,
+      "yaw_deg": -0.5337,
+      "seed": 1154702528,
+      "source": "stratified"
+    },
+    {
+      "id": "s92_0031",
+      "split": "supplement_M92",
+      "x_mm": 7.9248,
+      "y_mm": 7.8101,
+      "yaw_deg": 0.3225,
+      "seed": 1995838226,
+      "source": "stratified"
+    },
+    {
+      "id": "s92_0032",
+      "split": "supplement_M92",
+      "x_mm": 9.2795,
+      "y_mm": -10.0042,
+      "yaw_deg": 0.0003,
+      "seed": 603934541,
+      "source": "stratified"
+    },
+    {
+      "id": "s92_0033",
+      "split": "supplement_M92",
+      "x_mm": 1.1827,
+      "y_mm": 0.6713,
+      "yaw_deg": -0.0182,
+      "seed": 651732015,
+      "source": "stratified"
+    },
+    {
+      "id": "s92_0034",
+      "split": "supplement_M92",
+      "x_mm": -9.0815,
+      "y_mm": -6.1128,
+      "yaw_deg": 0.5553,
+      "seed": 1752264901,
+      "source": "stratified"
+    },
+    {
+      "id": "s92_0035",
+      "split": "supplement_M92",
+      "x_mm": 11.7932,
+      "y_mm": 5.2938,
+      "yaw_deg": -0.5055,
+      "seed": 1981532891,
+      "source": "stratified"
+    },
+    {
+      "id": "s92_0036",
+      "split": "supplement_M92",
+      "x_mm": 5.3212,
+      "y_mm": -4.446,
+      "yaw_deg": -0.6348,
+      "seed": 1271259998,
+      "source": "stratified"
+    },
+    {
+      "id": "s92_0037",
+      "split": "supplement_M92",
+      "x_mm": -6.1636,
+      "y_mm": 6.7887,
+      "yaw_deg": 0.3665,
+      "seed": 132437667,
+      "source": "stratified"
+    },
+    {
+      "id": "s92_0038",
+      "split": "supplement_M92",
+      "x_mm": 10.2019,
+      "y_mm": -1.6465,
+      "yaw_deg": 0.0696,
+      "seed": 1810687289,
+      "source": "stratified"
+    },
+    {
+      "id": "s92_0039",
+      "split": "supplement_M92",
+      "x_mm": -4.5535,
+      "y_mm": 2.935,
+      "yaw_deg": 0.6007,
+      "seed": 1324048919,
+      "source": "stratified"
+    }
+  ],
+  "hash": "52e88555d188b67f9e6538b5aaf550d95f952d2daed52d8e4efbbf40f773907f"
+}

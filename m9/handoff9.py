@@ -11,7 +11,7 @@ from morning9 import html
 from nightcheck9 import verify
 D=Z.parent.parent/'m9-dev'
 SOURCE=['queue9.py','followon9.py','continue9.sh','handoff9.py','nightcheck9.py','sunrise9.py',
-        'morning9.py','morning9.template.html','auditnight9.py','pairfilm9.py']
+        'belief9.py','morning9.py','morning9.template.html','auditnight9.py','pairfilm9.py']
 def safe(b):
     assert not re.search(rb'(?i)passw(or)?d|api[_ -]?key|access[_ -]?token|bearer |BEGIN [A-Z ]*PRIVATE KEY|gpufree[.]cn|ghp_[a-zA-Z0-9]',b)
     return b
@@ -119,7 +119,7 @@ def publish(label,final):
     for name in ('evidence','RESULTS.md','review.html','completed_m9.json'):
         link(root/name,Z/name)
     for f in N.iterdir():
-        if f.is_file() and (f.suffix in ('.md','.py','.sh','.cc') or f.name=='protocol9.json') and f.name not in ('RESULTS.md','morning_report.md'):
+        if f.is_file() and (f.suffix in ('.md','.py','.sh','.cc') or f.name=='protocol9.json') and f.name not in ('RESULTS.md','morning_report.md','CLOSURE.md'):
             link(root/f.name,f)
     link(root/'revision',export)
     diag=root/'diagnosis';(diag/'media').mkdir(parents=True,exist_ok=True)
@@ -148,7 +148,7 @@ def publish(label,final):
         out(Z/'morning.html',page)
         out(Z/'morning_report.md',report)
     files=['progress.json','night/SHA256SUMS','revision/SHA256SUMS','evidence/SHA256SUMS',
-           'closure_pairs.csv','closure_summary.json','morning_report.md','morning.html']
+           'closure_pairs.csv','closure_summary.json','closure_belief.csv','CLOSURE.md','morning_report.md','morning.html']
     receipt=dict(at=stamp(),label=label,final=final,sha256={k:sha(root/k) for k in files},
               published={k:sha(Z/k) for k in ('morning_report.md','morning.html')} if final else {})
     atomic(root/'receipt.json',receipt)

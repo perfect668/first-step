@@ -39,7 +39,7 @@ section{margin:0 0 22px;scroll-margin:20px}.row{display:grid;grid-template-colum
 <section id="grip" class="paper review"><div class="head"><h2>按初态复核夹口</h2><div id="sets" class="seg">
 <button data-g="first">首抓诊断</button><button data-g="again">重抓诊断</button><button data-g="development">旧初态闭环</button><button data-g="supplement">新初态闭环</button></div></div>
 <div class="aside" id="intro"></div>
-<div class="filters"><select id="which" aria-label="筛选结果"><option value="all">全部配对</option><option value="up">新增夹住</option><option value="down">失去夹持</option><option value="both">都夹住</option><option value="empty">均未夹住</option><option value="wrong">至少一次误判</option></select><input id="lookup" placeholder="搜索初态编号" aria-label="搜索初态编号"><div class="end"><span id="counter" class="sub"></span><button id="prev">上一对</button><button id="next">下一对</button></div></div>
+<div class="filters"><select id="which" aria-label="筛选结果"><option value="all">全部配对</option><option value="up">新增夹住</option><option value="down">失去夹持</option><option value="both">都夹住</option><option value="empty">均未夹住</option><option value="wrong">夹空或夹住误判</option><option value="mismatch">夹住但编号错</option></select><input id="lookup" placeholder="搜索初态编号" aria-label="搜索初态编号"><div class="end"><span id="counter" class="sub"></span><button id="prev">上一对</button><button id="next">下一对</button></div></div>
 <div class="keyList" id="keys"></div>
 <div id="empty" class="emptyState" hidden>没有符合条件的完整配对。可以切换分组或清除筛选。</div>
 <div id="comparison">
@@ -48,7 +48,7 @@ section{margin:0 0 22px;scroll-margin:20px}.row{display:grid;grid-template-colum
 <p class="sub copy">夹入深度为负表示样点仍在夹口外。夹爪横向 ±8 mm 的两个样点必须同时满足深度 0 至 12 mm、法向偏移 ±2 mm，并通过遮挡等检查。原规则还允许单个材料顶点绑定。两点接近时标记可能重叠，单点绑定只画实际绑定点。</p></div>
 </section>
 <section id="files" class="paper sourcelist"><div><h3>M9　正式结果</h3><a href="review.html">四组逐步复盘</a><a href="evidence/episodes.csv">160 回合明细</a><a href="evidence/impact.csv">扰动前后比较</a><a href="RESULTS.md">正式报告</a></div>
-<div><h3>M9.1　失败定位</h3><a href="diagnosis/failure.csv">首个失败与介入时刻</a><a href="diagnosis/FUNNEL.md">各阶段到达与通过</a><a href="diagnosis/branches.csv">开发分叉明细</a><a href="diagnosis/BRANCHES.md">替换对照</a></div>
+<div><h3>M9.1　失败定位</h3><a href="diagnosis/failure.csv">首个失败与介入时刻</a><a href="diagnosis/FUNNEL.md">各阶段到达与通过</a><a href="diagnosis/branches.csv">开发分叉明细</a><a href="diagnosis/BRANCHES.md">替换对照</a><a href="CLOSURE.md">夹持判断与材料编号</a></div>
 <div><h3>M9.2　双线拟合</h3><a href="morning_report.md">晨报与结论</a><a href="closure_pairs.csv">夹持、误判与相交</a><a href="revision/validation/ALIGNMENT.md">同帧对比</a><a href="revision/episodes.csv">所有闭环</a><a href="revision/batches.csv">逐批完成情况</a><a href="REVISION.md">复核与手工接续命令</a></div></section>
 </main>
 <footer><span>H1 右臂 · AGX · CareSpace · EnJade　｜　仅仿真</span><span>本页可离线使用，请保留同级数据和录像目录。</span></footer>
@@ -110,7 +110,7 @@ function chooseSet(g,key){
 }
 function filterItems(key){
  const tag=$('which').value,q=$('lookup').value.trim().toLowerCase();
- filtered=data.details[current].filter(x=>x.key.toLowerCase().includes(q)&&(tag==='all'||(tag==='wrong'?x.wrong:x.change===tag)));
+ filtered=data.details[current].filter(x=>x.key.toLowerCase().includes(q)&&(tag==='all'||(tag==='wrong'?x.wrong:tag==='mismatch'?x.mismatch:x.change===tag)));
  cursor=Math.max(0,filtered.findIndex(r=>r.key===key));
  $('keys').replaceChildren();
  filtered.forEach((e,i)=>{
@@ -176,10 +176,11 @@ function panel(id,title,r,p,physical){
  const what=r.method==='vertex'?'单点绑定':r.method==='linear_edge'?'边段绑定':r.closed?'夹空':'未闭合';
  let s='<div class="panelTop"><strong>'+title+'</strong><span class="smalltag '+(r.bound?'':'unheld')+'">实际'+what+'　·　估计'+flags(r.predicted)+'</span></div>';
  s+=graph(r,p)+'<dl>';
- const fields=[['所选材料段',r.edge==null?'—':r.edge+' → '+r.adjacent],['实际绑定编号',r.true_ids||'无'],['跟踪中点误差',unit(r.track_mid_mm,' mm')],['跟踪法向误差',unit(r.track_normal_deg,'°')],['最浅深度',unit(r.true_shallow_mm,' mm')],['最大法向偏离',unit(r.true_max_offset_mm,' mm')],['真实入口受阻',r.truth_blocked==null?'—':r.truth_blocked?'是':'否'],['进场相交',r.hit_ticks==null?'—':r.hit_ticks+' 步']];
+ const fields=[['所选材料段',r.edge==null?'—':r.edge+' → '+r.adjacent],['闭合类型',r.method==='vertex'?'单点':r.method==='linear_edge'?'边段':r.closed?'无绑定':'—'],['实际绑定编号',r.true_ids||'无'],['估计绑定编号',r.est_ids||'无'],['跟踪中点误差',unit(r.track_mid_mm,' mm')],['跟踪法向误差',unit(r.track_normal_deg,'°')],['最浅深度',unit(r.true_shallow_mm,' mm')],['最大法向偏离',unit(r.true_max_offset_mm,' mm')],['真实入口受阻',r.truth_blocked==null?'—':r.truth_blocked?'是':'否'],['进场相交',r.hit_ticks==null?'—':r.hit_ticks+' 步']];
  if(physical)fields.push(['网络接管',r.network+' 步'],['真持被时接管',r.held+' 步'],['S1 目标覆盖',unit(r.S1,'%')],['S2 目标覆盖',unit(r.S2,'%')]);
  for(const [label,val] of fields)s+='<div><dt>'+label+'</dt><dd>'+val+'</dd></div>';
  s+='</dl><p class="caption">'+(r.closed?'物理步 '+r.close_tick+' 闭合':'未执行到闭合');
+ if(r.bound&&r.predicted&&r.true_ids!==r.est_ids)s+='。已判为夹住，但材料编号不一致';
  if(!r.truth.length&&r.closed)s+='。所选边段未横跨两个采样点';
  if(physical)s+='。整轮'+(r.passed?'通过':'未通过');
  $(id).innerHTML=s+'。</p>';

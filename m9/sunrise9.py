@@ -3,6 +3,7 @@ Read-only on the three evidence directories. Standard library only.
 """
 import argparse,csv,io,json,os,hashlib
 from collections import Counter
+from belief9 import classify
 from datetime import datetime
 from pathlib import Path
 from statistics import median
@@ -223,6 +224,7 @@ def report(base,s,v,stages,main,branches,stats,events,tables):
     assert sum(len(i['oracle']['false_empty']) for i in [f,r])==9
     part2=['## 用旧开发初态查明抓取失败',
         '只将选边和靠近时跟踪用的网格换成真值。两支共用同一起点、执行物理、夹爪几何和闭合后的 RGB 判断。开发首抓 0/7 → 6/7，旧 S1 重抓 1/6 → 5/6。真值替换后抓住的 11 次都是边段绑定，但有 9 次仍被 RGB 判断为夹空。两类错误分别出在定位和闭合后的夹持判断。',
+        '再核对[夹住的具体材料编号](CLOSURE.md)，这 11 次真抓中只有 ab03 首抓完整认对了两点。另一次判断“夹住”来自 ab05 重抓，实际绑定 1866 和 1867，却只估计绑定 1864。9 次漏报中有 7 次预测法向超出范围，2 次预测段未横跨两个取样位置。',
         '旧 S1 的单帧重抓只有 `ab04` 成功绑定一个顶点 1863，期间记录到 51 个相交步。绑定点数只描述仿真几何。这个试验没有测真实载荷、滑移和织物损伤。',
         '[开发诊断方法](DIAGNOSIS.md) · [全部 13 对](diagnosis/branch_pairs.csv) · [逐分支误差、受阻和碰撞](diagnosis/BRANCHES.md)']
     counts=[['初态','版本','完整配对','真实首抓','边段 / 单点','误报 / 漏报','夹住且判对','且到闭合无相交','且全程无相交','S1 合格','真实重抓','S2 合格','整轮']]
@@ -283,12 +285,13 @@ def build(base):
     rr=csvrows(base/'revision/episodes.csv')
     pp=csvrows(base/'revision/pairs.csv')
     items,result=paired(v,rr,pp)
+    observations,belief=classify(base,rr,pp)
     events=state(base,s,v)
     analysis=dict(formal=main,disturbance=env,diagnosis=b['counts'],revision=result,schedule=events,
         sha256={k:digest(base/k) for k in ('evidence/summary.json','evidence/SHA256SUMS','diagnosis/branch_summary.json',
             'diagnosis/funnel.json','revision/SHA256SUMS','revision/summary.json','revision/pairs.csv',
             'revision/episodes.csv','revision/snapshot.json','diagnosis/media/s92_0003.json')})
-    return {'closure_pairs.csv':rows(items),
+    return {'closure_pairs.csv':rows(items),'closure_belief.csv':rows(observations),'CLOSURE.md':belief,
             'closure_summary.json':json.dumps(analysis,ensure_ascii=False,allow_nan=False,sort_keys=True,indent=2)+'\n',
             'morning_report.md':report(base,s,v,stages,main,b,result,events,items)}
 
