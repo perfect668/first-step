@@ -8,6 +8,8 @@
 
 同一时刻的完整相机输出与在线顶视原始图在 [22 个抽查帧](evidence/development/same_tick.csv) 上逐像素相同。可查看 [丙、丁三步实测](evidence/development/paired.json)、[隐藏数据替换试验](evidence/development/hidden.json)、[静止指令推演](evidence/development/stationary.csv) 和 [松手时钟](evidence/development/windows.csv)。
 
+[M9.1 首个失败环节与开发集抓取对照](DIAGNOSIS.md)
+
 ## 先看结果
 
 [正常组四组同屏](evidence/media/m9_00.mp4) · [视觉组真正抓住的一轮](evidence/media/m9_17.mp4) · [重抓慢放](evidence/media/m9_17_reclose.mp4) · [受扰组四组同屏](evidence/media/disturb_m9_17.mp4) · [逐步复盘页](review.html) · [完整结果](RESULTS.md)

@@ -7,5 +7,7 @@
 *.css text eol=lf
 *.js text eol=lf
 evidence/** -text
+diagnosis/** -text
+revision/** -text
 *.npz binary
 *.mp4 binary

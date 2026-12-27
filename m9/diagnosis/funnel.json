@@ -1,0 +1,707 @@
+{
+  "stats": {
+    "normal": {
+      "A": {
+        "n": 20,
+        "stages": {
+          "first": {
+            "reached": 20,
+            "passed": 15,
+            "prior_ok": 20,
+            "through": 15,
+            "lost": 5
+          },
+          "uncover": {
+            "reached": 15,
+            "passed": 11,
+            "prior_ok": 15,
+            "through": 11,
+            "lost": 4
+          },
+          "rescan": {
+            "reached": 15,
+            "passed": 13,
+            "prior_ok": 11,
+            "through": 9,
+            "lost": 2
+          },
+          "second": {
+            "reached": 13,
+            "passed": 12,
+            "prior_ok": 9,
+            "through": 9,
+            "lost": 0
+          },
+          "cover": {
+            "reached": 12,
+            "passed": 6,
+            "prior_ok": 9,
+            "through": 4,
+            "lost": 5
+          },
+          "final": {
+            "reached": 6,
+            "passed": 0,
+            "prior_ok": 4,
+            "through": 0,
+            "lost": 4
+          }
+        },
+        "task_first": {
+          "rescan": 2,
+          "uncover": 4,
+          "cover": 5,
+          "first": 5,
+          "final": 4
+        },
+        "earliest_dated": {
+          "S1/unsettled|no_edge|stop": 1,
+          "no_edge|stop": 1,
+          "S1/unsettled+target": 1,
+          "S1/unsettled": 6,
+          "empty1|stop": 5,
+          "S1/target": 3,
+          "S0/unsettled": 1,
+          "intersection": 1,
+          "stop": 1
+        },
+        "episodes": {
+          "network": 15,
+          "issued": 15,
+          "carried": 15,
+          "planned": 0,
+          "changed": 0,
+          "changed_while_held": 0,
+          "fallback": 0,
+          "fatal": 0,
+          "empty_before_network": 5,
+          "failed_before_network": 6
+        },
+        "steps": {
+          "network": 2954,
+          "issued": 2954,
+          "carried": 2954,
+          "planned": 0,
+          "changed": 0,
+          "changed_while_held": 0,
+          "fallback": 0,
+          "fatal": 0,
+          "empty_before_network": 5,
+          "failed_before_network": 6
+        }
+      },
+      "B": {
+        "n": 20,
+        "stages": {
+          "first": {
+            "reached": 20,
+            "passed": 15,
+            "prior_ok": 20,
+            "through": 15,
+            "lost": 5
+          },
+          "uncover": {
+            "reached": 15,
+            "passed": 12,
+            "prior_ok": 15,
+            "through": 12,
+            "lost": 3
+          },
+          "rescan": {
+            "reached": 15,
+            "passed": 13,
+            "prior_ok": 12,
+            "through": 11,
+            "lost": 1
+          },
+          "second": {
+            "reached": 13,
+            "passed": 11,
+            "prior_ok": 11,
+            "through": 9,
+            "lost": 2
+          },
+          "cover": {
+            "reached": 11,
+            "passed": 7,
+            "prior_ok": 9,
+            "through": 6,
+            "lost": 3
+          },
+          "final": {
+            "reached": 7,
+            "passed": 0,
+            "prior_ok": 6,
+            "through": 0,
+            "lost": 6
+          }
+        },
+        "task_first": {
+          "rescan": 1,
+          "uncover": 3,
+          "final": 6,
+          "first": 5,
+          "second": 2,
+          "cover": 3
+        },
+        "earliest_dated": {
+          "no_edge|stop": 1,
+          "S1/target": 2,
+          "S1/target|no_edge|stop": 1,
+          "S1/unsettled": 6,
+          "empty1|stop": 5,
+          "S0/unsettled": 1,
+          "intersection": 3,
+          "S2/unsettled": 1
+        },
+        "episodes": {
+          "network": 15,
+          "issued": 15,
+          "carried": 15,
+          "planned": 15,
+          "changed": 15,
+          "changed_while_held": 15,
+          "fallback": 1,
+          "fatal": 1,
+          "empty_before_network": 5,
+          "failed_before_network": 6,
+          "failed_before_mppi": 6,
+          "empty_before_mppi": 5,
+          "never_planned": 5
+        },
+        "steps": {
+          "network": 2730,
+          "issued": 2729,
+          "carried": 2730,
+          "planned": 2730,
+          "changed": 2728,
+          "changed_while_held": 2728,
+          "fallback": 1,
+          "fatal": 1,
+          "empty_before_network": 5,
+          "failed_before_network": 6
+        }
+      },
+      "C": {
+        "n": 20,
+        "stages": {
+          "first": {
+            "reached": 20,
+            "passed": 1,
+            "prior_ok": 20,
+            "through": 1,
+            "lost": 19
+          },
+          "uncover": {
+            "reached": 14,
+            "passed": 1,
+            "prior_ok": 1,
+            "through": 1,
+            "lost": 0
+          },
+          "rescan": {
+            "reached": 1,
+            "passed": 1,
+            "prior_ok": 1,
+            "through": 1,
+            "lost": 0
+          },
+          "second": {
+            "reached": 1,
+            "passed": 0,
+            "prior_ok": 1,
+            "through": 0,
+            "lost": 1
+          },
+          "cover": {
+            "reached": 0,
+            "passed": 0,
+            "prior_ok": 0,
+            "through": 0,
+            "lost": 0
+          },
+          "final": {
+            "reached": 0,
+            "passed": 0,
+            "prior_ok": 0,
+            "through": 0,
+            "lost": 0
+          }
+        },
+        "task_first": {
+          "first": 19,
+          "second": 1
+        },
+        "earliest_dated": {
+          "empty1": 12,
+          "empty1|stop": 6,
+          "S0/unsettled": 1,
+          "intersection": 1
+        },
+        "episodes": {
+          "network": 14,
+          "issued": 14,
+          "carried": 1,
+          "planned": 0,
+          "changed": 0,
+          "changed_while_held": 0,
+          "fallback": 0,
+          "fatal": 0,
+          "empty_before_network": 19,
+          "failed_before_network": 20
+        },
+        "steps": {
+          "network": 1634,
+          "issued": 1621,
+          "carried": 129,
+          "planned": 0,
+          "changed": 0,
+          "changed_while_held": 0,
+          "fallback": 0,
+          "fatal": 0,
+          "empty_before_network": 19,
+          "failed_before_network": 20
+        }
+      },
+      "D": {
+        "n": 20,
+        "stages": {
+          "first": {
+            "reached": 20,
+            "passed": 1,
+            "prior_ok": 20,
+            "through": 1,
+            "lost": 19
+          },
+          "uncover": {
+            "reached": 14,
+            "passed": 1,
+            "prior_ok": 1,
+            "through": 1,
+            "lost": 0
+          },
+          "rescan": {
+            "reached": 1,
+            "passed": 1,
+            "prior_ok": 1,
+            "through": 1,
+            "lost": 0
+          },
+          "second": {
+            "reached": 1,
+            "passed": 0,
+            "prior_ok": 1,
+            "through": 0,
+            "lost": 1
+          },
+          "cover": {
+            "reached": 1,
+            "passed": 0,
+            "prior_ok": 0,
+            "through": 0,
+            "lost": 0
+          },
+          "final": {
+            "reached": 0,
+            "passed": 0,
+            "prior_ok": 0,
+            "through": 0,
+            "lost": 0
+          }
+        },
+        "task_first": {
+          "first": 19,
+          "second": 1
+        },
+        "earliest_dated": {
+          "empty1": 12,
+          "empty1|stop": 6,
+          "S0/unsettled": 1,
+          "intersection": 1
+        },
+        "episodes": {
+          "network": 14,
+          "issued": 14,
+          "carried": 1,
+          "planned": 14,
+          "changed": 14,
+          "changed_while_held": 1,
+          "fallback": 2,
+          "fatal": 14,
+          "empty_before_network": 19,
+          "failed_before_network": 20,
+          "failed_before_mppi": 20,
+          "empty_before_mppi": 19,
+          "never_planned": 6
+        },
+        "steps": {
+          "network": 1059,
+          "issued": 1045,
+          "carried": 129,
+          "planned": 1059,
+          "changed": 1038,
+          "changed_while_held": 129,
+          "fallback": 7,
+          "fatal": 14,
+          "empty_before_network": 19,
+          "failed_before_network": 20
+        }
+      }
+    },
+    "disturb": {
+      "A": {
+        "n": 20,
+        "stages": {
+          "first": {
+            "reached": 20,
+            "passed": 15,
+            "prior_ok": 20,
+            "through": 15,
+            "lost": 5
+          },
+          "uncover": {
+            "reached": 15,
+            "passed": 10,
+            "prior_ok": 15,
+            "through": 10,
+            "lost": 5
+          },
+          "rescan": {
+            "reached": 15,
+            "passed": 11,
+            "prior_ok": 10,
+            "through": 7,
+            "lost": 3
+          },
+          "second": {
+            "reached": 11,
+            "passed": 9,
+            "prior_ok": 7,
+            "through": 5,
+            "lost": 2
+          },
+          "cover": {
+            "reached": 9,
+            "passed": 4,
+            "prior_ok": 5,
+            "through": 2,
+            "lost": 3
+          },
+          "final": {
+            "reached": 4,
+            "passed": 0,
+            "prior_ok": 2,
+            "through": 0,
+            "lost": 2
+          }
+        },
+        "task_first": {
+          "second": 2,
+          "uncover": 5,
+          "first": 5,
+          "final": 2,
+          "rescan": 3,
+          "cover": 3
+        },
+        "earliest_dated": {
+          "intersection": 2,
+          "S1/target|no_edge|stop": 1,
+          "S1/unsettled+target": 3,
+          "empty1|stop": 5,
+          "S1/target": 1,
+          "S1/unsettled": 3,
+          "S0/unsettled": 1,
+          "no_edge|stop": 1,
+          "stop": 2,
+          "S1/unsettled|no_edge|stop": 1
+        },
+        "episodes": {
+          "network": 15,
+          "issued": 15,
+          "carried": 15,
+          "planned": 0,
+          "changed": 0,
+          "changed_while_held": 0,
+          "fallback": 0,
+          "fatal": 0,
+          "empty_before_network": 5,
+          "failed_before_network": 6
+        },
+        "steps": {
+          "network": 2742,
+          "issued": 2742,
+          "carried": 2742,
+          "planned": 0,
+          "changed": 0,
+          "changed_while_held": 0,
+          "fallback": 0,
+          "fatal": 0,
+          "empty_before_network": 5,
+          "failed_before_network": 6
+        }
+      },
+      "B": {
+        "n": 20,
+        "stages": {
+          "first": {
+            "reached": 20,
+            "passed": 15,
+            "prior_ok": 20,
+            "through": 15,
+            "lost": 5
+          },
+          "uncover": {
+            "reached": 15,
+            "passed": 13,
+            "prior_ok": 15,
+            "through": 13,
+            "lost": 2
+          },
+          "rescan": {
+            "reached": 15,
+            "passed": 14,
+            "prior_ok": 13,
+            "through": 13,
+            "lost": 0
+          },
+          "second": {
+            "reached": 14,
+            "passed": 11,
+            "prior_ok": 13,
+            "through": 10,
+            "lost": 3
+          },
+          "cover": {
+            "reached": 11,
+            "passed": 3,
+            "prior_ok": 10,
+            "through": 3,
+            "lost": 7
+          },
+          "final": {
+            "reached": 3,
+            "passed": 0,
+            "prior_ok": 3,
+            "through": 0,
+            "lost": 3
+          }
+        },
+        "task_first": {
+          "final": 3,
+          "cover": 7,
+          "uncover": 2,
+          "first": 5,
+          "second": 3
+        },
+        "earliest_dated": {
+          "S1/unsettled": 7,
+          "intersection": 1,
+          "S1/unsettled+target|no_edge|stop": 1,
+          "empty1|stop": 5,
+          "S1/target": 1,
+          "S0/unsettled": 1,
+          "stop": 4
+        },
+        "episodes": {
+          "network": 15,
+          "issued": 15,
+          "carried": 15,
+          "planned": 15,
+          "changed": 15,
+          "changed_while_held": 15,
+          "fallback": 0,
+          "fatal": 2,
+          "empty_before_network": 5,
+          "failed_before_network": 6,
+          "failed_before_mppi": 6,
+          "empty_before_mppi": 5,
+          "never_planned": 5
+        },
+        "steps": {
+          "network": 2740,
+          "issued": 2738,
+          "carried": 2740,
+          "planned": 2740,
+          "changed": 2738,
+          "changed_while_held": 2738,
+          "fallback": 0,
+          "fatal": 2,
+          "empty_before_network": 5,
+          "failed_before_network": 6
+        }
+      },
+      "C": {
+        "n": 20,
+        "stages": {
+          "first": {
+            "reached": 20,
+            "passed": 1,
+            "prior_ok": 20,
+            "through": 1,
+            "lost": 19
+          },
+          "uncover": {
+            "reached": 14,
+            "passed": 1,
+            "prior_ok": 1,
+            "through": 1,
+            "lost": 0
+          },
+          "rescan": {
+            "reached": 1,
+            "passed": 0,
+            "prior_ok": 1,
+            "through": 0,
+            "lost": 1
+          },
+          "second": {
+            "reached": 0,
+            "passed": 0,
+            "prior_ok": 0,
+            "through": 0,
+            "lost": 0
+          },
+          "cover": {
+            "reached": 0,
+            "passed": 0,
+            "prior_ok": 0,
+            "through": 0,
+            "lost": 0
+          },
+          "final": {
+            "reached": 0,
+            "passed": 0,
+            "prior_ok": 0,
+            "through": 0,
+            "lost": 0
+          }
+        },
+        "task_first": {
+          "first": 19,
+          "rescan": 1
+        },
+        "earliest_dated": {
+          "empty1": 12,
+          "empty1|stop": 6,
+          "S0/unsettled": 1,
+          "intersection": 1
+        },
+        "episodes": {
+          "network": 14,
+          "issued": 14,
+          "carried": 1,
+          "planned": 0,
+          "changed": 0,
+          "changed_while_held": 0,
+          "fallback": 0,
+          "fatal": 0,
+          "empty_before_network": 19,
+          "failed_before_network": 20
+        },
+        "steps": {
+          "network": 1634,
+          "issued": 1621,
+          "carried": 129,
+          "planned": 0,
+          "changed": 0,
+          "changed_while_held": 0,
+          "fallback": 0,
+          "fatal": 0,
+          "empty_before_network": 19,
+          "failed_before_network": 20
+        }
+      },
+      "D": {
+        "n": 20,
+        "stages": {
+          "first": {
+            "reached": 20,
+            "passed": 1,
+            "prior_ok": 20,
+            "through": 1,
+            "lost": 19
+          },
+          "uncover": {
+            "reached": 14,
+            "passed": 1,
+            "prior_ok": 1,
+            "through": 1,
+            "lost": 0
+          },
+          "rescan": {
+            "reached": 1,
+            "passed": 1,
+            "prior_ok": 1,
+            "through": 1,
+            "lost": 0
+          },
+          "second": {
+            "reached": 1,
+            "passed": 1,
+            "prior_ok": 1,
+            "through": 1,
+            "lost": 0
+          },
+          "cover": {
+            "reached": 1,
+            "passed": 0,
+            "prior_ok": 1,
+            "through": 0,
+            "lost": 1
+          },
+          "final": {
+            "reached": 0,
+            "passed": 0,
+            "prior_ok": 0,
+            "through": 0,
+            "lost": 0
+          }
+        },
+        "task_first": {
+          "first": 19,
+          "cover": 1
+        },
+        "earliest_dated": {
+          "empty1": 12,
+          "empty1|stop": 6,
+          "S0/unsettled": 1,
+          "intersection": 1
+        },
+        "episodes": {
+          "network": 14,
+          "issued": 14,
+          "carried": 1,
+          "planned": 14,
+          "changed": 14,
+          "changed_while_held": 1,
+          "fallback": 1,
+          "fatal": 14,
+          "empty_before_network": 19,
+          "failed_before_network": 20,
+          "failed_before_mppi": 20,
+          "empty_before_mppi": 19,
+          "never_planned": 6
+        },
+        "steps": {
+          "network": 1048,
+          "issued": 1034,
+          "carried": 183,
+          "planned": 1048,
+          "changed": 1033,
+          "changed_while_held": 182,
+          "fallback": 1,
+          "fatal": 14,
+          "empty_before_network": 19,
+          "failed_before_network": 20
+        }
+      }
+    }
+  },
+  "sources": {
+    "episodes.csv": "75f74c0bd541fc9f78e543c0f4d5e17b4251a7e5e7af2d0a87c8051bebff798b",
+    "actions.csv.gz": "25dee302a75ef9c2399ec3442742b14e5b3a6717ab94b4bae2930f5f6ac82de4",
+    "witness.zip": "04a30ae912e469472e0990a0b7e5e1ea441020a34298f0e67e355651aedee1a1",
+    "pairs.csv": "887f01d25c51867cbcf9ceef737e36afe71ff1b93eb0b40acbfb559cbeb219da",
+    "freeze.json": "ac867b73ecebcbebabdec4304766865af8f8426f41db98e558e82144a4dbdf81"
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "counts": {
+    "branches": 26,
+    "used": 4,
+    "replay_ticks": 14266,
+    "files": 830,
+    "bytes": 899969097
+  },
+  "stages": {
+    "first": {
+      "pairs": 7,
+      "gain": 6,
+      "loss": 0,
+      "same_hold": 0,
+      "same_empty": 1,
+      "same_edge": 6,
+      "both_chosen": 7,
+      "RGB": {
+        "found": 7,
+        "closed": 7,
+        "bound": 0,
+        "belief": 5,
+        "single_vertex": [],
+        "edge_binding": [],
+        "blocked": 1,
+        "hit": 1,
+        "false_hold": [
+          "ab01",
+          "ab00",
+          "ab03",
+          "ab04",
+          "ab05"
+        ],
+        "false_empty": [],
+        "shallow": [
+          "tr00",
+          "ab01",
+          "ab00",
+          "ab03",
+          "ab04",
+          "ab05"
+        ],
+        "off": [
+          "tr00",
+          "ab01",
+          "ab00",
+          "ab02",
+          "ab04",
+          "ab05"
+        ],
+        "medians": {
+          "scan_mid_mm": 6.890440461032911,
+          "track_mid_mm": 5.550712456738599,
+          "track_normal_deg": 1.3053882579487774,
+          "track_tangent_deg": 0.8635288315100541,
+          "close_mid_mm": 5.345600024971623,
+          "close_normal_deg": 2.110865881817569,
+          "depth_error_mm": 4.196151329322628,
+          "true_depth_mm": -3.591303031968792,
+          "true_shallow_mm": -3.7197639251917347,
+          "true_max_offset_mm": 3.451545981290831,
+          "true_margin_mm": -3.7197639251917347
+        }
+      },
+      "oracle": {
+        "found": 7,
+        "closed": 7,
+        "bound": 6,
+        "belief": 1,
+        "single_vertex": [],
+        "edge_binding": [
+          "tr00",
+          "ab01",
+          "ab02",
+          "ab03",
+          "ab04",
+          "ab05"
+        ],
+        "blocked": 0,
+        "hit": 0,
+        "false_hold": [],
+        "false_empty": [
+          "tr00",
+          "ab01",
+          "ab02",
+          "ab04",
+          "ab05"
+        ],
+        "shallow": [
+          "ab00"
+        ],
+        "off": [],
+        "medians": {
+          "scan_mid_mm": 0.0,
+          "track_mid_mm": 0.0,
+          "track_normal_deg": 8.537736462515939e-07,
+          "track_tangent_deg": 0.0,
+          "close_mid_mm": 5.302604875404403,
+          "close_normal_deg": 1.7992138881695927,
+          "depth_error_mm": 4.203498953798336,
+          "true_depth_mm": 0.3086721934927933,
+          "true_shallow_mm": 0.2999632093653154,
+          "true_max_offset_mm": 0.07167852428350964,
+          "true_margin_mm": 0.2999632093653154
+        }
+      }
+    },
+    "again": {
+      "pairs": 6,
+      "gain": 4,
+      "loss": 0,
+      "same_hold": 1,
+      "same_empty": 1,
+      "same_edge": 3,
+      "both_chosen": 6,
+      "RGB": {
+        "found": 6,
+        "closed": 6,
+        "bound": 1,
+        "belief": 3,
+        "single_vertex": [
+          "ab04"
+        ],
+        "edge_binding": [],
+        "blocked": 3,
+        "hit": 3,
+        "false_hold": [
+          "ab02",
+          "ab05"
+        ],
+        "false_empty": [],
+        "shallow": [
+          "tr00"
+        ],
+        "off": [
+          "tr00",
+          "ab01",
+          "ab03"
+        ],
+        "medians": {
+          "scan_mid_mm": 11.797785474425307,
+          "track_mid_mm": 10.099893750063544,
+          "track_normal_deg": 26.632249519343034,
+          "track_tangent_deg": 24.991258445292715,
+          "close_mid_mm": 9.74916289299798,
+          "close_normal_deg": 27.611655127315892,
+          "depth_error_mm": -0.28075229191911877,
+          "true_depth_mm": 0.9555576035693054,
+          "true_shallow_mm": 4.249644238371954,
+          "true_max_offset_mm": 8.98243403237029,
+          "true_margin_mm": -6.982434032370289
+        }
+      },
+      "oracle": {
+        "found": 6,
+        "closed": 6,
+        "bound": 5,
+        "belief": 1,
+        "single_vertex": [],
+        "edge_binding": [
+          "tr00",
+          "ab01",
+          "ab02",
+          "ab04",
+          "ab05"
+        ],
+        "blocked": 0,
+        "hit": 2,
+        "false_hold": [],
+        "false_empty": [
+          "tr00",
+          "ab01",
+          "ab02",
+          "ab04"
+        ],
+        "shallow": [
+          "ab03"
+        ],
+        "off": [],
+        "medians": {
+          "scan_mid_mm": 0.0,
+          "track_mid_mm": 0.0,
+          "track_normal_deg": 4.2688682312579694e-07,
+          "track_tangent_deg": 0.0,
+          "close_mid_mm": 18.395828283981473,
+          "close_normal_deg": 23.758000131222026,
+          "depth_error_mm": 1.576293802236906,
+          "true_depth_mm": 0.3698145576893279,
+          "true_shallow_mm": 0.2655229847702487,
+          "true_max_offset_mm": 0.36641733130525056,
+          "true_margin_mm": 0.2655229847702487
+        }
+      }
+    }
+  }
+}
