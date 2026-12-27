@@ -10,6 +10,7 @@ CLIPS=[
  ('m9_17_reclose',5420,'正常组 · 重抓慢放','m9_17 的第二次闭合。按执行世界 120 Hz 逐步播放。'),
  ('ab01_first',1815,'开发组 · 首抓三栏慢放','原版、双线拟合和真值定位。三列的闭合判断均使用当前 RGB。末帧定格 3.5 秒。'),
  ('disturb_m9_17',5420,'受扰组 · 四组连续执行','受扰的 m9_17。丁组重抓只绑定一个材料点，随后未完成盖回。'),
+ ('s92_0003',2475,'新初态 · 抓住后为何没盖回','同一被边，原版夹空，改版夹住后掀至 19.49%。重抓时视觉误报，末态只盖回 25.64%。'),
  ('disturb_m9_00_edge',2200,'受扰组 · 局部推边','同初态施扰前后的被边。扰动标志没有发送给控制器。'),
  ('m9_00_close',1815,'正常组 · 首抓慢放','闭合时比较真实材料点与即时单帧的判断。'),
  ('m9_00_observation',2510,'正常组 · 视觉误判','将闭环使用的单帧重建与同刻的执行世界对齐。'),
@@ -67,7 +68,7 @@ def collect(root):
         details[group]=pairs
     clips=[]
     for name,poster,label,desc in CLIPS:
-        path=('diagnosis/media/' if name=='ab01_first' else 'evidence/media/')+name
+        path=('diagnosis/media/' if name in ('ab01_first','s92_0003') else 'evidence/media/')+name
         info=read(root/(path+'.json'))
         assert (root/(path+'_'+str(poster)+'.jpg')).is_file()
         assert info['video']['sha256']==sig(root/(path+'.mp4'))

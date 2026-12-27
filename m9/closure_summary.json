@@ -1,0 +1,846 @@
+{
+  "formal": {
+    "normal": {
+      "s1": {
+        "gain": 5,
+        "both_fail": 12,
+        "loss": 2,
+        "both_pass": 1
+      },
+      "s2": {
+        "gain": 1,
+        "both_fail": 13,
+        "both_pass": 4,
+        "loss": 2
+      },
+      "n": 80,
+      "keys": 20,
+      "physical_fail": 80,
+      "pairs": {
+        "D-C": {
+          "n": 20,
+          "neither": 6,
+          "gain": [],
+          "loss": [],
+          "both_pass": [],
+          "both_fail": [
+            "m9_00",
+            "m9_01",
+            "m9_02",
+            "m9_03",
+            "m9_04",
+            "m9_05",
+            "m9_06",
+            "m9_07",
+            "m9_08",
+            "m9_09",
+            "m9_10",
+            "m9_11",
+            "m9_12",
+            "m9_13",
+            "m9_14",
+            "m9_15",
+            "m9_16",
+            "m9_17",
+            "m9_18",
+            "m9_19"
+          ]
+        },
+        "B-A": {
+          "n": 20,
+          "neither": 5,
+          "gain": [],
+          "loss": [],
+          "both_pass": [],
+          "both_fail": [
+            "m9_00",
+            "m9_01",
+            "m9_02",
+            "m9_03",
+            "m9_04",
+            "m9_05",
+            "m9_06",
+            "m9_07",
+            "m9_08",
+            "m9_09",
+            "m9_10",
+            "m9_11",
+            "m9_12",
+            "m9_13",
+            "m9_14",
+            "m9_15",
+            "m9_16",
+            "m9_17",
+            "m9_18",
+            "m9_19"
+          ]
+        },
+        "C-A": {
+          "n": 20,
+          "neither": 0,
+          "gain": [],
+          "loss": [],
+          "both_pass": [],
+          "both_fail": [
+            "m9_00",
+            "m9_01",
+            "m9_02",
+            "m9_03",
+            "m9_04",
+            "m9_05",
+            "m9_06",
+            "m9_07",
+            "m9_08",
+            "m9_09",
+            "m9_10",
+            "m9_11",
+            "m9_12",
+            "m9_13",
+            "m9_14",
+            "m9_15",
+            "m9_16",
+            "m9_17",
+            "m9_18",
+            "m9_19"
+          ]
+        },
+        "D-B": {
+          "n": 20,
+          "neither": 0,
+          "gain": [],
+          "loss": [],
+          "both_pass": [],
+          "both_fail": [
+            "m9_00",
+            "m9_01",
+            "m9_02",
+            "m9_03",
+            "m9_04",
+            "m9_05",
+            "m9_06",
+            "m9_07",
+            "m9_08",
+            "m9_09",
+            "m9_10",
+            "m9_11",
+            "m9_12",
+            "m9_13",
+            "m9_14",
+            "m9_15",
+            "m9_16",
+            "m9_17",
+            "m9_18",
+            "m9_19"
+          ]
+        }
+      }
+    },
+    "disturb": {
+      "s1": {
+        "loss": 2,
+        "both_fail": 12,
+        "gain": 3,
+        "both_pass": 3
+      },
+      "s2": {
+        "both_fail": 14,
+        "gain": 3,
+        "loss": 3
+      },
+      "n": 80,
+      "keys": 20,
+      "physical_fail": 80,
+      "pairs": {
+        "D-C": {
+          "n": 20,
+          "neither": 6,
+          "gain": [],
+          "loss": [],
+          "both_pass": [],
+          "both_fail": [
+            "m9_00",
+            "m9_01",
+            "m9_02",
+            "m9_03",
+            "m9_04",
+            "m9_05",
+            "m9_06",
+            "m9_07",
+            "m9_08",
+            "m9_09",
+            "m9_10",
+            "m9_11",
+            "m9_12",
+            "m9_13",
+            "m9_14",
+            "m9_15",
+            "m9_16",
+            "m9_17",
+            "m9_18",
+            "m9_19"
+          ]
+        },
+        "B-A": {
+          "n": 20,
+          "neither": 5,
+          "gain": [],
+          "loss": [],
+          "both_pass": [],
+          "both_fail": [
+            "m9_00",
+            "m9_01",
+            "m9_02",
+            "m9_03",
+            "m9_04",
+            "m9_05",
+            "m9_06",
+            "m9_07",
+            "m9_08",
+            "m9_09",
+            "m9_10",
+            "m9_11",
+            "m9_12",
+            "m9_13",
+            "m9_14",
+            "m9_15",
+            "m9_16",
+            "m9_17",
+            "m9_18",
+            "m9_19"
+          ]
+        },
+        "C-A": {
+          "n": 20,
+          "neither": 0,
+          "gain": [],
+          "loss": [],
+          "both_pass": [],
+          "both_fail": [
+            "m9_00",
+            "m9_01",
+            "m9_02",
+            "m9_03",
+            "m9_04",
+            "m9_05",
+            "m9_06",
+            "m9_07",
+            "m9_08",
+            "m9_09",
+            "m9_10",
+            "m9_11",
+            "m9_12",
+            "m9_13",
+            "m9_14",
+            "m9_15",
+            "m9_16",
+            "m9_17",
+            "m9_18",
+            "m9_19"
+          ]
+        },
+        "D-B": {
+          "n": 20,
+          "neither": 0,
+          "gain": [],
+          "loss": [],
+          "both_pass": [],
+          "both_fail": [
+            "m9_00",
+            "m9_01",
+            "m9_02",
+            "m9_03",
+            "m9_04",
+            "m9_05",
+            "m9_06",
+            "m9_07",
+            "m9_08",
+            "m9_09",
+            "m9_10",
+            "m9_11",
+            "m9_12",
+            "m9_13",
+            "m9_14",
+            "m9_15",
+            "m9_16",
+            "m9_17",
+            "m9_18",
+            "m9_19"
+          ]
+        }
+      }
+    }
+  },
+  "disturbance": {
+    "applied": 32,
+    "stopped": 23,
+    "no_effective_pinch": 25
+  },
+  "diagnosis": {
+    "branches": 26,
+    "used": 4,
+    "replay_ticks": 14266,
+    "files": 830,
+    "bytes": 899969097
+  },
+  "revision": {
+    "development": {
+      "pairs": 7,
+      "counts": {
+        "stock": {
+          "first": 0,
+          "closed": 7,
+          "reported": 5,
+          "fp": 5,
+          "fn": 0,
+          "single": 0,
+          "segment": 0,
+          "before_or_at_close": 1,
+          "held_no_hit_to_close": 0,
+          "held_and_recognized": 0,
+          "held_recognized_no_hit": 0,
+          "held_recognized_clean_trajectory": 0,
+          "blocked": 1,
+          "shallow": 6,
+          "over": 6,
+          "shallow_and_over": 5,
+          "s1": 0,
+          "s2": 0,
+          "rescan": 0,
+          "second": 0,
+          "missed_regrip": 0,
+          "passed": 0
+        },
+        "fit": {
+          "first": 0,
+          "closed": 7,
+          "reported": 5,
+          "fp": 5,
+          "fn": 0,
+          "single": 0,
+          "segment": 0,
+          "before_or_at_close": 1,
+          "held_no_hit_to_close": 0,
+          "held_and_recognized": 0,
+          "held_recognized_no_hit": 0,
+          "held_recognized_clean_trajectory": 0,
+          "blocked": 1,
+          "shallow": 6,
+          "over": 6,
+          "shallow_and_over": 5,
+          "s1": 0,
+          "s2": 0,
+          "rescan": 0,
+          "second": 0,
+          "missed_regrip": 0,
+          "passed": 0
+        }
+      },
+      "matched": {
+        "first": {
+          "gain": [],
+          "loss": [],
+          "both_pass": [],
+          "both_fail": [
+            "tr00",
+            "ab00",
+            "ab01",
+            "ab02",
+            "ab03",
+            "ab04",
+            "ab05"
+          ]
+        },
+        "passed": {
+          "gain": [],
+          "loss": [],
+          "both_pass": [],
+          "both_fail": [
+            "tr00",
+            "ab00",
+            "ab01",
+            "ab02",
+            "ab03",
+            "ab04",
+            "ab05"
+          ]
+        },
+        "held_no_hit_to_close": {
+          "gain": [],
+          "loss": [],
+          "both_pass": [],
+          "both_fail": [
+            "tr00",
+            "ab00",
+            "ab01",
+            "ab02",
+            "ab03",
+            "ab04",
+            "ab05"
+          ]
+        },
+        "held_recognized_no_hit": {
+          "gain": [],
+          "loss": [],
+          "both_pass": [],
+          "both_fail": [
+            "tr00",
+            "ab00",
+            "ab01",
+            "ab02",
+            "ab03",
+            "ab04",
+            "ab05"
+          ]
+        },
+        "held_recognized_clean_trajectory": {
+          "gain": [],
+          "loss": [],
+          "both_pass": [],
+          "both_fail": [
+            "tr00",
+            "ab00",
+            "ab01",
+            "ab02",
+            "ab03",
+            "ab04",
+            "ab05"
+          ]
+        },
+        "s1": {
+          "gain": [],
+          "loss": [],
+          "both_pass": [],
+          "both_fail": [
+            "tr00",
+            "ab00",
+            "ab01",
+            "ab02",
+            "ab03",
+            "ab04",
+            "ab05"
+          ]
+        },
+        "s2": {
+          "gain": [],
+          "loss": [],
+          "both_pass": [],
+          "both_fail": [
+            "tr00",
+            "ab00",
+            "ab01",
+            "ab02",
+            "ab03",
+            "ab04",
+            "ab05"
+          ]
+        },
+        "second": {
+          "gain": [],
+          "loss": [],
+          "both_pass": [],
+          "both_fail": [
+            "tr00",
+            "ab00",
+            "ab01",
+            "ab02",
+            "ab03",
+            "ab04",
+            "ab05"
+          ]
+        },
+        "fp": {
+          "gain": [
+            "ab02"
+          ],
+          "loss": [
+            "ab05"
+          ],
+          "both_pass": [
+            "ab00",
+            "ab01",
+            "ab03",
+            "ab04"
+          ],
+          "both_fail": [
+            "tr00"
+          ]
+        },
+        "fn": {
+          "gain": [],
+          "loss": [],
+          "both_pass": [],
+          "both_fail": [
+            "tr00",
+            "ab00",
+            "ab01",
+            "ab02",
+            "ab03",
+            "ab04",
+            "ab05"
+          ]
+        }
+      },
+      "geometry": {
+        "pinch_track_mid_mm": {
+          "n": 7,
+          "delta": -0.193059035,
+          "lower": 5,
+          "higher": 2,
+          "stock": 5.550712456738599,
+          "fit": 5.12554004523321
+        },
+        "pinch_track_normal_deg": {
+          "n": 7,
+          "delta": -0.074343896,
+          "lower": 4,
+          "higher": 3,
+          "stock": 1.3053882579487774,
+          "fit": 1.3971972068885619
+        },
+        "pinch_true_shallow_mm": {
+          "n": 7,
+          "delta": 0.250075909,
+          "lower": 3,
+          "higher": 4,
+          "stock": -3.7197639251917347,
+          "fit": -3.3321454139947058
+        },
+        "pinch_true_max_offset_mm": {
+          "n": 7,
+          "delta": -0.336974494,
+          "lower": 6,
+          "higher": 1,
+          "stock": 3.451545981290831,
+          "fit": 3.4322438162898483
+        },
+        "pinch_true_margin_mm": {
+          "n": 7,
+          "delta": -0.002272531,
+          "lower": 4,
+          "higher": 3,
+          "stock": -3.7197639251917347,
+          "fit": -3.3321454139947058
+        }
+      },
+      "same_edge": 7
+    },
+    "supplement": {
+      "pairs": 10,
+      "counts": {
+        "stock": {
+          "first": 1,
+          "closed": 10,
+          "reported": 7,
+          "fp": 6,
+          "fn": 0,
+          "single": 0,
+          "segment": 1,
+          "before_or_at_close": 1,
+          "held_no_hit_to_close": 1,
+          "held_and_recognized": 1,
+          "held_recognized_no_hit": 1,
+          "held_recognized_clean_trajectory": 0,
+          "blocked": 1,
+          "shallow": 8,
+          "over": 7,
+          "shallow_and_over": 6,
+          "s1": 1,
+          "s2": 0,
+          "rescan": 1,
+          "second": 0,
+          "missed_regrip": 1,
+          "passed": 0
+        },
+        "fit": {
+          "first": 2,
+          "closed": 10,
+          "reported": 6,
+          "fp": 4,
+          "fn": 0,
+          "single": 0,
+          "segment": 2,
+          "before_or_at_close": 2,
+          "held_no_hit_to_close": 0,
+          "held_and_recognized": 2,
+          "held_recognized_no_hit": 0,
+          "held_recognized_clean_trajectory": 0,
+          "blocked": 1,
+          "shallow": 8,
+          "over": 6,
+          "shallow_and_over": 6,
+          "s1": 1,
+          "s2": 0,
+          "rescan": 2,
+          "second": 0,
+          "missed_regrip": 1,
+          "passed": 0
+        }
+      },
+      "matched": {
+        "first": {
+          "gain": [
+            "s92_0003"
+          ],
+          "loss": [],
+          "both_pass": [
+            "s92_0009"
+          ],
+          "both_fail": [
+            "s92_0000",
+            "s92_0001",
+            "s92_0002",
+            "s92_0004",
+            "s92_0005",
+            "s92_0006",
+            "s92_0007",
+            "s92_0008"
+          ]
+        },
+        "passed": {
+          "gain": [],
+          "loss": [],
+          "both_pass": [],
+          "both_fail": [
+            "s92_0000",
+            "s92_0001",
+            "s92_0002",
+            "s92_0003",
+            "s92_0004",
+            "s92_0005",
+            "s92_0006",
+            "s92_0007",
+            "s92_0008",
+            "s92_0009"
+          ]
+        },
+        "held_no_hit_to_close": {
+          "gain": [],
+          "loss": [
+            "s92_0009"
+          ],
+          "both_pass": [],
+          "both_fail": [
+            "s92_0000",
+            "s92_0001",
+            "s92_0002",
+            "s92_0003",
+            "s92_0004",
+            "s92_0005",
+            "s92_0006",
+            "s92_0007",
+            "s92_0008"
+          ]
+        },
+        "held_recognized_no_hit": {
+          "gain": [],
+          "loss": [
+            "s92_0009"
+          ],
+          "both_pass": [],
+          "both_fail": [
+            "s92_0000",
+            "s92_0001",
+            "s92_0002",
+            "s92_0003",
+            "s92_0004",
+            "s92_0005",
+            "s92_0006",
+            "s92_0007",
+            "s92_0008"
+          ]
+        },
+        "held_recognized_clean_trajectory": {
+          "gain": [],
+          "loss": [],
+          "both_pass": [],
+          "both_fail": [
+            "s92_0000",
+            "s92_0001",
+            "s92_0002",
+            "s92_0003",
+            "s92_0004",
+            "s92_0005",
+            "s92_0006",
+            "s92_0007",
+            "s92_0008",
+            "s92_0009"
+          ]
+        },
+        "s1": {
+          "gain": [
+            "s92_0003"
+          ],
+          "loss": [
+            "s92_0009"
+          ],
+          "both_pass": [],
+          "both_fail": [
+            "s92_0000",
+            "s92_0001",
+            "s92_0002",
+            "s92_0004",
+            "s92_0005",
+            "s92_0006",
+            "s92_0007",
+            "s92_0008"
+          ]
+        },
+        "s2": {
+          "gain": [],
+          "loss": [],
+          "both_pass": [],
+          "both_fail": [
+            "s92_0000",
+            "s92_0001",
+            "s92_0002",
+            "s92_0003",
+            "s92_0004",
+            "s92_0005",
+            "s92_0006",
+            "s92_0007",
+            "s92_0008",
+            "s92_0009"
+          ]
+        },
+        "second": {
+          "gain": [],
+          "loss": [],
+          "both_pass": [],
+          "both_fail": [
+            "s92_0000",
+            "s92_0001",
+            "s92_0002",
+            "s92_0003",
+            "s92_0004",
+            "s92_0005",
+            "s92_0006",
+            "s92_0007",
+            "s92_0008",
+            "s92_0009"
+          ]
+        },
+        "fp": {
+          "gain": [
+            "s92_0002",
+            "s92_0004"
+          ],
+          "loss": [
+            "s92_0000",
+            "s92_0001",
+            "s92_0003",
+            "s92_0005"
+          ],
+          "both_pass": [
+            "s92_0007",
+            "s92_0008"
+          ],
+          "both_fail": [
+            "s92_0006",
+            "s92_0009"
+          ]
+        },
+        "fn": {
+          "gain": [],
+          "loss": [],
+          "both_pass": [],
+          "both_fail": [
+            "s92_0000",
+            "s92_0001",
+            "s92_0002",
+            "s92_0003",
+            "s92_0004",
+            "s92_0005",
+            "s92_0006",
+            "s92_0007",
+            "s92_0008",
+            "s92_0009"
+          ]
+        }
+      },
+      "geometry": {
+        "pinch_track_mid_mm": {
+          "n": 10,
+          "delta": -0.287048505,
+          "lower": 7,
+          "higher": 3,
+          "stock": 4.054093020996962,
+          "fit": 3.9615090782895264
+        },
+        "pinch_track_normal_deg": {
+          "n": 10,
+          "delta": -1.0079688494999999,
+          "lower": 6,
+          "higher": 4,
+          "stock": 3.191739072067942,
+          "fit": 1.8996438879558004
+        },
+        "pinch_true_shallow_mm": {
+          "n": 10,
+          "delta": 0.2748408645,
+          "lower": 3,
+          "higher": 7,
+          "stock": -2.9784669792904914,
+          "fit": -2.619292869060664
+        },
+        "pinch_true_max_offset_mm": {
+          "n": 10,
+          "delta": -0.16127861300000002,
+          "lower": 7,
+          "higher": 3,
+          "stock": 2.189244935328482,
+          "fit": 2.0500675342641976
+        },
+        "pinch_true_margin_mm": {
+          "n": 10,
+          "delta": 0.2639930515,
+          "lower": 4,
+          "higher": 6,
+          "stock": -2.9784669792904914,
+          "fit": -2.619292869060664
+        }
+      },
+      "same_edge": 9
+    }
+  },
+  "schedule": {
+    "snapshot": "2026-12-28T04:30:10+08:00",
+    "deadline": "2026-12-28T08:00:00+08:00",
+    "batch_count": 3,
+    "dispatched_placements": 12,
+    "unfinished": [
+      "s92_0010",
+      "s92_0011"
+    ],
+    "reserve": [
+      "s92_0012",
+      "s92_0013",
+      "s92_0014",
+      "s92_0015",
+      "s92_0016",
+      "s92_0017",
+      "s92_0018",
+      "s92_0019"
+    ],
+    "counts": {
+      "unmeasured": 0,
+      "incomplete": 0,
+      "pending": 3,
+      "active": 1
+    },
+    "next_id": "s92_0010",
+    "full_server_rehash": false,
+    "queue_closed": false
+  },
+  "sha256": {
+    "evidence/summary.json": "4dab5ad73d366289990e5f9088f443ad797adafb53cc451e1a7672dc7d314c85",
+    "evidence/SHA256SUMS": "8948f21651680a60e277319af5f4f77102998b67a183c3b8024c2232aa787390",
+    "diagnosis/branch_summary.json": "6d75f791c4e7182f3cf8f5252bfbe53b887eb3901ac7b91768207685c690f8e4",
+    "diagnosis/funnel.json": "fa9fc81a2b486341925afa5b264823be80f0b4d18a4af333d5d0d5bd7d986732",
+    "revision/SHA256SUMS": "16eed5496ca82b38d942dedd42d389995e6843d0575a03a9b7cd5fb000ba345c",
+    "revision/summary.json": "3a5635c7d8dc4ace5efe2923c1166bd155d2aad9220befcd25b1577a9e0ef8bc",
+    "revision/pairs.csv": "c2aeb7015e08970a62901c1d0463df8c15bcb88359b9a1b7ff7decdd26fd37bc",
+    "revision/episodes.csv": "03b1676455b9d12b4b796ce8b7290155430a65af4248a20a7d75a67a0901f495",
+    "revision/snapshot.json": "04130625bdf2314d13e2cc873c4946654def15c8cb1535fd9153aef0ade85b91",
+    "diagnosis/media/s92_0003.json": "40ebf730fea07577ca9ab5c7319fb50d4d07e3c85780afe08b2b77d8c17bbb8d"
+  }
+}

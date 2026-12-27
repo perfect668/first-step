@@ -199,18 +199,25 @@
     }
   },
   "supplement": {
-    "complete": 8,
-    "pairs": 4,
-    "physical_fail": 8,
+    "complete": 20,
+    "pairs": 10,
+    "physical_fail": 20,
     "first_gain": [
       "s92_0003"
     ],
     "first_loss": [],
-    "first_both_pass": [],
+    "first_both_pass": [
+      "s92_0009"
+    ],
     "first_both_fail": [
       "s92_0000",
       "s92_0001",
-      "s92_0002"
+      "s92_0002",
+      "s92_0004",
+      "s92_0005",
+      "s92_0006",
+      "s92_0007",
+      "s92_0008"
     ],
     "passed_gain": [],
     "passed_loss": [],
@@ -219,115 +226,54 @@
       "s92_0000",
       "s92_0001",
       "s92_0002",
-      "s92_0003"
+      "s92_0003",
+      "s92_0004",
+      "s92_0005",
+      "s92_0006",
+      "s92_0007",
+      "s92_0008",
+      "s92_0009"
     ],
     "by_mode": {
       "stock": {
-        "n": 4,
-        "first": 0,
-        "est_first": 3,
-        "first_false_pos": 3,
-        "first_false_neg": 0,
-        "S1_safe": 0,
-        "rescan": 0,
-        "second": 0,
-        "S2_safe": 0,
-        "passed": 0,
-        "network": 346,
-        "network_held": 0,
-        "observations": 370,
-        "targets_checked": 20
-      },
-      "fit": {
-        "n": 4,
+        "n": 10,
         "first": 1,
-        "est_first": 2,
-        "first_false_pos": 1,
+        "est_first": 7,
+        "first_false_pos": 6,
         "first_false_neg": 0,
         "S1_safe": 1,
         "rescan": 1,
         "second": 0,
         "S2_safe": 0,
         "passed": 0,
-        "network": 342,
+        "network": 920,
         "network_held": 129,
-        "observations": 377,
-        "targets_checked": 20
+        "observations": 991,
+        "targets_checked": 50
+      },
+      "fit": {
+        "n": 10,
+        "first": 2,
+        "est_first": 6,
+        "first_false_pos": 4,
+        "first_false_neg": 0,
+        "S1_safe": 1,
+        "rescan": 2,
+        "second": 0,
+        "S2_safe": 0,
+        "passed": 0,
+        "network": 811,
+        "network_held": 258,
+        "observations": 892,
+        "targets_checked": 50
       }
     },
     "details": {
       "stock": {
         "stages": {
           "first": {
-            "passed": 0,
-            "reached": 4
-          },
-          "S1_target": {
-            "passed": 0,
-            "reached": 0
-          },
-          "S1_safe": {
-            "passed": 0,
-            "reached": 0
-          },
-          "rescan": {
-            "passed": 0,
-            "reached": 0
-          },
-          "second": {
-            "passed": 0,
-            "reached": 0
-          },
-          "S2_target": {
-            "passed": 0,
-            "reached": 0
-          },
-          "S2_safe": {
-            "passed": 0,
-            "reached": 0
-          },
-          "passed": {
-            "passed": 0,
-            "reached": 4
-          }
-        },
-        "binding": {
-          "vertex": [],
-          "linear_edge": []
-        },
-        "median": {
-          "track_mid_mm": {
-            "n": 4,
-            "value": 5.189769874679828
-          },
-          "track_normal_deg": {
-            "n": 4,
-            "value": 3.8340756505992815
-          },
-          "true_shallow_mm": {
-            "n": 4,
-            "value": -3.447836289629122
-          },
-          "true_max_offset_mm": {
-            "n": 4,
-            "value": 3.720685801853449
-          },
-          "true_margin_mm": {
-            "n": 4,
-            "value": -3.447836289629122
-          }
-        },
-        "intersection": 1,
-        "blocked": 1,
-        "no_candidate": 0,
-        "shallow": 3,
-        "outside": 3
-      },
-      "fit": {
-        "stages": {
-          "first": {
             "passed": 1,
-            "reached": 4
+            "reached": 10
           },
           "S1_target": {
             "passed": 1,
@@ -347,54 +293,124 @@
           },
           "S2_target": {
             "passed": 0,
-            "reached": 1
+            "reached": 0
           },
           "S2_safe": {
             "passed": 0,
-            "reached": 1
+            "reached": 0
           },
           "passed": {
             "passed": 0,
-            "reached": 4
+            "reached": 10
           }
         },
         "binding": {
           "vertex": [],
           "linear_edge": [
-            "s92_0003"
+            "s92_0009"
           ]
         },
         "median": {
           "track_mid_mm": {
-            "n": 4,
-            "value": 5.195228999818228
+            "n": 10,
+            "value": 4.054093020996962
           },
           "track_normal_deg": {
-            "n": 4,
-            "value": 1.801058974939439
+            "n": 10,
+            "value": 3.191739072067942
           },
           "true_shallow_mm": {
-            "n": 4,
-            "value": -3.6466594133386776
+            "n": 10,
+            "value": -2.9784669792904914
           },
           "true_max_offset_mm": {
-            "n": 4,
-            "value": 3.411518967073084
+            "n": 10,
+            "value": 2.189244935328482
           },
           "true_margin_mm": {
-            "n": 4,
-            "value": -3.6466594133386776
+            "n": 10,
+            "value": -2.9784669792904914
           }
         },
-        "intersection": 1,
+        "intersection": 2,
         "blocked": 1,
         "no_candidate": 0,
-        "shallow": 3,
-        "outside": 2
+        "shallow": 8,
+        "outside": 7
+      },
+      "fit": {
+        "stages": {
+          "first": {
+            "passed": 2,
+            "reached": 10
+          },
+          "S1_target": {
+            "passed": 2,
+            "reached": 2
+          },
+          "S1_safe": {
+            "passed": 1,
+            "reached": 2
+          },
+          "rescan": {
+            "passed": 2,
+            "reached": 2
+          },
+          "second": {
+            "passed": 0,
+            "reached": 2
+          },
+          "S2_target": {
+            "passed": 0,
+            "reached": 1
+          },
+          "S2_safe": {
+            "passed": 0,
+            "reached": 1
+          },
+          "passed": {
+            "passed": 0,
+            "reached": 10
+          }
+        },
+        "binding": {
+          "vertex": [],
+          "linear_edge": [
+            "s92_0003",
+            "s92_0009"
+          ]
+        },
+        "median": {
+          "track_mid_mm": {
+            "n": 10,
+            "value": 3.9615090782895264
+          },
+          "track_normal_deg": {
+            "n": 10,
+            "value": 1.8996438879558004
+          },
+          "true_shallow_mm": {
+            "n": 10,
+            "value": -2.619292869060664
+          },
+          "true_max_offset_mm": {
+            "n": 10,
+            "value": 2.0500675342641976
+          },
+          "true_margin_mm": {
+            "n": 10,
+            "value": -2.619292869060664
+          }
+        },
+        "intersection": 2,
+        "blocked": 1,
+        "no_candidate": 0,
+        "shallow": 8,
+        "outside": 6
       }
     }
   },
-  "records": 22,
-  "file_count": 697,
-  "file_bytes": 585785232
+  "records": 34,
+  "file_count": 1077,
+  "file_bytes": 963217148
 }

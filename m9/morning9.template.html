@@ -31,7 +31,7 @@ section{margin:0 0 22px;scroll-margin:20px}.row{display:grid;grid-template-colum
 <div class="note"><b>MPPI 对整轮结果的影响</b><div id="why"></div></div>
 <div class="inlineLinks"><a href="review.html">逐时刻复盘 ↗</a><a href="evidence/pairs.csv">逐初态 CSV</a><a href="diagnosis/visual_pairs.csv">丙丁接管记录</a></div></div>
 </section>
-<section id="paired" class="paper outcomes"><div class="head"><h2>抓取定位改动有没有用</h2><div class="inlineLinks"><a href="diagnosis/branch_pairs.csv">开发诊断配对</a><a href="revision/pairs.csv">闭环配对</a></div></div>
+<section id="paired" class="paper outcomes"><div class="head"><h2>抓取定位改动有没有用</h2><div class="inlineLinks"><a href="diagnosis/branch_pairs.csv">开发诊断配对</a><a href="revision/pairs.csv">闭环配对</a><a id="example" href="#watch">看首抓改善的一例 ↗</a></div></div>
 <div class="scroller"><table><thead><tr><th>配对条件</th><th>完整配对</th><th>原版夹住</th><th>对照夹住</th><th>夹住新增 / 失去</th><th>整轮通过（原版 / 对照）</th><th>整轮救回 / 变差</th></tr></thead><tbody id="post"></tbody></table></div>
 <div class="summaryRow"><p class="sub" id="noteCounts"></p></div>
 <p class="sub">前两行是开发集局部诊断，只替换选边和靠近时的跟踪。后两行是完整丙组闭环，只改首抓局部几何。四行分开报告。</p>
@@ -49,7 +49,7 @@ section{margin:0 0 22px;scroll-margin:20px}.row{display:grid;grid-template-colum
 </section>
 <section id="files" class="paper sourcelist"><div><h3>M9　正式结果</h3><a href="review.html">四组逐步复盘</a><a href="evidence/episodes.csv">160 回合明细</a><a href="evidence/impact.csv">扰动前后比较</a><a href="RESULTS.md">正式报告</a></div>
 <div><h3>M9.1　失败定位</h3><a href="diagnosis/failure.csv">首个失败与介入时刻</a><a href="diagnosis/FUNNEL.md">各阶段到达与通过</a><a href="diagnosis/branches.csv">开发分叉明细</a><a href="diagnosis/BRANCHES.md">替换对照</a></div>
-<div><h3>M9.2　双线拟合</h3><a href="revision/validation/ALIGNMENT.md">同帧对比</a><a href="revision/episodes.csv">所有闭环</a><a href="revision/batches.csv">逐批完成情况</a><a href="REVISION.md">复核与手工接续命令</a></div></section>
+<div><h3>M9.2　双线拟合</h3><a href="morning_report.md">晨报与结论</a><a href="closure_pairs.csv">夹持、误判与相交</a><a href="revision/validation/ALIGNMENT.md">同帧对比</a><a href="revision/episodes.csv">所有闭环</a><a href="revision/batches.csv">逐批完成情况</a><a href="REVISION.md">复核与手工接续命令</a></div></section>
 </main>
 <footer><span>H1 右臂 · AGX · CareSpace · EnJade　｜　仅仿真</span><span>本页可离线使用，请保留同级数据和录像目录。</span></footer>
 <script id="payload" type="application/json">__NIGHT_DATA__</script>
@@ -67,6 +67,8 @@ data.clips.forEach((c,j)=>chooser.add(new Option(c.title,j)));
 function setClip(j){
  const c=data.clips[j];player.pause();player.poster=c.poster;player.src=c.src;player.load();
  $('movieText').textContent=c.desc;$('linkVideo').href=c.src;chooser.value=String(j);
+ if(c.src.endsWith('/s92_0003.mp4'))chooseSet('supplement','s92_0003');
+ if(c.src.endsWith('/ab01_first.mp4'))chooseSet('first','ab01');
 }
 chooser.addEventListener('change',()=>setClip(Number(chooser.value)));setClip(0);
 const names=['甲 <small>真值</small>','乙 <small>真值＋MPPI</small>','丙 <small>单帧</small>','丁 <small>单帧＋MPPI</small>'];
@@ -92,7 +94,10 @@ for(const [g,name] of Object.entries(titles)){
 }
 $('post').innerHTML=output.join('');
 const ns=data.summary.supplement;
-$('noteCounts').textContent='表中只列完整配对。新增铺放已复核 '+ns.n+' 个回合，含 '+ns.pairs+' 个完整配对。新初态与所有旧划分的铺放位姿及种子均不重复。';
+const clean=m=>count(data.details.supplement,x=>{
+ const r=x[m];return r.bound&&r.predicted&&(r.hit===null||r.hit>r.close_tick);
+});
+$('noteCounts').textContent='新铺放已复核 '+ns.n+' 个回合，表中只比较 '+ns.pairs+' 个完整配对。实际夹住、视觉判对且截至闭合没有相交的，原版有 '+clean('b')+' 次，拟合版有 '+clean('f')+' 次。';
 const explain={
  first:'<b>换成真值定位，7 次首抓有 6 次夹住。</b> 其中 5 次随后被单帧判断为空爪。两条分支的闭合几何和执行规则相同。',
  again:'<b>从已有 S1 分叉。</b> 原版单帧仅 ab04 绑定一个顶点，替换后有 5 次绑定边段。ab00 在旧数据中没有 S1。此处不计算整轮成功。',
@@ -182,6 +187,7 @@ function panel(id,title,r,p,physical){
 $('sets').querySelectorAll('button').forEach(b=>b.onclick=()=>chooseSet(b.dataset.g));
 $('which').onchange=()=>filterItems();$('lookup').oninput=()=>filterItems();
 $('prev').onclick=()=>select(cursor-1);$('next').onclick=()=>select(cursor+1);
+$('example').onclick=()=>setClip(data.clips.findIndex(e=>e.src.endsWith('/s92_0003.mp4')));
 chooseSet('first','ab01');
 </script>
 </body></html>
