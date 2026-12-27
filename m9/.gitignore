@@ -1,0 +1,6 @@
+!evidence/**/*.npz
+!evidence/*.npz
+!evidence/**/*.npy
+!evidence/*.npy
+*.part
+*.tmp

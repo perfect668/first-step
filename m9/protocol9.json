@@ -1,0 +1,51 @@
+{
+  "name": "M9",
+  "baseline": "20140287db2a726bb358f7056941cea6b1c0109b",
+  "groups": {
+    "A": "truth",
+    "B": "truth+MPPI",
+    "C": "RGB",
+    "D": "RGB+MPPI"
+  },
+  "order": "CDAB",
+  "sets": [
+    "normal",
+    "disturb"
+  ],
+  "initial": "m7/split.json reserve_M9 in order",
+  "noise": "scene seed only via numpy default_rng; reset each episode",
+  "input": "Live at same tick. Estimated binding once at closure. Rigidly carry estimated local offsets to commanded release.",
+  "clock_hz": 120,
+  "stride": 5,
+  "wait_ticks": 1440,
+  "controller": "m5 policy.full and regrasp.cover, m7 held phases",
+  "planning": "M7 unmodified Engine, K8 H5 batch4, new zero velocities at each reset. Same canonical rest and S0 from controller sensor.",
+  "evaluation": "M5 checks.check incl. stability of actual final 61 samples, all task failures counted",
+  "perturb": {
+    "phase": "to_knee",
+    "after_controls": 8,
+    "ids": [
+      1863,
+      1864,
+      1865,
+      1866,
+      1867,
+      1868
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "travel_m": 0.05,
+    "duration_ticks": 30,
+    "stiffness_N_per_m": 1.5,
+    "description": "Environment only. Six independent upward unilateral spring stops under the free foot hem, half cosine travel. Not bound. No restoring pull. Apply only after a real first grasp. Stop on completion or truncation of trajectory."
+  },
+  "error_link": {
+    "start": "pre-push tick",
+    "duration": "last tick of each consecutive interval when patch separation > 10 mm on common physical clock, plus fraction and integrated error",
+    "threshold_m": 0.01
+  },
+  "test_end": "2026-12-28T08:00:00+08:00"
+}

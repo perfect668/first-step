@@ -1,0 +1,192 @@
+{
+  "name": "fold",
+  "mode": "truth",
+  "episode": "formal/ab05/A",
+  "tick": 4495,
+  "frame": 611,
+  "estimated": null,
+  "input": {
+    "min_mm": 28.58530616760254,
+    "min_ids": [
+      1382,
+      1413
+    ],
+    "max_mm": 44.4836311340332,
+    "below_half": 0,
+    "peak_ratio": 1.090230107307434,
+    "min_ratio": 0.920596182346344,
+    "min_gap_mm": 1.8919223757592005,
+    "part": "pad",
+    "penetrating_tri_part_pairs": 0,
+    "edge1866_1867_mm": 29.84396743774414
+  },
+  "ground": {
+    "min_mm": 28.58530616760254,
+    "min_ids": [
+      1382,
+      1413
+    ],
+    "max_mm": 44.4836311340332,
+    "below_half": 0,
+    "peak_ratio": 1.090230107307434,
+    "min_ratio": 0.920596182346344,
+    "min_gap_mm": 1.8919223757592005,
+    "part": "pad",
+    "penetrating_tri_part_pairs": 0,
+    "edge1866_1867_mm": 29.84396743774414
+  },
+  "grip": {
+    "T": [
+      [
+        -0.9999999999999998,
+        -1.005849582710513e-11,
+        -4.3191749874358225e-12,
+        0.45500000002355545
+      ],
+      [
+        -1.0235711963219039e-11,
+        0.7193398003568549,
+        0.6946583704401463,
+        -0.4000000000729339
+      ],
+      [
+        -3.880505853184497e-12,
+        0.6946583704401464,
+        -0.719339800356855,
+        1.0260000001670315
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "width_m": 0.048,
+    "ids": [],
+    "local_m": []
+  },
+  "pin_mismatch_mm": 0.0,
+  "input_sha": "a43cbae4525937b2acb2f5aeacb411e450e02f4a95d3017c5d4969c007ecb905",
+  "errors": [],
+  "samples": [
+    {
+      "run": "cold",
+      "ticks": 1,
+      "control": 0.2,
+      "reset_ms": 3.203960004611872,
+      "elapsed_ms": 6.217479000042658,
+      "error": 0,
+      "completed": 1,
+      "finite": true,
+      "mean_mm": 0.06458751112222672,
+      "p95_mm": 0.27227669954299927,
+      "max_mm": 0.9579690098762512,
+      "pin_mm": 0.0,
+      "geometry": {
+        "min_mm": 28.580339431762695,
+        "min_ids": [
+          1566,
+          1567
+        ],
+        "max_mm": 44.482093811035156,
+        "below_half": 0,
+        "peak_ratio": 1.0895084142684937,
+        "min_ratio": 0.9218469858169556,
+        "min_gap_mm": 1.891744049850241,
+        "part": "pad",
+        "penetrating_tri_part_pairs": 0,
+        "edge1866_1867_mm": 29.824222564697266
+      }
+    },
+    {
+      "run": "measured",
+      "ticks": 1,
+      "control": 0.2,
+      "reset_ms": 1.7127240062109195,
+      "elapsed_ms": 5.37743200402474,
+      "error": 0,
+      "completed": 1,
+      "finite": true,
+      "mean_mm": 0.06458751112222672,
+      "p95_mm": 0.27227669954299927,
+      "max_mm": 0.9579690098762512,
+      "pin_mm": 0.0,
+      "geometry": {
+        "min_mm": 28.580339431762695,
+        "min_ids": [
+          1566,
+          1567
+        ],
+        "max_mm": 44.482093811035156,
+        "below_half": 0,
+        "peak_ratio": 1.0895084142684937,
+        "min_ratio": 0.9218469858169556,
+        "min_gap_mm": 1.891744049850241,
+        "part": "pad",
+        "penetrating_tri_part_pairs": 0,
+        "edge1866_1867_mm": 29.824222564697266
+      }
+    },
+    {
+      "run": "measured",
+      "ticks": 5,
+      "control": 1.0,
+      "reset_ms": 1.7127240062109195,
+      "elapsed_ms": 25.916423997841775,
+      "error": 0,
+      "completed": 5,
+      "finite": true,
+      "mean_mm": 0.23856276273727417,
+      "p95_mm": 0.9453586339950562,
+      "max_mm": 3.1495375633239746,
+      "pin_mm": 0.0,
+      "geometry": {
+        "min_mm": 28.565608978271484,
+        "min_ids": [
+          1566,
+          1567
+        ],
+        "max_mm": 44.488128662109375,
+        "below_half": 0,
+        "peak_ratio": 1.08774995803833,
+        "min_ratio": 0.9224719405174255,
+        "min_gap_mm": 1.892693958166001,
+        "part": "pad",
+        "penetrating_tri_part_pairs": 0,
+        "edge1866_1867_mm": 29.826414108276367
+      }
+    },
+    {
+      "run": "measured",
+      "ticks": 25,
+      "control": 5.0,
+      "reset_ms": 1.7127240062109195,
+      "elapsed_ms": 129.37413599865977,
+      "error": 0,
+      "completed": 25,
+      "finite": true,
+      "mean_mm": 0.2559182941913605,
+      "p95_mm": 1.0369107723236084,
+      "max_mm": 2.606332302093506,
+      "pin_mm": 0.0,
+      "geometry": {
+        "min_mm": 28.570650100708008,
+        "min_ids": [
+          1382,
+          1413
+        ],
+        "max_mm": 44.49626922607422,
+        "below_half": 0,
+        "peak_ratio": 1.08884859085083,
+        "min_ratio": 0.9221813678741455,
+        "min_gap_mm": 1.8907224282620891,
+        "part": "pad",
+        "penetrating_tri_part_pairs": 0,
+        "edge1866_1867_mm": 29.840675354003906
+      }
+    }
+  ],
+  "self_crossings": 0,
+  "truth_crossings": 0
+}

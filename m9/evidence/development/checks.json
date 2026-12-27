@@ -1,0 +1,19 @@
+{
+  "sha": "a246fdd5f58c960b3528b5da5292a7954beba94f19b7f8dcd89dffe79e9b2a63",
+  "trajectories": 9,
+  "windows": 8,
+  "gt_crossed": 7,
+  "ticks": 417,
+  "candidates": 14,
+  "blocked": [
+    "formal/ab01/A",
+    "formal/ab03/A",
+    "formal/ab03/B",
+    "formal/ab03/C",
+    "formal/ab04/A",
+    "formal/ab04/B"
+  ],
+  "missed_gt": 5,
+  "raw_no_trigger": 7,
+  "earlier_20": 1
+}

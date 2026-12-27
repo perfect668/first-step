@@ -1,0 +1,35 @@
+[
+  {
+    "tick": 2130,
+    "phase": "to_knee",
+    "cursor": 0,
+    "network_ms": 0.49613600224256516,
+    "ik_ms": 3.4894130006432533,
+    "mppi_ms": null,
+    "wall_to_action_ms": 398.51110000163317,
+    "cycle_ms": 428.35938499867916,
+    "physics_rpc_ms": 29.839455001056194
+  },
+  {
+    "tick": 2135,
+    "phase": "to_knee",
+    "cursor": 1,
+    "network_ms": 0.19564300030469894,
+    "ik_ms": 2.8868309929966927,
+    "mppi_ms": null,
+    "wall_to_action_ms": 388.13223899900913,
+    "cycle_ms": 417.84838400036097,
+    "physics_rpc_ms": 29.713506996631622
+  },
+  {
+    "tick": 2140,
+    "phase": "to_knee",
+    "cursor": 2,
+    "network_ms": 0.19489899277687073,
+    "ik_ms": 2.854891002178192,
+    "mppi_ms": null,
+    "wall_to_action_ms": 331.8405349999666,
+    "cycle_ms": 361.4991519972682,
+    "physics_rpc_ms": 29.656532004475594
+  }
+]

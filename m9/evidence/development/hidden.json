@@ -1,0 +1,160 @@
+[
+  {
+    "group": "C",
+    "passed": true,
+    "runs": [
+      {
+        "backend": "23eedd2dc00d0465e5bb0d02e6c40d7492519c5e03d07fb55dbe0bd8942c11ac",
+        "fixed_rgb": "4e07880ab130eb798a63294291e0cf19404db37fb5db9a876ec967b9e80b74df",
+        "first": 1395,
+        "second": 1864,
+        "tip_x": 0.6947635447154416,
+        "fraction": 0.7909574468085107,
+        "trigger": false,
+        "approach": "d4f8316e9904763f779f561ad632936d4ae6ef537beaa2ae1e033124fffaef81",
+        "control": [
+          "42ae7571f84033da56ebb66eb2d5db445581c063772f4b8d79342cccc48d8ff1",
+          "6f0f8070021df25e5a51c3c9c6ee682572541c6ab3b4d250bdcd71a6d0cd8ecc"
+        ],
+        "phases": [
+          "to_knee",
+          "to_knee"
+        ],
+        "issued": [
+          [
+            -0.0015487486124038698,
+            0.003821140825748444,
+            0.007204043865203858
+          ],
+          [
+            -0.0015910391509532929,
+            0.003868410289287567,
+            0.007372338771820069
+          ]
+        ],
+        "inputs": [],
+        "rng": [],
+        "phases_ticks": "c32654e62ecf548fca8081ac2ebf6de149713377c5fbcfea68d3bc12ca894cb5"
+      },
+      {
+        "backend": "559264e94d263c68ebb10eb934d9a96c30664325d897b54df20ca07fc1b6e9c0",
+        "fixed_rgb": "4e07880ab130eb798a63294291e0cf19404db37fb5db9a876ec967b9e80b74df",
+        "first": 1395,
+        "second": 1864,
+        "tip_x": 0.6947635447154416,
+        "fraction": 0.7909574468085107,
+        "trigger": false,
+        "approach": "d4f8316e9904763f779f561ad632936d4ae6ef537beaa2ae1e033124fffaef81",
+        "control": [
+          "42ae7571f84033da56ebb66eb2d5db445581c063772f4b8d79342cccc48d8ff1",
+          "6f0f8070021df25e5a51c3c9c6ee682572541c6ab3b4d250bdcd71a6d0cd8ecc"
+        ],
+        "phases": [
+          "to_knee",
+          "to_knee"
+        ],
+        "issued": [
+          [
+            -0.0015487486124038698,
+            0.003821140825748444,
+            0.007204043865203858
+          ],
+          [
+            -0.0015910391509532929,
+            0.003868410289287567,
+            0.007372338771820069
+          ]
+        ],
+        "inputs": [],
+        "rng": [],
+        "phases_ticks": "c32654e62ecf548fca8081ac2ebf6de149713377c5fbcfea68d3bc12ca894cb5"
+      }
+    ]
+  },
+  {
+    "group": "D",
+    "passed": true,
+    "runs": [
+      {
+        "backend": "23eedd2dc00d0465e5bb0d02e6c40d7492519c5e03d07fb55dbe0bd8942c11ac",
+        "fixed_rgb": "4e07880ab130eb798a63294291e0cf19404db37fb5db9a876ec967b9e80b74df",
+        "first": 1395,
+        "second": 1864,
+        "tip_x": 0.6947635447154416,
+        "fraction": 0.7909574468085107,
+        "trigger": false,
+        "approach": "d4f8316e9904763f779f561ad632936d4ae6ef537beaa2ae1e033124fffaef81",
+        "control": [
+          "52c1cea0a30bba6f0c2f30cc5296a2c17c3569636e2386c56f625e74707365ce",
+          "9a87bab4ce5f1b4b63cb1fa4cf222d26f5cca1896aa8429eba7e248aa0b2235a"
+        ],
+        "phases": [
+          "to_knee",
+          "to_knee"
+        ],
+        "issued": [
+          [
+            -0.0015225006741124065,
+            0.003798992457756046,
+            0.007190115719043673
+          ],
+          [
+            -0.0015861694117933682,
+            0.0038593858597981627,
+            0.007372227473343783
+          ]
+        ],
+        "inputs": [
+          "0d9df24b849b2ccfc16e277f50d3c0b3195b08639a8bef2e5d50253e04380396",
+          "aac07860ce1393ea1f7049f9c0b1eb7fd2bb01f237773c03c4484d2b865e043d",
+          "a2c1c7daf2d2ed88c6afc98bb301e61ad56dce696b76dc393d1711dcee595aa7"
+        ],
+        "rng": [
+          "fa1cbd8a13b3c620d232c1bdd0a63d2ded8afcc2ea2cdb84cd7e22c8941a02d1",
+          "34c80c1a5f553d0239a359a96907d9d7759af1ca9b8a5f2d85a9d99a11304251"
+        ],
+        "phases_ticks": "51a9e32a0a5d31731727297990cbc4a42c12d017d1997fa35bdeeff118f29d4b"
+      },
+      {
+        "backend": "559264e94d263c68ebb10eb934d9a96c30664325d897b54df20ca07fc1b6e9c0",
+        "fixed_rgb": "4e07880ab130eb798a63294291e0cf19404db37fb5db9a876ec967b9e80b74df",
+        "first": 1395,
+        "second": 1864,
+        "tip_x": 0.6947635447154416,
+        "fraction": 0.7909574468085107,
+        "trigger": false,
+        "approach": "d4f8316e9904763f779f561ad632936d4ae6ef537beaa2ae1e033124fffaef81",
+        "control": [
+          "52c1cea0a30bba6f0c2f30cc5296a2c17c3569636e2386c56f625e74707365ce",
+          "9a87bab4ce5f1b4b63cb1fa4cf222d26f5cca1896aa8429eba7e248aa0b2235a"
+        ],
+        "phases": [
+          "to_knee",
+          "to_knee"
+        ],
+        "issued": [
+          [
+            -0.0015225006741124065,
+            0.003798992457756046,
+            0.007190115719043673
+          ],
+          [
+            -0.0015861694117933682,
+            0.0038593858597981627,
+            0.007372227473343783
+          ]
+        ],
+        "inputs": [
+          "0d9df24b849b2ccfc16e277f50d3c0b3195b08639a8bef2e5d50253e04380396",
+          "aac07860ce1393ea1f7049f9c0b1eb7fd2bb01f237773c03c4484d2b865e043d",
+          "a2c1c7daf2d2ed88c6afc98bb301e61ad56dce696b76dc393d1711dcee595aa7"
+        ],
+        "rng": [
+          "fa1cbd8a13b3c620d232c1bdd0a63d2ded8afcc2ea2cdb84cd7e22c8941a02d1",
+          "34c80c1a5f553d0239a359a96907d9d7759af1ca9b8a5f2d85a9d99a11304251"
+        ],
+        "phases_ticks": "51a9e32a0a5d31731727297990cbc4a42c12d017d1997fa35bdeeff118f29d4b"
+      }
+    ]
+  }
+]

@@ -1,0 +1,891 @@
+{
+  "parent": "20140287db2a726bb358f7056941cea6b1c0109b",
+  "source": {
+    "m1/cloth.py": "6492b2824a42cc59cd9ac3b6b4656dea9ac6b18502a02515b6f96e602c15f57a",
+    "m1/evidence.py": "c392748db171bd0a9f9982f1d01a6ec46d1b48191b9a168866ac52a8727ad1b2",
+    "m1/h1.py": "571d8f3e0e64d049ae0c4e79d15f927076c53005041c8aff9ae251d94ba2a430",
+    "m1/measure.py": "60c73d53277a52d2b0b579e27f44535599c4c01bdba6eed0ed4a5b779da5160a",
+    "m1/mesh.cc": "4608beb8f30e0533ed2bfdd0c98156f191ff2d9d6010cd0f2f7eb70afa2f35f7",
+    "m1/replay.py": "5c375629782af6c89389058fee7bd3c63a2b109aeb035c4f19ba007ab251b6a9",
+    "m1/run.sh": "3cfc29cea7a833ab69fa949fbfa8894b37401750368cd46e7e66035bb6ad0b44",
+    "m1/scene.json": "0804f8202da760858a888c0f08a8d4de1e6fdb9e3648b0c702e4966da264d074",
+    "m1/simulate.py": "bbbb3354be0a271e084cb51dddfcab4c9e4e496846f0148072a5241e5904ba24",
+    "m1/verify.py": "abd4398f456e31f193cd3cf5c53b7dce64ad08543e11925a9d60919957624a46",
+    "m4/assess.py": "650540312e08d8c0bca1f1017a41aa17eb9762b52ac749f05f20a7df36583b37",
+    "m4/assets.py": "3eefca28e67600e4c370ca5b20f146c506f442245f347f2f04864f446a045994",
+    "m4/config.json": "f7cc343e87ae5de4ef643b5b0d596cc007c611cd7e5274bc5696376ccfc38652",
+    "m4/contact_check.py": "98bae21e2592f6fb8c425cf6a34d3c87d572652e65b80ff50a226372decb85e0",
+    "m4/contrast.py": "e99160389dae3f90c5cba47870050c4d3cea630d3f50176df9f851033ba5483f",
+    "m4/depth.cc": "e7f34e28c685d6549fcdebbca8b07f836b98cfa54da71aba66cc20e1510a20ce",
+    "m4/draw.cc": "013fc0d5b9b841dccd91bbe235b7825afbbeadd9353b24598096c1e652e45dea",
+    "m4/export.py": "2b1c4ad7d04b58bdfb653f2732074531535fcf21f6feee94094c86fd005069bc",
+    "m4/geometry.py": "78392530a9acf078b70da5e6a3b9fd14901521075a6a9e3b844fad2461db724f",
+    "m4/legacy.py": "50d8f9a78bce24f0e017e545b0736d3525e38b5471296110e1448f3ec9cf1066",
+    "m4/movie4.py": "11d0b18bff8f468c00abcab151a1e9ecb5b256d3c42a0bacd734d673d51dacb4",
+    "m4/reach.py": "0b29777ae579a4088c96cb0f6883b2911f7bdd3282a44625d6f5a7b282aafef1",
+    "m4/render.py": "2ae3d958e43caf4f532fcec686af0bca65f3c64e1f487accdeda42e4786356aa",
+    "m4/run.sh": "d9e2a892ea438bf0bbadbcaf3c868ccb0d2e42ad0f115bc98cf34e79f4cce2ab",
+    "m4/run_case.py": "076bae7a1402b61c791c4377c2a780547d8155bde1247289fb6d9e5d21fd6006",
+    "m4/simulation.py": "80600db90929a8298c9653d92de5941834009d84e618c40a8de7c08c17a35895",
+    "m4/stills.py": "9f6266bf0dcb8744e5883dc9f13b29ddcf71f7fd57c760fba881b66a480b4645",
+    "m4/suite.py": "127de6b6dcf1ffb41549a7ba2fedb663b13421e6d2918eabdbd559c19c386332",
+    "m4/verify.py": "3358b9d89b3db6eb3a36690222934e6a73e23d81f7bfe829719fb3e628173f68",
+    "m4/wardrobe.py": "cc6289fac0ad89e927eef0de00b90c35fc553829f9e267caba8cb33552cd46d8",
+    "m5/audit.py": "55afb1a0a35026b4d9547f4fbf0389c8a7881fa0f72400061f4e308a13794ee3",
+    "m5/checks.py": "4cd2b031d8ded6caf3fe5e1fe7a9f2010d16a60f45e9b9a9e51ed493ae77f8cd",
+    "m5/deformation.py": "b1e8065677ea1cbcc364a33a7052f95fea2182d3243b29a499d755d70d4dc0f9",
+    "m5/episode.py": "55224f2b160d129f71ca48cc5d4a1bee1bee767973e8e595c94aac537f66c997",
+    "m5/export.py": "331dcefd025c210528ae5a091ac5bca7b0f45f8b0c0cce47dc270f64066db244",
+    "m5/figures.py": "2be27cf2179635430db31030cf350ea98b7ec825ed2c9b99597e9de339c36552",
+    "m5/intersect.cc": "91dbc08152fe1d44339597a5c33146c7215eff9b2e13c8a86e13b9ce8499abf4",
+    "m5/motion.py": "8a6711a348db299c5e4bca5ae6fc361c2cce1d505edef86a4cb4d337ad2d56cb",
+    "m5/movie.py": "f9300faab3faae281b3f5ea86129da41650299ba062c6f6ffdc3f701739a8948",
+    "m5/offset.py": "94615b26dbb8ce76ca39c4a95494c95ec6ec960607e2cd15541fc707fd4bfc14",
+    "m5/package.py": "d90e9083828320fe7b944a846859410d669b0c1924a7bd55da506e7fbaad4ba6",
+    "m5/pinch.py": "1e3bb9c1bcefa18db252435aaba24f892f599954004efb919dc0e63bccf74b56",
+    "m5/policy.py": "8746772a40ee8b7541210783b2add42a6f37594beaaaab726e261f7116f8eeeb",
+    "m5/preflight.py": "e2e3ec9e8202be1c50be3bca138a4371a9408d148a801939e75450d3e1848647",
+    "m5/regrasp.py": "b63bdb5b78339d4912a8e10269c74f6ea021da26e07bf725e7d6c7b21d0da870",
+    "m5/run.sh": "39599863725d82105682a6b856e12641f21d91eac32a092955c1198d0826a6e5",
+    "m5/score.py": "877131f833559219a0bdff0bd84232a345911a5bbc79d76b17e1324dca3381b2",
+    "m5/screen.py": "03499bfc1fd9d65d6ac0e0b81a19641fb0640446233fc3c1c3370979af46087b",
+    "m5/shots.py": "176169c3e293b621da388246298e6fce32f00f86e9982cd1621e1ae5113e9795",
+    "m5/trials.sh": "f9fb5de33d11d4688abc105b3d4f99fe8cec54bbbe5f0d8c2b8914837e66dd35",
+    "m5/verify.py": "095b52280f465f2b78408d51399b64479d78c6082f979282673f223ce11e9128",
+    "m5/vertical.cc": "109f331e3647d2afbc962618a31566efd9148e6920f6ea83ff96cde63a9359f5",
+    "m6/archive6.py": "6460e2a9c8d96705c625cda9092b02b25f1356415e41ddfa20cf1dd140a23e51",
+    "m6/base.json": "6cf7709953aed1438a70c1c814c06a2d506a0fb7a8d1325c9a72b5bac079eb55",
+    "m6/baseline.sh": "1bd615bb6ae58bf6f69bd4a2a586b444c299c46d0b7c2528c70438626b4fa95d",
+    "m6/branch6.py": "de930ca2a0490e97564526dc992a303991c6413dcecbbd0dde4485d98c34277f",
+    "m6/capture6.py": "979fd6b770552db7c0c224ad9a271ddf58c7d8f45de60afaf1104a966b285050",
+    "m6/cost6.py": "7c377b36cc6858a9e3caa5c9297777155bf004b7fe76fcda8b1af401a171adeb",
+    "m6/export6.py": "00ded9a9419dcf1f25cb73ac7d3ac505c6edffcbfebba875be2b14219fe92149",
+    "m6/film6.py": "44aaea89a31afcb626cc07b2399bdac98a9587e591848ab285d72e463c1f1103",
+    "m6/horizons6.py": "fd17d82f51cccc3a51ea2426f901e55c73d2512130bc7ba1dbb3d85bc6743493",
+    "m6/initial6.py": "0be7de7e6d2cdf333cc5df9b60d5f74f3bc745d568018449c709be29ffacd93f",
+    "m6/lock6.py": "36c7dedf4a63de95227279c02cd67011ccc9deb62bedc651d5ea81f597ad16ea",
+    "m6/m6.json": "18baaaa886bae08c1322716c81eb730b879c00e2c7305909d48e73f73a98ada3",
+    "m6/package.py": "6ba186b7f6f23a744010de67ff1afd17beab13bad86e4a93c8e22a86be775a99",
+    "m6/paired.py": "4208de1632e39539326dfd0cf5c2a1433e32983afd5e1a10468b99604de1ad3e",
+    "m6/paths.py": "76fbeaaabcc9784e983bf3c110fb9ad67b7437ad8318d7f1be2fa213b8559e06",
+    "m6/planner6.py": "bd107866c3252ee17124eeabdf83f637856ce218fc76f8c27b15b7b12e30400c",
+    "m6/post6.sh": "088ada6095fc158f9017829c671c00c1ca1b581224739306dedcf8d046097d2a",
+    "m6/prepare.sh": "e6def1a8882f6139398ee6b26df864ad48cd505cd6d24748cdf5efd5a60ebedc",
+    "m6/release6.py": "5241cf827fc1d449fe2954b836381feff9250e416ccbd5f245af5970abdabb04",
+    "m6/reorder6.py": "5a4612f32df553c6600feb4ee4335002146a6c418a3f3b1120655ec0747353e8",
+    "m6/reset6.py": "17c7533fc3019cedd58233e35f09fad3f9127f84047bad0e1382f235425d04d8",
+    "m6/roll6.py": "94922b06fcafab9e05128aa9a6c2b1957f0257dc7c24a7ecfb88592faf31a93e",
+    "m6/run.sh": "fb3fa42b2ae90622b4c55840ecfdc36cfb8641a12e44c9914dfabdfbe5cdb68c",
+    "m6/run6.py": "d70ffdbd293686e110c2f347d092b31d9fa43d5d5348f184f9ec8bcb3a5e633e",
+    "m6/selftest6.py": "6f6a1628b15daab7e6ccd45bec9a04d30aaae5bb8e937e265c9ddccf4108004e",
+    "m6/smoke.py": "5aaba9130c01eb7c5e05ea8f10a015bce4de58ea2ab013a7f32379e0ead8aedc",
+    "m6/suffix6.py": "c2b6fa1febb88b2152cac938d8648fb2541f05a72bb0c32646c66199153881e2",
+    "m6/summary6.py": "2c115d442c7c2840b8bc9bf9d4727db9307f663e6083aa5b8203e70f00f2450a",
+    "m6/validate6.py": "30a0fe8dbca0afa4a1acf80108786e11526df55737fb1677acf8a907ae525e51",
+    "m6/verify6.py": "0680de3b7492dd8116e2d160d6938b4c1c9e6d020a1060659f12417869313dc1",
+    "m6/viewer6.py": "7805d5be5612c55f6fb8170649744804bd74bd4021d8ef5530d3bec96a0576c3",
+    "m6/witness6.py": "41916a714d855d78ac6574571ead5ebe9b98da4435747950fdb76625880b5013",
+    "m6/worlds.py": "b1da4cfb4d321670007ab7a47928edd4bd59e51633fa72de188d9c717995f2f0",
+    "m7/appearance7.py": "4a82e1a3dc825901e65db24743b4187fe47bd484be296c5d2b184dd813fd3303",
+    "m7/base7.json": "87b57edf550357ab2a0fcb170c842fed8553e4e75735747f167c9784605c46d3",
+    "m7/board7.py": "e675f0c9cc010401bb7c9b6172674d74897b553bc9eeb9b56bc2c960baf5165e",
+    "m7/cal_preview7.py": "19e6b108df16e7ac422886f4db4d02ec19f1ae966e716b040d5d2d8a64717e4c",
+    "m7/camera7.py": "fc6abc0f4b72c8b0936258960d1e274090be6ef197c02a8fd0299b2714942108",
+    "m7/camera_check7.py": "180f06ba085de936afc619ad795dee9cb84d82ee032714022a54deed2db18724",
+    "m7/capture7.py": "b476390ea6ccd36628db5d92852eb32cde67ef6ce78bbfaa2d9f251dd01bd627",
+    "m7/catalog7.py": "fb01c024a34f42a83397c936733e9f9b56b3a2bf3f7457caf2c4c9f2c2db2119",
+    "m7/clock7.py": "a3354f73c98eb4a5df918838bb20f07037a33043e02ed900e8813d0de6e3649b",
+    "m7/common7.py": "f56d5abe2041d8db19b6e92c92ec40a31ac6b7188a8c31a8fd85dd9125b2d884",
+    "m7/contact_views7.py": "5f9ecb05b5d8fb8ad1a0c9914ba04fbe6922af3947d8fb8f70b430018332e605",
+    "m7/data7.py": "11ed411e7c74200181bf40bbbcc390344ce55c3a7533cf5f704433a14c2a5a27",
+    "m7/diagnose7.py": "1d187c7f7b0b888b734b8c9e998949b3b828f77c2c62622310d3610653278c3e",
+    "m7/env7.sh": "369198bf3ac7ce6caacf71dc1dc4478850522ede3f62e8543220b21122dbd8d0",
+    "m7/exercise7.py": "06e66f74a83397d7a2f12c8c9aa7e90262e8602e6f5e87f4a60ccdedf7b4f6f1",
+    "m7/expert7.py": "f94c4c0dd4edfa9baa09824e4901bb2f1a5b072c7dde1ca232ec9e0aba638ab8",
+    "m7/fail7.py": "c2bc2e115d4a4d6b2ad91cfc52f56c4058bd80f5f4719a4b9d258489ce14cdc6",
+    "m7/features7.py": "b447ffdfaafcfd3399f48b6122dc87dfa74d6bb8019bc894df74d5d99710c97b",
+    "m7/fig7.py": "a0d68dc86a0d56bea7b55eb3af1c6b414574b0026702084935eccd12775f5a15",
+    "m7/film7.py": "ffcda6591ce3de33d13174e326a5b8c3ebc1fac66171f7ad4ca9f4fbb330a141",
+    "m7/finish_check7.py": "83731a0690626fada8422307e60c998e8915061c9ae25cdebedcd1c622ba1874",
+    "m7/forecast7.py": "b892f14856b7bea88a99a1c9a18b0ee28a2a61c45b5e9b8d19881d48ca482cb0",
+    "m7/freeze7.py": "6824af6a5c935bfc68c37eecd7e274ff66f780cd5d78cc4cf96e7c4587b590bb",
+    "m7/geometry7.py": "6cc0b3209289a36d63c06ffd6e4bdf231a41214ee934ed8090d7783f5c18d9c9",
+    "m7/grip7.py": "1140fc9e53f9fc70315f85a76f8d370ca074f51c761da8abe52efdfe48c98967",
+    "m7/grip_audit7.py": "1c840f095297b29f9c602f7d86970d9a6f61d68820b2910748651fc580fb57da",
+    "m7/grip_plot7.py": "50aa25c3251f9e4cc0b369b3b0f0d44be849729f46f565c5f5acea65033dd510",
+    "m7/grip_pose7.py": "4cb87212c1994732bf5c9fcb13ccd92c14e1012c313eba1004f183f627eaaa10",
+    "m7/kin7.py": "2ce9c6957482297672c37f7488f4cdc32fce2f6c3371102cdc03866a2db8d5fb",
+    "m7/lock7.py": "155772e8a676f5f1d921425917c94eda1905996ac533b2ac794aa6bcd52ac6dd",
+    "m7/measure7.py": "d7e44efb7426105a0479f82836119f153a9fd12849daaadb55d0b0086f1be296",
+    "m7/optics7.py": "6a67f5acb6a049065939f2ac8cf11ceb202ff380acdbda5af68388e95fce2ef0",
+    "m7/pack7.py": "2dc3b23a1896c4e7dfcfbeb9d48f79c22f96e365a505be0d7e3790eef7f87fdc",
+    "m7/package7.py": "6c8102df0c2db1859a48d1f77bcde78f7626a653a8e183561dfb3f652abc40a0",
+    "m7/prepare7.sh": "d9697a0a31d0539ae646a8777ae63b6b8211b7b25234f5c84ee03649cc222ae7",
+    "m7/project7.cc": "c8616d958456b5aa483b556207b748a973ed1b3ecbc1fc303b6b53ce040da370",
+    "m7/protocol7.json": "0c47f861946214e3523633aab881ae436f2469b2f500c8d58c6d20d43307fe70",
+    "m7/quad7.py": "76999322aaaebb35d3a6bf6ba6704e1dacb89d1a4ba0fab5b2ac222ad85c92c0",
+    "m7/record7.py": "4f99633c4890003a0c6a676b757467528526d953a479cf8b5df202cf41c8d30c",
+    "m7/recover7.py": "ba67de48f8d8be673b43177d9e86d77ec48e33841f304f824545bc75c9b1135c",
+    "m7/refine7.py": "e30e290b5d1e3be2d4bbe50bda3e6d4094e569736e25d932dcdf3e9e3280777c",
+    "m7/rerun7.sh": "8e93363174ea10064d1964df4e01aa6d752219bd9d944fdf64a58cb3f86555e2",
+    "m7/run7.py": "6eac024806f8c8685bd067e920141fbc8b7a60b5e87616d988469c7f119e80be",
+    "m7/sample7.py": "2ea3a760b6d2a91c7701f68cae5d987794f8c21ba3ddbb0d3bdaa53ae2c2f693",
+    "m7/scene7.py": "6cd37c4135b62388b55402e9e2191e2a5ec3c67deeec974832168003d978a8c1",
+    "m7/sections7.py": "f332086999e216ea2f0d39d277a6667f02c78f7b40fc5b6f67d84fe1178a5a92",
+    "m7/seek7.py": "87e83912e74479d607bd7a5841b9a25325ae48484730b4cd8dd1e7057b1619c6",
+    "m7/select7.py": "816c97030e7d489389396730d8e6b11564c72f0fa06b9b96d4fd5434526059e3",
+    "m7/series7.py": "02b285f3d8645ee0e6646073c0bbb923840f25d22f0064a5769496c6f1c9238a",
+    "m7/split.json": "dad19e2e2eeb38f2a05c79508ca4f79fa6caa261f5c5894b519c25be97d91f62",
+    "m7/split7.py": "f83213a7c7ee30f2c7b91d90d2f34e34297e9b15239d025aa459522ac40cf424",
+    "m7/streams7.py": "1baa501af8bd80a03d5f81c884a0db7aa88ed7061672bd0e8f76034e0969b584",
+    "m7/stretch7.py": "fefc8fdbfd2634feb0c3546954cd65f3cc5ad908d39cc4a50c5b472e162b64c1",
+    "m7/student7.py": "0d17f2ae1f80e16c7d7881b5ac432e104570c4eba4cfe31f12f6c51e6e21310b",
+    "m7/test_recalibration7.py": "c8b16c61fb984bd84818aefe8d0dd315f86740e6581ea52980a7efee1efd4555",
+    "m7/test_sensors7.py": "44e843f84f803505e802e38e1ec9979160a69e114cafba216cea24724a35470b",
+    "m7/timeline7.py": "524ab62713ea19137d47a8548420a24f48c2dd7182ce671602bc5cd2ebbd19c3",
+    "m7/trace7.py": "78a35f93ff7b67578c9303cb22e114ed4fef7bf18d6489a93463d3107de931ea",
+    "m7/train7.py": "b1e870c621324fb1c7279a4bb93d546a4c4fab9df205ee8fde5b8ed6bda016ed",
+    "m7/tune7.py": "f93147513d6dc2c794f7cd96072e13245916754ad8a032e99bb214c15ac01cea",
+    "m7/verify7.py": "935fffc00affdb9c1901306cc8e2b29dcd1c1a5b5b47209c75163d0e456f231c",
+    "m7/verify_rgbd7.py": "451bdc36637961edc3a9d659dd2f8d0985cebca8dea7c2468857482c56ba4fa9",
+    "m7/viewer7.py": "7c72b2d52c2d4b2bdd02a6fcc7a3693ae88eafe7ad4579a7cde0e6295a5de11c",
+    "m7/visible7.cc": "f9cbf6c2a29c90a29b2337eff9f7033dffebf314886a0bfbc10c6c253cf79212",
+    "m8/env8.sh": "044109293f3d9c0790bfa0445b823f6e27b3c8e5f0d3f6a0cd39b87cf21268c1",
+    "m8/input8.py": "f3a3e43f5946a3de780c93459ec969d4f859b158f797eaa4d5689c985622a000",
+    "m8/infer8.py": "9269287bed60835b9f457533dd4e2853bc9a57d7ce781b9b86f8dd8e25e58680",
+    "m8/model8.py": "a827fb3337eb7762dc44440c278780536be2fe105901259bde4dcf9f37f59123",
+    "m8/evidence/freeze.json": "f846c855f9b78bb1cebdd4ec410cc07a8f4f6a70dfc016824654a7fee85f8ec3",
+    "m7/config/cameras.json": "6203532c3908445def8c5d56f5f93700bef899483594f541125222952c6d6aa0",
+    "m9/env9.sh": "7caa0e6c503ad34d07d8478c11d39ec2e1775cea00a290078996af1a0cb8035d",
+    "m9/protocol9.json": "2fb3d9bba1552beb85dc86ccde6cbd9ea04adb58b507837df08174151584d215",
+    "m9/common9.py": "99a0df09f225ce6feb5f2f7f2052d527d26dd26d81a48f55e2344b9c2d65ad4a",
+    "m9/camera9.py": "9a47c0c5ccc538d41552f1c17e6df87aa6199647954a20df7ecfc11f232d673c",
+    "m9/eye9.py": "05ed5889cef671b4db6d728892355f6a100426509e8f08fc2036ca40b618d0f3",
+    "m9/condition9.py": "1e4b392220c96050b2e8a629a4fba1d8c5827a0f6a94cb9f8b7e418bd7bcc6de",
+    "m9/separate9.cc": "12d82b13e99f166be8224b4642cb2ac9740108b5ec25c5a1716f4902eb2bf23d",
+    "m9/control9.py": "176d6fdf135f8141327337a4634457b86ccbf419ff993bc13e56832cd17a0986",
+    "m9/body9.py": "e9c4e20850db8a75867666a11c46dd3a2135702b9a0cb02a4ba268f236cf5326",
+    "m9/accelerator9.py": "fb9f418edbee39903436c5a9199ffc37bbb868320fe70fd683f9a893c35b229a",
+    "m9/planner9.py": "62d69a6c74ee1f7e2eda87e9e6fbd5f9b4ca72f642a07580a5771989ddd6b699",
+    "m9/trial9.py": "5061346f1654557f019c9f388d38ac8e4d9d0c88f7a83fb3fe6ab61ff9c486d4"
+  },
+  "models": {
+    "weights": "aca05f6e3bf656cf56ef7faa3518d48720275a9f69ce53ab89bd74340ff405f6",
+    "dino": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+    "policy": "acb66825c628ae98d3915f74966e5abf0d8043a92e7abfcd750c91a4e8627e9f",
+    "calibration": "8f6fbe8e7fbe829cb6c54f9ba1d450c1f98cc68344d516385ae8f4fed0337305"
+  },
+  "parameters": {
+    "name": "M9",
+    "baseline": "20140287db2a726bb358f7056941cea6b1c0109b",
+    "groups": {
+      "A": "truth",
+      "B": "truth+MPPI",
+      "C": "RGB",
+      "D": "RGB+MPPI"
+    },
+    "order": "CDAB",
+    "sets": [
+      "normal",
+      "disturb"
+    ],
+    "initial": "m7/split.json reserve_M9 in order",
+    "noise": "scene seed only via numpy default_rng; reset each episode",
+    "input": "Live at same tick. Estimated binding once at closure. Rigidly carry estimated local offsets to commanded release.",
+    "clock_hz": 120,
+    "stride": 5,
+    "wait_ticks": 1440,
+    "controller": "m5 policy.full and regrasp.cover, m7 held phases",
+    "planning": "M7 unmodified Engine, K8 H5 batch4, new zero velocities at each reset. Same canonical rest and S0 from controller sensor.",
+    "evaluation": "M5 checks.check incl. stability of actual final 61 samples, all task failures counted",
+    "perturb": {
+      "phase": "to_knee",
+      "after_controls": 8,
+      "ids": [
+        1863,
+        1864,
+        1865,
+        1866,
+        1867,
+        1868
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "travel_m": 0.05,
+      "duration_ticks": 30,
+      "stiffness_N_per_m": 1.5,
+      "description": "Environment only. Six independent upward unilateral spring stops under the free foot hem, half cosine travel. Not bound. No restoring pull. Apply only after a real first grasp. Stop on completion or truncation of trajectory."
+    },
+    "error_link": {
+      "start": "pre-push tick",
+      "duration": "last tick of each consecutive interval when patch separation > 10 mm on common physical clock, plus fraction and integrated error",
+      "threshold_m": 0.01
+    },
+    "test_end": "2026-12-28T08:00:00+08:00"
+  },
+  "seeds": [
+    {
+      "id": "m9_00",
+      "split": "reserve_M9",
+      "x_mm": -2.9302,
+      "y_mm": -12.9279,
+      "yaw_deg": -0.2205,
+      "seed": 1785640073,
+      "source": "stratified"
+    },
+    {
+      "id": "m9_01",
+      "split": "reserve_M9",
+      "x_mm": 0.8865,
+      "y_mm": -1.4404,
+      "yaw_deg": -0.6417,
+      "seed": 1067034652,
+      "source": "stratified"
+    },
+    {
+      "id": "m9_02",
+      "split": "reserve_M9",
+      "x_mm": 5.1386,
+      "y_mm": 10.8467,
+      "yaw_deg": -0.1643,
+      "seed": 1985891571,
+      "source": "stratified"
+    },
+    {
+      "id": "m9_03",
+      "split": "reserve_M9",
+      "x_mm": 11.6479,
+      "y_mm": 6.1168,
+      "yaw_deg": -0.4518,
+      "seed": 930295768,
+      "source": "stratified"
+    },
+    {
+      "id": "m9_04",
+      "split": "reserve_M9",
+      "x_mm": 9.0608,
+      "y_mm": -3.3764,
+      "yaw_deg": 0.4805,
+      "seed": 653908921,
+      "source": "stratified"
+    },
+    {
+      "id": "m9_05",
+      "split": "reserve_M9",
+      "x_mm": -10.0007,
+      "y_mm": 5.1372,
+      "yaw_deg": 0.3235,
+      "seed": 755701683,
+      "source": "stratified"
+    },
+    {
+      "id": "m9_06",
+      "split": "reserve_M9",
+      "x_mm": -11.4366,
+      "y_mm": -5.6787,
+      "yaw_deg": -0.0914,
+      "seed": 1640970419,
+      "source": "stratified"
+    },
+    {
+      "id": "m9_07",
+      "split": "reserve_M9",
+      "x_mm": -6.0738,
+      "y_mm": -8.9778,
+      "yaw_deg": 0.4204,
+      "seed": 181888538,
+      "source": "stratified"
+    },
+    {
+      "id": "m9_08",
+      "split": "reserve_M9",
+      "x_mm": -5.8958,
+      "y_mm": 8.4008,
+      "yaw_deg": -0.3504,
+      "seed": 420424724,
+      "source": "stratified"
+    },
+    {
+      "id": "m9_09",
+      "split": "reserve_M9",
+      "x_mm": -3.6203,
+      "y_mm": 9.8579,
+      "yaw_deg": 0.6463,
+      "seed": 700533483,
+      "source": "stratified"
+    },
+    {
+      "id": "m9_10",
+      "split": "reserve_M9",
+      "x_mm": -8.4459,
+      "y_mm": 0.2774,
+      "yaw_deg": 0.1239,
+      "seed": 1880320347,
+      "source": "stratified"
+    },
+    {
+      "id": "m9_11",
+      "split": "reserve_M9",
+      "x_mm": 8.0102,
+      "y_mm": -6.7124,
+      "yaw_deg": -0.532,
+      "seed": 1835168622,
+      "source": "stratified"
+    },
+    {
+      "id": "m9_12",
+      "split": "reserve_M9",
+      "x_mm": 2.5083,
+      "y_mm": 12.4491,
+      "yaw_deg": 0.2285,
+      "seed": 1759150404,
+      "source": "stratified"
+    },
+    {
+      "id": "m9_13",
+      "split": "reserve_M9",
+      "x_mm": -1.4051,
+      "y_mm": -0.0071,
+      "yaw_deg": 0.1658,
+      "seed": 465824368,
+      "source": "stratified"
+    },
+    {
+      "id": "m9_14",
+      "split": "reserve_M9",
+      "x_mm": 2.3245,
+      "y_mm": 3.3539,
+      "yaw_deg": -0.0403,
+      "seed": 1808665257,
+      "source": "stratified"
+    },
+    {
+      "id": "m9_15",
+      "split": "reserve_M9",
+      "x_mm": -0.2844,
+      "y_mm": -9.1439,
+      "yaw_deg": 0.0645,
+      "seed": 684042845,
+      "source": "stratified"
+    },
+    {
+      "id": "m9_16",
+      "split": "reserve_M9",
+      "x_mm": 10.4468,
+      "y_mm": -4.7005,
+      "yaw_deg": -0.4667,
+      "seed": 903742831,
+      "source": "stratified"
+    },
+    {
+      "id": "m9_17",
+      "split": "reserve_M9",
+      "x_mm": -7.2336,
+      "y_mm": 1.4677,
+      "yaw_deg": -0.3244,
+      "seed": 2066119620,
+      "source": "stratified"
+    },
+    {
+      "id": "m9_18",
+      "split": "reserve_M9",
+      "x_mm": 7.1672,
+      "y_mm": 6.8314,
+      "yaw_deg": 0.3621,
+      "seed": 1962872957,
+      "source": "stratified"
+    },
+    {
+      "id": "m9_19",
+      "split": "reserve_M9",
+      "x_mm": 4.3222,
+      "y_mm": -11.5258,
+      "yaw_deg": 0.5222,
+      "seed": 1939962035,
+      "source": "stratified"
+    }
+  ],
+  "libraries": {
+    "depth.so": "ba68973a606ffb969103d693e1105303865ef3e6be02b27fefc677cb7460bd65",
+    "intersect.so": "d0ec5687d222b4f965f8c9bc06fe9ad8231998c5db6c687b845cc677d7925c49",
+    "vertical.so": "ef1114fef8136994d7ea6259b5b9a5900b530aabbbd8d288369b3b11aa89258c",
+    "separate9.so": "297614f4ad917d673c109f4f938a042f6f928bed55b9233df3727b82d730cf81"
+  },
+  "calibration": {
+    "version": "rig-v2",
+    "width": 1920,
+    "height": 1080,
+    "roi": [
+      420,
+      0,
+      1080
+    ],
+    "T_bed_optical": [
+      [
+        -1.0,
+        0.0,
+        0.0,
+        -0.075
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        -0.14
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0,
+        2.82
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "K": [
+      [
+        1080.0,
+        0.0,
+        959.5
+      ],
+      [
+        0.0,
+        1080.0,
+        539.5
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "A": [
+      [
+        0.362962962962963,
+        0.0,
+        -152.76296296296297
+      ],
+      [
+        0.0,
+        0.362962962962963,
+        -0.31851851851851853
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "K392": [
+      [
+        392.0,
+        0.0,
+        195.50000000000003
+      ],
+      [
+        0.0,
+        392.0,
+        195.50000000000003
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "distortion": "none",
+    "pixel_center": "integer",
+    "optical_axes": "right, down, forward",
+    "unit": "m"
+  },
+  "old_checks": {
+    "shots": 22,
+    "windows": {
+      "sha": "a246fdd5f58c960b3528b5da5292a7954beba94f19b7f8dcd89dffe79e9b2a63",
+      "trajectories": 9,
+      "windows": 8,
+      "gt_crossed": 7,
+      "ticks": 417,
+      "candidates": 14,
+      "blocked": [
+        "formal/ab01/A",
+        "formal/ab03/A",
+        "formal/ab03/B",
+        "formal/ab03/C",
+        "formal/ab04/A",
+        "formal/ab04/B"
+      ],
+      "missed_gt": 5,
+      "raw_no_trigger": 7,
+      "earlier_20": 1
+    },
+    "zero_motion": {
+      "fold": {
+        "raw_code": 32,
+        "correction_mm": 0.16633009910583496,
+        "drift5_mm": 3.0095791816711426
+      },
+      "held": {
+        "raw_code": 32,
+        "correction_mm": 0.21694612503051758,
+        "drift5_mm": 4.076329231262207
+      },
+      "pull": {
+        "raw_code": 32,
+        "correction_mm": 0.18393662571907043,
+        "drift5_mm": 9.022042274475098
+      },
+      "spread": {
+        "raw_code": 32,
+        "correction_mm": 0.21813370287418365,
+        "drift5_mm": 6.49428129196167
+      }
+    },
+    "old": {
+      "tr00": {
+        "C": {
+          "through_first_query": {
+            "hash": "620b407f5090475311c5d041c9f0f08aafafce9b7def917791321c60830db45b",
+            "last": 1815,
+            "network": false
+          },
+          "receipt": "43c3a240cdfbf3d49eda5703987f481ecfa3fed5fbb54f4d1b52a9897e90aa4e",
+          "result": {
+            "name": "C",
+            "shift_mm": 0.0,
+            "passed": false,
+            "reasons": [
+              "empty first pinch",
+              "two effective pinches and releases required",
+              "S1 not reached or coverage high",
+              "S2 not reached or coverage low"
+            ],
+            "closed": [
+              []
+            ],
+            "released": 0,
+            "last": 1815
+          },
+          "wall_s": 21.375815391540527
+        },
+        "D": {
+          "through_first_query": {
+            "hash": "620b407f5090475311c5d041c9f0f08aafafce9b7def917791321c60830db45b",
+            "last": 1815,
+            "network": false
+          },
+          "receipt": "d3ff9df5bf4858df7d0e09786fc9a9d3f7255619a432f32adcedb7bbc57139d3",
+          "result": {
+            "name": "D",
+            "shift_mm": 0.0,
+            "passed": false,
+            "reasons": [
+              "empty first pinch",
+              "two effective pinches and releases required",
+              "S1 not reached or coverage high",
+              "S2 not reached or coverage low"
+            ],
+            "closed": [
+              []
+            ],
+            "released": 0,
+            "last": 1815
+          },
+          "wall_s": 19.180245876312256
+        }
+      },
+      "ab01": {
+        "C": {
+          "through_first_query": {
+            "hash": "e787a0f4c620b00116902db172c91950af9bb46ba43f7e8ca5f2b836c8484417",
+            "last": 2130,
+            "network": true
+          },
+          "receipt": "177f1522c759fd74f56a490dc6e0b742b7675045f5dacc652ca66f85c5508b6a",
+          "result": {
+            "name": "C",
+            "shift_mm": -0.3895,
+            "passed": false,
+            "reasons": [
+              "unreachable pose [0.14952745 0.37227893 0.99316206] residual [-4.86707197e-05  1.42444471e-04 -1.99018588e-05 -3.62057601e-05\n -1.22484436e-05  8.74088858e-07]",
+              "two effective pinches and releases required",
+              "S1 not reached or coverage high",
+              "S2 not reached or coverage low"
+            ],
+            "closed": [
+              []
+            ],
+            "released": 0,
+            "last": 2730
+          },
+          "wall_s": 68.86443448066711
+        },
+        "D": {
+          "through_first_query": {
+            "hash": "e787a0f4c620b00116902db172c91950af9bb46ba43f7e8ca5f2b836c8484417",
+            "last": 2130,
+            "network": true
+          },
+          "receipt": "a9ba23c6b3992d28eb51f5d9dc4cbab5898a1e7cf4f849815f35aa8746607e0b",
+          "result": {
+            "name": "D",
+            "shift_mm": -0.3895,
+            "passed": false,
+            "reasons": [
+              "network first command infeasible: solver",
+              "two effective pinches and releases required",
+              "S1 not reached or coverage high",
+              "S2 not reached or coverage low"
+            ],
+            "closed": [
+              []
+            ],
+            "released": 0,
+            "last": 2470
+          },
+          "wall_s": 121.38977813720703
+        }
+      },
+      "ab02": {
+        "C": {
+          "through_first_query": {
+            "hash": "97c963b4ae4703767018e4684b9140ccbc194069604ed30618768a22fa333a31",
+            "last": 1815,
+            "network": false
+          },
+          "receipt": "3e966680a5445672a4f4d1c2834d00eae79651c20b9e38f99745c2578f9878cb",
+          "result": {
+            "name": "C",
+            "shift_mm": 3.0097,
+            "passed": false,
+            "reasons": [
+              "empty first pinch",
+              "robot surface intersection",
+              "two effective pinches and releases required",
+              "S1 not reached or coverage high",
+              "S2 not reached or coverage low"
+            ],
+            "closed": [
+              []
+            ],
+            "released": 0,
+            "last": 1815
+          },
+          "wall_s": 19.830422401428223
+        },
+        "D": {
+          "through_first_query": {
+            "hash": "97c963b4ae4703767018e4684b9140ccbc194069604ed30618768a22fa333a31",
+            "last": 1815,
+            "network": false
+          },
+          "receipt": "45083566e7fc955db96d75e7bbe82471d5634006119a0ed43c162a9e89aa8615",
+          "result": {
+            "name": "D",
+            "shift_mm": 3.0097,
+            "passed": false,
+            "reasons": [
+              "empty first pinch",
+              "robot surface intersection",
+              "two effective pinches and releases required",
+              "S1 not reached or coverage high",
+              "S2 not reached or coverage low"
+            ],
+            "closed": [
+              []
+            ],
+            "released": 0,
+            "last": 1815
+          },
+          "wall_s": 20.205066204071045
+        },
+        "A": {
+          "through_first_query": {
+            "hash": "945d1c4313d76effcffa4993aa56b3c637ec4e05f6da5f302f3b9a31624a7bb0",
+            "last": 2130,
+            "network": true
+          },
+          "receipt": "8f0879e74dcbca05e28db50e341d22b8e1c59cdedce4304e2c0dee2aea5c7ef2",
+          "result": {
+            "name": "A",
+            "shift_mm": 3.0097,
+            "passed": true,
+            "reasons": [],
+            "closed": [
+              [
+                1426,
+                1457
+              ],
+              [
+                1860,
+                1861
+              ]
+            ],
+            "released": 2,
+            "last": 7860
+          },
+          "wall_s": 68.197270154953
+        },
+        "B": {
+          "through_first_query": {
+            "hash": "945d1c4313d76effcffa4993aa56b3c637ec4e05f6da5f302f3b9a31624a7bb0",
+            "last": 2130,
+            "network": true
+          },
+          "receipt": "5232151af4177088c10e44f450783d0b0346ce7e332be5759b9ff82c83725b51",
+          "result": {
+            "name": "B",
+            "shift_mm": 3.0097,
+            "passed": false,
+            "reasons": [
+              "settling timeout"
+            ],
+            "closed": [
+              [
+                1426,
+                1457
+              ],
+              [
+                1864,
+                1865
+              ]
+            ],
+            "released": 2,
+            "last": 7875
+          },
+          "wall_s": 291.80067586898804
+        }
+      },
+      "ab05": {
+        "C": {
+          "through_first_query": {
+            "hash": "423ed8a180fd3186a06f5f5975046be59b539bd7ca65f51c421c8673cc2a2b7b",
+            "last": 2130,
+            "network": true
+          },
+          "receipt": "c6ca5288d6bd81ff922dc26b95f9a492506c8f6c9bd52336e15d0e77d964985d",
+          "result": {
+            "name": "C",
+            "shift_mm": -12.6975,
+            "passed": false,
+            "reasons": [
+              "unreachable pose [0.17361052 0.35577302 1.03516607] residual [-0.0006799   0.00216566  0.00011111 -0.0003727   0.00010104 -0.00083254]",
+              "two effective pinches and releases required",
+              "S1 not reached or coverage high",
+              "S2 not reached or coverage low"
+            ],
+            "closed": [
+              []
+            ],
+            "released": 0,
+            "last": 2680
+          },
+          "wall_s": 65.7307186126709
+        },
+        "D": {
+          "through_first_query": {
+            "hash": "423ed8a180fd3186a06f5f5975046be59b539bd7ca65f51c421c8673cc2a2b7b",
+            "last": 2130,
+            "network": true
+          },
+          "receipt": "0819f4e3edab219856cee887013ab4b9042411eca870a2880a0cd29f28ed2535",
+          "result": {
+            "name": "D",
+            "shift_mm": -12.6975,
+            "passed": false,
+            "reasons": [
+              "network first command infeasible: solver",
+              "two effective pinches and releases required",
+              "S1 not reached or coverage high",
+              "S2 not reached or coverage low"
+            ],
+            "closed": [
+              []
+            ],
+            "released": 0,
+            "last": 2495
+          },
+          "wall_s": 127.99756836891174
+        }
+      }
+    },
+    "push_ab02": "424aa38e4d8006af507414f4b22824eebdf957cba69f3d77462aeb33bad3c974",
+    "diagnostics": {
+      "old/same_tick.csv": "00c48d5f1b037cd0080e06c85dfb4c755f778fb26f95b394f126183b64419cb4",
+      "old/windows.csv": "c1b4b0ef1e8f095fff78bd955ad78dbc89fbc8f43d005910b3bf2aaeed0331c0",
+      "old/checks.csv": "d824803f8d230c0fdc97fb380a207f609b1e9f18262a41e82b0388423a9398f6",
+      "old/checks.json": "a1c2e921a687035395d360e3ae0612ced5b235e3e4bece56356268089d047b46",
+      "positive/paired.json": "986f8a4eb9c742b56a91dc41a87fb587a93c6e5b123ac5246c0e314b0c4a76b3",
+      "positive/hidden.json": "35e826641ae2aa3322e874a457f4d6e42896ca9d8ff0da248ddf4b7c0f55af3b",
+      "probes/fold-conditioned/check.json": "8d4a5f1c0b80bc00b33493e004498af587bce8893934e7c2c83e3fcc50b6096e",
+      "probes/fold-raw/check.json": "0521361db0451c302d4352ae60da9826b8b73d6be4f492581d99b2a792b62f20",
+      "probes/fold-truth/check.json": "370575de6dd18d818da247679d15e3d9e54575fe46d286b017976227c6197ee4",
+      "probes/held-conditioned/check.json": "589dae9a93613f55acc45124950c8f66d3863c1ec01d4db5e67f1b10819199db",
+      "probes/held-raw/check.json": "33bdd16da5f290bac85421227d448664254a832706cfdc46cb77f9ceb4c0e0a1",
+      "probes/held-truth/check.json": "1157c73f7dab6ef569bf85c75ab3adf909c74a0608bd3e2ee43d148ffe36f809",
+      "probes/pull-conditioned/check.json": "cb50d6dbfaffca5a44c3322239abd4c1678a7ad86c1253ae8a8b9824931ee544",
+      "probes/pull-raw/check.json": "8bf2dac2d2103e72cb8fe96238c8e3ab45939b5e3b0ff6f397665565aa40b12c",
+      "probes/pull-truth/check.json": "b6bd31acb8ef67cc453830fbf2376c41bbef78470ff6f1e871bf2a86e8b56b18",
+      "probes/spread-conditioned/check.json": "2b246fc9d3bc96edba5806ce2d298d9b8a74aa91bba18d9c9037a220cb9d6168",
+      "probes/spread-raw/check.json": "c8b2e6918d1414267c47e7cf951e03df646cc983a916c7eea2f47d36926f5275",
+      "probes/spread-truth/check.json": "a805fb34ebfc66d53be6f4c7e5959ceec9d3da11f967b2a8cdfcfcdd3dc6829f"
+    }
+  },
+  "development_source": {
+    "probe9.py": "3ce736734dcdd360d38cec30782aad11b20c55c8a1605324286ecdb2e7b247af",
+    "windows9.py": "ae41931608fa8865aad7a03c19b2bde4b97025f80a82c87ec4d871692e84718f",
+    "compare9.py": "082c87bf00c6ce2b255741e4cfbd46ab9d8ba351d3ff896f6a6a6d4019eefa63",
+    "diagnostic9.py": "1a3b1a9ff6fcc79126c7b2de01975dbae3e910c712bc462d0f096d2b55ecb747",
+    "hidden9.py": "c2af7227765296e3064f224caf345d1981657d5599725ff8d08ea157aa443314"
+  },
+  "python": "3.13.18 (main, Dec 15 2026, 20:42:28) [Clang 23.1.3 ]",
+  "torch": "2.7.1+cu128",
+  "gpu": "NVIDIA L40",
+  "rig_version": "rig-v2",
+  "mppi": {
+    "parent": "6b027b0bcf00e0f098be92989ccf3934863cd8ec",
+    "scenario_seed": 20261225,
+    "noise_seed": 20261226,
+    "shifts_mm": [
+      0,
+      -20,
+      20,
+      -10,
+      10
+    ],
+    "K": 8,
+    "H": 5,
+    "batch": 4,
+    "sigma_m": 0.0025,
+    "temperature": 0.08,
+    "discount": [
+      1,
+      1,
+      1,
+      1,
+      2
+    ],
+    "scale_m": 0.005,
+    "drift_scale_m": 0.025,
+    "stretch_knee": 1.12,
+    "stretch_scale": 0.25,
+    "weight": {
+      "target": 3,
+      "exposure": 6,
+      "action": 0.009,
+      "drift": 0.1,
+      "stretch": 0.1
+    },
+    "tie": 1e-10,
+    "antithetic": true
+  },
+  "created": "2026-12-27T15:09:37.533224+00:00",
+  "created_epoch": 1798384177.5332367
+}
