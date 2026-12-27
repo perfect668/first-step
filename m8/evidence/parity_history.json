@@ -1,0 +1,108 @@
+{
+  "reason": "Move positional interpolation to the encoder device to match official CUDA BF16 rounding exactly",
+  "archived": "/root/gpufree-data/silr-enjade/results/m8_20261227T0544Z/trial/hostpos",
+  "prior_code": "631b9d4d651a8c351c40699d2b000c4e074691b0fca812bea774e9fe8c5ac0cf",
+  "updated_code": "a827fb3337eb7762dc44440c278780536be2fe105901259bde4dcf9f37f59123",
+  "original_encoder_max_bf16": 1.6527509689331055,
+  "position_max_abs": 1.341104507446289e-07,
+  "after": [
+    {
+      "device": "cpu",
+      "amp": false,
+      "shape": [
+        4,
+        784,
+        384
+      ],
+      "count": 1204224,
+      "max": 0.0,
+      "mean": 0.0,
+      "different": 0
+    },
+    {
+      "device": "cuda",
+      "amp": true,
+      "shape": [
+        4,
+        784,
+        384
+      ],
+      "count": 1204224,
+      "max": 0.0,
+      "mean": 0.0,
+      "different": 0
+    }
+  ],
+  "validation": [
+    {
+      "epoch": "1",
+      "steps": "1541",
+      "lr": "9.999999999999999e-05",
+      "loss": "0.37172641307671567",
+      "train_mm": "124.80873161504054",
+      "grad_norm": "0.3637237032847618",
+      "mean_mm": "21.868724942207336",
+      "va00_mm": "20.979905366897583",
+      "va01_mm": "20.47742795944214",
+      "va02_mm": "22.077688217163086",
+      "va03_mm": "23.939878225326538",
+      "near_mm": "33.30003583431244",
+      "train_s": "305.54488463606685",
+      "val_s": "22.052096104249358",
+      "time": "2026-12-27T06:03:48Z",
+      "peak_GiB": "20.261371612548828",
+      "grayscale": "9691",
+      "light": "29578",
+      "erase": "14710",
+      "occlude": "34478",
+      "mask_trial": "27624",
+      "masked": "27624",
+      "tokens": "1046646",
+      "sha256": "d0fab84aaee6a4cca54e627a92a5ccb12a9c9718f0be82af276beda919f40e3e"
+    },
+    {
+      "epoch": "2",
+      "steps": "3082",
+      "lr": "0.00019999999999999998",
+      "loss": "0.012375704493883715",
+      "train_mm": "21.974886955493925",
+      "grad_norm": "0.21022538277746639",
+      "mean_mm": "15.648007411848415",
+      "va00_mm": "15.151527881622314",
+      "va01_mm": "13.5521320104599",
+      "va02_mm": "16.441658453507856",
+      "va03_mm": "17.44671130180359",
+      "near_mm": "24.597215554930948",
+      "train_s": "360.4947193451226",
+      "val_s": "20.639704487286508",
+      "time": "2026-12-27T06:10:09Z",
+      "peak_GiB": "20.261371612548828",
+      "grayscale": "9987",
+      "light": "29681",
+      "erase": "14787",
+      "occlude": "34460",
+      "mask_trial": "27524",
+      "masked": "27524",
+      "tokens": "1046191",
+      "sha256": "99976615f8ac132ef70946c788a6ca9395efbb4f6e88071962c2787a0ac830c0"
+    }
+  ],
+  "last_completed_epoch_step": 3082,
+  "files": {
+    "smoke.log": "72396563dbb48e6a5a85d90bed87985079d0b49fa417ec148f4394d08013d2de",
+    "visual.pt": "99976615f8ac132ef70946c788a6ca9395efbb4f6e88071962c2787a0ac830c0",
+    "parity.log": "31e15681c2dbc87954e68acb8f4483e95adfcf8cf01976f35ad4979cb3e7399c",
+    "learning.csv": "ed0b2bc77c94878fab5f800861ab53dda286fb9d975b5232adc9cb976790de9a",
+    "model8.py": "631b9d4d651a8c351c40699d2b000c4e074691b0fca812bea774e9fe8c5ac0cf",
+    "pilot.log": "49ec2df5ed34827389e270d1d9cd23d24a1ff3116c2b80a69f39e855fb29cdef",
+    "overfit.csv": "424f1e402bd25b2e722ab7829301edd8ee1e4849b8199be1e7f8a243e0211607",
+    "training.json": "6d66642f9952a9863a4b0a93255f018c9455764f022dd47559d60e31253764d5",
+    "encoder.log": "f1eba53b089bdbf1b3b793c27c4853fb08adbce4cb00d91644af7a5dfdaaf1b2",
+    "main.log": "7d0c7401bd3cb9ad77baca7854c3f920ec1fc0e63eeebde5c0625e9899a90454",
+    "pilot.json": "9fa66ca2bb1782ab04a16e68669b42d8c26890c99840ab6c4dfa237b21198cae",
+    "best.json": "c588d4fc2c82efcf44214b1e07f06d627e8db21e5facc17da0a89573db08a200",
+    "learn/e01.pt": "d0fab84aaee6a4cca54e627a92a5ccb12a9c9718f0be82af276beda919f40e3e",
+    "learn/e02.pt": "99976615f8ac132ef70946c788a6ca9395efbb4f6e88071962c2787a0ac830c0",
+    "learn/resume.pt": "b112e85d43b2f67cff1930a9c299d5bd062ec13195f2b7b4c4269c91b9262b4b"
+  }
+}

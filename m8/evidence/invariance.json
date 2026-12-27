@@ -1,0 +1,51 @@
+{
+  "pool": "validation",
+  "epoch": 34,
+  "sha256": "aca05f6e3bf656cf56ef7faa3518d48720275a9f69ce53ab89bd74340ff405f6",
+  "frames": 25634,
+  "batch": 32,
+  "tail": 2,
+  "single": {
+    "episode": "teacher/tr00",
+    "tick": 4175,
+    "b1_vs_b32_mm": 0.9364694952964783,
+    "b1_vs_b32_max_mm": 6.998656749725342,
+    "evaluation_batch": 1
+  },
+  "changed_slots": [
+    {
+      "local_row": 15514,
+      "donor": 25633,
+      "native_max_mm": 6.987739086151123,
+      "native_mean_mm": 0.9659824967384338,
+      "padded_max_mm": 0.0,
+      "padded_mean_mm": 0.0
+    },
+    {
+      "local_row": 17043,
+      "donor": 25632,
+      "native_max_mm": 6.987739086151123,
+      "native_mean_mm": 0.9884405136108398,
+      "padded_max_mm": 0.0,
+      "padded_mean_mm": 0.0
+    },
+    {
+      "local_row": 25632,
+      "donor": 17043,
+      "native_max_mm": 6.489565372467041,
+      "native_mean_mm": 0.9539587497711182,
+      "padded_max_mm": 0.0,
+      "padded_mean_mm": 0.0
+    },
+    {
+      "local_row": 25633,
+      "donor": 15514,
+      "native_max_mm": 7.160191535949707,
+      "native_mean_mm": 0.9777973294258118,
+      "padded_max_mm": 0.0,
+      "padded_mean_mm": 0.0
+    }
+  ],
+  "native_max_mm": 7.160191535949707,
+  "padded_max_mm": 0.0
+}

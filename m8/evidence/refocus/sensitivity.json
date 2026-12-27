@@ -1,0 +1,20 @@
+{
+  "source": "teacher/tr00",
+  "from_version": "rig-v2",
+  "to_version": "m8-top-103",
+  "weights": "aca05f6e3bf656cf56ef7faa3518d48720275a9f69ce53ab89bd74340ff405f6",
+  "from_f": 1080.0,
+  "to_f": 1112.4,
+  "capture": "e751b89dacc2f6cb1e3432a525155611488287f27b396781a9f22dce033f8a63",
+  "calibration": "91b3ac33ccedf767a55169014683e0ba7cf62a51b697f66b6d8065ba17070db6",
+  "matched": 7,
+  "different": 7,
+  "first": 4160,
+  "last": 4190,
+  "example": 4175,
+  "selection": false,
+  "aggregate": false,
+  "original_mm": 2.183129038129534,
+  "replacement_mm": 3.9542195115770613,
+  "change_mm": 3.2335494245801653
+}

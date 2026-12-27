@@ -1,0 +1,4 @@
+idx,scene,episode,group,passed,method,right_calf_base,other_calf_base,right_thigh_base,left_thigh_base,trunk_base
+0,tr00,teacher/tr00,A,1,truth,9400,11991,24073,24334,63159
+0,tr00,teacher/tr00,A,1,mean,2418,11991,22946,24334,63057
+0,tr00,teacher/tr00,A,1,rgb,9400,11991,24073,24334,63169

@@ -1,0 +1,7 @@
+idx,scene,episode,group,passed,n,max_replay_mm,issued_valid,issued_diff_mm,issued_changed
+104,va00,validation/online6500/va00,B,0,228,0.0,227,0.0,0
+112,va01,validation/online6500/va01,B,1,197,0.0,197,0.0,0
+116,va02,pretest/online/va02/B,B,1,206,0.0,206,0.0,0
+117,va02,pretest/online/va02/C,C,1,196,0.0,196,0.6230278188970881,196
+123,va02,validation/online6500/va02,B,1,206,0.0,206,0.0,0
+131,va03,validation/online6500/va03,B,1,195,0.0,195,0.0,0

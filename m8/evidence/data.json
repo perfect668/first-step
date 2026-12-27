@@ -1,0 +1,205 @@
+{
+  "parent": "7bae9a7163e25c9ba46f8d37c774695808adfa64",
+  "policy": "acb66825c628ae98d3915f74966e5abf0d8043a92e7abfcd750c91a4e8627e9f",
+  "dino": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+  "dino_url": "https://dl.fbaipublicfiles.com/dinov2/dinov2_vits14/dinov2_vits14_pretrain.pth",
+  "split_sha": "dad19e2e2eeb38f2a05c79508ca4f79fa6caa261f5c5894b519c25be97d91f62",
+  "n": 92042,
+  "episodes": 152,
+  "unique_streams": 139,
+  "sha_episodes": "735e90eba53f75397655378de5fa6eb7194b74502a0889856df79f20c18e8839",
+  "sha_streams": "012cfcb0dc2c2806ee9479ecf21342e438da253e6a43bf3c67e7614cc588b845",
+  "sha_mesh": "bdc64bae5889da6306ac728cab2ecca24586bb8b2b48e068539f74feabaad0ca",
+  "sha_labels": "fe049560925d5b5d468c6e5c8d37c5defd3e675c98581c9f356da34963aca278",
+  "sha_xyz": "34d4ddc4128fd82dcca11f69d7255ce7187c4e37bb58c19784b43e2d928b2a66",
+  "cross_partition_overlap": 0,
+  "split": {
+    "train": {
+      "scenes": 48,
+      "episodes": 99,
+      "frames": 55681,
+      "streams": 90,
+      "stream_label_pairs": 90,
+      "unique_cloth": 49309,
+      "unique_states": 49309,
+      "failed_episodes": 82,
+      "stages": {
+        "approach": 7224,
+        "uncover": 16200,
+        "settle1": 16250,
+        "regrasp": 5959,
+        "cover": 5566,
+        "settle2": 4482
+      }
+    },
+    "validation": {
+      "scenes": 4,
+      "episodes": 35,
+      "frames": 25634,
+      "streams": 33,
+      "stream_label_pairs": 33,
+      "unique_cloth": 20141,
+      "unique_states": 20141,
+      "failed_episodes": 23,
+      "stages": {
+        "approach": 2660,
+        "uncover": 7000,
+        "settle1": 6997,
+        "regrasp": 3185,
+        "cover": 3240,
+        "settle2": 2552
+      }
+    },
+    "comparison": {
+      "scenes": 6,
+      "episodes": 18,
+      "frames": 10727,
+      "streams": 16,
+      "stream_label_pairs": 16,
+      "unique_cloth": 9185,
+      "unique_states": 9185,
+      "failed_episodes": 14,
+      "stages": {
+        "approach": 1368,
+        "uncover": 3000,
+        "settle1": 3280,
+        "regrasp": 1092,
+        "cover": 1146,
+        "settle2": 841
+      }
+    }
+  },
+  "duplicates": [
+    {
+      "stream": "40f551d5ce75d15e0a96833e9677b66dd5d4c1b7c323a1c562ca445350ec4965",
+      "labels": 1,
+      "episodes": [
+        "teacher/extra01",
+        "imitation/round1/extra01"
+      ]
+    },
+    {
+      "stream": "19eb37c301f42fb1f2648d850bdb5836504a5a6af8b4c13c60d81ce6075cc6cf",
+      "labels": 1,
+      "episodes": [
+        "teacher/extra21",
+        "imitation/round1/extra21"
+      ]
+    },
+    {
+      "stream": "56e92349a88f6bda80ce7a946dfb64b2c478db645750a89d68525e008a55ac5d",
+      "labels": 1,
+      "episodes": [
+        "teacher/tr04",
+        "imitation/round1/tr04"
+      ]
+    },
+    {
+      "stream": "0071239d8b82c29425f275879ae6d27e68be397719f6a3b0795ed440cb8e1e76",
+      "labels": 1,
+      "episodes": [
+        "teacher/tr06",
+        "imitation/round1/tr06"
+      ]
+    },
+    {
+      "stream": "a4df556385d416d15aa1c02285b19c264040421e8b4d5fdda954d6ff539a8a9e",
+      "labels": 1,
+      "episodes": [
+        "teacher/tr10",
+        "imitation/round1/tr10"
+      ]
+    },
+    {
+      "stream": "ac8cfb0e5bab7ffbf2a4152fa627be55566dcc38e43d6cda5a1b72bc6f6bb1ae",
+      "labels": 1,
+      "episodes": [
+        "teacher/tr12",
+        "imitation/round1/tr12"
+      ]
+    },
+    {
+      "stream": "eb5f39685bf7be6718332c80bda6f3e491eea8aa2fc3fbfa9eb396d383f5319a",
+      "labels": 1,
+      "episodes": [
+        "teacher/tr13",
+        "imitation/round1/tr13"
+      ]
+    },
+    {
+      "stream": "0b2ae256482e6a3e4ea08684d9db4087916e8d9df7d43dbd57ea95e8b17e0d6f",
+      "labels": 1,
+      "episodes": [
+        "teacher/tr16",
+        "imitation/round1/tr16"
+      ]
+    },
+    {
+      "stream": "a7666679df06f9231f383c4bf5aa3be856ed05ff8d5d8231acf90bf0a139197a",
+      "labels": 1,
+      "episodes": [
+        "teacher/tr19",
+        "imitation/round1/tr19"
+      ]
+    },
+    {
+      "stream": "d4dc44b91d0b4d86ce2dd190d5df1116ad135d7daacef81832cbca7fefd32251",
+      "labels": 1,
+      "episodes": [
+        "pretest/online/va02/B",
+        "pretest/online/va02/Z",
+        "validation/online6500/va02"
+      ]
+    },
+    {
+      "stream": "bc599362a93477f3c446110812b205db00254b0003a746946db34d42ad6e41d6",
+      "labels": 1,
+      "episodes": [
+        "formal/ab00/A",
+        "formal/ab00/B",
+        "formal/ab00/C"
+      ]
+    }
+  ],
+  "crop": {
+    "training_frames": 55681,
+    "centre": [
+      420,
+      0,
+      1080
+    ],
+    "roi": [
+      420,
+      0,
+      1080
+    ],
+    "pad_px": 32,
+    "cloth": {
+      "min_uv": [
+        427.2001706122512,
+        373.0123122123823
+      ],
+      "max_uv": [
+        1405.6437207582396,
+        902.8526083496215
+      ],
+      "clipped_centre": 0,
+      "clipped_fixed": 0,
+      "outside_sensor": 0
+    },
+    "right_gripper": {
+      "min_uv": [
+        429.52762663321016,
+        244.40580083761787
+      ],
+      "max_uv": [
+        842.801980613374,
+        898.9858877837947
+      ],
+      "clipped_centre": 0,
+      "clipped_fixed": 0,
+      "outside_sensor": 0
+    }
+  },
+  "elapsed_s": 32.431344985961914
+}

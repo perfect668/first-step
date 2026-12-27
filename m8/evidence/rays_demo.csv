@@ -1,0 +1,2 @@
+idx,episode,sha,frames,kinect_top_0,kinect_top_1,kinect_top_2,kinect_top_3,kinect_top_4,kinect_top_5,orbbec_head_0,orbbec_head_1,orbbec_head_2,orbbec_head_3,orbbec_head_4,orbbec_head_5
+0,teacher/tr00,cd595ac9a7740fe4cc8bf1287624eceac9c77b78a56c1933c66a79f7cf68c478,759,1124505,270044,40720,0,0,0,723595,498988,27197,6,185483,0

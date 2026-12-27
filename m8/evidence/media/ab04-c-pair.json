@@ -1,0 +1,47 @@
+{
+  "episode": "formal/ab04/C",
+  "tick": 3600,
+  "frame": 432,
+  "phase": "settle_S1",
+  "count": 180,
+  "top": 152,
+  "head_only": 16,
+  "neither": 12,
+  "head": 90,
+  "ids": [],
+  "area": "本帧全被边",
+  "centre_m": [
+    0.45500000002355545,
+    -0.40000000007293396,
+    1.026000000167032
+  ],
+  "error_mm": 5.651918239891529,
+  "kinect_top_rgb": {
+    "pixel": [
+      640.4364548056111,
+      382.9782608110854
+    ],
+    "in_view": true,
+    "rgb": "15061375ef2e6086fea462dc98f2197e71ac99f17690dfe7c61cb16854e984e2",
+    "shape": [
+      1080,
+      1920,
+      3
+    ],
+    "file": "observations/kinect_top_rgb.mp4"
+  },
+  "orbbec_head_rgb": {
+    "pixel": [
+      756.619739126544,
+      404.98046931042364
+    ],
+    "in_view": true,
+    "rgb": "4b0db7fc25ae1b2328cfba3389ad83c7590f4dbe9f7f21733192d8341c255db5",
+    "shape": [
+      720,
+      1280,
+      3
+    ],
+    "file": "observations/orbbec_head_rgb.mp4"
+  }
+}

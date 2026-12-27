@@ -1,0 +1,5 @@
+group,method,attempted,episodes,all_scenes,scenes,n,S1,ref_found,pred_found,both,fp,fn,tn,same_edge,true_candidate,blocked_on_truth,location_mm,vs_selected_mm,located_scenes,p95_if_found
+all,truth,18,15,6,5,15,15,12,12,12,0,0,3,12,12,0,0.0,0.0,5,0.0
+A,truth,6,5,6,5,5,5,3,3,3,0,0,2,3,3,0,0.0,0.0,3,0.0
+B,truth,6,5,6,5,5,5,5,5,5,0,0,0,5,5,0,0.0,0.0,5,0.0
+C,truth,6,5,6,5,5,5,4,4,4,0,0,1,4,4,0,0.0,0.0,4,0.0

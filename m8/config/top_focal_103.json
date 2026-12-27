@@ -1,0 +1,13 @@
+{
+  "version": "m8-top-103",
+  "devices": {
+    "kinect_top": {
+      "rgb": {
+        "fx": 1112.4,
+        "fy": 1112.4,
+        "status": "provisional",
+        "source": "M8 replacement exercise only. Top RGB focal lengths multiplied by 1.03."
+      }
+    }
+  }
+}

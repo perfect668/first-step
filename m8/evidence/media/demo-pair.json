@@ -1,0 +1,50 @@
+{
+  "episode": "teacher/tr00",
+  "tick": 4175,
+  "frame": 547,
+  "phase": "reclose",
+  "count": 8,
+  "top": 6,
+  "head_only": 1,
+  "neither": 1,
+  "head": 6,
+  "ids": [
+    1865,
+    1866
+  ],
+  "area": "第二次抓取邻域",
+  "centre_m": [
+    0.4016609787940979,
+    -0.03778831288218498,
+    0.9595558643341064
+  ],
+  "error_mm": 7.363074459135532,
+  "kinect_top_rgb": {
+    "pixel": [
+      682.7951813877659,
+      598.8345534923733
+    ],
+    "in_view": true,
+    "rgb": "02b7cd000069b67a25c72670e4dce8b63971d66a242d82becc37846579115ae7",
+    "shape": [
+      1080,
+      1920,
+      3
+    ],
+    "file": "observations/kinect_top_rgb.mp4"
+  },
+  "orbbec_head_rgb": {
+    "pixel": [
+      741.0987755286993,
+      255.04242142309798
+    ],
+    "in_view": true,
+    "rgb": "57cc91d9f97a608c3f5f67fcc3c1fe7100017420d84a4331019908793f6d917f",
+    "shape": [
+      720,
+      1280,
+      3
+    ],
+    "file": "observations/orbbec_head_rgb.mp4"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "episode": "formal/ab02/C",
+  "tick": 4965,
+  "frame": 705,
+  "phase": "reclose",
+  "count": 8,
+  "top": 4,
+  "head_only": 0,
+  "neither": 4,
+  "head": 0,
+  "ids": [
+    1864,
+    1865
+  ],
+  "area": "第二次抓取邻域",
+  "centre_m": [
+    0.4130016565322876,
+    -0.041249584406614304,
+    0.963916540145874
+  ],
+  "error_mm": 43.25863718986511,
+  "kinect_top_rgb": {
+    "pixel": [
+      675.5462875433996,
+      596.9599424797625
+    ],
+    "in_view": true,
+    "rgb": "a1160350cc70b10ed183d268b79822cc8813c0f7129ea2d7abf87a680faea1b7",
+    "shape": [
+      1080,
+      1920,
+      3
+    ],
+    "file": "observations/kinect_top_rgb.mp4"
+  },
+  "orbbec_head_rgb": {
+    "pixel": [
+      749.7621968388657,
+      256.06830661979166
+    ],
+    "in_view": true,
+    "rgb": "cbcec526f8812894ba9e11cb6b4591f56d7202b016bcb991a3162efe019d8ce5",
+    "shape": [
+      720,
+      1280,
+      3
+    ],
+    "file": "observations/orbbec_head_rgb.mp4"
+  }
+}

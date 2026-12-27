@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>M8 · H1 单帧被面重建</title>
+<style>/* STYLE8 */</style>
+</head>
+<body>
+<header><div class="wrap head">
+ <div class="brand"><b>M8</b><strong>单帧 RGB 重建被面</strong><span>H1 · SILR</span></div>
+ <nav><a href="#replay">回放</a><a href="#model">三维</a><a href="#hand">动作</a><a href="#report">结果</a><a href="../REPRODUCE.md">复核</a></nav>
+</div></header>
+<main class="wrap">
+<section id="replay">
+ <div class="toolbar">
+  <div class="selectbox"><label for="case">回合</label><select id="case"></select></div>
+  <div class="cases" id="shortcuts"></div>
+ </div>
+ <div class="primary">
+  <div class="box media">
+   <div class="screen">
+    <video id="movie" playsinline preload="metadata" tabindex="0" aria-label="连续回放，点击画面或按空格播放"></video>
+    <img id="board" hidden alt="所选回合的同步关键帧">
+    <div class="fallback" id="fallback" hidden><b>这个回合的三维关键帧已随包提供</b><span>原分辨率连续视频保存在服务器。</span><a class="primarybtn" href="#model">检视关键帧</a></div>
+   </div>
+   <div class="stills" id="stills" hidden>此回合展示同步关键帧。可在时间点列表切换，原分辨率视频保存在服务器。</div>
+   <div class="transport" id="transport">
+    <div class="scrub"><input id="slider" type="range" min="0" max="758" aria-label="视频帧序号"><span id="seconds"></span></div>
+    <button id="play">播放</button><button id="fromZero">从头播放</button>
+    <div class="run"><button id="prev" aria-label="上一帧" title="上一帧（左方向键）">−1 帧</button><button id="next" aria-label="下一帧" title="下一帧（右方向键）">+1 帧</button></div>
+    <select id="speed" aria-label="播放速度"><option value=".25">0.25×</option><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option></select>
+    <button id="expand">全屏</button><div class="flex"></div><a id="fullMovie">视频文件 ↗</a><a id="still" target="_blank" rel="noopener">高清关键帧 ↗</a>
+   </div>
+  </div>
+  <aside class="box info">
+   <div class="eyebrow" id="episode"></div>
+   <h1 id="caseTitle"></h1>
+   <p class="subtle" id="meaning"></p>
+   <div class="stamp"><b id="tick"></b><span id="counter"></span></div>
+   <div class="stats"><div><span>本帧形状均值</span><strong id="mean"></strong></div><div><span>下步动作偏差</span><strong id="action"></strong></div></div>
+   <div class="plotname"><span>全被面均值 · mm</span><span id="extent"></span></div>
+   <canvas id="trace" aria-label="全回合逐帧误差，点击跳转" tabindex="0"></canvas>
+   <div id="moments"></div>
+   <a id="dualLink" href="#dual">查看同一时刻的双相机画面 ↓</a>
+  </aside>
+ </div>
+ <div class="note flexline"><span>绿色为真值，蓝色为单帧预测。白圈标出仿真绑定处。误差按材料编号计算。</span><span>仿真临时标定 · 24 Hz · 无音轨</span></div>
+</section>
+<section id="model">
+ <div class="sectionhead">
+  <div><div class="eyebrow">01　/　同编号对照</div><h2>三维关键帧</h2></div>
+  <select id="event" aria-label="选择三维关键帧"></select>
+ </div>
+ <div class="box mesh">
+  <div class="flexline toolrow">
+    <div class="tools"><button id="reset">复位</button><button id="top">顶视</button><button id="side">侧视</button><button id="end">脚端</button></div>
+    <label class="scale">缩放<input id="zoom" aria-label="缩放" type="range" min="65" max="275" value="100"></label>
+    <div class="tools"><label><input type="checkbox" id="error">误差着色</label><label><input type="checkbox" id="ids">策略 64 点</label></div>
+  </div>
+  <div class="twins">
+   <div><label class="truth">真值</label><canvas class="shape" id="q" aria-label="三维被面真值"></canvas></div>
+   <div><label class="pred" id="viewLabel">单帧预测</label><canvas class="shape" id="x" aria-label="三维被面预测"></canvas></div>
+  </div>
+  <div class="meshfoot flexline"><span>拖动旋转，点选顶点。圈出的同编号点始终显示，可能处于遮挡中。</span><span id="meshTime"></span></div>
+  <div class="point">
+   <div class="heatbox">
+    <div class="flexline"><span>脚端</span><b>机器人一侧</b><span>头端</span></div>
+    <canvas id="heat" aria-label="展开材料误差，点选检查顶点"></canvas>
+    <div class="bar"></div><div class="heatticks"><span>0</span><span>2</span><span>5</span><span>10</span><span>20</span><span>50</span><span>100+</span></div>
+   </div>
+   <div class="probe">
+    <div class="flexline">
+     <label>材料编号 <input type="number" id="pointID" min="0" max="1890" value="0"></label>
+     <div class="tools"><button id="binding">绑定点</button><button id="largest">最大误差</button></div>
+    </div>
+    <div class="pos" id="pos"></div>
+    <div class="flexline"><div id="visible"></div><strong id="pointError"></strong></div>
+   </div>
+  </div>
+ </div>
+ <div class="note">坐标单位为毫米。+X 朝床尾，+Y 远离机器人，+Z 向上。热图采用未变形被面的材料坐标和分段色阶，显示同编号点误差（mm）。选择回放时间点可切换三维关键帧。</div>
+</section>
+<section id="dual">
+ <div class="sectionhead">
+  <div><div class="eyebrow">02　/　同一曝光时刻</div><h2>顶视与头部视野</h2></div>
+  <a id="pairOpen" class="link" target="_blank" rel="noopener">打开大图 ↗</a>
+ </div>
+ <img id="pairImage" class="box" loading="lazy" alt="Kinect V2 和 Gemini 335L 同步画面与放大细节">
+ <div class="note">头部 RGB 和原始深度仅用于诊断。遇到夹空时，画面按夹爪中心放大，计数改用全被边。极小的捕获余量无法通过画面确认。</div>
+</section>
+<section id="hand">
+ <div class="sectionhead">
+  <div><div class="eyebrow">03　/　冻结的 M7 动作网络</div><h2>换掉被面后，手往哪里拉</h2></div>
+  <div class="tools"><select id="actCase" aria-label="动作回合"></select>
+    <select id="actStage" aria-label="动作阶段"></select>
+    <select id="actMode" aria-label="替换的被面"><option value="rgb">单帧 RGB</option><option value="mean">固定模板</option><option value="shuffle">同阶段换图</option></select>
+  </div>
+ </div>
+ <div class="box handcard">
+  <div class="flexline">
+   <div class="handlabel"><b id="actID"></b><span id="actTime"></span></div>
+   <div class="tools handnav">
+    <button id="actBack">上一步</button><button id="actNext">下一步</button>
+    <button id="actWorst">最大偏差</button><button id="actShow">看这一帧 ↑</button>
+   </div>
+  </div>
+  <div id="actContent">
+   <div class="scrub"><input type="range" min="0" max="0" value="0" id="actIndex" aria-label="所选范围内的网络调用序号"><span id="actCount"></span></div>
+   <div class="arrows">
+    <div class="handaxes"><svg id="actXY" viewBox="0 0 320 272" role="img" aria-label="床面内的位移，右为床尾，上为远侧"></svg>
+     <svg id="actXZ" viewBox="0 0 320 272" role="img" aria-label="沿床长侧视位移，右为床尾，上为抬高"></svg></div>
+    <div class="handnumbers">
+     <div class="flexline"><strong id="actNorm"></strong><span id="actAngle"></span></div>
+     <div id="actVec" class="tablewrap"></div>
+     <p id="actMotion"></p>
+    </div>
+   </div>
+   <div class="note" id="actRemark"></div>
+  </div>
+ </div>
+ <div class="note">只统计实际调用，每一步都从原状态出发。绿线为真值输入，蓝线为选定被面输入，橙线连接两者终点。两幅投影共用刻度，按当前步缩放。床坐标 +X 朝脚端，+Y 远离机器人，+Z 向上。C 组比较 MPPI 加权前的网络输出。A 组无动作网络。</div>
+</section>
+<section id="report">
+ <div class="sectionhead">
+  <div><div class="eyebrow">04　/　冻结模型后的离线评估</div><h2 id="reportTitle">六个配对初态</h2></div>
+  <div class="tools"><select id="group" aria-label="评估分组"><option value="all">合并</option><option value="A">A · 规则</option><option value="B">B · 动作网络</option><option value="C">C · 网络 + MPPI</option></select>
+  <select id="stage" aria-label="几何误差阶段"></select></div>
+ </div>
+ <div class="box result">
+  <h3>同编号顶点的三维误差 <small>mm</small></h3>
+  <div id="geometry" class="tablewrap"></div>
+  <p class="note">阶段选择只影响上表。抓取邻域按实际绑定的材料中心向外取 60 mm，未绑定的回合不计入该行。固定模板来自去重后的训练集。</p>
+  <hr>
+  <h3>只换策略输入的 64 个点 <small>单步 Δxyz · mm</small></h3>
+  <div id="actions" class="tablewrap"></div>
+  <p class="note">偏差是两次网络输出向量之差的长度。各轴位移差为预测输入减真值输入。C 组使用 MPPI 加权前的网络输出。缺测显示为横线。</p>
+  <hr>
+  <h3>操作判断 <small>误差单位为百分点</small></h3>
+  <div id="operations"></div>
+  <div id="threshold" class="tablewrap"></div>
+  <p class="note">右小腿掀开后要求 ≤20%，盖回后要求 ≥90%。其他四区的误露分别要求 ≤10%。各方法基于自己的 S0 掩码，假人几何已知。缺失状态单列。</p>
+  <hr>
+  <h3>头部相机补充了多少视野</h3>
+  <div id="rescue" class="tablewrap"></div>
+  <p class="note">分母为顶视不可见的材料点时刻。等权比例先逐回合计算，再对初态等权。合并比例直接使用全样本计数。</p>
+ </div>
+ <div class="note">均值、中位数和 P95 均先在各回合计算，同一初态下对有样本的回合取平均，再对初态等权。最大值取所有样本的最大值。这里的通过与失败均沿用 M7 记录。本轮没有执行视觉闭环。</div>
+ <div class="links" id="links"></div>
+</section>
+<footer class="flexline"><span>SILR · H1 / M8　仿真复核</span><a href="#replay">回到视频 ↑</a></footer>
+</main>
+<script src="moments.js"></script>
+<script src="numbers.js"></script>
+<script>/* RENDER8 */</script>
+<script>/* HAND8 */</script>
+<script>/* APP8 */</script>
+</body></html>

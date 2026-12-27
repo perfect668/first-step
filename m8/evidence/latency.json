@@ -1,0 +1,19 @@
+{
+  "episode": "teacher/tr00",
+  "n": 120,
+  "warmup": 15,
+  "batch": 1,
+  "weights": "aca05f6e3bf656cf56ef7faa3518d48720275a9f69ce53ab89bd74340ff405f6",
+  "kind": "decoded 1920x1080 RGB8 to CPU vertex arrays; excludes file IO and overlays",
+  "device": "NVIDIA L40",
+  "gpu_peak_mib": 135.43212890625,
+  "amp": true,
+  "torch": "2.7.1+cu128",
+  "cv": "4.11.0",
+  "identical": 120,
+  "median_ms": 11.375472880899906,
+  "p95_ms": 12.130147125571966,
+  "mean_ms": 11.439227925923964,
+  "min_ms": 10.962030850350857,
+  "max_ms": 12.525534257292747
+}

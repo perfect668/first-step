@@ -1,0 +1,17 @@
+{
+  "path": "/root/gpufree-data/silr-enjade/results/m8_20261227T0544Z/portable/M8_single.zip",
+  "sha256": "20382cb47f7a5809e1ce96076d56f43d710aeebf7d59cafaa7cb148950a05347",
+  "bytes": 97929955,
+  "files": {
+    "model8.py": "a827fb3337eb7762dc44440c278780536be2fe105901259bde4dcf9f37f59123",
+    "input8.py": "f3a3e43f5946a3de780c93459ec969d4f859b158f797eaa4d5689c985622a000",
+    "infer8.py": "9269287bed60835b9f457533dd4e2853bc9a57d7ce781b9b86f8dd8e25e58680",
+    "requirements-infer8.txt": "fdc7e072a138c37c70eb4d53e069c54ce7c07092fa489c4d2fe61df11aae61e5",
+    "INFERENCE.md": "41c2846dff5997f2a0bd01010f07f7e090296c8e258d252e842010358cdcf2ad",
+    "dinov2_vits14_pretrain.pth": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+    "visual.pt": "aca05f6e3bf656cf56ef7faa3518d48720275a9f69ce53ab89bd74340ff405f6",
+    "calibration.json": "8f6fbe8e7fbe829cb6c54f9ba1d450c1f98cc68344d516385ae8f4fed0337305",
+    "frame.png": "a43255e7e5e860f7bb05915b96984d9f3f5b5b26615d372d01108d032b2a56b1"
+  },
+  "original_dino": "https://dl.fbaipublicfiles.com/dinov2/dinov2_vits14/dinov2_vits14_pretrain.pth"
+}

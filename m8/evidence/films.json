@@ -1,0 +1,742 @@
+{
+  "demo": {
+    "source": {
+      "episode": "teacher/tr00",
+      "run": "76d1e3a7e292eaaa5469be15a586931b25def3b56ad756e7dfb0e85b63eccd8a",
+      "key": "demo",
+      "scripts": {
+        "film8.py": "e1c4b47498a7febe616937b140725271310c8b765db7b24026a8d79f2a8f9417",
+        "art8.py": "054af5b76dc33af0d18c2695e0ba2e0b58b896ae224f9105589d85465fb1c479",
+        "surface8.cc": "71160d720dab81e9fb569dd0c7f8da588ee99ae20eafeda95a0a9ca9c9a0b374",
+        "pair8.py": "1506fe448dca2ea9b39bb5dbd579313bf32e7752c028f486e0af79dcd0a8debf",
+        "gallery8.py": "1a41e80377709519a2fc287684fa9c3b57eb0d8e0dab685108b1656dcf7650b5"
+      }
+    },
+    "original": {
+      "frames": 759,
+      "width": 1920,
+      "height": 1140,
+      "fps": 24,
+      "bytes": 29748297,
+      "sha256": "6edc7a02f96fb7c337df0500b83d772e0df5f2d2293485c1308a57cc2109c310",
+      "pts": "i/24"
+    },
+    "events": {
+      "S0": 1440,
+      "S1": 3720,
+      "S2": 5230,
+      "close1": 1815,
+      "close2": 4175,
+      "release1": 2775,
+      "release2": 4735,
+      "lift": 1970,
+      "pull": 2230,
+      "foot": 4645,
+      "drape": 4735,
+      "last": 5230,
+      "peak": 4745
+    },
+    "review": {
+      "frames": 759,
+      "width": 1536,
+      "height": 912,
+      "fps": 24,
+      "bytes": 9368749,
+      "sha256": "af8e361cd4601b99e5ac99d8c112acb052e8ce02f64a40318a118164e196b5ff",
+      "pts": "i/24"
+    },
+    "focus": 4175,
+    "pair": 4175
+  },
+  "ab02-b": {
+    "source": {
+      "episode": "formal/ab02/B",
+      "run": "1da5d55e658ccdff0491071b183b0aeb8d325eb5bceb1f01b22ae7f8dcf46160",
+      "key": "ab02-b",
+      "scripts": {
+        "film8.py": "e1c4b47498a7febe616937b140725271310c8b765db7b24026a8d79f2a8f9417",
+        "art8.py": "054af5b76dc33af0d18c2695e0ba2e0b58b896ae224f9105589d85465fb1c479",
+        "surface8.cc": "71160d720dab81e9fb569dd0c7f8da588ee99ae20eafeda95a0a9ca9c9a0b374",
+        "pair8.py": "1506fe448dca2ea9b39bb5dbd579313bf32e7752c028f486e0af79dcd0a8debf",
+        "gallery8.py": "1a41e80377709519a2fc287684fa9c3b57eb0d8e0dab685108b1656dcf7650b5"
+      }
+    },
+    "original": {
+      "frames": 823,
+      "width": 1920,
+      "height": 1140,
+      "fps": 24,
+      "bytes": 33146023,
+      "sha256": "3056ff33770c86cfa588d8a329b23810ee013131daf79474dc903a61839126cd",
+      "pts": "i/24"
+    },
+    "events": {
+      "S0": 1440,
+      "S1": 3670,
+      "S2": 5550,
+      "close1": 1815,
+      "close2": 4125,
+      "release1": 2775,
+      "release2": 4735,
+      "lift": 1970,
+      "pull": 2230,
+      "foot": 4595,
+      "drape": 4710,
+      "action_peak": 4480,
+      "last": 5550,
+      "peak": 2665
+    },
+    "review": {
+      "frames": 823,
+      "width": 1536,
+      "height": 912,
+      "fps": 24,
+      "bytes": 10316879,
+      "sha256": "dfcda46722b240b188106d6d2c3a4842c3fa68f32e97c5c42ba6c50a4b2a8d23",
+      "pts": "i/24"
+    },
+    "focus": 4125,
+    "pair": 4125
+  },
+  "ab02-c": {
+    "source": {
+      "episode": "formal/ab02/C",
+      "run": "1da5d55e658ccdff0491071b183b0aeb8d325eb5bceb1f01b22ae7f8dcf46160",
+      "key": "ab02-c",
+      "scripts": {
+        "film8.py": "e1c4b47498a7febe616937b140725271310c8b765db7b24026a8d79f2a8f9417",
+        "art8.py": "054af5b76dc33af0d18c2695e0ba2e0b58b896ae224f9105589d85465fb1c479",
+        "surface8.cc": "71160d720dab81e9fb569dd0c7f8da588ee99ae20eafeda95a0a9ca9c9a0b374",
+        "pair8.py": "1506fe448dca2ea9b39bb5dbd579313bf32e7752c028f486e0af79dcd0a8debf",
+        "gallery8.py": "1a41e80377709519a2fc287684fa9c3b57eb0d8e0dab685108b1656dcf7650b5"
+      }
+    },
+    "original": {
+      "frames": 978,
+      "width": 1920,
+      "height": 1140,
+      "fps": 24,
+      "bytes": 37023198,
+      "sha256": "f78d294095a453dfd7e8e8f8f6d0f3c7c35f4ead039bae9855232864fa6f6ee2",
+      "pts": "i/24"
+    },
+    "events": {
+      "S0": 1440,
+      "S1": 4510,
+      "S2": 6325,
+      "close1": 1815,
+      "close2": 4965,
+      "release1": 2775,
+      "release2": 5565,
+      "lift": 1970,
+      "pull": 2230,
+      "foot": 5435,
+      "drape": 5545,
+      "action_peak": 5320,
+      "last": 6325,
+      "peak": 2675
+    },
+    "review": {
+      "frames": 978,
+      "width": 1536,
+      "height": 912,
+      "fps": 24,
+      "bytes": 11347297,
+      "sha256": "fb4dc8644d37d908bd447aa9ddcadba2923730c3fb9930b0a4566059536f6e97",
+      "pts": "i/24"
+    },
+    "focus": 4965,
+    "pair": 4965
+  },
+  "ab03-b": {
+    "source": {
+      "episode": "formal/ab03/B",
+      "run": "1da5d55e658ccdff0491071b183b0aeb8d325eb5bceb1f01b22ae7f8dcf46160",
+      "key": "ab03-b",
+      "scripts": {
+        "film8.py": "e1c4b47498a7febe616937b140725271310c8b765db7b24026a8d79f2a8f9417",
+        "art8.py": "054af5b76dc33af0d18c2695e0ba2e0b58b896ae224f9105589d85465fb1c479",
+        "surface8.cc": "71160d720dab81e9fb569dd0c7f8da588ee99ae20eafeda95a0a9ca9c9a0b374",
+        "pair8.py": "1506fe448dca2ea9b39bb5dbd579313bf32e7752c028f486e0af79dcd0a8debf",
+        "gallery8.py": "1a41e80377709519a2fc287684fa9c3b57eb0d8e0dab685108b1656dcf7650b5"
+      }
+    },
+    "original": {
+      "frames": 655,
+      "width": 1920,
+      "height": 1140,
+      "fps": 24,
+      "bytes": 25361982,
+      "sha256": "5bcd736f3a6cd2a9c1185ef1afb12d32c60f8f9f4476d84faa5f208d3d82ec96",
+      "pts": "i/24"
+    },
+    "events": {
+      "S0": 1440,
+      "S1": 4255,
+      "close1": 1815,
+      "close2": 4710,
+      "release1": 2775,
+      "lift": 1970,
+      "pull": 2230,
+      "action_peak": 2300,
+      "last": 4710,
+      "peak": 2655
+    },
+    "review": {
+      "frames": 655,
+      "width": 1536,
+      "height": 912,
+      "fps": 24,
+      "bytes": 7844026,
+      "sha256": "e55b7b6044188c194126755cda28ceb8bc50a0f3ab0210d5472e2aeec2bae9ff",
+      "pts": "i/24"
+    },
+    "focus": 4710,
+    "pair": 4710
+  },
+  "ab04-c": {
+    "source": {
+      "episode": "formal/ab04/C",
+      "run": "1da5d55e658ccdff0491071b183b0aeb8d325eb5bceb1f01b22ae7f8dcf46160",
+      "key": "ab04-c",
+      "scripts": {
+        "film8.py": "e1c4b47498a7febe616937b140725271310c8b765db7b24026a8d79f2a8f9417",
+        "art8.py": "054af5b76dc33af0d18c2695e0ba2e0b58b896ae224f9105589d85465fb1c479",
+        "surface8.cc": "71160d720dab81e9fb569dd0c7f8da588ee99ae20eafeda95a0a9ca9c9a0b374",
+        "pair8.py": "1506fe448dca2ea9b39bb5dbd579313bf32e7752c028f486e0af79dcd0a8debf",
+        "gallery8.py": "1a41e80377709519a2fc287684fa9c3b57eb0d8e0dab685108b1656dcf7650b5"
+      }
+    },
+    "original": {
+      "frames": 433,
+      "width": 1920,
+      "height": 1140,
+      "fps": 24,
+      "bytes": 17647189,
+      "sha256": "f5174a225e2534af232f2d585cc5462ac97bfb4cb0648151efbc31d5a7da07c8",
+      "pts": "i/24"
+    },
+    "events": {
+      "S0": 1440,
+      "S1": 3600,
+      "close1": 1815,
+      "release1": 2775,
+      "lift": 1970,
+      "pull": 2230,
+      "action_peak": 2650,
+      "last": 3600,
+      "peak": 2635
+    },
+    "review": {
+      "frames": 433,
+      "width": 1536,
+      "height": 912,
+      "fps": 24,
+      "bytes": 5616317,
+      "sha256": "d4edca192b4d1713e861b72b537f4bb4d6848d1a84bdd89198f9bf4712b110bb",
+      "pts": "i/24"
+    },
+    "focus": 3600,
+    "pair": 3600
+  },
+  "ab02-a": {
+    "source": {
+      "episode": "formal/ab02/A",
+      "run": "1da5d55e658ccdff0491071b183b0aeb8d325eb5bceb1f01b22ae7f8dcf46160",
+      "key": "ab02-a",
+      "scripts": {
+        "film8.py": "e1c4b47498a7febe616937b140725271310c8b765db7b24026a8d79f2a8f9417",
+        "art8.py": "054af5b76dc33af0d18c2695e0ba2e0b58b896ae224f9105589d85465fb1c479",
+        "surface8.cc": "71160d720dab81e9fb569dd0c7f8da588ee99ae20eafeda95a0a9ca9c9a0b374",
+        "pair8.py": "1506fe448dca2ea9b39bb5dbd579313bf32e7752c028f486e0af79dcd0a8debf",
+        "gallery8.py": "1a41e80377709519a2fc287684fa9c3b57eb0d8e0dab685108b1656dcf7650b5"
+      }
+    },
+    "original": {
+      "frames": 722,
+      "width": 1920,
+      "height": 1140,
+      "fps": 24,
+      "bytes": 29630647,
+      "sha256": "a0f9d5458253dee6d66be2adabf0735380fe61bd1966600691d85121285c34bc",
+      "pts": "i/24"
+    },
+    "events": {
+      "S0": 1440,
+      "S1": 3585,
+      "S2": 5045,
+      "close1": 1815,
+      "close2": 4040,
+      "release1": 2775,
+      "release2": 4560,
+      "lift": 1970,
+      "pull": 2230,
+      "foot": 4490,
+      "last": 5045,
+      "peak": 2665
+    },
+    "review": {
+      "frames": 722,
+      "width": 1536,
+      "height": 912,
+      "fps": 24,
+      "bytes": 9157440,
+      "sha256": "957a979122493297bbf78c3e421fa00f7ec24ccbfff5725d0795bf3b14a333c3",
+      "pts": "i/24"
+    },
+    "focus": 2665,
+    "pair": 4040
+  },
+  "ab00-a": {
+    "source": {
+      "episode": "formal/ab00/A",
+      "run": "1da5d55e658ccdff0491071b183b0aeb8d325eb5bceb1f01b22ae7f8dcf46160",
+      "key": "ab00-a",
+      "scripts": {
+        "film8.py": "e1c4b47498a7febe616937b140725271310c8b765db7b24026a8d79f2a8f9417",
+        "art8.py": "054af5b76dc33af0d18c2695e0ba2e0b58b896ae224f9105589d85465fb1c479",
+        "surface8.cc": "71160d720dab81e9fb569dd0c7f8da588ee99ae20eafeda95a0a9ca9c9a0b374",
+        "pair8.py": "1506fe448dca2ea9b39bb5dbd579313bf32e7752c028f486e0af79dcd0a8debf",
+        "gallery8.py": "1a41e80377709519a2fc287684fa9c3b57eb0d8e0dab685108b1656dcf7650b5"
+      }
+    },
+    "original": {
+      "frames": 76,
+      "width": 1920,
+      "height": 1140,
+      "fps": 24,
+      "bytes": 2450288,
+      "sha256": "8ffaabc4398a1346547501a97dae512c5c5848a24c679c71132fb88b668c5743",
+      "pts": "i/24"
+    },
+    "events": {
+      "S0": 1440,
+      "close1": 1815,
+      "last": 1815,
+      "peak": 1525
+    }
+  },
+  "ab00-b": {
+    "source": {
+      "episode": "formal/ab00/B",
+      "run": "1da5d55e658ccdff0491071b183b0aeb8d325eb5bceb1f01b22ae7f8dcf46160",
+      "key": "ab00-b",
+      "scripts": {
+        "film8.py": "e1c4b47498a7febe616937b140725271310c8b765db7b24026a8d79f2a8f9417",
+        "art8.py": "054af5b76dc33af0d18c2695e0ba2e0b58b896ae224f9105589d85465fb1c479",
+        "surface8.cc": "71160d720dab81e9fb569dd0c7f8da588ee99ae20eafeda95a0a9ca9c9a0b374",
+        "pair8.py": "1506fe448dca2ea9b39bb5dbd579313bf32e7752c028f486e0af79dcd0a8debf",
+        "gallery8.py": "1a41e80377709519a2fc287684fa9c3b57eb0d8e0dab685108b1656dcf7650b5"
+      }
+    },
+    "original": {
+      "frames": 76,
+      "width": 1920,
+      "height": 1140,
+      "fps": 24,
+      "bytes": 2454398,
+      "sha256": "6ab7769fb7c2566dd7e6553c81c7b335fd8495a416b4ff07323d834b536b02aa",
+      "pts": "i/24"
+    },
+    "events": {
+      "S0": 1440,
+      "close1": 1815,
+      "last": 1815,
+      "peak": 1525
+    }
+  },
+  "ab00-c": {
+    "source": {
+      "episode": "formal/ab00/C",
+      "run": "1da5d55e658ccdff0491071b183b0aeb8d325eb5bceb1f01b22ae7f8dcf46160",
+      "key": "ab00-c",
+      "scripts": {
+        "film8.py": "e1c4b47498a7febe616937b140725271310c8b765db7b24026a8d79f2a8f9417",
+        "art8.py": "054af5b76dc33af0d18c2695e0ba2e0b58b896ae224f9105589d85465fb1c479",
+        "surface8.cc": "71160d720dab81e9fb569dd0c7f8da588ee99ae20eafeda95a0a9ca9c9a0b374",
+        "pair8.py": "1506fe448dca2ea9b39bb5dbd579313bf32e7752c028f486e0af79dcd0a8debf",
+        "gallery8.py": "1a41e80377709519a2fc287684fa9c3b57eb0d8e0dab685108b1656dcf7650b5"
+      }
+    },
+    "original": {
+      "frames": 76,
+      "width": 1920,
+      "height": 1140,
+      "fps": 24,
+      "bytes": 2457102,
+      "sha256": "9d103b3da41476cf6100ae7aef656fc79732eb5402167d6b8683d802ea2da9f3",
+      "pts": "i/24"
+    },
+    "events": {
+      "S0": 1440,
+      "close1": 1815,
+      "last": 1815,
+      "peak": 1525
+    }
+  },
+  "ab01-a": {
+    "source": {
+      "episode": "formal/ab01/A",
+      "run": "1da5d55e658ccdff0491071b183b0aeb8d325eb5bceb1f01b22ae7f8dcf46160",
+      "key": "ab01-a",
+      "scripts": {
+        "film8.py": "e1c4b47498a7febe616937b140725271310c8b765db7b24026a8d79f2a8f9417",
+        "art8.py": "054af5b76dc33af0d18c2695e0ba2e0b58b896ae224f9105589d85465fb1c479",
+        "surface8.cc": "71160d720dab81e9fb569dd0c7f8da588ee99ae20eafeda95a0a9ca9c9a0b374",
+        "pair8.py": "1506fe448dca2ea9b39bb5dbd579313bf32e7752c028f486e0af79dcd0a8debf",
+        "gallery8.py": "1a41e80377709519a2fc287684fa9c3b57eb0d8e0dab685108b1656dcf7650b5"
+      }
+    },
+    "original": {
+      "frames": 757,
+      "width": 1920,
+      "height": 1140,
+      "fps": 24,
+      "bytes": 30206768,
+      "sha256": "1802c36562c00607db9b4810616787a029824a5a0e00ae677b20139f9e5e5e99",
+      "pts": "i/24"
+    },
+    "events": {
+      "S0": 1440,
+      "S1": 3650,
+      "S2": 5220,
+      "close1": 1815,
+      "close2": 4105,
+      "release1": 2775,
+      "release2": 4735,
+      "lift": 1970,
+      "pull": 2230,
+      "foot": 4575,
+      "drape": 4700,
+      "last": 5220,
+      "peak": 4750
+    }
+  },
+  "ab01-b": {
+    "source": {
+      "episode": "formal/ab01/B",
+      "run": "1da5d55e658ccdff0491071b183b0aeb8d325eb5bceb1f01b22ae7f8dcf46160",
+      "key": "ab01-b",
+      "scripts": {
+        "film8.py": "e1c4b47498a7febe616937b140725271310c8b765db7b24026a8d79f2a8f9417",
+        "art8.py": "054af5b76dc33af0d18c2695e0ba2e0b58b896ae224f9105589d85465fb1c479",
+        "surface8.cc": "71160d720dab81e9fb569dd0c7f8da588ee99ae20eafeda95a0a9ca9c9a0b374",
+        "pair8.py": "1506fe448dca2ea9b39bb5dbd579313bf32e7752c028f486e0af79dcd0a8debf",
+        "gallery8.py": "1a41e80377709519a2fc287684fa9c3b57eb0d8e0dab685108b1656dcf7650b5"
+      }
+    },
+    "original": {
+      "frames": 725,
+      "width": 1920,
+      "height": 1140,
+      "fps": 24,
+      "bytes": 29745060,
+      "sha256": "4477156784f80f73b485faa4f468a5fb77b5edf58b075f656e8db3487d3db98c",
+      "pts": "i/24"
+    },
+    "events": {
+      "S0": 1440,
+      "S1": 3585,
+      "S2": 5060,
+      "close1": 1815,
+      "close2": 4040,
+      "release1": 2775,
+      "release2": 4575,
+      "lift": 1970,
+      "pull": 2230,
+      "foot": 4500,
+      "action_peak": 4535,
+      "last": 5060,
+      "peak": 4615
+    }
+  },
+  "ab01-c": {
+    "source": {
+      "episode": "formal/ab01/C",
+      "run": "1da5d55e658ccdff0491071b183b0aeb8d325eb5bceb1f01b22ae7f8dcf46160",
+      "key": "ab01-c",
+      "scripts": {
+        "film8.py": "e1c4b47498a7febe616937b140725271310c8b765db7b24026a8d79f2a8f9417",
+        "art8.py": "054af5b76dc33af0d18c2695e0ba2e0b58b896ae224f9105589d85465fb1c479",
+        "surface8.cc": "71160d720dab81e9fb569dd0c7f8da588ee99ae20eafeda95a0a9ca9c9a0b374",
+        "pair8.py": "1506fe448dca2ea9b39bb5dbd579313bf32e7752c028f486e0af79dcd0a8debf",
+        "gallery8.py": "1a41e80377709519a2fc287684fa9c3b57eb0d8e0dab685108b1656dcf7650b5"
+      }
+    },
+    "original": {
+      "frames": 735,
+      "width": 1920,
+      "height": 1140,
+      "fps": 24,
+      "bytes": 30169315,
+      "sha256": "9dea0bd90c7fd91f05ac0345298c9154a13d9e360bd1ebd07d5c1943bd31aae8",
+      "pts": "i/24"
+    },
+    "events": {
+      "S0": 1440,
+      "S1": 3910,
+      "close1": 1815,
+      "close2": 4365,
+      "release1": 2775,
+      "release2": 5055,
+      "lift": 1970,
+      "pull": 2230,
+      "foot": 4835,
+      "drape": 4990,
+      "action_peak": 4700,
+      "last": 5110,
+      "peak": 5105
+    }
+  },
+  "ab03-a": {
+    "source": {
+      "episode": "formal/ab03/A",
+      "run": "1da5d55e658ccdff0491071b183b0aeb8d325eb5bceb1f01b22ae7f8dcf46160",
+      "key": "ab03-a",
+      "scripts": {
+        "film8.py": "e1c4b47498a7febe616937b140725271310c8b765db7b24026a8d79f2a8f9417",
+        "art8.py": "054af5b76dc33af0d18c2695e0ba2e0b58b896ae224f9105589d85465fb1c479",
+        "surface8.cc": "71160d720dab81e9fb569dd0c7f8da588ee99ae20eafeda95a0a9ca9c9a0b374",
+        "pair8.py": "1506fe448dca2ea9b39bb5dbd579313bf32e7752c028f486e0af79dcd0a8debf",
+        "gallery8.py": "1a41e80377709519a2fc287684fa9c3b57eb0d8e0dab685108b1656dcf7650b5"
+      }
+    },
+    "original": {
+      "frames": 580,
+      "width": 1920,
+      "height": 1140,
+      "fps": 24,
+      "bytes": 23610300,
+      "sha256": "06a591c807467fc9e0bad5f981c9e1d833bbf975bc19ecb95c30af3d6a7b5305",
+      "pts": "i/24"
+    },
+    "events": {
+      "S0": 1440,
+      "S1": 3880,
+      "close1": 1815,
+      "close2": 4335,
+      "release1": 2775,
+      "lift": 1970,
+      "pull": 2230,
+      "last": 4335,
+      "peak": 3205
+    }
+  },
+  "ab03-c": {
+    "source": {
+      "episode": "formal/ab03/C",
+      "run": "1da5d55e658ccdff0491071b183b0aeb8d325eb5bceb1f01b22ae7f8dcf46160",
+      "key": "ab03-c",
+      "scripts": {
+        "film8.py": "e1c4b47498a7febe616937b140725271310c8b765db7b24026a8d79f2a8f9417",
+        "art8.py": "054af5b76dc33af0d18c2695e0ba2e0b58b896ae224f9105589d85465fb1c479",
+        "surface8.cc": "71160d720dab81e9fb569dd0c7f8da588ee99ae20eafeda95a0a9ca9c9a0b374",
+        "pair8.py": "1506fe448dca2ea9b39bb5dbd579313bf32e7752c028f486e0af79dcd0a8debf",
+        "gallery8.py": "1a41e80377709519a2fc287684fa9c3b57eb0d8e0dab685108b1656dcf7650b5"
+      }
+    },
+    "original": {
+      "frames": 725,
+      "width": 1920,
+      "height": 1140,
+      "fps": 24,
+      "bytes": 28539197,
+      "sha256": "bb7687e5c5a9da9d14035fd5fa2446e36034be5920305a0ef7aaec73a3bbb01d",
+      "pts": "i/24"
+    },
+    "events": {
+      "S0": 1440,
+      "S1": 4605,
+      "close1": 1815,
+      "close2": 5060,
+      "release1": 2775,
+      "lift": 1970,
+      "pull": 2230,
+      "action_peak": 2300,
+      "last": 5060,
+      "peak": 4685
+    }
+  },
+  "ab04-a": {
+    "source": {
+      "episode": "formal/ab04/A",
+      "run": "1da5d55e658ccdff0491071b183b0aeb8d325eb5bceb1f01b22ae7f8dcf46160",
+      "key": "ab04-a",
+      "scripts": {
+        "film8.py": "e1c4b47498a7febe616937b140725271310c8b765db7b24026a8d79f2a8f9417",
+        "art8.py": "054af5b76dc33af0d18c2695e0ba2e0b58b896ae224f9105589d85465fb1c479",
+        "surface8.cc": "71160d720dab81e9fb569dd0c7f8da588ee99ae20eafeda95a0a9ca9c9a0b374",
+        "pair8.py": "1506fe448dca2ea9b39bb5dbd579313bf32e7752c028f486e0af79dcd0a8debf",
+        "gallery8.py": "1a41e80377709519a2fc287684fa9c3b57eb0d8e0dab685108b1656dcf7650b5"
+      }
+    },
+    "original": {
+      "frames": 438,
+      "width": 1920,
+      "height": 1140,
+      "fps": 24,
+      "bytes": 17738477,
+      "sha256": "564818de4dfe8be4421b4a6adcd6aa7501daee087b7558b5ec851e8d2beb7deb",
+      "pts": "i/24"
+    },
+    "events": {
+      "S0": 1440,
+      "S1": 3625,
+      "close1": 1815,
+      "release1": 2775,
+      "lift": 1970,
+      "pull": 2230,
+      "last": 3625,
+      "peak": 2640
+    }
+  },
+  "ab04-b": {
+    "source": {
+      "episode": "formal/ab04/B",
+      "run": "1da5d55e658ccdff0491071b183b0aeb8d325eb5bceb1f01b22ae7f8dcf46160",
+      "key": "ab04-b",
+      "scripts": {
+        "film8.py": "e1c4b47498a7febe616937b140725271310c8b765db7b24026a8d79f2a8f9417",
+        "art8.py": "054af5b76dc33af0d18c2695e0ba2e0b58b896ae224f9105589d85465fb1c479",
+        "surface8.cc": "71160d720dab81e9fb569dd0c7f8da588ee99ae20eafeda95a0a9ca9c9a0b374",
+        "pair8.py": "1506fe448dca2ea9b39bb5dbd579313bf32e7752c028f486e0af79dcd0a8debf",
+        "gallery8.py": "1a41e80377709519a2fc287684fa9c3b57eb0d8e0dab685108b1656dcf7650b5"
+      }
+    },
+    "original": {
+      "frames": 812,
+      "width": 1920,
+      "height": 1140,
+      "fps": 24,
+      "bytes": 32395885,
+      "sha256": "dc4743497facd026b3540b0c580b133103c9c103148d351ba46f1ddc2c8392fd",
+      "pts": "i/24"
+    },
+    "events": {
+      "S0": 1440,
+      "S1": 3615,
+      "S2": 5495,
+      "close1": 1815,
+      "close2": 4070,
+      "release1": 2775,
+      "release2": 4655,
+      "lift": 1970,
+      "pull": 2230,
+      "foot": 4540,
+      "drape": 4645,
+      "action_peak": 4465,
+      "last": 5495,
+      "peak": 4640
+    }
+  },
+  "ab05-a": {
+    "source": {
+      "episode": "formal/ab05/A",
+      "run": "1da5d55e658ccdff0491071b183b0aeb8d325eb5bceb1f01b22ae7f8dcf46160",
+      "key": "ab05-a",
+      "scripts": {
+        "film8.py": "e1c4b47498a7febe616937b140725271310c8b765db7b24026a8d79f2a8f9417",
+        "art8.py": "054af5b76dc33af0d18c2695e0ba2e0b58b896ae224f9105589d85465fb1c479",
+        "surface8.cc": "71160d720dab81e9fb569dd0c7f8da588ee99ae20eafeda95a0a9ca9c9a0b374",
+        "pair8.py": "1506fe448dca2ea9b39bb5dbd579313bf32e7752c028f486e0af79dcd0a8debf",
+        "gallery8.py": "1a41e80377709519a2fc287684fa9c3b57eb0d8e0dab685108b1656dcf7650b5"
+      }
+    },
+    "original": {
+      "frames": 612,
+      "width": 1920,
+      "height": 1140,
+      "fps": 24,
+      "bytes": 23539883,
+      "sha256": "a3315afae1e82aa6f67b1ee22575dafab8b3b097a3d6febe5d25f0097e1ef27d",
+      "pts": "i/24"
+    },
+    "events": {
+      "S0": 1440,
+      "S1": 4495,
+      "close1": 1815,
+      "release1": 2775,
+      "lift": 1970,
+      "pull": 2230,
+      "last": 4495,
+      "peak": 3615
+    }
+  },
+  "ab05-b": {
+    "source": {
+      "episode": "formal/ab05/B",
+      "run": "1da5d55e658ccdff0491071b183b0aeb8d325eb5bceb1f01b22ae7f8dcf46160",
+      "key": "ab05-b",
+      "scripts": {
+        "film8.py": "e1c4b47498a7febe616937b140725271310c8b765db7b24026a8d79f2a8f9417",
+        "art8.py": "054af5b76dc33af0d18c2695e0ba2e0b58b896ae224f9105589d85465fb1c479",
+        "surface8.cc": "71160d720dab81e9fb569dd0c7f8da588ee99ae20eafeda95a0a9ca9c9a0b374",
+        "pair8.py": "1506fe448dca2ea9b39bb5dbd579313bf32e7752c028f486e0af79dcd0a8debf",
+        "gallery8.py": "1a41e80377709519a2fc287684fa9c3b57eb0d8e0dab685108b1656dcf7650b5"
+      }
+    },
+    "original": {
+      "frames": 832,
+      "width": 1920,
+      "height": 1140,
+      "fps": 24,
+      "bytes": 32909867,
+      "sha256": "76225a29b55a88a290fa4b1ab0d27411c84eaa83719799a2e87820467ffd9302",
+      "pts": "i/24"
+    },
+    "events": {
+      "S0": 1440,
+      "S1": 4055,
+      "S2": 5595,
+      "close1": 1815,
+      "close2": 4510,
+      "release1": 2775,
+      "release2": 5110,
+      "lift": 1970,
+      "pull": 2230,
+      "foot": 4980,
+      "drape": 5090,
+      "action_peak": 4985,
+      "last": 5595,
+      "peak": 5110
+    }
+  },
+  "ab05-c": {
+    "source": {
+      "episode": "formal/ab05/C",
+      "run": "1da5d55e658ccdff0491071b183b0aeb8d325eb5bceb1f01b22ae7f8dcf46160",
+      "key": "ab05-c",
+      "scripts": {
+        "film8.py": "e1c4b47498a7febe616937b140725271310c8b765db7b24026a8d79f2a8f9417",
+        "art8.py": "054af5b76dc33af0d18c2695e0ba2e0b58b896ae224f9105589d85465fb1c479",
+        "surface8.cc": "71160d720dab81e9fb569dd0c7f8da588ee99ae20eafeda95a0a9ca9c9a0b374",
+        "pair8.py": "1506fe448dca2ea9b39bb5dbd579313bf32e7752c028f486e0af79dcd0a8debf",
+        "gallery8.py": "1a41e80377709519a2fc287684fa9c3b57eb0d8e0dab685108b1656dcf7650b5"
+      }
+    },
+    "original": {
+      "frames": 672,
+      "width": 1920,
+      "height": 1140,
+      "fps": 24,
+      "bytes": 26773497,
+      "sha256": "7272c83980eda404903a4f44ae78f17fa8c7b4db5cce32fe99677e541afecbc6",
+      "pts": "i/24"
+    },
+    "events": {
+      "S0": 1440,
+      "S1": 3585,
+      "close1": 1815,
+      "close2": 4040,
+      "release1": 2775,
+      "release2": 4730,
+      "lift": 1970,
+      "pull": 2230,
+      "foot": 4510,
+      "drape": 4665,
+      "action_peak": 4395,
+      "last": 4795,
+      "peak": 4695
+    }
+  }
+}

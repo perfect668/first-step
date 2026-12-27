@@ -1,0 +1,3 @@
+idx,scene,episode,group,passed,method,frames,mean,worst_mm,tick,phase
+0,tr00,teacher/tr00,A,1,mean,759,45.667362,76.597534,1460,lower
+0,tr00,teacher/tr00,A,1,rgb,759,2.8511858,4.887042,4745,release

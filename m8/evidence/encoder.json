@@ -1,0 +1,53 @@
+{
+  "commit": "7764ea0f912e53c92e82eb78a2a1631e92725fc8",
+  "source": "https://github.com/facebookresearch/dinov2",
+  "git_blobs": {
+    "dinov2/models/vision_transformer.py": "34694244ae4e6467a4aa315180a89b323336bf0b",
+    "dinov2/layers/__init__.py": "d640d145fbfb8993d6e7ceec4eb22b5b0a3e62fa",
+    "dinov2/layers/dino_head.py": "0ace8ffd6297a1dd480b19db407b662a6ea0f565",
+    "dinov2/layers/layer_scale.py": "0b38971302b3c8fb3d4c05a5f0912fafe0e80816",
+    "dinov2/layers/mlp.py": "bbf9432aae9258612caeae910a7bde17999e328e",
+    "dinov2/layers/patch_embed.py": "8b7c0804784a42cf80c0297d110dcc68cc85b339",
+    "dinov2/layers/swiglu_ffn.py": "340cee356cb4ad7cb3c8bbefa121f39f7c4e5c6f",
+    "dinov2/layers/block.py": "7e83b71ccb428ca099d2d1d49933dc837faeecfa",
+    "dinov2/layers/attention.py": "f1d3dabf14ffbd5eb68c3c16edc56d0da19b1265",
+    "dinov2/layers/drop_path.py": "1d640e0b969b8dcba96260243473700b4e5b24b5",
+    "LICENSE": "5471dc10377b76db85a2feca7a99a7eef4980ba8"
+  },
+  "sha256": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+  "ticks": [
+    1440,
+    2130,
+    4175,
+    5230
+  ],
+  "episode": "teacher/tr00",
+  "results": [
+    {
+      "device": "cpu",
+      "amp": false,
+      "shape": [
+        4,
+        784,
+        384
+      ],
+      "count": 1204224,
+      "max": 0.0,
+      "mean": 0.0,
+      "different": 0
+    },
+    {
+      "device": "cuda",
+      "amp": true,
+      "shape": [
+        4,
+        784,
+        384
+      ],
+      "count": 1204224,
+      "max": 0.0,
+      "mean": 0.0,
+      "different": 0
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "pool": "comparison",
+  "frames": 10727,
+  "start": 81315,
+  "episodes": 18,
+  "sha256": "9ebe23720eb65fa59db05e6a2282c7e8a07c243effec6796417ad3dc044cb05b",
+  "epoch": 34,
+  "training_sha": "aca05f6e3bf656cf56ef7faa3518d48720275a9f69ce53ab89bd74340ff405f6",
+  "dino_sha": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+  "rig": "8f6fbe8e7fbe829cb6c54f9ba1d450c1f98cc68344d516385ae8f4fed0337305",
+  "tail_padding": 0,
+  "padding": "none",
+  "inputs": "kinect_top_rgb, 392x392 centre crop",
+  "dtype": "float32",
+  "units": "m",
+  "frame": "bed",
+  "batch": 1,
+  "seconds": 67.52531208936125
+}

@@ -1,0 +1,37 @@
+idx,scene,episode,group,passed,grasp,status,tick,ids,neighborhood,visible,head,rescued,neither
+134,ab00,formal/ab00/A,A,0,1,miss,1815,,0,0,0,0,0
+134,ab00,formal/ab00/A,A,0,2,not_reached,,,0,0,0,0,0
+135,ab00,formal/ab00/B,B,0,1,miss,1815,,0,0,0,0,0
+135,ab00,formal/ab00/B,B,0,2,not_reached,,,0,0,0,0,0
+136,ab00,formal/ab00/C,C,0,1,miss,1815,,0,0,0,0,0
+136,ab00,formal/ab00/C,C,0,2,not_reached,,,0,0,0,0,0
+137,ab01,formal/ab01/A,A,1,1,bound,1815,1395 1426,8,8,7,0,0
+137,ab01,formal/ab01/A,A,1,2,bound,4105,1863 1864,8,7,5,0,1
+138,ab01,formal/ab01/B,B,0,1,bound,1815,1395 1426,8,8,7,0,0
+138,ab01,formal/ab01/B,B,0,2,bound,4040,1860 1861,6,5,4,0,1
+139,ab01,formal/ab01/C,C,0,1,bound,1815,1395 1426,8,8,7,0,0
+139,ab01,formal/ab01/C,C,0,2,bound,4365,1867 1868,8,6,5,1,1
+140,ab02,formal/ab02/A,A,0,1,bound,1815,1426 1457,8,8,7,0,0
+140,ab02,formal/ab02/A,A,0,2,bound,4040,1864 1865,8,3,0,0,5
+141,ab02,formal/ab02/B,B,1,1,bound,1815,1426 1457,8,8,7,0,0
+141,ab02,formal/ab02/B,B,1,2,bound,4125,1863 1864,8,5,6,1,2
+142,ab02,formal/ab02/C,C,1,1,bound,1815,1426 1457,8,8,7,0,0
+142,ab02,formal/ab02/C,C,1,2,bound,4965,1864 1865,8,4,0,0,4
+143,ab03,formal/ab03/A,A,0,1,bound,1815,1395 1426,8,8,7,0,0
+143,ab03,formal/ab03/A,A,0,2,miss,4335,,0,0,0,0,0
+144,ab03,formal/ab03/B,B,0,1,bound,1815,1395 1426,8,8,7,0,0
+144,ab03,formal/ab03/B,B,0,2,miss,4710,,0,0,0,0,0
+145,ab03,formal/ab03/C,C,0,1,bound,1815,1395 1426,8,8,7,0,0
+145,ab03,formal/ab03/C,C,0,2,miss,5060,,0,0,0,0,0
+146,ab04,formal/ab04/A,A,0,1,bound,1815,1395 1426,8,8,8,0,0
+146,ab04,formal/ab04/A,A,0,2,not_reached,,,0,0,0,0,0
+147,ab04,formal/ab04/B,B,0,1,bound,1815,1395 1426,8,8,8,0,0
+147,ab04,formal/ab04/B,B,0,2,bound,4070,1864 1865,8,7,7,1,0
+148,ab04,formal/ab04/C,C,0,1,bound,1815,1395 1426,8,8,8,0,0
+148,ab04,formal/ab04/C,C,0,2,not_reached,,,0,0,0,0,0
+149,ab05,formal/ab05/A,A,0,1,bound,1815,1395 1426,8,8,7,0,0
+149,ab05,formal/ab05/A,A,0,2,not_reached,,,0,0,0,0,0
+150,ab05,formal/ab05/B,B,1,1,bound,1815,1395 1426,8,8,7,0,0
+150,ab05,formal/ab05/B,B,1,2,bound,4510,1866 1867,8,5,2,0,3
+151,ab05,formal/ab05/C,C,0,1,bound,1815,1395 1426,8,8,7,0,0
+151,ab05,formal/ab05/C,C,0,2,bound,4040,1867 1868,8,7,4,0,1

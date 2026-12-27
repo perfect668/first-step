@@ -1,0 +1,13 @@
+idx,scene,episode,group,passed,n,max_replay_mm,issued_valid,issued_diff_mm,issued_changed
+135,ab00,formal/ab00/B,B,0,0,,,,
+136,ab00,formal/ab00/C,C,0,0,,,,
+138,ab01,formal/ab01/B,B,0,200,0.0,200,0.0,0
+139,ab01,formal/ab01/C,C,0,231,0.0,231,0.6978186451895761,231
+141,ab02,formal/ab02/B,B,1,215,0.0,215,0.0,0
+142,ab02,formal/ab02/C,C,1,213,0.0,213,0.5774091006908645,213
+144,ab03,formal/ab03/B,B,0,129,0.0,129,0.0,0
+145,ab03,formal/ab03/C,C,0,129,0.0,129,0.49273241942783463,129
+147,ab04,formal/ab04/B,B,0,210,0.0,210,0.0,0
+148,ab04,formal/ab04/C,C,0,129,0.0,129,0.5097686416660536,129
+150,ab05,formal/ab05/B,B,1,213,0.0,213,0.0,0
+151,ab05,formal/ab05/C,C,0,231,0.0,231,0.6562403361235262,231

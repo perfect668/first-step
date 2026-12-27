@@ -1,0 +1,21 @@
+{
+  "n": 10727,
+  "exact_phase": 10727,
+  "same_period": 10727,
+  "different_episode": 10727,
+  "different_scene": 10727,
+  "different_label": 10727,
+  "unique_donors": 10689,
+  "counts": {
+    "rotated": 10689,
+    "phase_reuse": 38
+  },
+  "seed": 2026123547,
+  "input": "second model pass on permuted RGB8 pixels",
+  "seconds": 68.56285585556179,
+  "ordered_sha256": "9ebe23720eb65fa59db05e6a2282c7e8a07c243effec6796417ad3dc044cb05b",
+  "sha256": "e893505e6146e845f63ff8aa35ee6f89191101ef67d9d0b46a0e15d96860a241",
+  "donors_sha256": "0c53bbace7df93321e068c345cd34988325d528968c68398c78d50bab41eea82",
+  "mean_difference_mm": 0.0,
+  "max_difference_mm": 0.0
+}

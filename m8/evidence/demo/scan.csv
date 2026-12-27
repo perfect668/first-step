@@ -1,0 +1,7 @@
+group,method,attempted,episodes,all_scenes,scenes,n,S1,ref_found,pred_found,both,fp,fn,tn,same_edge,true_candidate,blocked_on_truth,location_mm,vs_selected_mm,located_scenes,p95_if_found
+all,truth,1,1,1,1,1,1,1,1,1,0,0,0,1,1,0,0.0,0.0,1,0.0
+A,truth,1,1,1,1,1,1,1,1,1,0,0,0,1,1,0,0.0,0.0,1,0.0
+all,mean,1,1,1,1,1,1,1,0,0,0,1,0,0,0,0,,,0,
+A,mean,1,1,1,1,1,1,1,0,0,0,1,0,0,0,0,,,0,
+all,rgb,1,1,1,1,1,1,1,1,1,0,0,0,1,1,1,3.241630026557056,3.2416300265570563,1,3.241630026557056
+A,rgb,1,1,1,1,1,1,1,1,1,0,0,0,1,1,1,3.241630026557056,3.2416300265570563,1,3.241630026557056

@@ -1,3 +1,17 @@
+# SILR × EnJade · M8 单帧 RGB 重建被面与 H1 动作误差
+
+[**二次闭合示范**](./m8/evidence/media/demo.mp4)　·　[**盖回成功**](./m8/evidence/media/ab02-b.mp4)　·　[二次夹空](./m8/evidence/media/ab03-b.mp4)　·　[无可用被边](./m8/evidence/media/ab04-c.mp4)　·　[最差回合](./m8/evidence/media/ab02-a.mp4)
+
+[**M8 完整报告**](./m8/README.md)　·　[12 次重抓放大图](./m8/evidence/figures/contacts.jpg)　·　[两处覆盖误判](./m8/evidence/figures/decisions.png)　·　[单图推理](./m8/INFERENCE.md)　·　[复跑与审核](./m8/REPRODUCE.md)
+
+M8 用一帧 Kinect V2 顶视 RGB 恢复全部 1,891 个材料点。6 个仿真初态、18 个回合中，全被面平均误差从固定模板的 **55.23 mm** 降至 **5.84 mm**。二次闭合时，原动作瞄准的被边中点平均偏 **21.66 mm**。冻结 M7 网络，只更换被面输入，掀开与盖回的单步位移分别平均偏 **0.109 mm** 和 **0.734 mm**。这些是临时标定下的离线比较，视频保留原 M7 执行轨迹。
+
+[![教师示范第二次闭合的同刻原图、网格对照、侧视和误差图](./m8/evidence/media/demo-4175.jpg)](./m8/README.md)
+
+下载 [M8 离线审核包](https://github.com/perfect668/first-step/raw/refs/heads/main/M8_review.zip)，解压并打开 `m8/evidence/index.html`。可旋转网格、检查材料编号、逐步查看手的位移方向，并定位到视频对应时刻。解压根目录运行 `python -B m8/verify8.py` 可复算指标。
+
+---
+
 # SILR × EnJade · M7 H1 动作网络、MPPI 与双相机
 
 [**双相机四格视频**](./m7/evidence/media/rgbd.mp4)　·　[**三组同步对照**](./m7/evidence/media/ab02.mp4)　·　[失败慢放](./m7/evidence/media/failures.mp4)　·　[全部 18 轮数据](./m7/evidence/results.csv)

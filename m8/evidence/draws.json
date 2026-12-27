@@ -1,0 +1,309 @@
+{
+  "covered": 49309,
+  "unique": 49309,
+  "epochs": [
+    {
+      "epoch": 1,
+      "draws": 49312,
+      "different": 36092,
+      "hash": "4d614425c1ab9d82b37b3fd894b53960bfe00ecbed8ffeec02be25457961ec63"
+    },
+    {
+      "epoch": 2,
+      "draws": 49312,
+      "different": 36095,
+      "hash": "07e0278b8d6bfa21403f0f8d76da28b069a926a10f3cfaec71a69a5d2c0a3cf3"
+    },
+    {
+      "epoch": 3,
+      "draws": 49312,
+      "different": 36093,
+      "hash": "02b999c492ce4a2b1781e313e43e5b08a2eb99d789a8a0d8ee4629648579b7dd"
+    },
+    {
+      "epoch": 4,
+      "draws": 49312,
+      "different": 36104,
+      "hash": "42dcfaa6f46c4a43e7a5ef4cfed2d1e6be0bd412ef7307c6ad4fbc75d53d2858"
+    },
+    {
+      "epoch": 5,
+      "draws": 49312,
+      "different": 36105,
+      "hash": "7c1207c3476cbe30f872a5d2c52eb240c8a39b742137e489f99d88a5892465d4"
+    },
+    {
+      "epoch": 6,
+      "draws": 49312,
+      "different": 36083,
+      "hash": "b6836e8ee787679479de17ba7dac81d5a9a48559567accc762979eec783aac26"
+    },
+    {
+      "epoch": 7,
+      "draws": 49312,
+      "different": 36099,
+      "hash": "77b2cf4f39b982add0136167aaa34a4b9daa300b4e255ef57d323d6f185ad21b"
+    },
+    {
+      "epoch": 8,
+      "draws": 49312,
+      "different": 36106,
+      "hash": "07be11caceea857c6c956ba7dfe005ede345181c1ca1b4a58cb7c96e6a94d8c9"
+    },
+    {
+      "epoch": 9,
+      "draws": 49312,
+      "different": 36104,
+      "hash": "445eea69a606f28b8eb4dc60e7882aee4efcfc035a7d213cabc2c68309f00de3"
+    },
+    {
+      "epoch": 10,
+      "draws": 49312,
+      "different": 36102,
+      "hash": "a213fd8a9af127f17c13d3bdfdcc4c2d5ac13d208b75d197d4e9c69f740dcc39"
+    },
+    {
+      "epoch": 11,
+      "draws": 49312,
+      "different": 36090,
+      "hash": "ec2cd48c0cb2e0533813b5a75003fd800c4be576e7ec747c8840d97190575f7d"
+    },
+    {
+      "epoch": 12,
+      "draws": 49312,
+      "different": 36098,
+      "hash": "97f25d63b076e98ebea0ab23febfa85f2b39d1d4503986a41f87ea88557d8502"
+    },
+    {
+      "epoch": 13,
+      "draws": 49312,
+      "different": 36114,
+      "hash": "0b2988511654309d07f60ed87a70c23881bb16a464d243d856d76fb52c76d1d2"
+    },
+    {
+      "epoch": 14,
+      "draws": 49312,
+      "different": 36092,
+      "hash": "2e0e06169606851fac2c764f916411b4a415c3be277e293ac0638cb8c78284a8"
+    },
+    {
+      "epoch": 15,
+      "draws": 49312,
+      "different": 36100,
+      "hash": "945db1e9761d6c3ea4bde4f255104b3ece620c353e17c7ecb901f20a19cd5502"
+    },
+    {
+      "epoch": 16,
+      "draws": 49312,
+      "different": 36080,
+      "hash": "9760886cb193bc687a068e095db634a47eca383695a68c877ab6aabc044ac84f"
+    },
+    {
+      "epoch": 17,
+      "draws": 49312,
+      "different": 36094,
+      "hash": "1c3937f2c9486f07bfca71937756db9c089077b2761652aefe959712a290f6e4"
+    },
+    {
+      "epoch": 18,
+      "draws": 49312,
+      "different": 36110,
+      "hash": "f3049c779f77c84299cba8397716557580843a28b65d64f0fd53aeb6f6f7e2ce"
+    },
+    {
+      "epoch": 19,
+      "draws": 49312,
+      "different": 36089,
+      "hash": "9e63e72f1aeff1a42e95315abf4067b94491d2ff0c8239827317aa8e1cae9c7d"
+    },
+    {
+      "epoch": 20,
+      "draws": 49312,
+      "different": 36096,
+      "hash": "20d95026298e3d5ca5b129030b5513c0c9a0a28910ffefc88590a6acb7af03bf"
+    },
+    {
+      "epoch": 21,
+      "draws": 49312,
+      "different": 36105,
+      "hash": "78c00c8a121f82da1af60fd99efcc70b9613f672b6a9dc2bca78881a49f9d01f"
+    },
+    {
+      "epoch": 22,
+      "draws": 49312,
+      "different": 36082,
+      "hash": "bef8c6b70babe496fbc6c53874c82c2e553eeab7901bb122075b12b4c8e35ec8"
+    },
+    {
+      "epoch": 23,
+      "draws": 49312,
+      "different": 36100,
+      "hash": "d94f2595e0e1ecc617607cd3365195fb9d9b8d4beb0f1f034ceda42171fe1a70"
+    },
+    {
+      "epoch": 24,
+      "draws": 49312,
+      "different": 36089,
+      "hash": "e72a2ddf18de5051582ba3539623a1b391695e7ed67ee82496ca4e7990005331"
+    },
+    {
+      "epoch": 25,
+      "draws": 49312,
+      "different": 36090,
+      "hash": "6b172da772f12d606e0d15a0b2ad5ea0ae08ecec05f5d294fc874a46bd573bff"
+    },
+    {
+      "epoch": 26,
+      "draws": 49312,
+      "different": 36114,
+      "hash": "3017b21689e3d718faf88d3bf342efbfa80e7387cf2ac8341b5c30a4ca66a149"
+    },
+    {
+      "epoch": 27,
+      "draws": 49312,
+      "different": 36089,
+      "hash": "84ef714af79c530a2afc2c537217158e18cd875e72d562a57bb3dabcee8d9f54"
+    },
+    {
+      "epoch": 28,
+      "draws": 49312,
+      "different": 36104,
+      "hash": "c9ae5e01a48eb80fb5da44e0a6cb4eeffc80829f6fec500be77b6ab7d52db7f0"
+    },
+    {
+      "epoch": 29,
+      "draws": 49312,
+      "different": 36103,
+      "hash": "3bff724afbe074d7f8639c70fdc025c6675b6bb489ad86eb74d7426682d1bcd3"
+    },
+    {
+      "epoch": 30,
+      "draws": 49312,
+      "different": 36094,
+      "hash": "8999d3c01471e9bb5b2831d8b499c22fe3825b094819694bc2e317148ea19a9f"
+    },
+    {
+      "epoch": 31,
+      "draws": 49312,
+      "different": 36105,
+      "hash": "4373ca95fa67ed2ee6b4b513354764f62334a5913956129a263e1fbfa8356cca"
+    },
+    {
+      "epoch": 32,
+      "draws": 49312,
+      "different": 36088,
+      "hash": "1cc730795d46d008400e5ce6c4e965bd7d996e041173761e9efa91eef5d82fc3"
+    },
+    {
+      "epoch": 33,
+      "draws": 49312,
+      "different": 36091,
+      "hash": "07e45b9793ca13ae84b6af4a78eb98f3d5e7c08ca26cc7d6ba3a868acf4fc93a"
+    },
+    {
+      "epoch": 34,
+      "draws": 49312,
+      "different": 36113,
+      "hash": "37feee76fa7370153f5ba8695a3909827b725296539f4e9619a5cda063baf603"
+    },
+    {
+      "epoch": 35,
+      "draws": 49312,
+      "different": 36094,
+      "hash": "d5343502e59f56831cc508537b13fad1ca733e07686544ca86748b0f65f7b496"
+    },
+    {
+      "epoch": 36,
+      "draws": 49312,
+      "different": 36098,
+      "hash": "3428572a89f63e534ab0d0781734cdfb9b6574a3a0c9d5823b6e6027c4374206"
+    },
+    {
+      "epoch": 37,
+      "draws": 49312,
+      "different": 36095,
+      "hash": "94c80175af59d43d9c41ec79304edbe53dd368c0e1923a66106499409de3c4a4"
+    },
+    {
+      "epoch": 38,
+      "draws": 49312,
+      "different": 36100,
+      "hash": "8214c0f88a281a29966b99a48c98ab8bd6626a98d3874892895ae5501aadb1c6"
+    },
+    {
+      "epoch": 39,
+      "draws": 49312,
+      "different": 36109,
+      "hash": "bfd5f4db4eeddc8cefc1c859dd3971033f6f1266d2a74d0bd25d30e75bd64f5a"
+    },
+    {
+      "epoch": 40,
+      "draws": 49312,
+      "different": 36081,
+      "hash": "1b23c4d1829a50f181be27258184399a429c21d2f666d2833fd6077741dacfe0"
+    },
+    {
+      "epoch": 41,
+      "draws": 49312,
+      "different": 36094,
+      "hash": "b43b42f203ab2051512c36c5e336305539ca4b2dc63a046d37b034bf3e3099dc"
+    },
+    {
+      "epoch": 42,
+      "draws": 49312,
+      "different": 36102,
+      "hash": "32e195e36b7e0a6d3a56c174fc8a807eb4131db5b57410cbc90feae41efd3253"
+    },
+    {
+      "epoch": 43,
+      "draws": 49312,
+      "different": 36093,
+      "hash": "5930ce7ad0d49533fe3cfb5e4c47793d0fb8697401dbcbdca29eb947ec98ec42"
+    },
+    {
+      "epoch": 44,
+      "draws": 49312,
+      "different": 36101,
+      "hash": "3876a0d2401466c3093bf83fb692b355fbb4d61b2ef54e3ae4e3f9bcd7f54903"
+    },
+    {
+      "epoch": 45,
+      "draws": 49312,
+      "different": 36090,
+      "hash": "045623f541b4531a2903cffdb272dcdefd6e18eac7f58f503c9d4568310a8c0e"
+    },
+    {
+      "epoch": 46,
+      "draws": 49312,
+      "different": 36099,
+      "hash": "9b3a9e56fa3e86b8028018e2c5bfabc18b81aadaa8a7eb06eb5858edc9da6acf"
+    },
+    {
+      "epoch": 47,
+      "draws": 49312,
+      "different": 36110,
+      "hash": "2d53159528377d45a5b47573b9473c2726beb3ebd4271f589e145cd8f4073f5f"
+    },
+    {
+      "epoch": 48,
+      "draws": 49312,
+      "different": 36090,
+      "hash": "7da7c5d277f2054089fa3114d07fedabfc8905a6c838d3a8d5543d55586b56e1"
+    },
+    {
+      "epoch": 49,
+      "draws": 49312,
+      "different": 36099,
+      "hash": "b9169062f6abd6bdd0615fafea428ab5dc5ee648843361e8d921c56914fa1c6d"
+    },
+    {
+      "epoch": 50,
+      "draws": 49312,
+      "different": 36098,
+      "hash": "a64dcd225f2ac0fda8cc4323667f1645bb2fcdba03fa97112f15cfee6e0c42be"
+    }
+  ],
+  "min_draws": 3,
+  "max_draws": 721,
+  "steps_total": 77050
+}

@@ -1,0 +1,798 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>M8 · H1 单帧被面重建</title>
+<style>*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:16px}
+:root{--bg:#f1f4f7;--paper:white;--ink:#192c42;--muted:#50657d;--line:#dbe3ed;--sea:#007766;--blue:#2e54d1;--rust:#b44f1d}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Segoe UI","PingFang SC","Microsoft YaHei UI","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+button,select,input{font:inherit;color:inherit}button,select,.primarybtn{border:1px solid #cdd8e4;background:white;border-radius:7px;padding:6px 12px;min-height:36px;cursor:pointer;transition:background .15s,border-color .15s}
+button:hover,select:hover{background:#f7faff;border-color:#89a0c7}button:disabled{opacity:.46;cursor:default}
+button[aria-pressed="true"],.primarybtn{background:var(--ink);color:#fff;border-color:var(--ink)}
+a{text-decoration:none;color:var(--blue);font-weight:600}a:hover{text-decoration:underline;text-underline-offset:4px}
+:focus-visible{outline:3px solid #5ba9ee;outline-offset:2px}
+[hidden]{display:none!important}svg,canvas,img,video{display:block;max-width:100%}
+.wrap{width:min(1536px,95vw);margin:auto}
+header{background:#15283d;color:#fff;border-bottom:1px solid #233a52}
+.brand,.head,.flexline,.toolbar,.selectbox,.sectionhead,.tools,.transport,.run,.stats,.stamp,.plotname,.cases,.links{display:flex;align-items:center;gap:12px}
+.head,.flexline,.sectionhead,.stamp,.plotname,.toolbar{justify-content:space-between}
+.head{min-height:70px}.brand b{display:inline-grid;place-content:center;padding:3px 11px 4px;background:#baf4e1;border-radius:7px;color:var(--ink);font-size:20px;letter-spacing:.3px}
+.brand strong{font-size:22px;letter-spacing:.4px}.brand span{border-left:1px solid #647b93;padding-left:17px;margin-left:8px;letter-spacing:1px;font-size:14px;color:#b9d0df}
+nav{display:flex;gap:29px}nav a{color:#e5edf6;font-weight:500}
+.toolbar{margin:20px 0 15px;flex-wrap:wrap}.selectbox{color:var(--muted);font-weight:600}
+.selectbox select{min-width:245px;max-width:410px;color:var(--ink);font-weight:600;font-size:15px}
+.cases{gap:6px;flex-wrap:wrap}.cases button{font-size:14px}
+.primary{display:grid;grid-template-columns:minmax(0,1fr) clamp(316px,25vw,378px);gap:16px;align-items:stretch}
+.box{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--paper);box-shadow:0 2px 5px #24354c03}
+.media{align-self:start}.screen{background:#182a40;position:relative;aspect-ratio:32/19;color:white}
+video{width:100%;height:100%;object-fit:contain}.transport{border-top:1px solid var(--line);gap:9px;padding:13px 16px;flex-wrap:wrap;font-size:14px}.transport a{margin-left:9px}.transport select{padding:6px 8px}
+.flex{flex:1}.run{gap:4px}.run button{min-width:64px}
+#play{min-width:64px;background:var(--blue);color:white;border-color:var(--blue)}
+.fallback{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:18px;color:#c9d7e6;padding:20px;text-align:center;background:linear-gradient(130deg,#17293e,#243e5a)}
+.fallback b{color:white;font-size:21px}.fallback .primarybtn{background:#baf4e1;color:var(--ink)}
+.info{padding:22px;display:flex;flex-direction:column;gap:13px}
+.eyebrow{color:var(--sea);font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:1.1px}
+h1,h2,h3,p{margin:0}h1{font-size:24px;line-height:1.35;margin-top:-6px}h2{font-size:28px;margin-top:5px}h3{font-size:19px;margin-bottom:12px}h3 small{color:var(--muted);padding-left:10px;font-size:14px;font-weight:500}
+.subtle,.note,.plotname,.meshfoot,.heatbox,.tools,.scale,footer{color:var(--muted);font-size:14px}.subtle{margin-top:-6px;line-height:1.65}
+.stamp{font-size:14px;background:#f2f6fa;border-radius:7px;padding:10px 12px}.stamp span{font-size:13px;color:var(--muted)}
+.stats{gap:7px;margin:1px 0 0}.stats div{flex:1;display:grid;gap:2px}.stats span{color:var(--muted);font-size:14px}.stats strong{font-size:26px;line-height:1.2;color:var(--blue);font-weight:650}.stats strong#action{color:var(--rust)}.stats strong small{font-size:14px;margin-left:4px}
+.plotname{font-size:13px;margin-top:8px}#trace{width:100%;height:80px;cursor:crosshair;margin-top:-9px}
+#moments{display:flex;gap:6px;flex-wrap:wrap;align-content:flex-start}
+#moments button{font-size:13px;min-height:32px;padding:5px 10px;border-radius:6px}
+#moments button[aria-pressed="true"]{color:#17459f;border-color:#91b3fc;background:#eaf1ff}
+#dualLink{font-size:14px;margin-top:auto;padding:6px 0 0}
+.note{margin:13px 1px;line-height:1.7}.sectionhead{margin:46px 0 16px}
+.sectionhead select{max-width:100%}.toolrow{padding:14px 20px;flex-wrap:wrap}.tools{gap:10px}.toolrow .tools:first-child{gap:5px}
+.tools label,.scale{display:flex;align-items:center;gap:6px;white-space:nowrap}.scale input{width:145px}
+input[type="range"],input[type="checkbox"]{accent-color:var(--blue);cursor:pointer}
+input[type="checkbox"]{width:16px;height:16px;margin:0}
+.twins{display:grid;grid-template-columns:1fr 1fr;background:#f7f9fc;border-block:1px solid var(--line)}
+.twins>div{position:relative}.twins>div+div{border-left:1px solid var(--line)}
+.twins label{position:absolute;top:11px;left:15px;z-index:1;background:#ffffffeb;padding:4px 11px;border:1px solid var(--line);border-radius:7px;pointer-events:none;font-weight:600}
+.pred{color:var(--blue)}.truth{color:var(--sea)}
+.shape{width:100%;aspect-ratio:1.8;cursor:grab;touch-action:none}.shape:active{cursor:grabbing}
+.meshfoot{padding:12px 22px;background:#f7f9fc;border-bottom:1px solid var(--line)}#meshTime{font-weight:600;color:var(--ink)}
+.point{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(28px,4vw,80px);align-items:center;padding:24px clamp(20px,4vw,75px) 30px}
+.heatbox{font-size:13px}#heat{width:100%;aspect-ratio:3;cursor:crosshair;margin:6px 0 10px;touch-action:none}
+.bar{height:10px;margin:4px 0;background:linear-gradient(90deg,#202e5c 0%,#2b6eae 16.667%,#31b0b2 33.333%,#a1d495 50%,#fcd660 66.667%,#f6813d 83.333%,#b4253c 100%)}
+.heatticks{display:flex;justify-content:space-between}.heatticks span{display:flex;justify-content:center;width:0}.heatticks span:first-child{justify-content:flex-start}.heatticks span:last-child{justify-content:flex-end}
+.probe{min-width:0}.probe input{width:83px;border:1px solid #bdcbd9;border-radius:6px;padding:6px;margin-left:9px;text-align:center}
+.pos{margin:12px 0}#pointError{font-size:24px;color:var(--rust);white-space:nowrap}#visible{font-size:14px;color:var(--muted)}
+#pairImage{width:100%}
+.result{padding:28px 32px 17px}.tablewrap{overflow-x:auto}table{width:100%;border-collapse:collapse;text-align:right;white-space:nowrap}
+td,th{padding:10px 14px;border-bottom:1px solid #e5eaf0;font-weight:500}
+th{background:#f1f5f9;color:#435a72;font-size:14px}td:first-child,th:first-child{text-align:left}td.hi{color:var(--blue);font-weight:700;background:#f7f9ff}
+hr{border:0;border-top:1px solid var(--line);margin:32px 0}.result .note{font-size:13px}
+#operations{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:20px 0}
+#operations div{padding:14px 18px;border-radius:9px;background:#f1f6fb;color:var(--muted);font-size:14px}
+#operations b{display:block;color:var(--ink);font-size:23px;font-weight:600}
+.links{margin-top:22px;flex-wrap:wrap;gap:15px 26px}.links a{font-weight:500}
+footer{border-top:1px solid #d7e1ec;margin:38px 0 0;padding:24px 0 50px}
+@media(max-width:1220px){.info{gap:10px;padding:17px}.toolbar{gap:9px}.cases button{padding:5px 9px}.cases{gap:5px}#trace{height:60px}.primary{gap:10px}.subtle{font-size:13px}.info h1{font-size:21px}.pos td,.pos th{padding:8px}.stats strong{font-size:23px}.point{gap:25px;padding:20px}.heatbox{min-width:0}}
+@media(max-width:1030px){.primary{display:flex;flex-direction:column}.media{align-self:stretch}.info{display:grid;grid-template-columns:1fr 1fr;gap:9px 34px}.stamp,.stats,.subtle,h1,#dualLink{grid-column:1}.plotname{grid-area:1/2/span 1/span 1;margin:0}#trace{grid-area:2/2/span 2/span 1;height:90px}#moments{grid-area:4/2/span 3/span 1}.sectionhead{margin:32px 0 12px}.note{font-size:13px}.point{grid-template-columns:.8fr 1.2fr}.tools{gap:7px}.result{padding:20px}.probe{font-size:14px}.flexline{flex-wrap:wrap}#operations{grid-template-columns:1fr 1fr}}
+@media(max-width:820px){.brand span{display:none}nav{gap:15px}.brand strong{font-size:18px}.brand b{font-size:16px}.head{min-height:59px}.toolbar{margin:13px 0}.selectbox{width:100%}.selectbox select{max-width:90%;min-width:0;flex:1}.point{grid-template-columns:1fr}.shape{aspect-ratio:1.45}.twins label{font-size:13px;top:4px;left:6px;padding:2px 7px}.sectionhead{align-items:flex-start;flex-wrap:wrap;gap:10px}.toolrow{padding:11px 14px}.toolrow .tools button{padding:5px 10px}.toolrow{gap:8px}.scale input{width:115px}.note.flexline{gap:1px}.meshfoot{font-size:13px;padding:10px;gap:4px}h2{font-size:23px}#operations{gap:8px}.links{font-size:14px}}
+@media(max-width:620px){.wrap{width:94vw}.brand{gap:7px}.brand b{font-size:14px;padding:3px 7px}.brand strong{font-size:15px;letter-spacing:0}.head{gap:6px;flex-wrap:wrap;padding:11px 0}nav{font-size:13px;gap:12px}nav a:last-child{display:none}.transport{padding:9px;gap:6px;font-size:13px}.transport button{padding:5px 9px}.transport .flex{display:none}.transport a{margin:3px 5px}.cases button{font-size:13px;min-height:31px}.box{border-radius:10px}.info{display:flex;align-items:stretch;padding:16px}.stats{margin-bottom:5px}#trace{height:72px}.tools,.scale{font-size:13px}.sectionhead{margin-top:26px}.sectionhead .tools{width:100%;justify-content:space-between}.sectionhead select{font-size:14px;padding:6px}.twins{grid-template-columns:1fr}.shape{aspect-ratio:1.85}.twins>div+div{border-left:0;border-top:1px solid var(--line)}.point{padding:15px;gap:17px}.probe input{width:68px;margin-left:1px}.probe button{padding:5px 7px;font-size:13px}#visible{font-size:12px}#pointError{font-size:20px}.result{padding:13px}h3{font-size:16px}h3 small{padding-left:5px;font-size:12px}td,th{font-size:13px;padding:7px 10px}.pos td,.pos th{padding:6px 4px}#operations div{padding:9px;font-size:12px}#operations b{font-size:20px}.links{gap:10px 18px}footer{font-size:12px}.eyebrow{font-size:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none}}
+video{cursor:pointer}
+.scrub,.stills{display:flex;align-items:center;gap:16px;color:var(--muted);width:100%}
+.stills{padding:15px 19px;font-size:14px}
+.scrub input{flex:1;min-width:60px;margin:0;height:18px}.scrub span{letter-spacing:.4px;font-size:13px}
+.media:fullscreen{display:flex;flex-direction:column;justify-content:center;border:0;border-radius:0;background:#14273e}
+.media:fullscreen .screen{width:100%;flex:1;min-height:0;aspect-ratio:auto}
+.media:fullscreen .transport{background:#fff;padding:10px 3vw 15px}
+@media(max-width:630px){.transport button{min-width:0!important;padding:6px 8px}.transport .run{gap:3px}.transport select{padding:6px 4px}.transport a{margin:0 2px}.transport #speed{max-width:71px}.scrub{gap:8px}}
+.handcard{padding:20px 25px}
+.handlabel{display:flex;align-items:center;flex-wrap:wrap;gap:9px 20px}
+.handlabel b{font-size:18px}.handlabel span,#actAngle{color:var(--muted)}
+.handcard .scrub{margin:15px 0;border-bottom:1px solid var(--line);padding:0 0 17px}
+.handcard input{accent-color:var(--blue)}
+.arrows{display:grid;grid-template-columns:1.18fr 1fr;gap:3%;align-items:center}
+.handaxes{display:flex;justify-content:center;align-items:center;gap:2%}
+.handaxes svg{width:49%;max-height:305px;background:#f7f9fc;border-radius:10px}
+.handnumbers{min-width:0;padding-right:4px}
+#actNorm{font-size:21px;font-weight:650;color:var(--ink)}
+#actVec{margin:14px 0}#actVec table{width:100%;min-width:0}
+#actVec th,#actVec td{padding:9px}#actVec tbody th{font-weight:650;background:white}
+#actMotion{margin:0;color:var(--ink)}#actRemark{border-top:1px solid var(--line);margin:16px 0 0;padding-top:12px}
+@media(max-width:1100px){.arrows{display:block}.handaxes{margin-bottom:16px}.handcard>.flexline,.handnumbers .flexline{flex-wrap:wrap}.handcard{padding:16px}.handnumbers{padding:0}.handaxes svg{max-width:390px}}
+@media(max-width:720px){.handnav,#hand .tools{flex-wrap:wrap;gap:7px;justify-content:flex-start}.handnav button{padding:5px 8px}.handlabel{gap:6px 10px;font-size:13px}#actNorm{font-size:18px}#actVec td,#actVec th{font-size:13px;padding:7px}#actMotion{font-size:14px}.handnumbers .flexline{gap:5px}.handcard{padding:13px}.handaxes{gap:0;justify-content:space-between}}
+@media(max-width:550px){.handaxes{flex-wrap:wrap;gap:8px}.handaxes svg{width:100%;margin:auto}.handnav button{font-size:12px;padding:5px 6px}.handlabel b{font-size:16px}#actVec td,#actVec th{padding:7px 4px;font-size:12px}}
+</style>
+</head>
+<body>
+<header><div class="wrap head">
+ <div class="brand"><b>M8</b><strong>单帧 RGB 重建被面</strong><span>H1 · SILR</span></div>
+ <nav><a href="#replay">回放</a><a href="#model">三维</a><a href="#hand">动作</a><a href="#report">结果</a><a href="../REPRODUCE.md">复核</a></nav>
+</div></header>
+<main class="wrap">
+<section id="replay">
+ <div class="toolbar">
+  <div class="selectbox"><label for="case">回合</label><select id="case"></select></div>
+  <div class="cases" id="shortcuts"></div>
+ </div>
+ <div class="primary">
+  <div class="box media">
+   <div class="screen">
+    <video id="movie" playsinline preload="metadata" tabindex="0" aria-label="连续回放，点击画面或按空格播放"></video>
+    <img id="board" hidden alt="所选回合的同步关键帧">
+    <div class="fallback" id="fallback" hidden><b>这个回合的三维关键帧已随包提供</b><span>原分辨率连续视频保存在服务器。</span><a class="primarybtn" href="#model">检视关键帧</a></div>
+   </div>
+   <div class="stills" id="stills" hidden>此回合展示同步关键帧。可在时间点列表切换，原分辨率视频保存在服务器。</div>
+   <div class="transport" id="transport">
+    <div class="scrub"><input id="slider" type="range" min="0" max="758" aria-label="视频帧序号"><span id="seconds"></span></div>
+    <button id="play">播放</button><button id="fromZero">从头播放</button>
+    <div class="run"><button id="prev" aria-label="上一帧" title="上一帧（左方向键）">−1 帧</button><button id="next" aria-label="下一帧" title="下一帧（右方向键）">+1 帧</button></div>
+    <select id="speed" aria-label="播放速度"><option value=".25">0.25×</option><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option></select>
+    <button id="expand">全屏</button><div class="flex"></div><a id="fullMovie">视频文件 ↗</a><a id="still" target="_blank" rel="noopener">高清关键帧 ↗</a>
+   </div>
+  </div>
+  <aside class="box info">
+   <div class="eyebrow" id="episode"></div>
+   <h1 id="caseTitle"></h1>
+   <p class="subtle" id="meaning"></p>
+   <div class="stamp"><b id="tick"></b><span id="counter"></span></div>
+   <div class="stats"><div><span>本帧形状均值</span><strong id="mean"></strong></div><div><span>下步动作偏差</span><strong id="action"></strong></div></div>
+   <div class="plotname"><span>全被面均值 · mm</span><span id="extent"></span></div>
+   <canvas id="trace" aria-label="全回合逐帧误差，点击跳转" tabindex="0"></canvas>
+   <div id="moments"></div>
+   <a id="dualLink" href="#dual">查看同一时刻的双相机画面 ↓</a>
+  </aside>
+ </div>
+ <div class="note flexline"><span>绿色为真值，蓝色为单帧预测。白圈标出仿真绑定处。误差按材料编号计算。</span><span>仿真临时标定 · 24 Hz · 无音轨</span></div>
+</section>
+<section id="model">
+ <div class="sectionhead">
+  <div><div class="eyebrow">01　/　同编号对照</div><h2>三维关键帧</h2></div>
+  <select id="event" aria-label="选择三维关键帧"></select>
+ </div>
+ <div class="box mesh">
+  <div class="flexline toolrow">
+    <div class="tools"><button id="reset">复位</button><button id="top">顶视</button><button id="side">侧视</button><button id="end">脚端</button></div>
+    <label class="scale">缩放<input id="zoom" aria-label="缩放" type="range" min="65" max="275" value="100"></label>
+    <div class="tools"><label><input type="checkbox" id="error">误差着色</label><label><input type="checkbox" id="ids">策略 64 点</label></div>
+  </div>
+  <div class="twins">
+   <div><label class="truth">真值</label><canvas class="shape" id="q" aria-label="三维被面真值"></canvas></div>
+   <div><label class="pred" id="viewLabel">单帧预测</label><canvas class="shape" id="x" aria-label="三维被面预测"></canvas></div>
+  </div>
+  <div class="meshfoot flexline"><span>拖动旋转，点选顶点。圈出的同编号点始终显示，可能处于遮挡中。</span><span id="meshTime"></span></div>
+  <div class="point">
+   <div class="heatbox">
+    <div class="flexline"><span>脚端</span><b>机器人一侧</b><span>头端</span></div>
+    <canvas id="heat" aria-label="展开材料误差，点选检查顶点"></canvas>
+    <div class="bar"></div><div class="heatticks"><span>0</span><span>2</span><span>5</span><span>10</span><span>20</span><span>50</span><span>100+</span></div>
+   </div>
+   <div class="probe">
+    <div class="flexline">
+     <label>材料编号 <input type="number" id="pointID" min="0" max="1890" value="0"></label>
+     <div class="tools"><button id="binding">绑定点</button><button id="largest">最大误差</button></div>
+    </div>
+    <div class="pos" id="pos"></div>
+    <div class="flexline"><div id="visible"></div><strong id="pointError"></strong></div>
+   </div>
+  </div>
+ </div>
+ <div class="note">坐标单位为毫米。+X 朝床尾，+Y 远离机器人，+Z 向上。热图采用未变形被面的材料坐标和分段色阶，显示同编号点误差（mm）。选择回放时间点可切换三维关键帧。</div>
+</section>
+<section id="dual">
+ <div class="sectionhead">
+  <div><div class="eyebrow">02　/　同一曝光时刻</div><h2>顶视与头部视野</h2></div>
+  <a id="pairOpen" class="link" target="_blank" rel="noopener">打开大图 ↗</a>
+ </div>
+ <img id="pairImage" class="box" loading="lazy" alt="Kinect V2 和 Gemini 335L 同步画面与放大细节">
+ <div class="note">头部 RGB 和原始深度仅用于诊断。遇到夹空时，画面按夹爪中心放大，计数改用全被边。极小的捕获余量无法通过画面确认。</div>
+</section>
+<section id="hand">
+ <div class="sectionhead">
+  <div><div class="eyebrow">03　/　冻结的 M7 动作网络</div><h2>换掉被面后，手往哪里拉</h2></div>
+  <div class="tools"><select id="actCase" aria-label="动作回合"></select>
+    <select id="actStage" aria-label="动作阶段"></select>
+    <select id="actMode" aria-label="替换的被面"><option value="rgb">单帧 RGB</option><option value="mean">固定模板</option><option value="shuffle">同阶段换图</option></select>
+  </div>
+ </div>
+ <div class="box handcard">
+  <div class="flexline">
+   <div class="handlabel"><b id="actID"></b><span id="actTime"></span></div>
+   <div class="tools handnav">
+    <button id="actBack">上一步</button><button id="actNext">下一步</button>
+    <button id="actWorst">最大偏差</button><button id="actShow">看这一帧 ↑</button>
+   </div>
+  </div>
+  <div id="actContent">
+   <div class="scrub"><input type="range" min="0" max="0" value="0" id="actIndex" aria-label="所选范围内的网络调用序号"><span id="actCount"></span></div>
+   <div class="arrows">
+    <div class="handaxes"><svg id="actXY" viewBox="0 0 320 272" role="img" aria-label="床面内的位移，右为床尾，上为远侧"></svg>
+     <svg id="actXZ" viewBox="0 0 320 272" role="img" aria-label="沿床长侧视位移，右为床尾，上为抬高"></svg></div>
+    <div class="handnumbers">
+     <div class="flexline"><strong id="actNorm"></strong><span id="actAngle"></span></div>
+     <div id="actVec" class="tablewrap"></div>
+     <p id="actMotion"></p>
+    </div>
+   </div>
+   <div class="note" id="actRemark"></div>
+  </div>
+ </div>
+ <div class="note">只统计实际调用，每一步都从原状态出发。绿线为真值输入，蓝线为选定被面输入，橙线连接两者终点。两幅投影共用刻度，按当前步缩放。床坐标 +X 朝脚端，+Y 远离机器人，+Z 向上。C 组比较 MPPI 加权前的网络输出。A 组无动作网络。</div>
+</section>
+<section id="report">
+ <div class="sectionhead">
+  <div><div class="eyebrow">04　/　冻结模型后的离线评估</div><h2 id="reportTitle">六个配对初态</h2></div>
+  <div class="tools"><select id="group" aria-label="评估分组"><option value="all">合并</option><option value="A">A · 规则</option><option value="B">B · 动作网络</option><option value="C">C · 网络 + MPPI</option></select>
+  <select id="stage" aria-label="几何误差阶段"></select></div>
+ </div>
+ <div class="box result">
+  <h3>同编号顶点的三维误差 <small>mm</small></h3>
+  <div id="geometry" class="tablewrap"></div>
+  <p class="note">阶段选择只影响上表。抓取邻域按实际绑定的材料中心向外取 60 mm，未绑定的回合不计入该行。固定模板来自去重后的训练集。</p>
+  <hr>
+  <h3>只换策略输入的 64 个点 <small>单步 Δxyz · mm</small></h3>
+  <div id="actions" class="tablewrap"></div>
+  <p class="note">偏差是两次网络输出向量之差的长度。各轴位移差为预测输入减真值输入。C 组使用 MPPI 加权前的网络输出。缺测显示为横线。</p>
+  <hr>
+  <h3>操作判断 <small>误差单位为百分点</small></h3>
+  <div id="operations"></div>
+  <div id="threshold" class="tablewrap"></div>
+  <p class="note">右小腿掀开后要求 ≤20%，盖回后要求 ≥90%。其他四区的误露分别要求 ≤10%。各方法基于自己的 S0 掩码，假人几何已知。缺失状态单列。</p>
+  <hr>
+  <h3>头部相机补充了多少视野</h3>
+  <div id="rescue" class="tablewrap"></div>
+  <p class="note">分母为顶视不可见的材料点时刻。等权比例先逐回合计算，再对初态等权。合并比例直接使用全样本计数。</p>
+ </div>
+ <div class="note">均值、中位数和 P95 均先在各回合计算，同一初态下对有样本的回合取平均，再对初态等权。最大值取所有样本的最大值。这里的通过与失败均沿用 M7 记录。本轮没有执行视觉闭环。</div>
+ <div class="links" id="links"></div>
+</section>
+<footer class="flexline"><span>SILR · H1 / M8　仿真复核</span><a href="#replay">回到视频 ↑</a></footer>
+</main>
+<script src="moments.js"></script>
+<script src="numbers.js"></script>
+<script>// Offline orthographic rasterizer. Same camera and original triangle indices
+// on both panels. The depth test resolves folds, independent of triangle order.
+function makeInspector(source) {
+  const el=id=>document.getElementById(id)
+  const unpack=(b64,T)=>new T(Uint8Array.from(atob(b64),c=>c.charCodeAt(0)).buffer)
+  const faces=unpack(source.faces,Uint16Array), N=1891
+  const heatTable=[[0,32,46,92],[2,43,110,174],[5,49,176,178],[10,161,212,149],
+                   [20,252,214,96],[50,246,129,61],[100,180,37,60]]
+  const where=['可见','被子自遮挡','机器人遮挡','场景遮挡','视野外','边界']
+  const blend=(x,y,a)=>x+(y-x)*a
+  function colour(t) {
+    t=Math.min(100,Math.max(t,0))
+    let j=1
+    while (t>heatTable[j][0]) j++
+    const l=heatTable[j-1],h=heatTable[j],a=(t-l[0])/(h[0]-l[0])
+    return [1,2,3].map(k=>blend(l[k],h[k],a))
+  }
+  const q=el('q'),x=el('x'),heat=el('heat')
+  let az=.28, tilt=.40, zoom=1, point=0, key, tags, geom, errors, colours, pending, drag
+  const clamp=(a,b,t)=>Math.min(b,Math.max(a,t))
+  const ctx=c=>c.getContext('2d',{willReadFrequently:true})
+  const byCamera=new Map()
+  function setup(canvas,cheap=false) {
+    const rect=canvas.getBoundingClientRect()
+    const dpr=cheap?.9:clamp(1.5,2,window.devicePixelRatio||1)
+    const w=Math.min(1728,Math.round(dpr*rect.width))
+    const h=Math.round(w*rect.height/rect.width)
+    if (!w||!h) return null
+    canvas.width=w
+    canvas.height=h
+    return {w,h,g:ctx(canvas),d:w/rect.width}
+  }
+  function circle(g,u,v,r,col,line='#132841',lw=1.5) {
+    g.beginPath();g.arc(u,v,r,0,2*Math.PI)
+    g.fillStyle=col;g.fill();g.lineWidth=lw;g.strokeStyle=line;g.stroke()
+  }
+  function render(canvas,idx) {
+    const info=setup(canvas,!!drag)
+    if(!info)return
+    const {g,w,h,d}=info
+    const v=geom[idx]
+    const ca=Math.cos(az),sa=Math.sin(az),ct=Math.cos(tilt),st=Math.sin(tilt)
+    const factor=Math.min(w/2.21,h/(1.20+.18*Math.abs(st)))*zoom
+    const focus=tilt>=0?.90:.85,cy=tilt>=0?.45:.50
+    function project(a,b,c) {
+      const z=c-focus,s=(a-.06)*sa+b*ca
+      return [w*.5+(-(a-.06)*ca+b*sa)*factor,h*cy-(z*ct-s*st)*factor,s*ct+z*st]
+    }
+    g.fillStyle='#f7f9fc';g.fillRect(0,0,w,h)
+    g.strokeStyle='#dce4ec';g.lineWidth=d*.73
+    function grid(a,b) {
+      const u=project(...a),v=project(...b)
+      g.beginPath();g.moveTo(u[0],u[1]);g.lineTo(v[0],v[1]);g.stroke()
+    }
+    for(let k=0;k<=10;k++)grid([-.95+k*.2,-.50,.765],[-.95+k*.2,.50,.765])
+    for(let k=0;k<=5;k++)grid([-.95,-.5+k*.2,.765],[1.05,-.5+k*.2,.765])
+    const pos=new Float32Array(N*3),normals=new Float32Array(N*3)
+    for(let j=0;j<N*3;j+=3)pos.set(project(v[j],v[j+1],v[j+2]),j)
+    for(let f=0;f<faces.length;f+=3) {
+      const a=faces[f]*3,b=faces[f+1]*3,c=faces[f+2]*3
+      const i=v[b]-v[a],j=v[b+1]-v[a+1],k=v[b+2]-v[a+2]
+      const l=v[c]-v[a],m=v[c+1]-v[a+1],n=v[c+2]-v[a+2]
+      const nx=j*n-k*m,ny=k*l-i*n,nz=i*m-j*l
+      for(const r of [a,b,c]){normals[r]+=nx;normals[r+1]+=ny;normals[r+2]+=nz}
+    }
+    const shade=new Float32Array(N),fill=idx?[95,127,230]:[44,173,152]
+    for(let j=0;j<N;j++) {
+      const a=normals[j*3],b=normals[j*3+1],c=normals[j*3+2],n=Math.hypot(a,b,c)||1
+      shade[j]=.46+.4*Math.abs((-.37*a+.3*b+.87*c)/n)+.14*Math.abs((sa*ct*a+ca*ct*b+st*c)/n)
+    }
+    const zbuf=new Float32Array(w*h).fill(-100),ids=new Int16Array(w*h).fill(-1)
+    const img=g.getImageData(0,0,w,h),pixels=img.data
+    const showHeat=idx===1&&el('error').checked
+    const step=.03*factor, pen=d*.72
+    for(let f=0;f<faces.length;f+=3) {
+      const A=faces[f],B=faces[f+1],C=faces[f+2],a=A*3,b=B*3,c=C*3
+      const u=pos[a],t=pos[a+1],p=pos[b],r=pos[b+1],m=pos[c],n=pos[c+1]
+      const l=Math.max(0,Math.floor(Math.min(u,p,m))),right=Math.min(w-1,Math.ceil(Math.max(u,p,m)))
+      const top=Math.max(0,Math.floor(Math.min(t,r,n))),bottom=Math.min(h-1,Math.ceil(Math.max(t,r,n)))
+      const bx=p-u,by=r-t,cx=m-u,cy=n-t,det=bx*cy-by*cx
+      if(Math.abs(det)<1.e-7)continue
+      const ai=(A/31)|0,bi=(B/31)|0,ci=(C/31)|0,aj=A%31,bj=B%31,cj=C%31
+      for(let y=top;y<=bottom;y++){
+        for(let px=l;px<=right;px++){
+          const e=((px-u)*cy-(y-t)*cx)/det,vv=((y-t)*bx-(px-u)*by)/det,a1=1-e-vv
+          if(a1<-.000001||e<-.000001||vv<-.000001) continue
+          const dst=y*w+px,z=pos[a+2]*a1+pos[b+2]*e+pos[c+2]*vv
+          if(z<zbuf[dst])continue
+          zbuf[dst]=z;ids[dst]=a1>=e&&a1>=vv?A:e>=vv?B:C
+          const light=a1*shade[A]+e*shade[B]+vv*shade[C]
+          const U=ai*a1+bi*e+ci*vv,V=aj*a1+bj*e+cj*vv
+          const dist=Math.min(Math.abs(U-Math.round(U)),Math.abs(V-Math.round(V)))*step
+          const edge=Math.min(U,V,60-U,30-V)*step
+          const line=Math.max(0,1-dist/pen)*(showHeat?.14:.56)
+          const shadow=edge<pen?.58:1
+          for(let k=0;k<3;k++){
+            const colour=showHeat?(a1*colours[a+k]+e*colours[b+k]+vv*colours[c+k])*(.75+.25*light):fill[k]*light+12
+            pixels[4*dst+k]=blend(colour,243,line)*shadow
+          }
+        }
+      }
+    }
+    g.putImageData(img,0,0)
+    if(el('ids').checked) for(const i of source.ids)circle(g,pos[i*3],pos[i*3+1],2.25*d,'#fef9e8','#213751',.9*d)
+    const u=pos[3*point],v0=pos[3*point+1]
+    circle(g,u,v0,6.1*d,'#ffffff','#15253c',1.85*d)
+    circle(g,u,v0,2.7*d,'#e45124','#fff',.25*d)
+    g.fillStyle='#354a63';g.fillRect(17*d,h-16*d,.2*factor,1.8*d)
+    g.font=(12*d)+'px sans-serif';g.fillText('20 cm',25*d+.2*factor,h-12*d)
+    byCamera.set(canvas,ids)
+  }
+  function map(){
+    const info=setup(heat)
+    if(!info)return
+    const {w,h,d,g}=info
+    const small=document.createElement('canvas')
+    small.width=61;small.height=31
+    const s=small.getContext('2d'),image=s.createImageData(61,31)
+    for(let i=0;i<N;i++){
+      const j=4*((i%31)*61+60-Math.floor(i/31))
+      image.data.set([colours[i*3],colours[i*3+1],colours[i*3+2],255],j)
+    }
+    s.putImageData(image,0,0)
+    g.imageSmoothingEnabled=true;g.drawImage(small,0,0,w,h)
+    const u=w*(60.5-Math.floor(point/31))/61,v=h*(.5+point%31)/31
+    g.strokeStyle='#fff9';g.lineWidth=d;g.beginPath()
+    g.moveTo(u,0);g.lineTo(u,h);g.moveTo(0,v);g.lineTo(w,v);g.stroke()
+    circle(g,u,v,d*5.5,'#ffffffaa','#16273f',d*2)
+  }
+  function schedule() {
+    if(pending||!key)return
+    pending=requestAnimationFrame(()=>{
+      pending=0;render(q,0);render(x,1);map()
+    })
+  }
+  function focus(id) {
+    point=clamp(0,N-1,Math.round(id)||0)
+    el('pointID').value=point
+    const arr=geom.map(v=>Array.from(v.slice(point*3,point*3+3)).map(x=>x*1000))
+    arr.push(arr[1].map((x,i)=>x-arr[0][i]))
+    let html='<table><thead><tr><th>床坐标</th><th>X</th><th>Y</th><th>Z</th></tr></thead><tbody>'
+    for(let i=0;i<3;i++)html+='<tr><td>'+['真值','预测','差值'][i]+'</td>'+arr[i].map(v=>'<td>'+v.toFixed(2)+'</td>').join('')+'</tr>'
+    el('pos').innerHTML=html+'</tbody></table>'
+    el('visible').textContent='顶视 '+where[tags[point]]+'　/　头部 '+where[tags[N+point]]
+    el('pointError').textContent=errors[point].toFixed(2)+' mm'
+    schedule()
+  }
+  for(const canvas of [q,x]){
+    canvas.onpointerdown=e=>{
+      if(e.button!==0)return
+      canvas.setPointerCapture(e.pointerId)
+      drag={x:e.clientX,y:e.clientY,a:az,e:tilt}
+    }
+    canvas.onpointermove=e=>{
+      if(!drag)return
+      az=drag.a+(e.clientX-drag.x)*.009
+      tilt=clamp(-1.54,Math.PI/2,drag.e+(e.clientY-drag.y)*.009)
+      schedule()
+    }
+    canvas.onpointercancel=()=>{drag=null;schedule()}
+    canvas.onpointerup=e=>{
+      if(!drag)return
+      const t=drag;drag=null
+      if(Math.hypot(t.x-e.clientX,t.y-e.clientY)<5){
+        const b=canvas.getBoundingClientRect(),a=byCamera.get(canvas)
+        const ix=Math.floor((e.clientX-b.left)*canvas.width/b.width)
+        const iy=Math.floor((e.clientY-b.top)*canvas.height/b.height)
+        if(a&&a[iy*canvas.width+ix]>=0)focus(a[iy*canvas.width+ix])
+      }
+      schedule()
+    }
+  }
+  heat.onpointerdown=e=>{
+    const b=heat.getBoundingClientRect()
+    const x=clamp(0,60,Math.floor((e.clientX-b.left)/b.width*61))
+    const y=clamp(0,30,Math.floor((e.clientY-b.top)/b.height*31))
+    focus((60-x)*31+y)
+  }
+  el('pointID').onchange=e=>focus(+e.target.value)
+  el('largest').onclick=()=>focus(key.maximum)
+  el('binding').onclick=()=>focus(key.mark[0])
+  el('ids').onchange=schedule
+  el('error').onchange=e=>{el('viewLabel').textContent=e.target.checked?'预测 · 误差着色':'单帧预测';schedule()}
+  el('zoom').oninput=e=>{zoom=+e.target.value/100;schedule()}
+  for(const [name,a,t] of [['reset',.28,.4],['top',0,Math.PI/2],['side',0,.04],['end',Math.PI/2,.2]]){
+    el(name).onclick=()=>{az=a;tilt=t;zoom=1;el('zoom').value=100;schedule()}
+  }
+  window.addEventListener('resize',schedule)
+  return frame=>{
+    key=frame;tags=unpack(frame.tags,Uint8Array)
+    const v=unpack(frame.vertices,Float32Array)
+    geom=[v.subarray(0,3*N),v.subarray(3*N)]
+    errors=new Float32Array(N);colours=new Float32Array(3*N)
+    for(let i=0;i<N;i++){
+      const a=i*3,b=a+N*3
+      errors[i]=1000*Math.hypot(v[b]-v[a],v[b+1]-v[a+1],v[b+2]-v[a+2])
+      colours.set(colour(errors[i]),a)
+    }
+    el('binding').disabled=!frame.mark.length
+    const status=frame.status||frame.name
+    el('meshTime').textContent='TICK '+frame.tick+'　/　'+status+'　/　均值 '+frame.full[0].toFixed(2)+' mm'
+    focus(frame.mark[0]??frame.maximum)
+  }
+}
+</script>
+<script>'use strict'
+// Each example is a single call on the original timeline. No interpolation.
+function makeHand({$,opts,cases,tag,phases,samples,openFrame}){
+  const eps=cases.filter(c=>c.group==='B'||c.group==='C')
+  const byCase=new Map()
+  for(const ep of eps){
+    const rows=samples.filter(r=>r.episode===ep.ep)
+    byCase.set(ep.slug,rows)
+  }
+  const usable=eps.filter(e=>byCase.get(e.slug).length>0)
+  if(!usable.length){$('hand').hidden=true;return ()=>{}}
+  const stageKeys=['to_knee','turn','place','spread','to_foot','drape']
+  const actions=$('actCase'),mode=$('actMode'),stage=$('actStage'),index=$('actIndex')
+  opts(actions,eps.map(c=>[c.slug,tag(c)+(byCase.get(c.slug).length?'':' · 无调用')]))
+  opts(stage,['all','uncover',...stageKeys.slice(0,3),'cover',...stageKeys.slice(3)].map(k=>[k,k==='all'?'所有动作':phases[k]]))
+  const vec=(r,key)=>['x','y','z'].map(v=>r[key+'_'+v+'_mm'])
+  const signed=x=>(x>=.005?'+':'')+(Math.abs(x)<.005?0:x).toFixed(2)
+  function axes(id,y,p,q,scale){
+    const step=108/scale,pt=a=>[160+a[0]*step,136-a[y]*step]
+    const top=y===1?'远侧 +Y':'上方 +Z',bottom=y===1?'近侧':'下方'
+    const a=pt(p),b=pt(q),tip=x=>x.join(' ')
+    const arrow=(z,c,w,r)=>{
+      const dx=z[0]-160,dy=z[1]-136,length=Math.hypot(dx,dy)
+      const s=Math.min(8,length*.48),off=Math.atan2(dy,dx)
+      const h=(d)=>[z[0]-s*Math.cos(off+d),z[1]-s*Math.sin(off+d)]
+      return '<g stroke="'+c+'" stroke-width="'+w+'" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M160 136 L'+tip(z)+'"/>'+
+       (length>12?'<path d="M'+tip(h(-.55))+' L'+tip(z)+' L'+tip(h(.55))+'"/>':'')+
+       '<circle cx="'+z[0]+'" cy="'+z[1]+'" r="'+r+'" fill="'+(r>3?'white':c)+'" stroke-width="2"/></g>'
+    }
+    $(id).innerHTML='<g text-anchor="middle" fill="#52677d" font-size="12.5">'+
+      '<text x="160" y="17">'+top+'</text><text x="160" y="262">'+bottom+'</text>'+
+      '<text x="26" y="140">头端</text><text x="294" y="140">脚端</text>'+
+      '<text x="24" y="19" font-size="14" fill="#1a3049" font-weight="650">'+(y===1?'XY':'XZ')+'</text>'+
+      '<text x="307" y="19" text-anchor="end">±'+scale+' mm</text></g>'+
+      '<path d="M52 28h216v216H52Z M106 28v216 M214 28v216 M52 82h216 M52 190h216" fill="none" stroke="#e2e9f1"/>'+
+      '<path d="M52 136h216m-5 -3l5 3 -5 3 M160 244v-216m-3 5l3 -5 3 5" fill="none" stroke="#aabacf" stroke-width="1.2"/>'+
+      '<circle cx="160" cy="136" r="3.2" fill="#1a3049"/>'+
+      arrow(a,'#007766',4.5,4.5)+arrow(b,'#3152db',2.2,2.3)+
+      '<path d="M'+tip(a)+' L'+tip(b)+'" stroke-width="2" stroke-dasharray="3 2" stroke="#d65b17" fill="none"/>'
+  }
+  let current,subset=[],picked
+  function worst(){
+    if(!subset.length)return
+    draw(subset.reduce((best,row,j)=>row.error_mm>subset[best].error_mm?j:best,0))
+  }
+  function draw(i){
+    const r=subset[i]
+    if(!r)return
+    index.value=i;picked=r
+    $('actTime').textContent=phases[r.phase]+'　·　TICK '+r.tick+'　/　'+((r.tick-current.first)/120).toFixed(2)+' s'
+    $('actCount').textContent=(i+1)+' / '+subset.length+' 步'
+    $('actBack').disabled=i===0;$('actNext').disabled=i===subset.length-1
+    const canOpen=current.public||current.data.some(f=>f.tick===r.tick)
+    $('actShow').disabled=!canOpen
+    const p=vec(r,'true'),q=vec(r,'pred'),d=vec(r,'diff')
+    const extent=Math.max(1,...p.map(Math.abs),...q.map(Math.abs))*1.07
+    const span=[2,3,5,8,10,12,15,20,25,30,40,50].find(n=>n>=extent)||Math.ceil(extent)
+    axes('actXY',1,p,q,span);axes('actXZ',2,p,q,span)
+    $('actNorm').textContent='单步偏差　'+r.error_mm.toFixed(3)+' mm'
+    $('actAngle').textContent=r.angle_deg==null?'方向角缺测':'方向夹角 '+r.angle_deg.toFixed(2)+'°'
+    const row=(label,v,c)=>'<tr><th style="color:'+c+'">'+label+'</th>'+v.map(x=>'<td>'+signed(x)+'</td>').join('')+'</tr>'
+    const label=mode.selectedOptions[0].text
+    $('actVec').innerHTML='<table><thead><tr><th>位移 · mm</th><th>X</th><th>Y</th><th>Z</th></tr></thead><tbody>'+
+      row('真值输入',p,'#007766')+row(label,q,'#3152db')+row('相差',d,'#ac5019')+'</tbody></table>'
+    const motion=(a,k)=>{
+      const labels=[['朝头端','朝脚端'],['靠近机器人','远离机器人'],['向下','向上']]
+      return labels[k][+(a>0)]+' '+Math.abs(a).toFixed(2)+' mm'
+    }
+    const big=d.map((a,i)=>Math.abs(a)>=.005?motion(a,i):'').filter(Boolean)
+    $('actMotion').textContent=big.length?'与原动作相比，'+big.join('，')+'。':'各轴位移差均小于 0.005 mm。'
+    $('actRemark').textContent=(canOpen?'可定位到上方回放中的同一帧。':'这一帧只在服务器原视频中。')+
+       '序号只包含所选阶段实际记录的调用，跳过未调用区间。任一动作短于 0.5 mm 时不算夹角。'
+  }
+  function change(tick){
+    current=eps.find(c=>c.slug===actions.value)
+    const key=stage.value
+    subset=byCase.get(current.slug).filter(r=>r.method===mode.value&&(key==='all'||r.phase===key||
+     (key==='uncover'&&stageKeys.slice(0,3).includes(r.phase))||(key==='cover'&&stageKeys.slice(3).includes(r.phase))))
+    picked=null
+    index.max=Math.max(0,subset.length-1)
+    $('actContent').hidden=!subset.length
+    document.querySelector('.handnav').hidden=!subset.length
+    $('actID').textContent=tag(current)
+    $('actTime').textContent='该范围没有动作网络调用'
+    if(!subset.length)return
+    const j=subset.findIndex(r=>r.tick===tick)
+    if(j===-1)worst();else draw(j)
+  }
+  index.oninput=()=>draw(+index.value)
+  $('actWorst').onclick=worst
+  $('actBack').onclick=()=>draw(+index.value-1)
+  $('actNext').onclick=()=>draw(+index.value+1)
+  $('actShow').onclick=()=>{if(picked)openFrame(current,picked.tick)}
+  actions.onchange=()=>{stage.value='all';change()}
+  stage.onchange=()=>change()
+  mode.onchange=()=>change(picked?.tick)
+  const start=usable.find(c=>c.slug==='ab02-b')||usable[0]
+  actions.value=start.slug
+  change()
+  return (slug,tick)=>{
+    if(!byCase.has(slug))return
+    if(actions.value!==slug){actions.value=slug;stage.value='all';change(tick);return}
+    const j=subset.findIndex(r=>r.tick===tick)
+    if(j!==-1)draw(j)
+  }
+}
+</script>
+<script>'use strict'
+;(()=>{
+  const $=id=>document.getElementById(id)
+  const D=window.M8DATA,V=window.M8NUMBERS,v=$('movie')
+  const show=makeInspector(D)
+  const frameIndex=()=>Math.min(item.frames-1,Math.max(0,Math.floor(24*v.currentTime+1e-4)))
+  const unit=x=>x==null?'—':x.toFixed(2)+'<small>mm</small>'
+  let item,active,position=-1,pending=0,buttons=[],reflectStep=()=>{}
+  const tag=c=>c.slug==='demo'?'示范':c.slug.toUpperCase().replace('-',' / ')
+  const opts=(select,choices)=>select.replaceChildren(...choices.map(([k,n])=>new Option(n,k)))
+  const cases=D.cases
+  opts($('case'),cases.map(c=>[c.slug,tag(c)+'　'+c.title]))
+  const hot=[]
+  cases.filter(c=>c.public).forEach(c=>{
+    const b=document.createElement('button')
+    b.innerText=c.slug==='demo'?'二次闭合':c.title.includes('回合均值最差')?'最差回合':c.title.split(' · 单帧')[0]
+    b.title=tag(c)+'　'+c.title;b.onclick=()=>choose(c.slug)
+    $('shortcuts').appendChild(b);hot.push([c.slug,b])
+  })
+  function trace(){
+    const can=$('trace'),d=window.devicePixelRatio||1
+    const r=can.getBoundingClientRect(),w=can.width=Math.round(r.width*d),h=can.height=Math.round(r.height*d)
+    if(!w||!h)return
+    const g=can.getContext('2d')
+    const peak=Math.ceil(Math.max(...item.curve.map(z=>z[0]))/5)*5
+    $('extent').textContent='0 – '+peak
+    function pt(i){return [i*(w-4*d)/(item.frames-1)+2*d,h-4*d-item.curve[i][0]*(h-9*d)/peak]}
+    g.strokeStyle='#e1e8f2';g.lineWidth=d
+    for(let z of [0,.5,1]){g.beginPath();g.moveTo(0,h-4*d-z*(h-9*d));g.lineTo(w,h-4*d-z*(h-9*d));g.stroke()}
+    g.beginPath();item.curve.forEach((row,i)=>g.lineTo(...pt(i)))
+    g.strokeStyle='#3159d6';g.lineWidth=1.6*d;g.stroke()
+    g.lineTo(w,h);g.lineTo(0,h);g.closePath();g.fillStyle='#3159d612';g.fill()
+    const [x,y]=pt(position)
+    g.beginPath();g.moveTo(x,0);g.lineTo(x,h);g.lineWidth=1.3*d;g.strokeStyle='#1f3457';g.stroke()
+    g.beginPath();g.arc(x,y,3.6*d,0,2*Math.PI);g.fillStyle='#f27132';g.fill()
+  }
+  function update(i){
+    if(i===position||!item.curve[i])return
+    position=i
+    if(item.public){
+      $('slider').value=i
+      const time=n=>Math.floor(n/60)+':'+(n%60).toFixed(2).padStart(5,'0')
+      $('seconds').textContent=time(i/24)+' / '+time(item.frames/24)
+    }
+    $('tick').textContent='TICK '+(item.first+i*5)
+    $('counter').textContent=(i+1)+' / '+item.frames+' 帧'
+    $('mean').innerHTML=unit(item.curve[i][0])
+    $('action').innerHTML=unit(item.curve[i][1])
+    $('prev').disabled=!i;$('next').disabled=(i>=item.frames-1)
+    buttons.forEach(([k,b])=>b.setAttribute('aria-pressed',k===i))
+    trace()
+  }
+  function seek(i){
+    i=Math.min(item.frames-1,Math.max(0,i))
+    if(item.public){
+      v.pause();pending=i
+      if(v.readyState){
+        // Re-seeking a paused final frame can make Chromium snap its clock to duration.
+        // Retain the decoded frame when the requested timestamp has already been reached.
+        const target=(i+.04)/24
+        if(v.seeking||Math.abs(v.currentTime-target)>1e-5)v.currentTime=target
+        pending=null
+      }
+    }
+    update(i)
+    const matching=item.data.find(f=>f.index===i)
+    if(matching&&matching!==active)setMesh(matching)
+    reflectStep(item.slug,item.first+i*5)
+  }
+  function setMesh(f){
+    active=f
+    if(item.stills)$('board').src='media/frames/'+item.slug+'-'+f.tick+'.webp'
+    $('event').value=f.tick
+    show(f)
+  }
+  function jump(tick) {
+    const f=item.data.find(f=>f.tick===+tick)||item.data[0]
+    setMesh(f);seek(f.index)
+  }
+  $('event').onchange=e=>jump(e.target.value)
+  function choose(slug,tick){
+    v.pause()
+    item=cases.find(c=>c.slug===slug)||cases[0]
+    $('case').value=item.slug;position=-1
+    $('trace').style.cursor=item.public?'crosshair':'default'
+    hot.forEach(([k,b])=>b.setAttribute('aria-pressed',k===item.slug))
+    $('caseTitle').textContent=item.title
+    $('episode').textContent=item.ep
+    const isC=item.group==='C'
+    const info=!item.different?'教师轨迹只展示几何误差。该回合属于训练集。':
+      'M7 '+(item.passed?'通过':'未通过')+'。'+(item.group==='A'?'规则轨迹无动作网络输出。':isC?'比较 MPPI 加权前的网络输出。':'直接比较动作网络输出。')
+    $('meaning').textContent=info
+    const base='media/'+item.slug
+    v.hidden=!item.public
+    $('fallback').hidden=item.public||item.stills
+    $('stills').hidden=$('board').hidden=!item.stills
+    $('slider').max=item.frames-1
+    $('play').textContent='播放'
+    $('transport').hidden=!item.public
+    $('dual').hidden=!item.public
+    $('dualLink').hidden=!item.public
+    if(item.public){
+      $('fullMovie').href=v.src=base+'.mp4'
+      $('still').href=v.poster=base+'-'+item.focus+'.jpg'
+      $('pairOpen').href=$('pairImage').src=base+'-pair.jpg'
+      $('dualLink').textContent='双相机视野　·　TICK '+item.pair+' ↓'
+      v.load()
+    }else{v.removeAttribute('src');v.removeAttribute('poster');v.load()}
+    buttons=[]
+    $('moments').replaceChildren()
+    for(const f of item.data){
+      const b=document.createElement('button')
+      b.textContent=f.title
+      b.title='TICK '+f.tick+' / '+f.name
+      b.onclick=()=>jump(f.tick)
+      $('moments').appendChild(b);buttons.push([f.index,b])
+    }
+    opts($('event'),item.data.map(f=>[f.tick,'TICK '+f.tick+'　'+f.title]))
+    jump(tick||item.focus)
+  }
+  $('case').onchange=e=>choose(e.target.value)
+  $('prev').onclick=()=>seek(position-1)
+  $('next').onclick=()=>seek(position+1)
+  const toggle=()=>{if(item.public){if(v.paused)v.play();else v.pause()}}
+  $('fromZero').onclick=()=>{seek(0);v.play()}
+  $('play').onclick=v.onclick=toggle
+  $('slider').oninput=e=>seek(+e.target.value)
+  v.onplay=()=>{$('play').textContent='暂停'}
+  v.onkeydown=e=>{if(e.key===' '||e.key==='Enter'){e.preventDefault();toggle()}}
+  $('expand').onclick=()=>{
+    const container=v.closest('.media')
+    if(document.fullscreenElement)document.exitFullscreen()
+    else if(container.requestFullscreen)container.requestFullscreen()
+    else if(v.webkitEnterFullscreen)v.webkitEnterFullscreen()
+    else window.open(v.src,'_blank','noopener')
+  }
+  document.addEventListener('fullscreenchange',()=>{$('expand').textContent=document.fullscreenElement?'退出全屏':'全屏'})
+  $('speed').onchange=e=>{v.playbackRate=+e.target.value}
+  v.onloadedmetadata=()=>{
+    if(!item.public)return
+    if(pending!=null){v.currentTime=(pending+.04)/24;pending=null}
+    v.playbackRate=+$('speed').value
+  }
+  const sync=()=>{if(item.public&&v.readyState&&pending===null&&!v.seeking)update(frameIndex())}
+  v.onseeked=sync
+  v.ontimeupdate=sync
+  v.onpause=v.onended=()=>{sync();$('play').textContent='播放';if(item.public&&!v.seeking)reflectStep(item.slug,item.first+position*5)}
+  if(v.requestVideoFrameCallback){
+    const loop=(_,meta)=>{
+      if(item.public&&!v.seeking&&!v.paused&&pending===null)update(Math.round(meta.mediaTime*24))
+      v.requestVideoFrameCallback(loop)
+    }
+    v.requestVideoFrameCallback(loop)
+  }
+  $('trace').onclick=e=>{
+    if(!item.public)return
+    const r=e.currentTarget.getBoundingClientRect()
+    seek(Math.round((e.clientX-r.left)/r.width*(item.frames-1)))
+  }
+  window.addEventListener('resize',trace)
+  window.addEventListener('keydown',e=>{
+    if(!item.public||['INPUT','SELECT','VIDEO'].includes(e.target.tagName)||e.ctrlKey||e.altKey||e.metaKey)return
+    if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();seek(position+(e.key==='ArrowLeft'?-1:1))}
+  })
+  const query=new URLSearchParams(location.search)
+  choose(query.get('case'),Number(query.get('tick')))
+  const stages={all:'全程',approach:'初始与接近',uncover:'掀开',settle1:'掀开后撤手与落稳',regrasp:'重抓',cover:'盖回',settle2:'盖回后撤手与落稳',close1:'首次闭合',close2:'二次闭合'}
+  opts($('stage'),Object.entries(stages))
+  const parts={all:'全被面',policy64:'策略 64 点',near:'近侧边',foot:'脚端边',far:'远侧边',head:'头端边',
+     grasp1:'第一次抓取邻域',grasp2:'第二次抓取邻域',visible:'顶视可见',occluded:'顶视遮挡',self_hidden:'被子自遮挡',
+     robot_hidden:'机器人遮挡',scene_hidden:'场景遮挡',out_of_view:'视野外',rescued:'仅头部可见',neither:'两者均不可见'}
+  const phases={uncover:'掀开',to_knee:'向膝拉',turn:'转向',place:'放下被角',cover:'盖回',spread:'铺展',to_foot:'拉向脚端',drape:'垂下被边',all:'动作合计'}
+  reflectStep=makeHand({$,opts,cases,tag,phases,samples:V.action_steps,openFrame:(c,t)=>{
+    if(c!==item)choose(c.slug)
+    seek((t-c.first)/5)
+    $('replay').scrollIntoView()
+  }})
+  reflectStep(item.slug,item.first+position*5)
+  const zones={right_calf:'右小腿',other_calf:'另一小腿',right_thigh:'右大腿',left_thigh:'左大腿',trunk:'躯干',max_exposure:'四区最大误露'}
+  const fmt=x=>x==null||x===''?'—':Number(x).toFixed(2)
+  const pct=x=>x==null||x===''?'—':fmt(x)+'%'
+  const frac=(a,b)=>b?a+' / '+b:'—'
+  const num=x=>x==null?'—':Number(x).toLocaleString('zh-CN')
+  const vector=r=>r?.n?['x','y','z'].map(a=>r['delta_'+a]).map(v=>(v>0?'+':'')+fmt(v)).join('　'):'—'
+  function table(target,head,rows,hi=-1){
+    const html='<table><thead><tr>'+head.map(t=>'<th>'+t+'</th>').join('')+'</tr></thead><tbody>'+
+      rows.map(r=>'<tr>'+r.map((v,j)=>'<td'+(j===hi?' class="hi"':'')+'>'+(v??'—')+'</td>').join('')+'</tr>').join('')+'</tbody></table>'
+    $(target).innerHTML=html
+  }
+  function result(){
+    const g=$('group').value,stage=$('stage').value
+    const find=(key,selector)=>V[key].find(r=>r.group===g&&Object.keys(selector).every(k=>r[k]===selector[k]))||{}
+    const by=(key,selector,method='rgb')=>find(key,{method,...selector})
+    table('geometry',['区域','回合','帧','材料点时刻','固定均值','打乱均值','单图均值','中位数','P95'],
+      Object.entries(parts).map(([part,name])=>{
+        const sel={part,period:stage},r=by('geometry',sel)
+        return [name,num(r.episodes),num(r.frames),num(r.n),fmt(by('geometry',sel,'mean').mean),
+          fmt(by('geometry',sel,'shuffle').mean),fmt(r.mean),fmt(r.median),fmt(r.p95)]
+      }),6)
+    table('actions',['动作','有输出回合 / 总数','步数','固定均值','打乱均值','单图均值','P95','最大','平均位移差　X / Y / Z'],
+      Object.entries(phases).map(([s,name])=>{
+        const r=by('actions',{stage:s})
+        return [name,frac(r.episodes,r.attempted),num(r.n),fmt(by('actions',{stage:s},'mean').mean),fmt(by('actions',{stage:s},'shuffle').mean),
+          fmt(r.mean),fmt(r.p95),fmt(r.max),vector(r)]
+      }),5)
+    const scan=by('scan',{})
+    const fields=[['右小腿覆盖误差',fmt(by('coverage',{metric:'calf'}).mean)],
+       ['四区最大误露误差',fmt(by('coverage',{metric:'max_exposure'}).mean)],
+       ['找到候选 / 已重扫',frac(scan.pred_found,scan.n)],
+       ['候选定位均值',scan.pred_found?fmt(scan.location_mm)+' mm':'—']]
+    $('operations').innerHTML=fields.map(([k,v])=>'<div>'+k+'<b>'+v+'</b></div>').join('')
+    const t=[]
+    for(const state of ['S1','S2'])for(const [region,name] of Object.entries(zones)){
+      const z=by('threshold',{state,region})
+      t.push([state+'　'+name,fmt(z.mean),frac(z.flip,z.n),z.false_pass,z.false_fail,z.missing,z.undefined])
+    }
+    table('threshold',['状态与区域','平均绝对误差','判反 / 有效','误判通过','误判失败','未到达','未定义'],t,2)
+    table('rescue',['区域 · 全程','顶视不可见','仅头部可见','均不可见','等权比例','合并比例'],
+      ['all','border','near','foot','grasp1','grasp2'].map(part=>{
+        const r=find('visibility',{part,period:'all'})
+        return [parts[part]||'四边并集',num(r.n),num(r.rescued),num(r.neither),pct(r.ratio),pct(r.pooled_ratio)]
+      }),4)
+  }
+  $('reportTitle').textContent=V.trial?'验证集预演':'六个配对初态'
+  if(V.trial)$('group').value='all'
+  $('group').onchange=result;$('stage').onchange=result
+  result()
+  const links={'../README.md':'完整报告','../METHODS.md':'实验方法','learning.csv':'训练曲线 CSV','comparison/geometry.csv':'几何误差',
+    'comparison/action_steps.csv':'逐步动作','comparison/scan_episodes.csv':'重抓候选','comparison/threshold_cases.csv':'逐回合判断',
+    'comparison/visibility.csv':'可见性','figures/contacts.jpg':'全部二次闭合','figures/decisions.png':'右小腿阈值判反','figures/heights.csv':'被面高度','figures/actions.png':'动作对照图','standalone/blanket.obj':'独立推理网格','standalone/overlay.png':'独立推理叠图'}
+  for(const [src,title] of Object.entries(links)){
+    const a=document.createElement('a')
+    a.href=src;a.textContent=title+' ↗';$('links').appendChild(a)
+  }
+})()
+</script>
+</body></html>
