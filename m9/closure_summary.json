@@ -539,92 +539,92 @@
         "fit": {
           "before_or_at_close": 5,
           "blocked": 3,
-          "closed": 100,
-          "first": 2,
+          "closed": 110,
+          "first": 3,
           "fn": 0,
-          "fp": 66,
-          "held_and_recognized": 2,
-          "held_no_hit_to_close": 0,
-          "held_recognized_clean_trajectory": 0,
-          "held_recognized_no_hit": 0,
-          "missed_regrip": 1,
-          "over": 72,
+          "fp": 74,
+          "held_and_recognized": 3,
+          "held_no_hit_to_close": 1,
+          "held_recognized_clean_trajectory": 1,
+          "held_recognized_no_hit": 1,
+          "missed_regrip": 2,
+          "over": 76,
           "passed": 0,
-          "reported": 68,
-          "rescan": 2,
+          "reported": 77,
+          "rescan": 3,
           "s1": 1,
           "s2": 0,
           "second": 0,
-          "segment": 2,
-          "shallow": 95,
-          "shallow_and_over": 69,
+          "segment": 3,
+          "shallow": 104,
+          "shallow_and_over": 73,
           "single": 0
         },
         "stock": {
           "before_or_at_close": 4,
           "blocked": 3,
-          "closed": 100,
-          "first": 1,
+          "closed": 110,
+          "first": 2,
           "fn": 0,
-          "fp": 73,
-          "held_and_recognized": 1,
-          "held_no_hit_to_close": 1,
-          "held_recognized_clean_trajectory": 0,
-          "held_recognized_no_hit": 1,
-          "missed_regrip": 1,
-          "over": 77,
+          "fp": 80,
+          "held_and_recognized": 2,
+          "held_no_hit_to_close": 2,
+          "held_recognized_clean_trajectory": 1,
+          "held_recognized_no_hit": 2,
+          "missed_regrip": 2,
+          "over": 83,
           "passed": 0,
-          "reported": 74,
-          "rescan": 1,
+          "reported": 82,
+          "rescan": 2,
           "s1": 1,
           "s2": 0,
           "second": 0,
-          "segment": 1,
-          "shallow": 95,
-          "shallow_and_over": 73,
+          "segment": 2,
+          "shallow": 104,
+          "shallow_and_over": 79,
           "single": 0
         }
       },
       "geometry": {
         "pinch_track_mid_mm": {
-          "delta": -0.4647869055,
-          "fit": 5.455269349843926,
-          "higher": 28,
-          "lower": 72,
-          "n": 100,
-          "stock": 6.034312761435405
+          "delta": -0.4954869715,
+          "fit": 5.3340269507292035,
+          "higher": 30,
+          "lower": 80,
+          "n": 110,
+          "stock": 5.785328709281092
         },
         "pinch_track_normal_deg": {
-          "delta": -0.562766376,
-          "fit": 1.6148683210662105,
-          "higher": 33,
-          "lower": 67,
-          "n": 100,
+          "delta": -0.5375903135,
+          "fit": 1.567096177471853,
+          "higher": 36,
+          "lower": 74,
+          "n": 110,
           "stock": 2.38066390595587
         },
         "pinch_true_margin_mm": {
-          "delta": 0.297351652,
-          "fit": -3.6107101637442947,
-          "higher": 80,
-          "lower": 20,
-          "n": 100,
-          "stock": -3.972590923387309
+          "delta": 0.32425961000000003,
+          "fit": -3.490594834121919,
+          "higher": 88,
+          "lower": 22,
+          "n": 110,
+          "stock": -3.8175653115918253
         },
         "pinch_true_max_offset_mm": {
-          "delta": -0.345143534,
-          "fit": 3.5062636957920734,
-          "higher": 19,
-          "lower": 81,
-          "n": 100,
-          "stock": 4.058438956731812
+          "delta": -0.3676489215,
+          "fit": 3.3875892135571677,
+          "higher": 21,
+          "lower": 89,
+          "n": 110,
+          "stock": 3.880108357505972
         },
         "pinch_true_shallow_mm": {
-          "delta": 0.294428244,
-          "fit": -3.4688217615855965,
-          "higher": 79,
-          "lower": 21,
-          "n": 100,
-          "stock": -3.8175653115918253
+          "delta": 0.3020464455,
+          "fit": -3.38165798590029,
+          "higher": 87,
+          "lower": 23,
+          "n": 110,
+          "stock": -3.5862937519394906
         }
       },
       "matched": {
@@ -727,10 +727,20 @@
             "s92_0096",
             "s92_0097",
             "s92_0098",
-            "s92_0099"
+            "s92_0099",
+            "s92_0100",
+            "s92_0101",
+            "s92_0102",
+            "s92_0103",
+            "s92_0104",
+            "s92_0105",
+            "s92_0106",
+            "s92_0107",
+            "s92_0108"
           ],
           "both_pass": [
-            "s92_0009"
+            "s92_0009",
+            "s92_0109"
           ],
           "gain": [
             "s92_0003"
@@ -838,7 +848,17 @@
             "s92_0096",
             "s92_0097",
             "s92_0098",
-            "s92_0099"
+            "s92_0099",
+            "s92_0100",
+            "s92_0101",
+            "s92_0102",
+            "s92_0103",
+            "s92_0104",
+            "s92_0105",
+            "s92_0106",
+            "s92_0107",
+            "s92_0108",
+            "s92_0109"
           ],
           "both_pass": [],
           "gain": [],
@@ -863,7 +883,8 @@
             "s92_0079",
             "s92_0082",
             "s92_0087",
-            "s92_0092"
+            "s92_0092",
+            "s92_0109"
           ],
           "both_pass": [
             "s92_0007",
@@ -922,7 +943,13 @@
             "s92_0093",
             "s92_0094",
             "s92_0098",
-            "s92_0099"
+            "s92_0099",
+            "s92_0100",
+            "s92_0101",
+            "s92_0102",
+            "s92_0104",
+            "s92_0106",
+            "s92_0107"
           ],
           "gain": [
             "s92_0002",
@@ -933,7 +960,9 @@
             "s92_0045",
             "s92_0056",
             "s92_0083",
-            "s92_0097"
+            "s92_0097",
+            "s92_0103",
+            "s92_0108"
           ],
           "loss": [
             "s92_0000",
@@ -951,7 +980,8 @@
             "s92_0089",
             "s92_0091",
             "s92_0095",
-            "s92_0096"
+            "s92_0096",
+            "s92_0105"
           ]
         },
         "held_no_hit_to_close": {
@@ -1054,9 +1084,20 @@
             "s92_0096",
             "s92_0097",
             "s92_0098",
-            "s92_0099"
+            "s92_0099",
+            "s92_0100",
+            "s92_0101",
+            "s92_0102",
+            "s92_0103",
+            "s92_0104",
+            "s92_0105",
+            "s92_0106",
+            "s92_0107",
+            "s92_0108"
           ],
-          "both_pass": [],
+          "both_pass": [
+            "s92_0109"
+          ],
           "gain": [],
           "loss": [
             "s92_0009"
@@ -1163,9 +1204,20 @@
             "s92_0096",
             "s92_0097",
             "s92_0098",
-            "s92_0099"
+            "s92_0099",
+            "s92_0100",
+            "s92_0101",
+            "s92_0102",
+            "s92_0103",
+            "s92_0104",
+            "s92_0105",
+            "s92_0106",
+            "s92_0107",
+            "s92_0108"
           ],
-          "both_pass": [],
+          "both_pass": [
+            "s92_0109"
+          ],
           "gain": [],
           "loss": []
         },
@@ -1269,9 +1321,20 @@
             "s92_0096",
             "s92_0097",
             "s92_0098",
-            "s92_0099"
+            "s92_0099",
+            "s92_0100",
+            "s92_0101",
+            "s92_0102",
+            "s92_0103",
+            "s92_0104",
+            "s92_0105",
+            "s92_0106",
+            "s92_0107",
+            "s92_0108"
           ],
-          "both_pass": [],
+          "both_pass": [
+            "s92_0109"
+          ],
           "gain": [],
           "loss": [
             "s92_0009"
@@ -1378,7 +1441,17 @@
             "s92_0096",
             "s92_0097",
             "s92_0098",
-            "s92_0099"
+            "s92_0099",
+            "s92_0100",
+            "s92_0101",
+            "s92_0102",
+            "s92_0103",
+            "s92_0104",
+            "s92_0105",
+            "s92_0106",
+            "s92_0107",
+            "s92_0108",
+            "s92_0109"
           ],
           "both_pass": [],
           "gain": [],
@@ -1483,7 +1556,17 @@
             "s92_0096",
             "s92_0097",
             "s92_0098",
-            "s92_0099"
+            "s92_0099",
+            "s92_0100",
+            "s92_0101",
+            "s92_0102",
+            "s92_0103",
+            "s92_0104",
+            "s92_0105",
+            "s92_0106",
+            "s92_0107",
+            "s92_0108",
+            "s92_0109"
           ],
           "both_pass": [],
           "gain": [
@@ -1594,7 +1677,17 @@
             "s92_0096",
             "s92_0097",
             "s92_0098",
-            "s92_0099"
+            "s92_0099",
+            "s92_0100",
+            "s92_0101",
+            "s92_0102",
+            "s92_0103",
+            "s92_0104",
+            "s92_0105",
+            "s92_0106",
+            "s92_0107",
+            "s92_0108",
+            "s92_0109"
           ],
           "both_pass": [],
           "gain": [],
@@ -1701,7 +1794,17 @@
             "s92_0096",
             "s92_0097",
             "s92_0098",
-            "s92_0099"
+            "s92_0099",
+            "s92_0100",
+            "s92_0101",
+            "s92_0102",
+            "s92_0103",
+            "s92_0104",
+            "s92_0105",
+            "s92_0106",
+            "s92_0107",
+            "s92_0108",
+            "s92_0109"
           ],
           "both_pass": [],
           "gain": [],
@@ -1710,40 +1813,32 @@
       },
       "network": {
         "fit": {
-          "network": 7944,
-          "network_held": 258
+          "network": 9092,
+          "network_held": 387
         },
         "stock": {
-          "network": 8610,
-          "network_held": 129
+          "network": 9640,
+          "network_held": 258
         }
       },
-      "pairs": 100,
-      "same_edge": 97
+      "pairs": 110,
+      "same_edge": 107
     }
   },
   "schedule": {
-    "batch_count": 26,
+    "batch_count": 28,
     "counts": {
-      "active": 1,
+      "active": 0,
       "incomplete": 0,
-      "pending": 7,
+      "pending": 4,
       "unmeasured": 0
     },
     "deadline": "2026-12-28T08:00:00+08:00",
-    "dispatched_placements": 104,
-    "full_server_rehash": false,
-    "next_id": "s92_0100",
-    "queue_closed": false,
+    "dispatched_placements": 112,
+    "full_server_rehash": true,
+    "next_id": "s92_0110",
+    "queue_closed": true,
     "reserve": [
-      "s92_0104",
-      "s92_0105",
-      "s92_0106",
-      "s92_0107",
-      "s92_0108",
-      "s92_0109",
-      "s92_0110",
-      "s92_0111",
       "s92_0112",
       "s92_0113",
       "s92_0114",
@@ -1753,12 +1848,11 @@
       "s92_0118",
       "s92_0119"
     ],
-    "snapshot": "2026-12-28T07:21:24+08:00",
+    "snapshot": "2026-12-28T07:44:46+08:00",
+    "stopped": "2026-12-28T07:46:43+08:00",
     "unfinished": [
-      "s92_0100",
-      "s92_0101",
-      "s92_0102",
-      "s92_0103"
+      "s92_0110",
+      "s92_0111"
     ]
   },
   "sha256": {
@@ -1767,10 +1861,10 @@
     "diagnosis/media/s92_0003.json": "40ebf730fea07577ca9ab5c7319fb50d4d07e3c85780afe08b2b77d8c17bbb8d",
     "evidence/SHA256SUMS": "8948f21651680a60e277319af5f4f77102998b67a183c3b8024c2232aa787390",
     "evidence/summary.json": "4dab5ad73d366289990e5f9088f443ad797adafb53cc451e1a7672dc7d314c85",
-    "revision/SHA256SUMS": "4045a79674b13d76deaf0f280d2c8ac893bb06247d15aa184a536b2799b5474e",
-    "revision/episodes.csv": "e4ed464e07e9aa879293f9156caf811a8a5c9456c3328031e5c969e7fef76efb",
-    "revision/pairs.csv": "1e40d7d1fe29068a0cffb2c55bda932b3045876bd6342e91042d04443bfc912a",
-    "revision/snapshot.json": "c364547795d4c085f05b81b7365a64299a9a4a1cebb06431db62a8d2a16e6aae",
-    "revision/summary.json": "49895022ee4658f5f2a570c5681105400510d1bd70e77b8ed5b1818a54e4dd1e"
+    "revision/SHA256SUMS": "2fb70cf13548e48dcdd5157136cefafe206d255f9f1ad3b430b3b7031ea6f4c7",
+    "revision/episodes.csv": "2410a3af5cfe34ae8fb6b55412dfcc42b5296c89c59f86b7ee90224410f475b2",
+    "revision/pairs.csv": "48e271e0b5e9c6771799523967fcf430585f3cf4eefbb83c0a6e2980a2e00f72",
+    "revision/snapshot.json": "db7017abf892041b314a0d82d7f80cd2761e060c0b0f1d1b88f6ccf79ca69b91",
+    "revision/summary.json": "4452dba231e453399526968d243cb00e9e5e0a253aa0b74d1a6e71fc7dc5a252"
   }
 }

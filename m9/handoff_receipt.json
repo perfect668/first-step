@@ -1,0 +1,21 @@
+{
+  "at": "2026-12-28T07:46:55+08:00",
+  "label": "final92",
+  "final": true,
+  "sha256": {
+    "progress.json": "188eb844682e211850ad46677a19e6369f4fdea1018f701dba302f355616e615",
+    "night/SHA256SUMS": "3312404806a8bf0802c23b517afd0fb96388051c72d808b9e736d9eefd3c9201",
+    "revision/SHA256SUMS": "2fb70cf13548e48dcdd5157136cefafe206d255f9f1ad3b430b3b7031ea6f4c7",
+    "evidence/SHA256SUMS": "8948f21651680a60e277319af5f4f77102998b67a183c3b8024c2232aa787390",
+    "closure_pairs.csv": "c1c774a1c09af354c38cd115d433ae2b6b70cf93f2091ab8fab98e7c1f8e35bd",
+    "closure_summary.json": "9b2ace0ee103435d86fad90235a6405aeda01e2833bbb714586ff55116346c08",
+    "closure_belief.csv": "be98ae9527aec55f1cf9c871e201876242716d68a03d3fbddeffd00914fc205c",
+    "CLOSURE.md": "92306b98387abf7921deb097116f8a536fa4e22ad045471b387474ae6f9ca782",
+    "morning_report.md": "b236d124f9354275246e19046d976b92a9c107bc757c5def31e52d04ff28cc6c",
+    "morning.html": "7ba1f49d5f8556762d6a9cc8239de01ada58acf7a2547e5cb69e483954b8a16d"
+  },
+  "published": {
+    "morning_report.md": "3491b07e232025d4816a2185fc0fdea4bd9ab6ea33008fab9b1e86f17b1661a6",
+    "morning.html": "9953041aaf425766e5f9743038258b2f7586fa6a402d0f9220ef008fe7a21838"
+  }
+}

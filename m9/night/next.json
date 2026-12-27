@@ -1,0 +1,61 @@
+{
+  "batch": 28,
+  "records": [
+    {
+      "id": "s92_0108",
+      "split": "supplement_M92",
+      "x_mm": -11.0475,
+      "y_mm": -3.5647,
+      "yaw_deg": 0.2476,
+      "seed": 1143118894,
+      "source": "stratified"
+    },
+    {
+      "id": "s92_0109",
+      "split": "supplement_M92",
+      "x_mm": -1.7867,
+      "y_mm": 4.5887,
+      "yaw_deg": -0.2824,
+      "seed": 1101013608,
+      "source": "stratified"
+    },
+    {
+      "id": "s92_0110",
+      "split": "supplement_M92",
+      "x_mm": -5.3841,
+      "y_mm": 6.9118,
+      "yaw_deg": -0.2489,
+      "seed": 721265864,
+      "source": "stratified"
+    },
+    {
+      "id": "s92_0111",
+      "split": "supplement_M92",
+      "x_mm": -10.6019,
+      "y_mm": -2.3769,
+      "yaw_deg": -0.542,
+      "seed": 1194561096,
+      "source": "stratified"
+    }
+  ],
+  "missing": [
+    [
+      "s92_0110",
+      "stock"
+    ],
+    [
+      "s92_0110",
+      "fit"
+    ],
+    [
+      "s92_0111",
+      "stock"
+    ],
+    [
+      "s92_0111",
+      "fit"
+    ]
+  ],
+  "seal": "f7c43e52be245b25ea531527ddbb9712fcf12930eff48e17dd073c6b3e0bdef9",
+  "new_results": "/root/gpufree-data/silr-enjade/results/m9_20261227T1439Z_manual"
+}

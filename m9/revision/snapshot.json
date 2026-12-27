@@ -1,9 +1,9 @@
 {
-  "now": "2026-12-28T07:21:24+08:00",
+  "now": "2026-12-28T07:44:46+08:00",
   "issues": [],
-  "state": "active",
-  "running": "supplement/s92_0100/stock",
-  "batches": 26,
+  "state": "time_or_pause",
+  "running": null,
+  "batches": 28,
   "debt": {
     "development": {
       "unmeasured": [],
@@ -15,28 +15,23 @@
       "unmeasured": [],
       "incomplete": [],
       "pending": [
-        "supplement/s92_0100/fit",
-        "supplement/s92_0101/stock",
-        "supplement/s92_0101/fit",
-        "supplement/s92_0102/stock",
-        "supplement/s92_0102/fit",
-        "supplement/s92_0103/stock",
-        "supplement/s92_0103/fit"
+        "supplement/s92_0110/stock",
+        "supplement/s92_0110/fit",
+        "supplement/s92_0111/stock",
+        "supplement/s92_0111/fit"
       ],
-      "active": [
-        "supplement/s92_0100/stock"
-      ]
+      "active": []
     }
   },
   "deadline": "2026-12-28T08:00:00+08:00",
   "seal": "f7c43e52be245b25ea531527ddbb9712fcf12930eff48e17dd073c6b3e0bdef9",
   "capacity": {
-    "sample": 214,
-    "mean_s": 55.74,
-    "median_s": 68.13,
+    "sample": 234,
+    "mean_s": 56.8,
+    "median_s": 68.22,
     "bound_s": 198
   },
-  "verified_all_server_bytes": false,
+  "verified_all_server_bytes": true,
   "root": "/root/gpufree-data/silr-enjade/results/m9_20261227T1439Z",
   "source": {
     "measurefit9.py": "92773baf7727415388e1a140f7783dc9bdd3986413f827b514a5e75c5ef1aff6",

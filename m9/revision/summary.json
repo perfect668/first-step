@@ -199,15 +199,16 @@
     }
   },
   "supplement": {
-    "complete": 200,
-    "pairs": 100,
-    "physical_fail": 200,
+    "complete": 220,
+    "pairs": 110,
+    "physical_fail": 220,
     "first_gain": [
       "s92_0003"
     ],
     "first_loss": [],
     "first_both_pass": [
-      "s92_0009"
+      "s92_0009",
+      "s92_0109"
     ],
     "first_both_fail": [
       "s92_0000",
@@ -307,7 +308,16 @@
       "s92_0096",
       "s92_0097",
       "s92_0098",
-      "s92_0099"
+      "s92_0099",
+      "s92_0100",
+      "s92_0101",
+      "s92_0102",
+      "s92_0103",
+      "s92_0104",
+      "s92_0105",
+      "s92_0106",
+      "s92_0107",
+      "s92_0108"
     ],
     "passed_gain": [],
     "passed_loss": [],
@@ -412,64 +422,74 @@
       "s92_0096",
       "s92_0097",
       "s92_0098",
-      "s92_0099"
+      "s92_0099",
+      "s92_0100",
+      "s92_0101",
+      "s92_0102",
+      "s92_0103",
+      "s92_0104",
+      "s92_0105",
+      "s92_0106",
+      "s92_0107",
+      "s92_0108",
+      "s92_0109"
     ],
     "by_mode": {
       "stock": {
-        "n": 100,
-        "first": 1,
-        "est_first": 74,
-        "first_false_pos": 73,
-        "first_false_neg": 0,
-        "S1_safe": 1,
-        "rescan": 1,
-        "second": 0,
-        "S2_safe": 0,
-        "passed": 0,
-        "network": 8610,
-        "network_held": 129,
-        "observations": 9221,
-        "targets_checked": 500
-      },
-      "fit": {
-        "n": 100,
+        "n": 110,
         "first": 2,
-        "est_first": 68,
-        "first_false_pos": 66,
+        "est_first": 82,
+        "first_false_pos": 80,
         "first_false_neg": 0,
         "S1_safe": 1,
         "rescan": 2,
         "second": 0,
         "S2_safe": 0,
         "passed": 0,
-        "network": 7944,
+        "network": 9640,
         "network_held": 258,
-        "observations": 8565,
-        "targets_checked": 500
+        "observations": 10322,
+        "targets_checked": 550
+      },
+      "fit": {
+        "n": 110,
+        "first": 3,
+        "est_first": 77,
+        "first_false_pos": 74,
+        "first_false_neg": 0,
+        "S1_safe": 1,
+        "rescan": 3,
+        "second": 0,
+        "S2_safe": 0,
+        "passed": 0,
+        "network": 9092,
+        "network_held": 387,
+        "observations": 9784,
+        "targets_checked": 550
       }
     },
     "details": {
       "stock": {
         "stages": {
           "first": {
-            "passed": 1,
-            "reached": 100
+            "passed": 2,
+            "reached": 110
           },
           "S1_target": {
-            "passed": 1,
-            "reached": 1
+            "passed": 2,
+            "reached": 2
           },
           "S1_safe": {
             "passed": 1,
-            "reached": 1
+            "reached": 2
           },
           "rescan": {
-            "passed": 1,
-            "reached": 1
+            "passed": 2,
+            "reached": 2
           },
           "second": {
             "passed": 0,
-            "reached": 1
+            "reached": 2
           },
           "S2_target": {
             "passed": 0,
@@ -481,64 +501,65 @@
           },
           "passed": {
             "passed": 0,
-            "reached": 100
+            "reached": 110
           }
         },
         "binding": {
           "vertex": [],
           "linear_edge": [
-            "s92_0009"
+            "s92_0009",
+            "s92_0109"
           ]
         },
         "median": {
           "track_mid_mm": {
-            "n": 100,
-            "value": 6.034312761435405
+            "n": 110,
+            "value": 5.785328709281092
           },
           "track_normal_deg": {
-            "n": 100,
+            "n": 110,
             "value": 2.38066390595587
           },
           "true_shallow_mm": {
-            "n": 100,
-            "value": -3.8175653115918253
+            "n": 110,
+            "value": -3.5862937519394906
           },
           "true_max_offset_mm": {
-            "n": 100,
-            "value": 4.058438956731812
+            "n": 110,
+            "value": 3.880108357505972
           },
           "true_margin_mm": {
-            "n": 100,
-            "value": -3.972590923387309
+            "n": 110,
+            "value": -3.8175653115918253
           }
         },
         "intersection": 5,
         "blocked": 3,
         "no_candidate": 0,
-        "shallow": 95,
-        "outside": 77
+        "shallow": 104,
+        "outside": 83
       },
       "fit": {
         "stages": {
           "first": {
-            "passed": 2,
-            "reached": 100
+            "passed": 3,
+            "reached": 110
           },
           "S1_target": {
-            "passed": 2,
-            "reached": 2
+            "passed": 3,
+            "reached": 3
           },
           "S1_safe": {
             "passed": 1,
-            "reached": 2
+            "reached": 3
           },
           "rescan": {
-            "passed": 2,
-            "reached": 2
+            "passed": 3,
+            "reached": 3
           },
           "second": {
             "passed": 0,
-            "reached": 2
+            "reached": 3
           },
           "S2_target": {
             "passed": 0,
@@ -550,47 +571,48 @@
           },
           "passed": {
             "passed": 0,
-            "reached": 100
+            "reached": 110
           }
         },
         "binding": {
           "vertex": [],
           "linear_edge": [
             "s92_0003",
-            "s92_0009"
+            "s92_0009",
+            "s92_0109"
           ]
         },
         "median": {
           "track_mid_mm": {
-            "n": 100,
-            "value": 5.455269349843926
+            "n": 110,
+            "value": 5.3340269507292035
           },
           "track_normal_deg": {
-            "n": 100,
-            "value": 1.6148683210662105
+            "n": 110,
+            "value": 1.567096177471853
           },
           "true_shallow_mm": {
-            "n": 100,
-            "value": -3.4688217615855965
+            "n": 110,
+            "value": -3.38165798590029
           },
           "true_max_offset_mm": {
-            "n": 100,
-            "value": 3.5062636957920734
+            "n": 110,
+            "value": 3.3875892135571677
           },
           "true_margin_mm": {
-            "n": 100,
-            "value": -3.6107101637442947
+            "n": 110,
+            "value": -3.490594834121919
           }
         },
         "intersection": 5,
         "blocked": 3,
         "no_candidate": 0,
-        "shallow": 95,
-        "outside": 72
+        "shallow": 104,
+        "outside": 76
       }
     }
   },
-  "records": 214,
-  "file_count": 6786,
-  "file_bytes": 5015353133
+  "records": 234,
+  "file_count": 7423,
+  "file_bytes": 5649130498
 }

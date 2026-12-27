@@ -1,0 +1,638 @@
+[
+  {
+    "id": "windows",
+    "lane": "cpu",
+    "script": "windows9.py",
+    "args": [],
+    "created": 1798382931.5719054,
+    "estimate": 5,
+    "start": 1798382931.9593182,
+    "command": [
+      "/root/gpufree-data/silr-enjade/enjade/.build-env/bin/python",
+      "-u",
+      "/root/gpufree-data/silr-enjade/first-step/m9/windows9.py"
+    ],
+    "log": "/root/gpufree-data/silr-enjade/results/m9_20261227T1439Z/logs/windows.log",
+    "state": "error",
+    "pid": 1296,
+    "ticks": "5803912",
+    "end": 1798382932.960396,
+    "status": 1,
+    "wall_s": 1.001
+  },
+  {
+    "id": "windows2",
+    "lane": "cpu",
+    "script": "windows9.py",
+    "args": [],
+    "created": 1798382967.0814557,
+    "estimate": 5,
+    "start": 1798382967.9678428,
+    "command": [
+      "/root/gpufree-data/silr-enjade/enjade/.build-env/bin/python",
+      "-u",
+      "/root/gpufree-data/silr-enjade/first-step/m9/windows9.py"
+    ],
+    "log": "/root/gpufree-data/silr-enjade/results/m9_20261227T1439Z/logs/windows2.log",
+    "state": "done",
+    "pid": 1313,
+    "ticks": "5807512",
+    "end": 1798382968.9689538,
+    "status": 0,
+    "wall_s": 1.001
+  },
+  {
+    "id": "compare",
+    "lane": "sim",
+    "script": "compare9.py",
+    "args": [],
+    "created": 1798382998.2864647,
+    "estimate": 25,
+    "start": 1798382998.9762776,
+    "command": [
+      "/root/gpufree-data/silr-enjade/enjade/.build-env/bin/python",
+      "-u",
+      "/root/gpufree-data/silr-enjade/first-step/m9/compare9.py"
+    ],
+    "log": "/root/gpufree-data/silr-enjade/results/m9_20261227T1439Z/logs/compare.log",
+    "state": "done",
+    "pid": 1330,
+    "ticks": "5810613",
+    "end": 1798383053.9939368,
+    "status": 0,
+    "wall_s": 55.018
+  },
+  {
+    "id": "devcam",
+    "lane": "sim",
+    "script": "trial9.py",
+    "args": [
+      "first",
+      "CD",
+      "normal",
+      "tr00",
+      "ab01",
+      "ab02",
+      "ab05"
+    ],
+    "created": 1798383165.2346146,
+    "estimate": 25,
+    "start": 1798383166.0183651,
+    "command": [
+      "/root/gpufree-data/silr-enjade/enjade/.build-env/bin/python",
+      "-u",
+      "/root/gpufree-data/silr-enjade/first-step/m9/trial9.py",
+      "first",
+      "CD",
+      "normal",
+      "tr00",
+      "ab01",
+      "ab02",
+      "ab05"
+    ],
+    "log": "/root/gpufree-data/silr-enjade/results/m9_20261227T1439Z/logs/devcam.log",
+    "state": "error",
+    "pid": 1458,
+    "ticks": "5827317",
+    "end": 1798383296.0625825,
+    "status": 1,
+    "wall_s": 130.044
+  },
+  {
+    "id": "devpush",
+    "lane": "sim",
+    "script": "trial9.py",
+    "args": [
+      "first",
+      "A",
+      "disturb",
+      "ab02"
+    ],
+    "created": 1798383224.9798615,
+    "estimate": 25,
+    "start": 1798383296.063104,
+    "command": [
+      "/root/gpufree-data/silr-enjade/enjade/.build-env/bin/python",
+      "-u",
+      "/root/gpufree-data/silr-enjade/first-step/m9/trial9.py",
+      "first",
+      "A",
+      "disturb",
+      "ab02"
+    ],
+    "log": "/root/gpufree-data/silr-enjade/results/m9_20261227T1439Z/logs/devpush.log",
+    "state": "done",
+    "pid": 1600,
+    "ticks": "5840322",
+    "end": 1798383365.0918446,
+    "status": 0,
+    "wall_s": 69.029
+  },
+  {
+    "id": "devtruth",
+    "lane": "sim",
+    "script": "trial9.py",
+    "args": [
+      "first",
+      "A",
+      "normal",
+      "ab02"
+    ],
+    "created": 1798383226.3802025,
+    "estimate": 25,
+    "start": 1798383365.0923848,
+    "command": [
+      "/root/gpufree-data/silr-enjade/enjade/.build-env/bin/python",
+      "-u",
+      "/root/gpufree-data/silr-enjade/first-step/m9/trial9.py",
+      "first",
+      "A",
+      "normal",
+      "ab02"
+    ],
+    "log": "/root/gpufree-data/silr-enjade/results/m9_20261227T1439Z/logs/devtruth.log",
+    "state": "done",
+    "pid": 1680,
+    "ticks": "5847225",
+    "end": 1798383434.1248815,
+    "status": 0,
+    "wall_s": 69.032
+  },
+  {
+    "id": "testcamera",
+    "lane": "cpu",
+    "script": "capture9.py",
+    "args": [
+      "--workers",
+      "2",
+      "--test",
+      "dev/first/normal/tr00/C",
+      "dev/first/normal/tr00/D"
+    ],
+    "created": 1798383397.546419,
+    "estimate": 140,
+    "start": 1798383398.106635,
+    "command": [
+      "/root/gpufree-data/silr-enjade/enjade/.build-env/bin/python",
+      "-u",
+      "/root/gpufree-data/silr-enjade/first-step/m9/capture9.py",
+      "--workers",
+      "2",
+      "--test",
+      "dev/first/normal/tr00/C",
+      "dev/first/normal/tr00/D"
+    ],
+    "log": "/root/gpufree-data/silr-enjade/results/m9_20261227T1439Z/logs/testcamera.log",
+    "state": "done",
+    "pid": 1701,
+    "ticks": "5850526",
+    "end": 1798383451.1337004,
+    "status": 0,
+    "wall_s": 53.027
+  },
+  {
+    "id": "positive",
+    "lane": "sim",
+    "script": "diagnostic9.py",
+    "args": [
+      "positive"
+    ],
+    "created": 1798383262.0669382,
+    "estimate": 25,
+    "start": 1798383434.125508,
+    "command": [
+      "/root/gpufree-data/silr-enjade/enjade/.build-env/bin/python",
+      "-u",
+      "/root/gpufree-data/silr-enjade/first-step/m9/diagnostic9.py",
+      "positive"
+    ],
+    "log": "/root/gpufree-data/silr-enjade/results/m9_20261227T1439Z/logs/positive.log",
+    "state": "done",
+    "pid": 1768,
+    "ticks": "5854128",
+    "end": 1798383483.148621,
+    "status": 0,
+    "wall_s": 49.023
+  },
+  {
+    "id": "devcam2",
+    "lane": "sim",
+    "script": "trial9.py",
+    "args": [
+      "first",
+      "CD",
+      "normal",
+      "tr00",
+      "ab01",
+      "ab02",
+      "ab05"
+    ],
+    "created": 1798383350.4442306,
+    "estimate": 60,
+    "start": 1798383483.1491418,
+    "command": [
+      "/root/gpufree-data/silr-enjade/enjade/.build-env/bin/python",
+      "-u",
+      "/root/gpufree-data/silr-enjade/first-step/m9/trial9.py",
+      "first",
+      "CD",
+      "normal",
+      "tr00",
+      "ab01",
+      "ab02",
+      "ab05"
+    ],
+    "log": "/root/gpufree-data/silr-enjade/results/m9_20261227T1439Z/logs/devcam2.log",
+    "state": "done",
+    "pid": 1821,
+    "ticks": "5859031",
+    "end": 1798383839.3317068,
+    "status": 0,
+    "wall_s": 356.183
+  },
+  {
+    "id": "measuretest",
+    "lane": "cpu",
+    "script": "measure9.py",
+    "args": [
+      "dev/first/normal/tr00/C",
+      "dev/first/normal/ab01/D",
+      "dev/first/normal/ab02/A",
+      "dev/first/disturb/ab02/A",
+      "dev/first/normal/ab05/C"
+    ],
+    "created": 1798383793.5283518,
+    "estimate": 50,
+    "start": 1798383794.3050053,
+    "command": [
+      "/root/gpufree-data/silr-enjade/enjade/.build-env/bin/python",
+      "-u",
+      "/root/gpufree-data/silr-enjade/first-step/m9/measure9.py",
+      "dev/first/normal/tr00/C",
+      "dev/first/normal/ab01/D",
+      "dev/first/normal/ab02/A",
+      "dev/first/disturb/ab02/A",
+      "dev/first/normal/ab05/C"
+    ],
+    "log": "/root/gpufree-data/silr-enjade/results/m9_20261227T1439Z/logs/measuretest.log",
+    "state": "done",
+    "pid": 2043,
+    "ticks": "5890146",
+    "end": 1798383800.3093922,
+    "status": 0,
+    "wall_s": 6.004
+  },
+  {
+    "id": "hidden",
+    "lane": "sim",
+    "script": "hidden9.py",
+    "args": [
+      "positive"
+    ],
+    "created": 1798383489.9596267,
+    "estimate": 25,
+    "start": 1798383839.3323581,
+    "command": [
+      "/root/gpufree-data/silr-enjade/enjade/.build-env/bin/python",
+      "-u",
+      "/root/gpufree-data/silr-enjade/first-step/m9/hidden9.py",
+      "positive"
+    ],
+    "log": "/root/gpufree-data/silr-enjade/results/m9_20261227T1439Z/logs/hidden.log",
+    "state": "error",
+    "pid": 2093,
+    "ticks": "5894649",
+    "end": 1798383849.3384826,
+    "status": 1,
+    "wall_s": 10.006
+  },
+  {
+    "id": "devideal",
+    "lane": "sim",
+    "script": "trial9.py",
+    "args": [
+      "first",
+      "B",
+      "normal",
+      "ab02"
+    ],
+    "created": 1798383505.8534515,
+    "estimate": 363,
+    "start": 1798383849.3391159,
+    "command": [
+      "/root/gpufree-data/silr-enjade/enjade/.build-env/bin/python",
+      "-u",
+      "/root/gpufree-data/silr-enjade/first-step/m9/trial9.py",
+      "first",
+      "B",
+      "normal",
+      "ab02"
+    ],
+    "log": "/root/gpufree-data/silr-enjade/results/m9_20261227T1439Z/logs/devideal.log",
+    "state": "done",
+    "pid": 2120,
+    "ticks": "5895650",
+    "end": 1798384142.5170445,
+    "status": 0,
+    "wall_s": 293.178
+  },
+  {
+    "id": "preview",
+    "lane": "cpu",
+    "script": "film9.py",
+    "args": [
+      "dev/first/normal/ab02/A",
+      "--preview",
+      "1440",
+      "1815",
+      "2300",
+      "4965",
+      "5420",
+      "7860"
+    ],
+    "created": 1798383944.2954907,
+    "estimate": 30,
+    "start": 1798383944.3950744,
+    "command": [
+      "/root/gpufree-data/silr-enjade/enjade/.build-env/bin/python",
+      "-u",
+      "/root/gpufree-data/silr-enjade/first-step/m9/film9.py",
+      "dev/first/normal/ab02/A",
+      "--preview",
+      "1440",
+      "1815",
+      "2300",
+      "4965",
+      "5420",
+      "7860"
+    ],
+    "log": "/root/gpufree-data/silr-enjade/results/m9_20261227T1439Z/logs/preview.log",
+    "state": "done",
+    "pid": 2173,
+    "ticks": "5905155",
+    "end": 1798383953.401011,
+    "status": 0,
+    "wall_s": 9.006
+  },
+  {
+    "id": "render_measure",
+    "lane": "cpu",
+    "script": "post9.py",
+    "args": [],
+    "created": 1798384007.7901468,
+    "estimate": 540,
+    "start": 1798384008.4330745,
+    "command": [
+      "/root/gpufree-data/silr-enjade/enjade/.build-env/bin/python",
+      "-u",
+      "/root/gpufree-data/silr-enjade/first-step/m9/post9.py"
+    ],
+    "log": "/root/gpufree-data/silr-enjade/results/m9_20261227T1439Z/logs/render_measure.log",
+    "state": "done",
+    "pid": 2221,
+    "ticks": "5911559",
+    "end": 1798400464.9306428,
+    "status": 0,
+    "wall_s": 16456.498
+  },
+  {
+    "id": "hidden2",
+    "lane": "sim",
+    "script": "hidden9.py",
+    "args": [
+      "positive"
+    ],
+    "created": 1798383861.4913034,
+    "estimate": 60,
+    "start": 1798384142.5177107,
+    "command": [
+      "/root/gpufree-data/silr-enjade/enjade/.build-env/bin/python",
+      "-u",
+      "/root/gpufree-data/silr-enjade/first-step/m9/hidden9.py",
+      "positive"
+    ],
+    "log": "/root/gpufree-data/silr-enjade/results/m9_20261227T1439Z/logs/hidden2.log",
+    "state": "done",
+    "pid": 2296,
+    "ticks": "5924967",
+    "end": 1798384174.5389178,
+    "status": 0,
+    "wall_s": 32.021
+  },
+  {
+    "id": "run_formal",
+    "lane": "sim",
+    "script": "formal9.py",
+    "args": [],
+    "created": 1798383840.4443238,
+    "estimate": 350,
+    "start": 1798384174.5396771,
+    "command": [
+      "/root/gpufree-data/silr-enjade/enjade/.build-env/bin/python",
+      "-u",
+      "/root/gpufree-data/silr-enjade/first-step/m9/formal9.py"
+    ],
+    "log": "/root/gpufree-data/silr-enjade/results/m9_20261227T1439Z/logs/run_formal.log",
+    "state": "done",
+    "pid": 2346,
+    "ticks": "5928170",
+    "end": 1798400317.8331618,
+    "status": 0,
+    "wall_s": 16143.293
+  },
+  {
+    "id": "verify_delivery",
+    "lane": "cpu",
+    "script": "publish9.py",
+    "args": [],
+    "created": 1798386514.2045205,
+    "estimate": 440,
+    "start": 1798400464.9314222,
+    "command": [
+      "/root/gpufree-data/silr-enjade/enjade/.build-env/bin/python",
+      "-u",
+      "/root/gpufree-data/silr-enjade/first-step/m9/publish9.py"
+    ],
+    "log": "/root/gpufree-data/silr-enjade/results/m9_20261227T1439Z/logs/verify_delivery.log",
+    "state": "done",
+    "pid": 19746,
+    "ticks": "7557209",
+    "end": 1798400501.9533002,
+    "status": 0,
+    "wall_s": 37.022
+  },
+  {
+    "id": "branches_pilot",
+    "lane": "sim",
+    "script": "branch9.py",
+    "args": [
+      "pilot"
+    ],
+    "created": 1798400827.8098886,
+    "estimate": 288,
+    "start": 1798400828.1123588,
+    "command": [
+      "/root/gpufree-data/silr-enjade/enjade/.build-env/bin/python",
+      "-u",
+      "/root/gpufree-data/silr-enjade/first-step/m9/branch9.py",
+      "pilot"
+    ],
+    "log": "/root/gpufree-data/silr-enjade/results/m9_20261227T1439Z/logs/branches_pilot.log",
+    "state": "done",
+    "pid": 19851,
+    "ticks": "7593527",
+    "end": 1798401038.2273905,
+    "status": 0,
+    "wall_s": 210.115
+  },
+  {
+    "id": "branches_all",
+    "lane": "sim",
+    "script": "branch9.py",
+    "args": [
+      "rest"
+    ],
+    "created": 1798401052.2889733,
+    "estimate": 660,
+    "start": 1798401053.2356734,
+    "command": [
+      "/root/gpufree-data/silr-enjade/enjade/.build-env/bin/python",
+      "-u",
+      "/root/gpufree-data/silr-enjade/first-step/m9/branch9.py",
+      "rest"
+    ],
+    "log": "/root/gpufree-data/silr-enjade/results/m9_20261227T1439Z/logs/branches_all.log",
+    "state": "done",
+    "pid": 20212,
+    "ticks": "7616039",
+    "end": 1798401729.6286693,
+    "status": 0,
+    "wall_s": 676.393
+  },
+  {
+    "id": "variant_dev",
+    "lane": "sim",
+    "script": "variant9.py",
+    "args": [
+      "development"
+    ],
+    "created": 1798401737.7892807,
+    "estimate": 500,
+    "start": 1798401738.6344547,
+    "command": [
+      "/root/gpufree-data/silr-enjade/enjade/.build-env/bin/python",
+      "-u",
+      "/root/gpufree-data/silr-enjade/first-step/m9/variant9.py",
+      "development"
+    ],
+    "log": "/root/gpufree-data/silr-enjade/results/m9_20261227T1439Z/logs/variant_dev.log",
+    "state": "done",
+    "pid": 21130,
+    "ticks": "7684579",
+    "end": 1798402151.900659,
+    "status": 0,
+    "wall_s": 413.266
+  },
+  {
+    "id": "film_ab01",
+    "lane": "cpu",
+    "script": "triptych9.py",
+    "args": [
+      "ab01",
+      "--workers",
+      "4"
+    ],
+    "created": 1798401946.8120139,
+    "estimate": 415,
+    "start": 1798401947.7613752,
+    "command": [
+      "/root/gpufree-data/silr-enjade/enjade/.build-env/bin/python",
+      "-u",
+      "/root/gpufree-data/silr-enjade/first-step/m9/triptych9.py",
+      "ab01",
+      "--workers",
+      "4"
+    ],
+    "log": "/root/gpufree-data/silr-enjade/results/m9_20261227T1439Z/logs/film_ab01.log",
+    "state": "done",
+    "pid": 21457,
+    "ticks": "7705492",
+    "end": 1798402007.8025775,
+    "status": 0,
+    "wall_s": 60.041
+  },
+  {
+    "id": "variant_supp",
+    "lane": "sim",
+    "script": "variant9.py",
+    "args": [
+      "supplement"
+    ],
+    "created": 1798402088.4692767,
+    "estimate": 270,
+    "start": 1798402151.9016087,
+    "command": [
+      "/root/gpufree-data/silr-enjade/enjade/.build-env/bin/python",
+      "-u",
+      "/root/gpufree-data/silr-enjade/first-step/m9/variant9.py",
+      "supplement"
+    ],
+    "log": "/root/gpufree-data/silr-enjade/results/m9_20261227T1439Z/logs/variant_supp.log",
+    "state": "done",
+    "pid": 21882,
+    "ticks": "7725906",
+    "end": 1798415087.8057477,
+    "status": 0,
+    "wall_s": 12935.904
+  },
+  {
+    "id": "preview_s92",
+    "lane": "cpu",
+    "script": "pairfilm9.py",
+    "args": [
+      "--preview"
+    ],
+    "created": 1798402800.7955558,
+    "estimate": 120,
+    "start": 1798402801.3357108,
+    "command": [
+      "/root/gpufree-data/silr-enjade/enjade/.build-env/bin/python",
+      "-u",
+      "/root/gpufree-data/silr-enjade/first-step/m9/pairfilm9.py",
+      "--preview"
+    ],
+    "log": "/root/gpufree-data/silr-enjade/results/m9_20261227T1439Z/logs/preview_s92.log",
+    "state": "done",
+    "pid": 22492,
+    "ticks": "7790849",
+    "end": 1798402837.3622277,
+    "status": 0,
+    "wall_s": 36.027
+  },
+  {
+    "id": "film_s92",
+    "lane": "cpu",
+    "script": "pairfilm9.py",
+    "args": [
+      "--workers",
+      "4"
+    ],
+    "created": 1798402864.0808008,
+    "estimate": 2600,
+    "start": 1798402864.3808553,
+    "command": [
+      "/root/gpufree-data/silr-enjade/enjade/.build-env/bin/python",
+      "-u",
+      "/root/gpufree-data/silr-enjade/first-step/m9/pairfilm9.py",
+      "--workers",
+      "4"
+    ],
+    "log": "/root/gpufree-data/silr-enjade/results/m9_20261227T1439Z/logs/film_s92.log",
+    "state": "done",
+    "pid": 22654,
+    "ticks": "7797154",
+    "end": 1798403207.676469,
+    "status": 0,
+    "wall_s": 343.296
+  }
+]
