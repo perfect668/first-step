@@ -54,3 +54,9 @@ cd /root/gpufree-data/silr-enjade && bash first-step/m9/continue9.sh --next-batc
 视频用 `pairfilm9.py` 在 CPU 上读取存档补渲染，两处临近闭合的 96 个物理步按 5 倍慢放，两个闭合时刻和结束画面各额外停留 3 秒，其他时段按 24 Hz 原速播放。原版到第 2695 步停止，画面保留在原位并注明定格。视觉控制输入来自当时正在执行的世界。画面上的几何标记只用于事后复核。
 
 在仓库根目录运行 `python -B m9/sunrise9.py --check` 和 `python -B m9/morning9.py --check` 可核对文字晨报、逐对夹口表、结构化统计和离线网页。`python -B m9/auditnight9.py` 另核对两部开发与补充视频的帧数、源文件指纹、所用顶视画面和闭合几何。
+
+## 时间与日志复核
+
+`handoff9.py` 只读取已完成的归档、队列和进程，生成新目录的晨报及日志包。预览模式不会改动运行中的进度。最终模式要求队列已有退出记录、没有活动子进程或遗留推理套接字，并且新版实验的全部轨迹原件已逐文件复核。终止本次队列由 `queue9.py` 单独负责。
+
+最终归档中的 `night/supervisor_progress.json` 是原始进度。根目录的 `progress.json` 在原始字段之外附上 08:00 后的手工接续命令。`post.resume` 只供本次时间窗内排障，已结束的队列不能用它再次启动。`night/next.json` 给出按原种子生成的下批记录与缺项。`night/log_index.csv` 列出每份日志的 SHA-256。`python -B m9/nightcheck9.py` 校验控制进程记录、独立超时测试、队列时间、同通道无重叠、逐个闭环的实际执行时钟和归档日志。

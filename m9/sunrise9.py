@@ -114,7 +114,7 @@ def formal(base):
     info={}
     for c,t in TESTS:
         part=[x for x in a if x['test']==c]
-        keys={x['key'] for x in part}
+        keys=sorted({x['key'] for x in part})
         assert len(part)==80 and len(keys)==20
         by={(x['key'],x['group']):x for x in part}
         for k in keys:
@@ -289,7 +289,7 @@ def build(base):
             'diagnosis/funnel.json','revision/SHA256SUMS','revision/summary.json','revision/pairs.csv',
             'revision/episodes.csv','revision/snapshot.json','diagnosis/media/s92_0003.json')})
     return {'closure_pairs.csv':rows(items),
-            'closure_summary.json':json.dumps(analysis,ensure_ascii=False,allow_nan=False,indent=2)+'\n',
+            'closure_summary.json':json.dumps(analysis,ensure_ascii=False,allow_nan=False,sort_keys=True,indent=2)+'\n',
             'morning_report.md':report(base,s,v,stages,main,b,result,events,items)}
 
 def run(root,check):

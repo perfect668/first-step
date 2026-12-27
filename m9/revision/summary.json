@@ -199,9 +199,9 @@
     }
   },
   "supplement": {
-    "complete": 20,
-    "pairs": 10,
-    "physical_fail": 20,
+    "complete": 27,
+    "pairs": 13,
+    "physical_fail": 27,
     "first_gain": [
       "s92_0003"
     ],
@@ -217,7 +217,10 @@
       "s92_0005",
       "s92_0006",
       "s92_0007",
-      "s92_0008"
+      "s92_0008",
+      "s92_0010",
+      "s92_0011",
+      "s92_0012"
     ],
     "passed_gain": [],
     "passed_loss": [],
@@ -232,27 +235,30 @@
       "s92_0006",
       "s92_0007",
       "s92_0008",
-      "s92_0009"
+      "s92_0009",
+      "s92_0010",
+      "s92_0011",
+      "s92_0012"
     ],
     "by_mode": {
       "stock": {
-        "n": 10,
+        "n": 14,
         "first": 1,
-        "est_first": 7,
-        "first_false_pos": 6,
+        "est_first": 9,
+        "first_false_pos": 8,
         "first_false_neg": 0,
         "S1_safe": 1,
         "rescan": 1,
         "second": 0,
         "S2_safe": 0,
         "passed": 0,
-        "network": 920,
+        "network": 1154,
         "network_held": 129,
-        "observations": 991,
-        "targets_checked": 50
+        "observations": 1249,
+        "targets_checked": 70
       },
       "fit": {
-        "n": 10,
+        "n": 13,
         "first": 2,
         "est_first": 6,
         "first_false_pos": 4,
@@ -264,8 +270,8 @@
         "passed": 0,
         "network": 811,
         "network_held": 258,
-        "observations": 892,
-        "targets_checked": 50
+        "observations": 910,
+        "targets_checked": 65
       }
     },
     "details": {
@@ -273,7 +279,7 @@
         "stages": {
           "first": {
             "passed": 1,
-            "reached": 10
+            "reached": 14
           },
           "S1_target": {
             "passed": 1,
@@ -301,7 +307,7 @@
           },
           "passed": {
             "passed": 0,
-            "reached": 10
+            "reached": 14
           }
         },
         "binding": {
@@ -312,37 +318,37 @@
         },
         "median": {
           "track_mid_mm": {
-            "n": 10,
-            "value": 4.054093020996962
+            "n": 14,
+            "value": 4.877420516642587
           },
           "track_normal_deg": {
-            "n": 10,
-            "value": 3.191739072067942
+            "n": 14,
+            "value": 2.388154742722426
           },
           "true_shallow_mm": {
-            "n": 10,
-            "value": -2.9784669792904914
+            "n": 14,
+            "value": -3.1527611158041617
           },
           "true_max_offset_mm": {
-            "n": 10,
-            "value": 2.189244935328482
+            "n": 14,
+            "value": 2.8476787591988595
           },
           "true_margin_mm": {
-            "n": 10,
-            "value": -2.9784669792904914
+            "n": 14,
+            "value": -3.1527611158041617
           }
         },
-        "intersection": 2,
-        "blocked": 1,
+        "intersection": 3,
+        "blocked": 2,
         "no_candidate": 0,
-        "shallow": 8,
-        "outside": 7
+        "shallow": 11,
+        "outside": 11
       },
       "fit": {
         "stages": {
           "first": {
             "passed": 2,
-            "reached": 10
+            "reached": 13
           },
           "S1_target": {
             "passed": 2,
@@ -370,7 +376,7 @@
           },
           "passed": {
             "passed": 0,
-            "reached": 10
+            "reached": 13
           }
         },
         "binding": {
@@ -382,35 +388,35 @@
         },
         "median": {
           "track_mid_mm": {
-            "n": 10,
-            "value": 3.9615090782895264
+            "n": 13,
+            "value": 4.4153899014398
           },
           "track_normal_deg": {
-            "n": 10,
-            "value": 1.8996438879558004
+            "n": 13,
+            "value": 1.4550723338792548
           },
           "true_shallow_mm": {
-            "n": 10,
-            "value": -2.619292869060664
+            "n": 13,
+            "value": -2.7737524033552385
           },
           "true_max_offset_mm": {
-            "n": 10,
-            "value": 2.0500675342641976
+            "n": 13,
+            "value": 2.083553484772898
           },
           "true_margin_mm": {
-            "n": 10,
-            "value": -2.619292869060664
+            "n": 13,
+            "value": -2.7737524033552385
           }
         },
-        "intersection": 2,
-        "blocked": 1,
+        "intersection": 3,
+        "blocked": 2,
         "no_candidate": 0,
-        "shallow": 8,
-        "outside": 6
+        "shallow": 10,
+        "outside": 9
       }
     }
   },
-  "records": 34,
-  "file_count": 1077,
-  "file_bytes": 963217148
+  "records": 41,
+  "file_count": 1296,
+  "file_bytes": 1069445900
 }

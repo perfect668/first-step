@@ -9,5 +9,9 @@
 evidence/** -text
 diagnosis/** -text
 revision/** -text
+night/** -text
+closure_pairs.csv -text
+progress.json -text
+handoff_receipt.json -text
 *.npz binary
 *.mp4 binary
