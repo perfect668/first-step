@@ -44,6 +44,9 @@ def media(dest):
     for d in (Z/'samples').rglob('*'):
         if d.is_file():copy(d,dest/'samples'/d.relative_to(Z/'samples'))
     assert (dest/'samples/receipt.json').is_file()
+    if (Z/'contact/contact.json').is_file():
+        for name in ('contact.json','contact.csv','section.jpg'):
+            copy(Z/'contact'/name,dest/'contact'/name)
     return sorted(f.name for f in out.glob('*.mp4'))
 
 def pack(dest,filename):

@@ -141,6 +141,42 @@ def inspect(s,a,eps,observed,cmd,grips):
          n(r['S2_pct']),{'0':'否','1':'是','':'—'}[r['S2_safe']]] for r in affected))
     s.add('检查按物理步去重。提前松手需同时满足 x > 690 mm 与覆盖率 ≥ 98.7%。真值首次只在实际存在的观测窗口中回查，提前松手后不假设未来。松手步记录开始张开的命令时刻，下一物理步起解除约束。最终 S2 覆盖线为 90%。')
 
+def rulebook(s,eps,states,contacts):
+    s.add('### 独立验收项')
+    bad=sorted({e['key'] for e in eps if e['S0_stable']=='0'})
+    s.add('自然落被结束时未通过落稳检查的初态编号为 '+ids(bad)+'。同一初态的四组共用相同的初始几何和速度。该检查只影响评分，控制器不知道结果。')
+    rows=[];cnt=[]
+    for g in GROUPS:
+        sel=[r for r in eps if r['group']==g]
+        if not sel:continue
+        un=[]
+        for key in ['S0','S1','S2']:
+            st=[r for r in states if r['group']==g and r['state']==key]
+            count=sum(r['stable']=='0' for r in st)
+            un.append(rate(count,len(st)))
+            if st:cnt.append([arm(g),key,len(st),count,*[sum(z in v['over_limit'].split() for v in st) for z in
+                ('rms_mm_s','rms_extent_mm','max_extent_mm')],summarize([r['max_extent_mm'] for r in st])])
+        rows.append([arm(g),*un,sum(int(r['hit_pairs'])>0 for r in sel),sum(int(r['penetration'])>0 for r in sel),
+            sum(any(int(r[k+'_face'] or 0)>0 for k in ('S0','S1','S2')) for r in sel),
+            sum(any(float(r[k+'_'+z+'_pct'] or 0)>10 for k in ('S1','S2') for z in
+                      ('other_calf','right_thigh','left_thigh','trunk')) for r in sel),
+            sum(r['S1_safe']==r['S2_safe']=='1' and r['passed']=='0' for r in sel)])
+    s.table(['组别','S0 未稳','S1 未稳','S2 未稳','相交','穿透','头面','误露超限','两终态合格但整轮失败'],rows)
+    s.table(['组别','状态','到达','未稳','速度超限','位移范围均方根超限','单点范围超限','最大范围 mm'],cnt)
+    s.add('各项可以同时发生，不能相加。每个状态取最后 61 个时刻，覆盖 0.5 秒。速度均方根 ≤ 10 mm/s、各点位移范围的均方根 ≤ 1.5 mm、单点最大范围 ≤ 7.5 mm，三项同时满足才算落稳。最后一列为中位数 / P95。')
+    by={}
+    for row in contacts:
+        for phase,n0 in json.loads(row['phase_counts']).items():
+            k=row['group'],row['parts'],phase
+            cases,num=by.setdefault(k,(set(),0))
+            cases.add(row['key'])
+            by[k]=cases,num+n0
+    if by:
+        s.table(['组别','相交部件','发生阶段','回合数','部件对累计物理步','编号'],
+           ([arm(g),parts,phase,len(cases),num,ids(sorted(cases))]
+           for (g,parts,phase),(cases,num) in sorted(by.items())))
+    s.add('[逐状态窗口](evidence/stability.csv) · [相交部件及阶段](evidence/intersections.csv) · [逐回合限位、跟踪与穿透](evidence/audit.csv)。相交表按部件对计数，同一物理步可能涉及多个部件。')
+
 def times(s,a,eps):
     b=a['groups']
     s.add('### 墙钟耗时')
@@ -190,6 +226,8 @@ def generate(folder,output,partial=False):
     stats,pairs=summary(folder,partial)
     assert stats==json.loads((folder/'summary.json').read_text(encoding='utf-8'))
     eps,observed,cmd,grips,cameras=(readrows(folder/f) for f in ['episodes.csv','observations.csv.gz','actions.csv.gz','grips.csv','capture.csv'])
+    states=readrows(folder/'stability.csv')
+    contacts=readrows(folder/'intersections.csv')
     s=Text()
     s.add('# M9　四组对照复算表'+('（阶段性记录）' if partial else ''))
     s.add('甲为真值加网络，乙为真值加网络与 MPPI。丙为单帧顶视 RGB 加网络，丁为单帧顶视 RGB 加网络与 MPPI。正常条件与受扰条件分别汇总。全部从空爪自然落被开始。')
@@ -201,6 +239,7 @@ def generate(folder,output,partial=False):
         s.add('## '+TEST[t])
         paired(s,stats[t],e,pairs,t)
         inspect(s,stats[t],e,sub(observed),sub(cmd),sub(grips))
+        rulebook(s,e,sub(states),sub(contacts))
         times(s,stats[t],e)
     if 'impact' in stats:disturbance(s,folder,stats)
     total=sum(int(x['n']) for x in cameras)

@@ -142,6 +142,8 @@ def release(output,partial=False,skip_media=False):
          bytes=path.stat().st_size,sha256=sha(path)) for k,path in FILES.items()},stored_rgbd_blocks=len(allsets),
          libraries={str(p):sha(p) for p in [Z/'lib/separate9.so',*[Path(os.environ['M5_LIB'])/n for n in ('depth.so','intersect.so','vertical.so')]]},
          server_files_sha=sha(output/'server_files.csv.gz'),receipt='per-file SHA-256, relative to root'))
+    from gates9 import gates
+    gates(output,True)
     from timeline9 import timeline
     timeline(output,episodes)
     stats,pairs=summary(output,partial)

@@ -343,6 +343,8 @@ def verify(folder,partial,server):
     timeline=records(folder/'timeline.csv.gz')
     assert set(timeline)==set(episodes)
     bank={}
+    from gates9 import gates
+    gates(folder)
     received=[]
     err=totalcmd=totalimg=totalframes=0
     if not partial:assert set(cameras)==set(episodes) and len(episodes)==160
@@ -404,6 +406,14 @@ def verify(folder,partial,server):
         for r in impacts:
             x,y=[t+'/'+r['key']+'/'+r['group'] for t in TESTS]
             review_push(episodes[x][0],episodes[y][0],bank[x],bank[y],r,z,cfg['parameters']['perturb'],actions[x],actions[y])
+    if (folder/'contact/contact.json').is_file():
+        from contact9 import validate
+        proof=validate(folder/'contact')
+        rel=proof['case']
+        assert rel=='normal/m9_10/B' and proof['receipt']==episodes[rel][0]['receipt']
+        for k,n in [('source','intersections.npz'),('q','q120.zst'),('motion','motion.npz')]:
+            assert proof[k]==files[rel+'/'+n]['sha256']
+        assert [s['record']['tick'] for s in proof['samples']]==[*range(5382,5391),5951,5952]
     samples=folder/'samples'
     if (samples/'receipt.json').is_file():
         source='normal/m9_00/C'
