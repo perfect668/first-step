@@ -199,9 +199,9 @@
     }
   },
   "supplement": {
-    "complete": 160,
-    "pairs": 80,
-    "physical_fail": 160,
+    "complete": 200,
+    "pairs": 100,
+    "physical_fail": 200,
     "first_gain": [
       "s92_0003"
     ],
@@ -287,7 +287,27 @@
       "s92_0076",
       "s92_0077",
       "s92_0078",
-      "s92_0079"
+      "s92_0079",
+      "s92_0080",
+      "s92_0081",
+      "s92_0082",
+      "s92_0083",
+      "s92_0084",
+      "s92_0085",
+      "s92_0086",
+      "s92_0087",
+      "s92_0088",
+      "s92_0089",
+      "s92_0090",
+      "s92_0091",
+      "s92_0092",
+      "s92_0093",
+      "s92_0094",
+      "s92_0095",
+      "s92_0096",
+      "s92_0097",
+      "s92_0098",
+      "s92_0099"
     ],
     "passed_gain": [],
     "passed_loss": [],
@@ -372,40 +392,60 @@
       "s92_0076",
       "s92_0077",
       "s92_0078",
-      "s92_0079"
+      "s92_0079",
+      "s92_0080",
+      "s92_0081",
+      "s92_0082",
+      "s92_0083",
+      "s92_0084",
+      "s92_0085",
+      "s92_0086",
+      "s92_0087",
+      "s92_0088",
+      "s92_0089",
+      "s92_0090",
+      "s92_0091",
+      "s92_0092",
+      "s92_0093",
+      "s92_0094",
+      "s92_0095",
+      "s92_0096",
+      "s92_0097",
+      "s92_0098",
+      "s92_0099"
     ],
     "by_mode": {
       "stock": {
-        "n": 80,
+        "n": 100,
         "first": 1,
-        "est_first": 59,
-        "first_false_pos": 58,
+        "est_first": 74,
+        "first_false_pos": 73,
         "first_false_neg": 0,
         "S1_safe": 1,
         "rescan": 1,
         "second": 0,
         "S2_safe": 0,
         "passed": 0,
-        "network": 6895,
+        "network": 8610,
         "network_held": 129,
-        "observations": 7386,
-        "targets_checked": 400
+        "observations": 9221,
+        "targets_checked": 500
       },
       "fit": {
-        "n": 80,
+        "n": 100,
         "first": 2,
-        "est_first": 56,
-        "first_false_pos": 54,
+        "est_first": 68,
+        "first_false_pos": 66,
         "first_false_neg": 0,
         "S1_safe": 1,
         "rescan": 2,
         "second": 0,
         "S2_safe": 0,
         "passed": 0,
-        "network": 6568,
+        "network": 7944,
         "network_held": 258,
-        "observations": 7069,
-        "targets_checked": 400
+        "observations": 8565,
+        "targets_checked": 500
       }
     },
     "details": {
@@ -413,7 +453,7 @@
         "stages": {
           "first": {
             "passed": 1,
-            "reached": 80
+            "reached": 100
           },
           "S1_target": {
             "passed": 1,
@@ -441,7 +481,7 @@
           },
           "passed": {
             "passed": 0,
-            "reached": 80
+            "reached": 100
           }
         },
         "binding": {
@@ -452,37 +492,37 @@
         },
         "median": {
           "track_mid_mm": {
-            "n": 80,
-            "value": 5.868463022067946
+            "n": 100,
+            "value": 6.034312761435405
           },
           "track_normal_deg": {
-            "n": 80,
-            "value": 2.511297218916969
+            "n": 100,
+            "value": 2.38066390595587
           },
           "true_shallow_mm": {
-            "n": 80,
-            "value": -3.7077716633196363
+            "n": 100,
+            "value": -3.8175653115918253
           },
           "true_max_offset_mm": {
-            "n": 80,
-            "value": 3.880108357505972
+            "n": 100,
+            "value": 4.058438956731812
           },
           "true_margin_mm": {
-            "n": 80,
-            "value": -3.9278086114782607
+            "n": 100,
+            "value": -3.972590923387309
           }
         },
         "intersection": 5,
         "blocked": 3,
         "no_candidate": 0,
-        "shallow": 75,
-        "outside": 62
+        "shallow": 95,
+        "outside": 77
       },
       "fit": {
         "stages": {
           "first": {
             "passed": 2,
-            "reached": 80
+            "reached": 100
           },
           "S1_target": {
             "passed": 2,
@@ -510,7 +550,7 @@
           },
           "passed": {
             "passed": 0,
-            "reached": 80
+            "reached": 100
           }
         },
         "binding": {
@@ -522,35 +562,35 @@
         },
         "median": {
           "track_mid_mm": {
-            "n": 80,
-            "value": 5.312207883032811
+            "n": 100,
+            "value": 5.455269349843926
           },
           "track_normal_deg": {
-            "n": 80,
-            "value": 1.646326753440115
+            "n": 100,
+            "value": 1.6148683210662105
           },
           "true_shallow_mm": {
-            "n": 80,
-            "value": -3.38165798590029
+            "n": 100,
+            "value": -3.4688217615855965
           },
           "true_max_offset_mm": {
-            "n": 80,
-            "value": 3.298151862395211
+            "n": 100,
+            "value": 3.5062636957920734
           },
           "true_margin_mm": {
-            "n": 80,
-            "value": -3.47599859820928
+            "n": 100,
+            "value": -3.6107101637442947
           }
         },
         "intersection": 5,
         "blocked": 3,
         "no_candidate": 0,
-        "shallow": 75,
-        "outside": 57
+        "shallow": 95,
+        "outside": 72
       }
     }
   },
-  "records": 174,
-  "file_count": 5519,
-  "file_bytes": 4143582959
+  "records": 214,
+  "file_count": 6786,
+  "file_bytes": 5015353133
 }
