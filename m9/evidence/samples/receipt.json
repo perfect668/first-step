@@ -1,0 +1,140 @@
+[
+  {
+    "tick": 1815,
+    "source": "df9c1541b4387a309ce4bea9149644747c67c51d3bd3ca789a563e337c871fb2",
+    "block": "4767c276180e7ba791556ec148d9a7da024e30689fe6f818930a7b0bb4cd77d6",
+    "local_index": 75,
+    "visuals": [
+      "kinect_top_rgb"
+    ],
+    "diagnostic_only": [
+      "orbbec_head_rgb",
+      "kinect_top_depth",
+      "orbbec_head_depth"
+    ],
+    "streams": {
+      "kinect_top_rgb": {
+        "shape": [
+          1080,
+          1920,
+          3
+        ],
+        "pixel_hash": "f5cce4b4e19a47212893a132d673956b0ffc1e5d054e5e6cba6492e20de36ee0",
+        "file_hash": "70540fb44b4c62e9e3ba76f80a5435b786dce527f4c4720648c49893151198fd",
+        "archive_mae": 1.045078125
+      },
+      "kinect_top_depth": {
+        "shape": [
+          424,
+          512
+        ],
+        "pixel_hash": "b105f70809a8998b87f96e31eb47a3c1059bc11398c11920070c31ac05900b0d",
+        "file_hash": "3cce6fcfbfcf6240599015140fc22a111dc9252f29b9f6c5de5ec36be613d18a",
+        "lossless": true,
+        "unit": "mm",
+        "invalid": 0
+      },
+      "orbbec_head_rgb": {
+        "shape": [
+          720,
+          1280,
+          3
+        ],
+        "pixel_hash": "20e0e0d17848dc6f2c54e0905b5571b9ca23b4fb4a670cd1ee2c870dcd1f389a",
+        "file_hash": "4a9d776baff48110c4872f0fed98374214a7884803e2d5e387b604dc5a59335b",
+        "archive_mae": 1.4842661313657408
+      },
+      "orbbec_head_depth": {
+        "shape": [
+          800,
+          1280
+        ],
+        "pixel_hash": "46eab80a27c5bc5dc904a8cda1444d015075ee126efe74f568c18bc1f59ca88c",
+        "file_hash": "fa2792529e837995504beca2126cdd6052550ef143de618357f41adb5e332495",
+        "lossless": true,
+        "unit": "mm",
+        "invalid": 0
+      },
+      "input392": {
+        "shape": [
+          392,
+          392,
+          3
+        ],
+        "pixel_hash": "7f41cd0efb51c6fec765b9a530b7af46b077c9a8bcc89e4544c26b8e78865978",
+        "file_hash": "47a0a497d2420e338e078877049c7a5dd86be8a943416e9ee66048ae22e9e0ba"
+      }
+    },
+    "geometry": "2d1bbf16b469a40832d3383101fd2454f623b8c4a233575772eeb7f384c9a6af",
+    "board": "3f06d94b6dea48df2b4cff9aae62282c4a7e1bf621ae1f9585d2115ce4f4209b"
+  },
+  {
+    "tick": 2510,
+    "source": "df9c1541b4387a309ce4bea9149644747c67c51d3bd3ca789a563e337c871fb2",
+    "block": "d57c7bdb9db5e119f0bfb51138ed26ee7a9ae9e3e155d3576261b7b608cadbfa",
+    "local_index": 22,
+    "visuals": [
+      "kinect_top_rgb"
+    ],
+    "diagnostic_only": [
+      "orbbec_head_rgb",
+      "kinect_top_depth",
+      "orbbec_head_depth"
+    ],
+    "streams": {
+      "kinect_top_rgb": {
+        "shape": [
+          1080,
+          1920,
+          3
+        ],
+        "pixel_hash": "c5b7fa5de9d849b847fc883648d360057d5cc604f78f97fea51dfa281b200cdc",
+        "file_hash": "d7f299d473f89235726ba27bbeccb9fe6ab938f368a209e4803bcf63e168bcbf",
+        "archive_mae": 1.100737204218107
+      },
+      "kinect_top_depth": {
+        "shape": [
+          424,
+          512
+        ],
+        "pixel_hash": "bf612b03ab291f912d971e69cc59ad2337e9f7695d85de9ef6064d3703906325",
+        "file_hash": "a2197537e0416512b6e570a29f6a54d047ece0f539cdd31178b74e7b5b8d6dd4",
+        "lossless": true,
+        "unit": "mm",
+        "invalid": 0
+      },
+      "orbbec_head_rgb": {
+        "shape": [
+          720,
+          1280,
+          3
+        ],
+        "pixel_hash": "d373b2a1b0b020e16e2a42729b17cb47ba070b173f0ba199e353551ec11fd947",
+        "file_hash": "239220809ddc0a017ad71f1c9ecceae39d6fb30e99c0c03687ed017e88a512a6",
+        "archive_mae": 1.736437717013889
+      },
+      "orbbec_head_depth": {
+        "shape": [
+          800,
+          1280
+        ],
+        "pixel_hash": "bb9d50189e6d2ff0df013da7b4e8860f3ae774851bb3b150a19e96edf01cc4c8",
+        "file_hash": "f6d0ac6319c9d1dec49cd32e860e9e7d5581f03fe3dd26409965ad8e91b58caf",
+        "lossless": true,
+        "unit": "mm",
+        "invalid": 0
+      },
+      "input392": {
+        "shape": [
+          392,
+          392,
+          3
+        ],
+        "pixel_hash": "fe14b9e280a5f893232f2d261e94534c9104485c3ac8e51a3399d3ff70d351aa",
+        "file_hash": "2ed26cd832295b227e2b1cff4bbac8fca1572780e7ed894a89cd985da0678a07"
+      }
+    },
+    "geometry": "6970897fb740ac0695939b16f2f2fe88d39d814613357828de8a6630e1d41702",
+    "board": "22f931171c9d958cc3f9fa523e13bbf1b5cd4f46e2487a938f98d24e7a64f5ad"
+  }
+]

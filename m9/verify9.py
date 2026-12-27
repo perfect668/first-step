@@ -323,6 +323,7 @@ def verify(folder,partial,server):
             if i%1000==999:print('BYTES',i+1,checked,flush=True)
         for row in ar['inputs'].values():
             assert sha(Path(row['path']))==row['sha256']
+        for path,h in ar.get('libraries',{}).items():assert sha(Path(path))==h==cfg['libraries'][Path(path).name]
         print('VERIFIED ARCHIVE',len(files),checked,'bytes',flush=True)
     print('Frozen',seal,'sources',deps,flush=True)
     result,pairs=summary(folder,partial)
@@ -403,6 +404,31 @@ def verify(folder,partial,server):
         for r in impacts:
             x,y=[t+'/'+r['key']+'/'+r['group'] for t in TESTS]
             review_push(episodes[x][0],episodes[y][0],bank[x],bank[y],r,z,cfg['parameters']['perturb'],actions[x],actions[y])
+    samples=folder/'samples'
+    if (samples/'receipt.json').is_file():
+        source='normal/m9_00/C'
+        values={int(r['tick']):r for r in shots[source]}
+        for row in read(samples/'receipt.json'):
+            t=row['tick']
+            sample=samples/str(t)
+            assert row['source']==episodes[source][0]['receipt']
+            assert row['block'] in cameras[source][0]['blocks'].split()
+            assert row['streams']['kinect_top_rgb']['pixel_hash']==values[t]['rgb']
+            assert row['streams']['input392']['pixel_hash']==values[t]['crop']
+            for name,receipt in row['streams'].items():
+                assert sha(sample/(name+'.png'))==receipt['file_hash']
+            assert sha(sample/'sensors.jpg')==row['board']
+            assert sha(sample/'surface.npz')==row['geometry']
+            with np.load(sample/'surface.npz',allow_pickle=False) as h:
+                assert h['tick']==t and h['faces'].shape==(3600,3)
+                assert h['raw'].shape==h['actual'].shape==h['used'].shape==(1891,3)
+                assert np.array_equal(h['ids'],IDS)
+                for q,k in [('raw','raw_mm'),('used','used_mm')]:
+                    close(values[t][k],(np.linalg.norm(h[q]-h['actual'],axis=1)*1000.).mean(),1.e-4)
+                if 'observation' in h:
+                    assert np.array_equal(h['used'][IDS].ravel(),h['observation'][:192])
+                    assert np.allclose(policy(h['observation']),h['prior'],atol=1.e-6,rtol=0)
+                    assert np.array_equal(h['issued'],h['prior'])
     for path in (folder/'media').glob('*.mp4'):
         item=read(path.with_suffix('.json'))
         meta=item['video']

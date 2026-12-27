@@ -2,11 +2,13 @@
 
 ## 在本机复核历史记录
 
-仓库根目录中执行下列命令。第一条只用 Python 标准库。其余复核使用 NumPy 和仓库内的 M7 小网络，不需要服务器、GPU、Torch、M8 权重或仿真库。验证时不要用 `python -O` 关闭断言。
+仓库根目录中执行下列命令。完整性检查、汇总与报告只用 Python 标准库。逐步复核使用 NumPy 和仓库内的 M7 小网络，不需要服务器、GPU、Torch、M8 权重或仿真库。验证时不要用 `python -O` 关闭断言。
 
 ```bash
+python -B m9/integrity9.py
 python -B m9/summary9.py
 python -B m9/verify9.py
+python -B m9/report9.py
 python -B m9/review9.py
 ```
 
@@ -43,7 +45,7 @@ python "$N/verify9.py" "$Z/evidence" --server
 | `pairs/T/K.json`、`measures/T/K/G` | 四组的初始状态及首次网络调用前的轨迹摘要、复算数据 |
 | `logs/T/K_G.log`、`queue/status` | 正式回合日志和本次有限队列的任务状态 |
 
-可以从索引直接解码同一物理时刻的四路相机。这里以丙在第 1815 步为例。H.264 为诊断归档，送进 M8 的原图在编码前已经核对哈希。光轴深度沿用 M7 的存储单位和无效值。
+可以从索引直接解码同一物理时刻的四路相机。另可直接打开 [1815 步的四路图](evidence/samples/1815/sensors.jpg) 和 [2510 步的四路图](evidence/samples/2510/sensors.jpg)。同目录里有原图、策略裁剪、毫米深度以及包含三个被面和材料索引的 `surface.npz`。这里以丙在第 1815 步为例。H.264 为诊断归档，送进 M8 的原图在编码前已经核对哈希。光轴深度沿用 M7 的存储单位和无效值。
 
 ```bash
 python - <<'PY'

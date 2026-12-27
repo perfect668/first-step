@@ -140,6 +140,7 @@ def release(output,partial=False,skip_media=False):
     save_table(output,'server_files.csv.gz',sorted(hashes,key=lambda r:r['path']))
     dump(output/'archive.json',dict(root=str(Z),entries=len(hashes),inputs={k:dict(path=str(path),
          bytes=path.stat().st_size,sha256=sha(path)) for k,path in FILES.items()},stored_rgbd_blocks=len(allsets),
+         libraries={str(p):sha(p) for p in [Z/'lib/separate9.so',*[Path(os.environ['M5_LIB'])/n for n in ('depth.so','intersect.so','vertical.so')]]},
          server_files_sha=sha(output/'server_files.csv.gz'),receipt='per-file SHA-256, relative to root'))
     from timeline9 import timeline
     timeline(output,episodes)
@@ -160,5 +161,6 @@ if __name__=='__main__':
     a.add_argument('--preview',action='store_true')
     a.add_argument('--skip-photos',action='store_true')
     flags=a.parse_args()
+    if not flags.preview and (Z/'completed_m9.json').exists():raise SystemExit('M9 evidence already sealed')
     with lock(Z/'locks/bundle.lock'):
         release(Z/('preview' if flags.preview else 'evidence'),flags.preview,flags.skip_photos)
