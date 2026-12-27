@@ -65,6 +65,7 @@ def compare(a,b,root=Z):
         impulse_Ns=f.sum()/120.,max_load_N=f.sum(1).max(),hem_move_mm=z[end],hem_extra_z_mm=axial[end],
         hem_error_at_end_mm=patch[end],peak_hem_mm=patch.max(),peak_tick=t[patch.argmax()],
         mean_hem_mm=patch[1:].mean(),mean_mesh_mm=avg[1:].mean(),peak_mesh_mm=avg.max(),
+        integrated_hem_mm_s=patch[1:].sum(dtype=np.float64)/120.,fraction_gt10=float(mask[1:].mean()),
         held_gt10_s=mask.sum()/120.,longest_gt10_s=max((j-i for i,j in ivals),default=0)/120.,
         last_gt10_tick=int(t[ivals[-1][1]-1]) if ivals else None,above_at_cut=int(mask[-1]),
         peak_hand_mm=hand.max(),peak_abs_calf_pp=np.abs(y-x).max(),mae_calf_pp=np.abs(y-x).mean(),

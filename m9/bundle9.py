@@ -82,6 +82,12 @@ def release(output,partial=False,skip_media=False):
                     hashes.append(dict(path=path+'/complete.json',bytes=(orig/'complete.json').stat().st_size,sha256=ep['receipt']))
                     r.update(times=before,verdict=meta['result'],s0_pose=read(orig/'condition.json')['scene'],
                              audit={k:v for k,v in read(orig/'audit.json').items() if k!='hits'})
+                    events=read(orig/'events.json')
+                    r.update(stopped=[e for e in events if e['event']=='stopped'],
+                             freed=[e for e in events if e['event']=='freed'],
+                             scans=[dict(tick=e['tick'],selected=e['selected'] is not None)
+                                 for e in read(orig/'observer.json') if e['event']=='rescan'])
+                    write(za,path+'/complete.json',(orig/'complete.json').read_bytes())
                     write(za,path+'/witness.json',thin(r))
                     for file in ['states.npz','inputs.npz']:
                         if (p/file).is_file():write(za,path+'/'+file,(p/file).read_bytes())
@@ -121,10 +127,22 @@ def release(output,partial=False,skip_media=False):
     specs=[(Z/'freeze.json','freeze.json'),(Z/'lib/separate9.so','lib/separate9.so')]
     for path,rel in specs:
         hashes.append(dict(path=rel,bytes=path.stat().st_size,sha256=sha(path)))
+    # Freeze the source records of the development checks as well. Exclude
+    # future interventions, all in-progress log files, sockets and locks.
+    for prefix in ['dev/first','dev/first_gap','dev/old','dev/probes','dev/positive','pairs']:
+        for f in sorted((Z/prefix).rglob('*')):
+            if f.is_file() and f.suffix not in ('.part','.lock','.tmp'):
+                hashes.append(dict(path=str(f.relative_to(Z)),bytes=f.stat().st_size,sha256=sha(f)))
+    for rel in ['cameras/rig.json','queue/test.json','dev/gap9.log','eye.json']:
+        f=Z/rel
+        if f.is_file():hashes.append(dict(path=rel,bytes=f.stat().st_size,sha256=sha(f)))
+    assert len(set(r['path'] for r in hashes))==len(hashes)
     save_table(output,'server_files.csv.gz',sorted(hashes,key=lambda r:r['path']))
     dump(output/'archive.json',dict(root=str(Z),entries=len(hashes),inputs={k:dict(path=str(path),
          bytes=path.stat().st_size,sha256=sha(path)) for k,path in FILES.items()},stored_rgbd_blocks=len(allsets),
          server_files_sha=sha(output/'server_files.csv.gz'),receipt='per-file SHA-256, relative to root'))
+    from timeline9 import timeline
+    timeline(output,episodes)
     stats,pairs=summary(output,partial)
     save_table(output,'pairs.csv',pairs)
     dump(output/'summary.json',stats)

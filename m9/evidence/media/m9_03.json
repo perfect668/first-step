@@ -1,0 +1,66 @@
+{
+  "video": {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "24/1",
+    "duration": "52.583333",
+    "nb_frames": "1262",
+    "sha256": "0f7c23cc71714cdf77a7721a33767282ff52b0ae203de229c69770081a9b2527"
+  },
+  "source": [
+    "3810c9f597db4e4c5f356709f6e8f146d8c2737394aa714ca7f8415b050070e6",
+    "a131cd7e517ddad6e17eeb750e5b10dfe427e9c2838bd2121981ba66c51cf3ac",
+    "b54c842437e182795c2481c77fff2351c6c0e5f1baee45e29bc57c8cb2f4d994",
+    "b54c842437e182795c2481c77fff2351c6c0e5f1baee45e29bc57c8cb2f4d994"
+  ],
+  "case": "m9_03",
+  "condition": "normal",
+  "first": 1440,
+  "last": 7745,
+  "stride": 5,
+  "end_ticks": [
+    6130,
+    7745,
+    1815,
+    1815
+  ],
+  "held_after_end": true,
+  "still_only": false,
+  "top_rotated_deg": 180,
+  "camera": {
+    "eye": [
+      2.85,
+      3.14,
+      3.52
+    ],
+    "center": [
+      -0.06,
+      -0.27,
+      0.7
+    ],
+    "span": 3.02
+  },
+  "top": {
+    "eye": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "center": [
+      -0.115,
+      0.0,
+      0.85
+    ],
+    "span": 2.34
+  },
+  "grip": {
+    "eye": [
+      -1.0,
+      -0.33,
+      0.68
+    ],
+    "span": 0.305
+  },
+  "real_seconds": 227.04943108558655
+}

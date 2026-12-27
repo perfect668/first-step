@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light"><title>H1 掀被与盖回 · M9 同初态对照</title>
+<style>
+:root{--ink:#142e3b;--muted:#536c77;--paper:#f3f6f5;--line:#d4dfdd;--green:#006a59;--blue:#185985;--orange:#a33d24;--surface:#fff;--gold:#ffc46b}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:28px}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main,.wrap{width:min(1340px,95%);margin:auto}
+header{background:#102934;color:white;margin-bottom:26px}
+nav,.row,.filters,.links,.time,.brand,.switch{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+nav,.row{justify-content:space-between}
+nav{min-height:60px;gap:8px;border-bottom:1px solid #3b5059}
+.brand{letter-spacing:.08em;font-weight:650;font-size:14px}
+.brand svg{height:23px;width:31px}
+nav a{color:#d4e3e6;text-decoration:none;font-size:14px;margin-left:22px}
+nav a:hover{color:white;text-decoration:underline}
+a{color:var(--green);text-underline-offset:4px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(25px,3.9vw,42px);font-weight:720;letter-spacing:.014em;line-height:1.35;margin:20px 0 5px}
+h2{font-size:23px;letter-spacing:.012em}
+h3{font-size:17px}
+.lede{color:#ccdcde;font-size:15px;margin-bottom:22px;max-width:830px}
+button,select,input{font:inherit;color:inherit}
+button,select{cursor:pointer;background:white;border:1px solid var(--line);border-radius:5px;padding:6px 12px}
+button:hover,select:hover{border-color:var(--green)}
+button:focus-visible,select:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #e49732;outline-offset:2px}
+button:disabled{color:#96a9af;cursor:default;opacity:.6}
+.switch{display:inline-flex;flex-wrap:nowrap;padding:3px;border-radius:7px;background:#314b57;gap:1px}
+.switch button{border:none;background:none;color:white;min-width:90px;border-radius:4px}
+.switch button[aria-pressed=true]{background:white;color:#133c43;font-weight:650}
+.switch button:disabled{opacity:.43}
+.top{align-items:center}
+.kicker{font-size:13px;letter-spacing:.07em;color:var(--green);font-weight:650}
+.cut{color:var(--muted);font-size:14px}
+.pairline{padding:0 0 18px;display:flex;gap:15px;align-items:center;flex-wrap:wrap;color:#cbdbde}
+.pairline b{color:#92e7ce;font-size:24px;line-height:1.35;margin-right:5px}
+.pairline .unit{padding-right:20px;border-right:1px solid #44616b}
+.pairline .unit:last-child{border:none}
+section{margin-bottom:32px}
+.push{margin:12px 0 0}
+.grid{display:grid;grid-template-columns:minmax(0,2.03fr) minmax(290px,1fr);gap:18px;align-items:start}
+.card{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:18px;min-width:0}
+.card.tight{padding:0;overflow:hidden}
+.card .head{padding:14px 18px}
+.movie{background:#0f2632}
+video{display:block;width:100%;aspect-ratio:16/9;background:#0f2632}
+.links{padding:9px 16px;gap:10px;font-size:14px;justify-content:space-between}
+.links span{color:var(--muted)}
+#promote{background:#e7f0ee;border-radius:7px;padding:15px;margin:10px 0}
+.rating{display:flex;align-items:baseline;gap:10px;margin-bottom:8px}
+.rating strong{font-size:27px;font-weight:680;line-height:1.4;color:var(--green)}
+.mini{font-size:13px}
+.pairbox{display:grid;grid-template-columns:1fr 1fr;gap:0 12px;margin:12px 0}
+.pairbox div{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding:7px 0;align-items:baseline}
+.pairbox b{font-size:20px;margin-left:8px}
+.good{color:var(--green);font-weight:650}
+.bad{color:var(--orange);font-weight:650}
+.dim{color:var(--muted)}
+.group{font-weight:680;white-space:nowrap;color:#164f75;min-width:40px}
+.group.C,.group.D{color:var(--green)}
+.selector{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:7px;margin:14px 0 11px}
+.scene{display:flex;flex-direction:column;justify-content:center;gap:2px;text-align:left;padding:7px 9px;position:relative;border:1px solid #c7d5d6}
+.scene[aria-pressed=true]{background:#e6f3ef;border-color:#006a59;box-shadow:inset 0 0 0 1px #006a59}
+.scene b{font-size:16px;margin-right:5px}
+.scene small{font-size:13px}
+.scene i{display:inline-block;position:absolute;top:10px;right:8px;background:#245665;color:white;font-size:10px;line-height:15px;border-radius:3px;padding:1px 5px;font-style:normal}
+.scene span{color:var(--muted);font-size:12px}
+.scene.gain small{color:var(--green);font-weight:700}
+.scene.loss small{color:var(--orange);font-weight:700}
+.scene.both_pass small{color:var(--blue);font-weight:700}
+.filters{gap:7px;font-size:14px}
+.filters label{color:var(--muted)}
+.rule{border-top:1px solid var(--line);padding-top:13px;margin-top:13px}
+.twrap{overflow-x:auto;padding-bottom:1px}
+table{border-collapse:collapse;text-align:right;width:100%;font-size:14px;white-space:nowrap;font-feature-settings:"tnum" 1}
+th,td{padding:10px 12px;line-height:1.55;border-bottom:1px solid #e4ebea}
+th{font-size:13px;color:#445e69;font-weight:600;background:#f1f5f4}
+td:first-child,th:first-child{text-align:left}
+tr:last-child td{border-bottom:0}
+td.notes{white-space:normal;min-width:145px;text-align:left}
+tr:hover td{background:#f5faf9}
+.note{color:var(--muted);font-size:13px;margin-top:10px}
+.rows{display:grid;gap:14px}
+.time{background:#eaf0f0;padding:11px 14px;border-radius:6px;gap:9px}
+.time button{padding:3px 9px;min-width:39px}
+.time input{accent-color:var(--green);min-width:150px;flex:1}
+.time output{font-weight:620;min-width:195px;text-align:right}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chips button{font-size:13px;line-height:1.5;padding:3px 7px}
+.chips button[aria-pressed=true]{color:white;background:var(--green)}
+.plots{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.plot{min-width:0;background:#f9fbfa;padding:9px 12px;border-radius:5px;border:1px solid #dfe9e6}
+.plot .summary{display:flex;justify-content:space-between;align-items:center;min-height:26px;gap:10px;font-size:14px}
+.plot .summary span+span{color:#4e656c}
+.plot svg{width:100%;height:115px;display:block;cursor:crosshair;touch-action:pan-y}
+.foot{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;margin-top:3px}
+.metric{font-size:22px;line-height:1.4;letter-spacing:-.02em;font-weight:620}
+.legend{font-size:13px;color:var(--muted)}
+.legend b{display:inline-block;width:18px;height:3px;text-align:center;vertical-align:middle;margin:0 5px 2px 12px}
+.legend b:first-child{margin-left:0}
+#problem{color:#8e351e;background:#fff3ed;padding:10px 14px}
+.pills{display:flex;gap:8px;align-items:center;margin:7px 0;font-size:14px;flex-wrap:wrap}
+.pill{display:inline-block;padding:1px 9px;background:#edf4f3;border-radius:4px}
+.signal{background:#e8f4f0;color:#006151;font-weight:650}
+.lost{background:#fff0e8;color:#9b3b25;font-weight:650}
+.more{font-size:14px;cursor:pointer;padding:7px 0;font-weight:650}
+.meta{font-size:13px;line-height:1.5;color:var(--muted)}
+.fm{font-family:Consolas,"Cascadia Mono",monospace}
+[hidden]{display:none!important}
+aside{min-width:0}
+hr{border:none;height:1px;background:var(--line);margin:14px 0}
+footer{border-top:1px solid var(--line);padding:16px 0 40px;color:var(--muted);font-size:14px}
+@media(max-width:1070px){.selector{grid-template-columns:repeat(5,minmax(0,1fr))}.grid{grid-template-columns:1fr}.grid aside{display:grid;grid-template-columns:1fr 1fr;gap:15px}.pairbox{margin:6px 0}}
+@media(max-width:720px){
+body{font-size:14px}main,.wrap{width:94%}h2{font-size:20px}header{margin-bottom:18px}
+nav{padding:11px 0}nav a{margin:0 12px 0 0;font-size:13px}.top{align-items:start;gap:0}
+.lede{margin-bottom:13px}.switch{margin-bottom:12px}.pairline{gap:8px;font-size:13px}
+.pairline b{font-size:19px}.pairline .unit{padding-right:8px}
+.card{padding:12px}.card .head{padding:12px}.selector{gap:4px}.scene{padding:5px 4px}.scene i{font-size:10px;right:2px;padding:0 3px}.scene span{font-size:11px}.scene small{font-size:12px}
+.plots,.grid aside{grid-template-columns:1fr}.plot .summary{font-size:13px}
+th,td{padding:8px 10px}.links{padding:9px 12px}.time{padding:10px}.time input{flex:1;min-width:110px}
+.time output{text-align:left}.rating strong{font-size:24px}.row{gap:8px}.filters{width:100%}.filters select{max-width:100%}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head>
+<body>
+<header><div class="wrap">
+<nav>
+<div class="brand"><svg viewBox="0 0 33 24" aria-hidden="true"><path d="M2 5h11l4 5h14M2 12h10l5 5h14M2 19h9" stroke="#91e1c6" stroke-width="3" fill="none"/></svg>SILR　/　H1　/　M9</div>
+<div><a href="#replays">连续视频</a><a href="#pairs">初态配对</a><a href="#time">逐步复盘</a><a href="#results">全组统计</a></div>
+</nav>
+<div class="row top"><div>
+<h1>右臂掀被与盖回</h1>
+<p class="lede" id="lede">首抓、掀被、松手、重抓、盖回和撤离。四组从同一张床、同一床被子和同一空爪姿态开始。</p>
+</div>
+<div role="group" class="switch" aria-label="实验条件"><button id="normal">正常组</button><button id="disturb">受扰组</button></div>
+</div>
+<div class="pairline" id="headline"></div>
+</div></header>
+<main>
+<div hidden id="problem" role="alert"></div>
+<section class="grid" id="replays">
+<div class="card tight" id="movieCard">
+<div class="row head"><h2>同初态连续回放</h2><select id="film" aria-label="选择已导出视频"></select></div>
+<div class="movie"><video id="video" controls playsinline preload="metadata" aria-label="同一初态的甲乙丙丁执行仿真"></video></div>
+<div class="links"><a id="openVideo" target="_blank" rel="noopener">打开原片</a><a id="slow" target="_blank" rel="noopener">首抓 5 倍慢放</a><a id="vision" target="_blank" rel="noopener">夹空后的视觉估计</a><span>24 帧/秒 · 先结束的组保留末帧</span></div>
+</div>
+<aside class="rows">
+<div class="card">
+<div class="kicker" id="spot"></div><h2 id="leadQuestion">推演改变了几次结果？</h2>
+<div id="spotText"></div><div id="headlinePairs" class="pairbox"></div>
+<p class="cut" id="unexposed"></p>
+</div>
+<div class="card"><h3>怎么看这四组</h3>
+<div id="definitions"></div>
+<hr>
+<div class="meta" id="caption">视频中的机器人与被子来自实际仿真记录。规划器每次只下发一步，推演中的网格没有覆盖执行世界。画面标注仅供复盘。</div>
+</div></aside>
+</section>
+<section id="pairs">
+<div class="row"><h2>逐初态对照</h2>
+<div class="filters"><label for="rel">比较</label><select id="rel"><option value="D-C">丁对丙 · 视觉下加 MPPI</option><option value="B-A">乙对甲 · 真值下加 MPPI</option><option value="C-A">丙对甲 · 网络改用 RGB</option><option value="D-B">丁对乙 · MPPI 改用 RGB</option></select></div>
+</div>
+<div id="summaryPairs" class="pills"></div>
+<div class="selector" role="group" aria-label="选择一个初态" id="scenes"></div>
+<p class="cut" id="pairNote"></p>
+<div class="card push">
+<div class="row"><h3 id="caseName"></h3><div class="meta" id="coords"></div></div>
+<div class="pills" id="compare"></div>
+<div class="twrap" id="caseTable"></div>
+<p class="note">夹持两项依次显示实际与控制器判断。覆盖数字为右小腿比例。空格用长横线表示，未到达的阶段不记为 0%。点选编号可更换下方所有逐步记录。</p>
+</div>
+</section>
+<section id="time">
+<div class="row"><h2 id="sliderHeading">逐步复盘</h2>
+<div class="legend"><b style="background:#006f64"></b>实际覆盖 <b style="background:#bd5b1e"></b>观测覆盖 <b style="background:#244b69"></b>当前时刻</div>
+</div>
+<div class="card rows push">
+<div class="time">
+<button id="prev" aria-label="上一控制步">−1 步</button>
+<button id="next" aria-label="下一控制步">+1 步</button>
+<input type="range" id="scrub" min="0" step="1" value="0" aria-label="当前物理时刻">
+<output id="stamp" for="scrub"></output></div>
+<div id="marks" class="chips" aria-label="跳到关键事件"></div>
+<div class="plots" id="plots"></div>
+<div class="note" id="seekNote"></div>
+<div><h3>该步下发的末端平移</h3><div class="twrap" id="commands"></div>
+<p class="note">三维指令按床坐标 x、y、z 排列，单位 mm。误差为下一控制时刻规划预测相对执行网格的平均顶点距离。只有网络接管的时刻才有网络指令。控制周期包括取图、决策、逆解及 5 个物理步。</p></div>
+<details><summary class="more">查看夹口深度、覆盖条件与区域误露</summary>
+<div class="twrap" id="closes"></div>
+<div class="twrap push" id="cover"></div>
+<p class="note">夹入深度取夹口横向 −8 和 +8 mm 两个样点。负值在夹口外。法向、遮挡和单顶点退路还要按 M5 规则检查。误露为该区 S0 已盖部分在当前状态丢失的百分比。提前松手要求末端 x 超过 690 mm 且覆盖达到 98.7%。</p></details>
+</div>
+</section>
+<section id="results">
+<div class="row"><h2 id="setTitle">全组统计</h2><span class="cut">每组独立计数</span></div>
+<div class="card rows push">
+<div><h3>从空爪到最终验收</h3><div class="twrap" id="stageTable"></div><p class="note">阶段列为通过数 / 到达数。整轮始终用该组全部已完成回合作分母。目标覆盖 S0 ≥ 90%、S1 ≤ 20%、S2 ≥ 90%。状态合格还需落稳、头面未盖以及各保护区新增误露 ≤ 10%。整轮另查抓放、相交与运动限制。</p></div>
+<div><h3>动作网络与推演</h3><div class="twrap" id="active"></div><p class="note">接管按实际网络调用统计，含空爪误判后的调用。修正计入实际下发且改变网络原指令的步。回退为改用网络原动作，拒绝下发另计。</p></div>
+<div><h3>墙钟耗时</h3><div class="twrap" id="timing"></div><p class="note">每格为中位数 / P95，单位 ms。前两列取实际观测，其余取相应控制步。各项可能嵌套。24 Hz 是仿真控制频率，实时预算为每步 41.7 ms。</p></div>
+<div hidden id="pushSection"><h3>受扰与无扰的同组差异</h3><div class="twrap" id="pushTable"></div><div class="twrap" id="pushDetail"></div>
+<p class="note">首抓成立且完成第 8 个 to_knee 控制步后，六个推面向上行进 50 mm，持续 0.25 s。实际被边的响应由物理决定。差异取两条轨迹的共同区间，距离为 6 个材料点各自的三维偏差再平均。截尾表示到共同区间终点时仍高于 10 mm。</p></div>
+</div>
+</section>
+<footer class="row"><div>H1 右臂 · AGX 夹爪 · CareSpace · EnJade · 仅仿真</div>
+<div class="links"><a href="evidence/episodes.csv">回合表</a><a href="evidence/pairs.csv">配对表</a><a href="evidence/grips.csv">抓取几何</a><a href="evidence/timing.csv">耗时</a><a href="evidence/timeline.csv.gz">时间轴</a></div>
+</footer>
+</main>
+<script type="application/json" id="measurements">@@DATA@@</script>
+
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const D=JSON.parse($('measurements').textContent);
+const G=[...'ABCD'],cn={A:'甲',B:'乙',C:'丙',D:'丁'},names={A:'真值 + 网络',B:'真值 + 网络 + MPPI',C:'单帧 RGB + 网络',D:'单帧 RGB + 网络 + MPPI'};
+const knds={normal:'正常组',disturb:'受扰组'};
+const phase={S0:'初态',lower:'手臂下降',approach:'靠近',align:'对准',narrow:'收窄夹口',close:'首次闭合',lift_edge:'提起被边',clear_rim:'越过床沿',to_knee:'移向膝部',turn:'转向',place:'放下被角',let_go:'首次松手',clear_fold:'离开被褶',return:'返回',withdraw:'撤离',stand_by:'恢复待机',settle_S1:'掀开后等待',reorient:'重新定向',reach_fold:'接近被褶',insert:'夹口插入',refine:'微调对准',reclose:'再次闭合',free_fold:'提起被褶',spread:'铺开',to_foot:'向脚端移动',drape:'垂放',release:'再次松手',settle_S2:'盖回后等待',retract:'撤回手臂',park:'复位'};
+const outcomes={gain:'救回',loss:'变差',both_pass:'同成',both_fail:'同败'};
+const lab=(st,code)=>code[0]===code[2]?'':st==='gain'&&['C-A','D-B'].includes(code)?'转成':outcomes[st]||'待齐';
+const $v=$('video');
+const val=(a,d=1)=>a==null?'—':Number(a).toFixed(d);
+const yes=a=>a==null?'—':a?'夹住':'夹空';
+const step=t=>t==null?'—':Math.round(t).toString();
+const pct=x=>x==null?'—':val(x)+'%';
+const ms=t=>t<1?val(t,2):t<100?val(t,1):val(t,0);
+const nvl=(s,cls='')=>'<span class="'+cls+'">'+s+'</span>';
+const group=g=>nvl(cn[g]+' '+g,'group '+g);
+const cell=(v,c)=>'<td'+(c?' class="'+c+'"':'')+'>'+v+'</td>';
+function table(id,headers,rows){
+  $(id).innerHTML='<table><thead><tr>'+headers.map(v=>'<th>'+v+'</th>').join('')+'</tr></thead><tbody>'+
+    rows.map(row=>'<tr>'+row.map(v=>Array.isArray(v)?cell(...v):cell(v)).join('')+'</tr>').join('')+'</tbody></table>';
+}
+const ab=x=>x?x.success:0;
+let test='normal',key='m9_00',rel='D-C',idx=0,end=0,filmKey='',active=[],selected=null;
+const join=(s=key,t=test)=>t+'/'+s;
+const get=(g,s=key)=>D.rows[join(s)+'/'+g];
+const pair=(s=key,mode=rel)=>D.outcomes[join(s)+'/'+mode];
+const name=k=>k.replace('m9_','M9-');
+const relation=r=>cn[r[0]]+' 对 '+cn[r[2]];
+const tok=(s,c='')=>'<span class="pill '+c+'">'+s+'</span>';
+const count=(v,u)=>'<span class="unit"><b>'+v+'</b>'+u+'</span>';
+function chips(d,r){
+ return ['gain','loss','both_pass','both_fail'].map(k=>tok(lab(k,r)+' '+d[k].length,
+    (k==='gain'&&d[k].length)?'signal':(k==='loss'&&d[k].length)?'lost':'')).join('');
+}
+function overview(){
+ const {groups:b,pairs:p}=D.stats[test], n=Object.values(b).reduce((v,r)=>v+r.stages.passed.all,0);
+ for(const t of Object.keys(knds)){$(t).disabled=!Object.keys(D.stats[t].groups).length;$(t).setAttribute('aria-pressed',String(t===test));}
+ const all=Object.keys(D.placement).filter(k=>G.every(g=>get(g,k)));
+ $('headline').innerHTML=count(n,'已完成回合')+count(all.length,'四组齐全')+G.filter(g=>b[g]).map(g=>count(ab(b[g].stages.passed)+' / '+b[g].stages.passed.all,cn[g]+'整轮')).join('');
+ $('lede').textContent=(D.partial?'阶段性数据。':'')+(test==='normal'?'同一铺放，四种控制。每轮都要从空爪开始，掀开右小腿、松手、重抓、盖回、撤离并落稳。':'受扰单列。真实首抓后，在固定进度推动脚端被边。对照同组、同一初态的无扰轨迹。');
+ const x=p['D-C'];
+ $('spot').textContent=knds[test]+'　/　丁对丙　·　'+x.n+' 对';
+ const m=b.D,nRun=m?.epochs?.mppi||0;
+ $('spotText').innerHTML='<div class="rating"><strong>'+nRun+' / '+(m?.stages?.passed?.all||0)+'</strong>丁组回合启动过 MPPI</div>';
+ $('headlinePairs').innerHTML=['gain','loss','both_pass','both_fail'].map(k=>'<div>'+outcomes[k]+'<b>'+x[k].length+'</b></div>').join('');
+ $('unexposed').textContent='其中 '+x.neither+' 对均未进入网络，无法判断推演效果。'+(m?'丁有 '+m.epochs.corrected+' 回合真正下发过修正动作。':'');
+ $('definitions').innerHTML=G.map(g=>'<div class="pills">'+group(g)+names[g]+'</div>').join('');
+ $('setTitle').textContent=knds[test]+' · 全组统计';
+ const gs=G.filter(g=>b[g]);
+ const reached=c=>c.reached?c.success+' / '+c.reached:'—';
+ table('stageTable',['组别','首抓','掀开目标','S1 合格','重新选边','重抓','盖回目标','S2 合格','整轮'],gs.map(g=>[group(g),...['first','S1_target','S1_safe','rescan','second','S2_target','S2_safe','passed'].map(k=>reached(b[g].stages[k]))]));
+ table('active',['组别','网络回合','网络调用','实际持被调用','推演回合','修正回合','修正步','回退步','拒绝下发','下一步误差中位 mm'],gs.map(g=>{
+   const s=b[g],v=s.steps;
+   return [group(g),s.epochs.network,v.network,s.actual_held_queries,s.epochs.mppi,s.epochs.corrected,v.corrected,v.fallback,v.network-v.issued,val(s.errors.next_mm.median,2)];
+ }));
+ table('timing',['组别','顶视渲染','视觉网络','动作网络','推演','逆解','观测至下发','完整周期'],gs.map(g=>[group(g),...['render_ms','vision_ms','network_ms','mppi_ms','ik_ms','wall_to_action_ms','cycle_ms'].map(k=>{
+    const r=b[g].time[k];return r.n?ms(r.median)+' / '+ms(r.p95):'—';
+ })]));
+ $('pushSection').hidden=test!=='disturb'||!D.stats.impact;
+ if(!$('pushSection').hidden)table('pushTable',['组别','实际施扰','未施扰','峰值偏差 mm','距离 > 10 mm 秒','截尾','结果转成','结果转败'],gs.map(g=>{
+    const r=D.stats.impact[g];return [group(g),r.applied,r.total-r.applied,val(r.delta.peak_hem_mm.median),val(r.delta.held_gt10_s.median,2),r.censored,r.gain.length,r.loss.length];
+ }));
+ const films=Object.entries(D.files);
+ $('film').innerHTML=films.map(([j])=>'<option value="'+j+'">'+knds[j.split('/')[0]]+' · '+name(j.split('/')[1])+'</option>').join('');
+ $('replays').style.gridTemplateColumns=films.length?'':'1fr';
+ $('movieCard').hidden=!films.length;
+ sceneList();
+}
+function sceneList(){
+ const m=D.stats[test].pairs[rel];
+ $('summaryPairs').innerHTML=tok(relation(rel)+'　'+m.n+' 对')+chips(m,rel);
+ $('pairNote').textContent='卡片下方依次显示基线 → 对照的实际网络调用次数。'+(['B-A','D-C'].includes(rel)?'两边都为 0 时首抓或脚本阶段已经结束。':'此处比较固定规划配置下换用单帧 RGB 的影响。')+' “片”表示有该初态的同屏连续视频。';
+ $('scenes').innerHTML=Object.keys(D.placement).map(s=>{
+   const [o,none]=pair(s)||['',0],a=get(rel[2],s),b=get(rel[0],s);
+   const nr=v=>v==null?'—':v.network;
+   return '<button class="scene '+o+'" data-key="'+s+'" aria-label="'+name(s)+' '+lab(o,rel)+'" aria-pressed="'+(key===s)+'" '+(G.some(g=>get(g,s))?'':'disabled')+'><b>'+s.slice(-2)+'</b>'+(D.files[join(s)]?'<i>片</i>':'')+'<small>'+lab(o,rel)+'</small><span>'+nr(a)+' → '+nr(b)+'</span></button>';
+ }).join('');
+ $('scenes').querySelectorAll('button').forEach(b=>b.onclick=()=>setScene(b.dataset.key));
+}
+function current(){
+ const r=D.placement[key], [o,neither]=pair()||['',0], before=get(rel[2]),after=get(rel[0]);
+ $('caseName').textContent=name(key)+'　·　'+knds[test];
+ $('coords').textContent='平移 ('+r[0]+', '+r[1]+') mm　偏航 '+r[2]+'°　种子 '+r[3];
+ $('compare').innerHTML=tok(relation(rel)+'　'+lab(o,rel),o==='gain'?'signal':o==='loss'?'lost':'')+
+ (before&&after?(neither?'<span class="dim">两组都未进入网络阶段</span>':'网络调用 '+before.network+' → '+after.network+' 步'+(['B-A','D-C'].includes(rel)?'，其中 '+cn[rel[0]]+' 改变了 '+after.corrected+' 条实际下发指令。':'')):'');
+ const clasp=(a,b)=>a==null?'—':nvl(yes(a)+' / '+yes(b),a!==b?'bad':'');
+ table('caseTable',['组别','首抓 实/判','S1 覆盖','重抓 实/判','S2 覆盖','网络调用','实际修正','回退','验收与异常'],active.map(g=>{
+   const u=get(g);return [group(g),clasp(u.first,u.est_first),pct(u.S1_pct),clasp(u.second,u.est_second),pct(u.S2_pct),u.network,u.corrected,u.fallback,[u.tags.join(' · '),'notes '+(u.passed?'good':'')]];
+ }));
+ table('closes',['组别','抓次','选边','闭合步','中点差 mm','法向差 °','真值深度 mm','观测深度 mm','真值回查受阻','进入时相交'],active.flatMap(g=>get(g).grips.map(c=>[
+  group(g),c[0],step(c[1]),step(c[2]),val(c[5],2),val(c[6],2),val(c[7],2)+' / '+val(c[8],2),val(c[9],2)+' / '+val(c[10],2),c[11]==null?'—':c[11]?'是':'否',c[12]==null?'—':c[12]?'是':'否'
+ ])));
+ table('cover',['组别','观测越线步','真值越线步','再次松手步','状态','左小腿误露','右大腿误露','左大腿误露','躯干误露'],active.flatMap(g=>['S1','S2'].map(s=>{
+  const u=get(g);return [group(g),step(u.trigger_tick),step(u.truth_trigger_tick),step(u.release_tick),s,...u[s+'_loss'].map(pct)];
+ })));
+ if(!$('pushSection').hidden){
+  const lab={full:'施扰完成',partial:'部分施扰',stopped_before_progress:'未到进度',no_actual_pinch:'无实际持被'};
+  table('pushDetail',[name(key),'施扰','被边峰值 mm','向上增量 mm','高于阈值 秒','截尾','覆盖差均值 pp','手爪峰值 mm','预测增量 mm','结果'],active.map(g=>{
+   const [s,p,h,t,c,a,u,pr,res]=D.effects[key+'/'+g]||[];
+   return [group(g),lab[s]||'—',val(p),val(h),val(t,2),c==null?'—':c?'是':'否',val(a),val(u),val(pr,2),res==null?'—':res>0?'转成':res<0?'转败':'未变'];
+  }));
+ }
+}
+
+function plot(g){
+ const a=get(g),v=a.frames,L=41,R=590,T=6,B=96,xx=i=>L+(R-L)*i/Math.max(1,end),yy=x=>B-(B-T)*x/9400;
+ let s='<svg viewBox="0 0 604 118" role="img" aria-label="'+cn[g]+'组右小腿覆盖率" preserveAspectRatio="none">';
+ for(const pc of [100,50,0]){
+   const y=yy(pc*94);
+   s+='<line x1="'+L+'" y1="'+y+'" x2="'+R+'" y2="'+y+'" stroke="#d9e4e3"/><text x="33" y="'+(y+4)+'" text-anchor="end" fill="#5b7179" font-size="12">'+pc+'%</text>';
+ }
+ for(let t=0;t*24<=end;t+=end>800?10:5){
+  const x=xx(t*24);
+  s+='<text x="'+x+'" y="114" fill="#5b7179" font-size="12" text-anchor="middle">'+t+'s</text>';
+ }
+ for(const [t,label] of a.marks){
+  const x=xx((t-1440)/5);
+  if(label.includes('扰动'))s+='<rect fill="#f7dbad" opacity=".7" x="'+(x-2)+'" y="'+T+'" width="4" height="90"/>';
+  else if(label.includes('闭合')||label.includes('松手')) s+='<line x1="'+x+'" x2="'+x+'" y1="'+T+'" y2="'+B+'" stroke="#889da0" stroke-dasharray="4 3"/>';
+ }
+ const co=v.map((r,i)=>xx(i).toFixed(1)+','+yy(r[1]).toFixed(1));
+ s+='<polygon points="'+L+','+B+' '+co.join(' ')+' '+xx(v.length-1)+','+B+'" fill="#c4e9e1" opacity=".64"/>';
+ s+='<polyline points="'+co.join(' ')+'" fill="none" stroke="#006f64" stroke-width="2.4" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>';
+ if('CD'.includes(g))v.forEach((r,i)=>{
+  if(r[2]!=null)s+='<circle cx="'+xx(i).toFixed(1)+'" cy="'+yy(r[2]).toFixed(1)+'" r="2.1" fill="#bd5b1e"/>';
+ });
+ s+='<line id="line'+g+'" x1="41" y1="2" x2="41" y2="100" stroke="#244b69" stroke-width="1.6"/>';
+ s+='<circle id="dot'+g+'" r="4" fill="#244b69" stroke="white" stroke-width="1.5"/></svg>';
+ return '<div class="plot"><div class="summary">'+group(g)+'<span id="ph'+g+'"></span></div>'+s+'<div id="info'+g+'" class="foot"></div></div>';
+}
+function marks(){
+ const dic=new Map();
+ for(const g of active)for(const [t,l] of get(g).marks){
+  if(!dic.has(t))dic.set(t,new Map());
+  const m=dic.get(t);
+  if(!m.has(l))m.set(l,[]);
+  m.get(l).push(cn[g]);
+ }
+ $('marks').innerHTML=[...dic].sort((a,b)=>a[0]-b[0]).map(([t,u])=>{
+  const labels=[...u].map(([l,groups])=>(groups.length!==active.length?groups.join('')+' ':'')+l).join(' · ');
+  return '<button data-t="'+t+'" aria-pressed="false">'+labels+'　'+val((t-1440)/120,3)+' s</button>';
+ }).join('');
+ $('marks').querySelectorAll('button').forEach(b=>b.onclick=()=>go((+b.dataset.t-1440)/5,true));
+}
+function setMovie(j){
+ if(!j)return;
+ const f=D.files[j];
+ if(!f)return;
+ if(filmKey!==j){
+   filmKey=j;
+   $v.pause();
+   $v.poster='evidence/media/'+f.name.replace('.mp4','_1815.jpg');
+   $v.src='evidence/media/'+f.name;
+   $('openVideo').href=$v.src;
+   $('slow').hidden=!f.slow;
+   $('vision').hidden=!f.observation;
+   $('vision').href='evidence/media/'+f.name.replace('.mp4','_observation.mp4');
+   $('slow').href='evidence/media/'+f.name.replace('.mp4','_close.mp4');
+   $('problem').hidden=true;
+   $v.load();
+ }
+ $('film').value=j;
+}
+function setScene(k,chooseVideo=true){
+ key=k;
+ active=G.filter(g=>get(g));
+ end=Math.max(...active.map(g=>get(g).frames.length-1));
+ if(chooseVideo&&D.files[join()])setMovie(join());
+ if(filmKey!==join())$v.pause();
+ $('sliderHeading').textContent=name(k)+'　·　逐步复盘';
+ $('seekNote').textContent=(filmKey===join()?'当前时间轴与上方同初态视频联动。':'此初态提供逐步记录，上方视频保持自己的初态。')+' 横轴起于 S0，纵轴为右小腿覆盖率。视觉组仅在实际取图处显示橙点。真值组直接读取实际覆盖。灰色虚线为闭合或松手。点击曲线可跳转。';
+ $('scrub').max=end;
+ $('plots').innerHTML=active.map(plot).join('');
+ $('plots').querySelectorAll('svg').forEach(v=>v.onclick=e=>{
+    const r=v.getBoundingClientRect();
+    go(Math.round(((e.clientX-r.left)*604/r.width-41)/549*end),true);
+ });
+ sceneList();
+ current();marks();
+ const time=(filmKey===join()?$v.currentTime:0)||0;
+ go(Math.floor(time*24),false,true);
+}
+const vec=(v,i)=>v.slice(i,i+3).map(n=>val(n,2)).join(', ');
+function go(value,seek=false,force=false){
+ const q=Math.min(end,Math.max(0,Math.round(value)));
+ if(seek&&filmKey===join()){
+   $v.pause();
+   $v.currentTime=(q+.05)/24;
+ }
+ if(!force&&idx===q)return;
+ idx=q;$('scrub').value=q;
+ const tick=1440+5*idx;
+ $('prev').disabled=!q;$('next').disabled=q===end;
+ $('stamp').textContent='物理步 '+tick+'　'+val(q/24,3)+' s';
+ $('marks').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.t===tick)));
+ const cmd=[];
+ for(const g of active){
+   const u=get(g),out=q>=u.frames.length,j=Math.min(q,u.frames.length-1),r=u.frames[j],act=u.actions[tick],shot=u.shots[tick],f=D.phase[r[0]];
+   const pin=nvl('实际 '+r[3]+' 点 · 估计 '+r[4]+' 点',r[3]!==r[4]?'bad':'');
+   $('ph'+g).textContent=(out?'已结束 · '+val(j/24,2)+' s':(phase[f]||f))+(r[7]&&!out?' · 相交':'');
+   $('info'+g).innerHTML=out?'末帧覆盖 '+pct(r[1]/94)+'　'+u.tags.join(' · '):
+     '<span>实际 '+pct(r[1]/94)+'</span>'+('CD'.includes(g)?'<span>观测 '+(r[2]==null?'—':pct(r[2]/94))+'</span>':'')+pin+'<span>夹口 '+val(r[6])+' mm</span><span>x '+val(r[5])+' mm</span>';
+   const x=41+549*j/Math.max(1,end);
+   $('line'+g).setAttribute('x1',x);$('line'+g).setAttribute('x2',x);
+   $('dot'+g).setAttribute('cx',x);$('dot'+g).setAttribute('cy',96-90*r[1]/9400);
+   const label=act?(!act[0]?'拒绝下发':act[2]?'回退':act[1]?'已修正':'网络原动作'):(out||q===u.frames.length-1?'已结束':'脚本');
+   cmd.push([group(g),label,act?vec(act,4):'—',act&&act[0]?vec(act,7):'—',val(act?.[10],3),val(act?.[11],2),val(shot?.[1],2),val(act?.[12],1)]);
+ }
+ table('commands',['组别','动作','网络原指令 mm','实际下发 mm','修正量 mm','下一步误差 mm','当前网格误差 mm','周期 ms'],cmd);
+}
+function setTest(t,explicitKey){
+ test=t;
+ const firstFilm=Object.keys(D.files).find(x=>x.startsWith(t+'/'));
+ const first=Object.keys(D.placement).find(k=>G.some(g=>get(g,k)));
+ const choose=explicitKey||(G.some(g=>get(g))?key:(firstFilm?.split('/')[1]||first));
+ overview();
+ if(!filmKey||(!D.files[join(choose)]&&firstFilm))setMovie(firstFilm||Object.keys(D.files)[0]);
+ else $('film').value=filmKey;
+ setScene(choose);
+}
+$('rel').onchange=e=>{rel=e.target.value;sceneList();current();};
+$('film').onchange=e=>{const [t,k]=e.target.value.split('/');setTest(t,k);};
+for(const t of Object.keys(knds))$(t).onclick=()=>setTest(t);
+$('scrub').oninput=e=>go(+e.target.value,true);
+$('prev').onclick=()=>go(idx-1,true);$('next').onclick=()=>go(idx+1,true);
+$v.addEventListener('error',()=>{if(filmKey){$('problem').hidden=false;$('problem').textContent='此浏览器暂时无法播放视频。可用“打开原片”在本地播放器中查看，或检查 evidence/media 是否与本页存放在同一目录中。';}});
+$v.addEventListener('play',()=>{if(filmKey&&filmKey!==join()){const [t,k]=filmKey.split('/');setTest(t,k);}});
+function refresh(){if(filmKey===join())go(Math.floor($v.currentTime*24+.0001));}
+$v.addEventListener('timeupdate',refresh);
+$v.addEventListener('seeked',refresh);
+if($v.requestVideoFrameCallback){
+ function draw(_,f){if(filmKey===join())go(Math.round(f.mediaTime*24));$v.requestVideoFrameCallback(draw);}
+ $v.requestVideoFrameCallback(draw);
+}
+setTest('normal','m9_00');
+</script></body></html>

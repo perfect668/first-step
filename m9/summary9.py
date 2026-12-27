@@ -147,7 +147,7 @@ def summary(folder,partial=False):
                   censored=sum(int(r['above_at_cut']) for r in yes),
                   delta={k:distribution([r.get(k) for r in yes]) for k in
                     ['hem_extra_z_mm','hem_error_at_end_mm','peak_hem_mm','mean_mesh_mm','held_gt10_s',
-                     'longest_gt10_s','peak_hand_mm','mae_calf_pp','S1_delta_pp','S2_delta_pp','extra_pred_mm']})
+                     'longest_gt10_s','fraction_gt10','integrated_hem_mm_s','peak_hand_mm','mae_calf_pp','S1_delta_pp','S2_delta_pp','extra_pred_mm']})
         out['impact']=values
     return out,paired
 
