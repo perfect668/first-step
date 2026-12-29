@@ -1,0 +1,11 @@
+{
+  "source": "f232203e3a660c161ee811e84b7f6332599995e1822c45e1167f729b92b01a42",
+  "n": 62,
+  "lines": 173,
+  "eps_mm": 1e-05,
+  "reference": "e78e510b994d21017c56c29e114f5f00a5429c75be554151586bd963d0e5ad57",
+  "hashes": {
+    "cross.csv": "9237f829d05217f18fb555da238559af26190a83963db8b55f249a6d74c0c969",
+    "cross_mesh.json": "a2c10cbc9ee7a95b5ff8272a64e07c64c3ad3d425c55727726cd4c2b1030a205"
+  }
+}

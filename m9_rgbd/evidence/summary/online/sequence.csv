@@ -1,0 +1,81 @@
+key,group,first_failure,failure_tick,failure_phase,first_intersection,phase,links,first_finger,finger_phase,finger_links,first_hand_after_knee,primary,before_knee,after_knee,first_scan,selected_tick,knee_tick,releases,release1,release2,S1,rescan,reclose,S2,first_grip_actual_through_release,second_grip_actual_through_release,net_calls,empty_calls,last_tick,stopped
+rgbd_00,G0,miss_1,1815,close,,,,,,,,0,0,0,1395,1440,2130,0,,,,,,,0,0,118,118,2715,unreachable pose [0.1536817 0.37028644 1.01555407] residual [-3.67841519e-04 1.15734887e-03 3.64934792e-05 -2.10125614e-04 5.15989159e-05 -5.37658954e-04]
+rgbd_00,G1,intersection,2733,place,2733,place,R_gripper_link1+shell,2733,place,R_gripper_link1+shell,2733,1,0,1,1395,1440,2130,1,2775,,4965,0,,,1,0,129,0,4965,no exposed foot edge
+rgbd_00,G2,intersection,2714,place,2714,place,R_gripper_link1+shell,2714,place,R_gripper_link1+shell,2714,1,0,1,1395,1440,2130,1,2775,,4965,1,,,1,0,129,0,5395,unreachable pose [ 0.38667621 -0.05619306 0.92624156] residual [ 0.00093773 0.00114275 -0.00436661 -0.00306098 -0.00090339 0.00275887]
+rgbd_00,G3,intersection,2714,place,2714,place,R_gripper_link1+shell,2714,place,R_gripper_link1+shell,2714,1,0,1,1395,1440,2130,1,2775,,4965,1,,,1,0,129,0,5395,unreachable pose [ 0.38667621 -0.05619306 0.92624156] residual [ 0.00093773 0.00114275 -0.00436661 -0.00306098 -0.00090339 0.00275887]
+rgbd_01,G0,miss_1,1815,close,,,,,,,,0,0,0,1395,1440,,0,,,,,,,0,0,0,0,1815,empty first pinch
+rgbd_01,G1,miss_2,5420,reclose,,,,,,,,1,0,0,1395,1440,2130,2,2775,6110,4965,1,5420,7975,1,0,231,102,7975,
+rgbd_01,G2,S1_score,4965,settle_S1,5419,reclose,R_gripper_link2+shell,5419,reclose,R_gripper_link2+shell,5419,1,0,1,1395,1440,2130,1,2775,,4965,1,5420,,1,0,129,0,5420,empty second pinch
+rgbd_01,G3,S1_score,4965,settle_S1,5419,reclose,R_gripper_link2+shell,5419,reclose,R_gripper_link2+shell,5419,1,0,1,1395,1440,2130,2,2775,6075,4965,1,5420,7940,1,1,224,0,7940,
+rgbd_02,G0,miss_1,1815,close,,,,,,,,0,0,0,1395,1440,2130,0,,,,,,,0,0,114,114,2695,unreachable pose [0.16616914 0.36240395 1.02718847] residual [-6.18797316e-05 1.94628625e-04 -1.79505235e-05 -4.93768160e-05 -1.56351977e-05 6.85270111e-07]
+rgbd_02,G1,intersection,2721,place,2721,place,R_gripper_link1+shell,2721,place,R_gripper_link1+shell,2721,1,0,1,1395,1440,2130,2,2775,6110,4965,1,5420,7975,1,0,231,102,7975,
+rgbd_02,G2,intersection,2721,place,2721,place,R_gripper_link1+shell,2721,place,R_gripper_link1+shell,2721,1,0,1,1395,1440,2130,2,2775,5920,4965,1,5420,7785,1,1,193,0,7785,
+rgbd_02,G3,intersection,2721,place,2721,place,R_gripper_link1+shell,2721,place,R_gripper_link1+shell,2721,1,0,1,1395,1440,2130,2,2775,5920,4965,1,5420,7785,1,1,193,0,7785,
+rgbd_03,G0,miss_1,1815,close,,,,,,,,0,0,0,1395,1440,,0,,,,,,,0,0,0,0,1815,empty first pinch
+rgbd_03,G1,S1_score,4965,settle_S1,5383,insert,R_gripper_link2+shell,5383,insert,R_gripper_link2+shell,5383,1,0,1,1395,1440,2130,1,2775,,4965,1,5420,,1,0,129,0,5420,empty second pinch
+rgbd_03,G2,S1_score,4965,settle_S1,5425,free_fold,R_gripper_link1+shell,5425,free_fold,R_gripper_link1+shell,5425,1,0,1,1395,1440,2130,2,2775,6040,4965,1,5420,7905,1,1,217,0,7905,
+rgbd_03,G3,S1_score,4965,settle_S1,5425,free_fold,R_gripper_link1+shell,5425,free_fold,R_gripper_link1+shell,5425,1,0,1,1395,1440,2130,2,2775,6040,4965,1,5420,7905,1,1,217,0,7905,
+rgbd_04,G0,miss_1,1815,close,,,,,,,,0,0,0,1395,1440,,0,,,,,,,0,0,0,0,1815,empty first pinch
+rgbd_04,G1,S1_score,4965,settle_S1,5376,insert,R_gripper_link2+shell,5376,insert,R_gripper_link2+shell,5376,1,0,1,1395,1440,2130,2,2775,6110,4965,1,5420,7975,1,0,231,102,7975,
+rgbd_04,G2,intersection,5394,refine,5394,refine,R_gripper_link1+shell,5394,refine,R_gripper_link1+shell,5394,1,0,1,1395,1440,2130,1,2775,,4965,1,5420,,1,0,129,0,5420,empty second pinch
+rgbd_04,G3,intersection,5394,refine,5394,refine,R_gripper_link1+shell,5394,refine,R_gripper_link1+shell,5394,1,0,1,1395,1440,2130,1,2775,,4965,1,5420,,1,0,129,0,5480,independent verification 2 empty no_coherent_motion
+rgbd_05,G0,S0_score,1440,S0,,,,,,,,0,0,0,1395,1440,,0,,,,,,,0,0,0,0,1815,empty first pinch
+rgbd_05,G1,S0_score,1440,S0,2768,place,R_gripper_link1+shell,2768,place,R_gripper_link1+shell,2768,1,0,1,1395,1440,2130,1,2775,,4965,1,5420,,1,0,129,0,5420,empty second pinch
+rgbd_05,G2,S0_score,1440,S0,5392,refine,R_gripper_link2+shell,5392,refine,R_gripper_link2+shell,5392,1,0,1,1395,1440,2130,2,2775,6110,4965,1,5420,7975,1,0,231,102,7975,
+rgbd_05,G3,S0_score,1440,S0,5392,refine,R_gripper_link2+shell,5392,refine,R_gripper_link2+shell,5392,1,0,1,1395,1440,2130,1,2775,,4965,1,5420,,1,0,129,0,5480,independent verification 2 empty no_coherent_motion
+rgbd_06,G0,miss_1,1815,close,,,,,,,,0,0,0,1395,1440,,0,,,,,,,0,0,0,0,1815,empty first pinch
+rgbd_06,G1,intersection,2710,place,2710,place,R_gripper_link1+shell,2710,place,R_gripper_link1+shell,2710,1,0,1,1395,1440,2130,1,2775,,4965,1,5420,,1,0,129,0,5420,empty second pinch
+rgbd_06,G2,intersection,2724,place,2724,place,R_gripper_link1+shell,2724,place,R_gripper_link1+shell,2724,1,0,1,1395,1440,2130,1,2775,,4965,1,5420,,1,0,129,0,5420,empty second pinch
+rgbd_06,G3,intersection,2724,place,2724,place,R_gripper_link1+shell,2724,place,R_gripper_link1+shell,2724,1,0,1,1395,1440,2130,1,2775,,4965,1,5420,,1,0,129,0,5480,independent verification 2 empty no_coherent_motion
+rgbd_07,G0,miss_1,1815,close,,,,,,,,0,0,0,1395,1440,2130,0,,,,,,,0,0,113,113,2690,unreachable pose [0.16486106 0.35855457 1.02118943] residual [-3.07675935e-04 9.48990434e-04 2.02776640e-05 -1.70882128e-04 4.61294440e-05 -3.55587995e-04]
+rgbd_07,G1,intersection,5367,insert,5367,insert,R_gripper_link2+shell,5367,insert,R_gripper_link2+shell,5367,1,0,1,1395,1440,2130,1,2775,,4965,1,5420,,1,0,129,0,5420,empty second pinch
+rgbd_07,G2,S1_score,4965,settle_S1,,,,,,,,1,0,0,1395,1440,2130,1,2775,,4965,1,5420,,1,0,129,0,5420,empty second pinch
+rgbd_07,G3,S1_score,4965,settle_S1,,,,,,,,1,0,0,1395,1440,2130,1,2775,,4965,1,5420,,1,0,129,0,5480,independent verification 2 empty no_coherent_motion
+rgbd_08,G0,miss_1,1815,close,,,,,,,,0,0,0,1395,1440,2130,0,,,,,,,0,0,118,118,2715,unreachable pose [0.15498055 0.37082687 1.0153093 ] residual [-4.61402850e-04 1.43499467e-03 4.43933767e-05 -2.54091762e-04 6.77620388e-05 -6.25608148e-04]
+rgbd_08,G1,selection_2,4965,settle_S1,,,,,,,,1,0,0,1395,1440,2130,1,2775,,4965,0,,,1,0,129,0,4965,no exposed foot edge
+rgbd_08,G2,S1_score,4965,settle_S1,5412,refine,R_gripper_link1+shell,5412,refine,R_gripper_link1+shell,5412,1,0,1,1395,1440,2130,1,2775,,4965,1,5420,,1,0,224,95,6070,unreachable pose [ 0.6449774 -0.36747656 0.99732556] residual [ 0.00225876 0.00030931 0.00191453 0.00774191 -0.00324327 -0.00861039]
+rgbd_08,G3,S1_score,4965,settle_S1,5412,refine,R_gripper_link1+shell,5412,refine,R_gripper_link1+shell,5412,1,0,1,1395,1440,2130,1,2775,,4965,1,5420,,1,0,129,0,5480,independent verification 2 empty no_coherent_motion
+rgbd_09,G0,miss_1,1815,close,,,,,,,,0,0,0,1395,1440,2130,0,,,,,,,0,0,116,116,2705,unreachable pose [0.15584194 0.36389539 1.00843134] residual [-1.71883425e-04 5.16389428e-04 -3.93385092e-05 -1.19078487e-04 -1.85765410e-05 -7.55130073e-05]
+rgbd_09,G1,intersection,2751,place,2751,place,R_gripper_link1+shell,2751,place,R_gripper_link1+shell,2751,1,0,1,1395,1440,2130,2,2775,6110,4965,1,5420,7975,1,0,231,102,7975,
+rgbd_09,G2,intersection,2749,place,2749,place,R_gripper_link1+shell,2749,place,R_gripper_link1+shell,2749,1,0,1,1395,1440,2130,2,2775,6110,4965,1,5420,,1,0,231,102,6185,unreachable pose [ 0.70646363 -0.41452028 0.96822183] residual [ 4.60981411e-05 2.99714372e-06 4.05945915e-05 1.21735397e-04 -1.98236283e-04 -1.23608143e-04]
+rgbd_09,G3,intersection,2749,place,2749,place,R_gripper_link1+shell,2749,place,R_gripper_link1+shell,2749,1,0,1,1395,1440,2130,1,2775,,4965,1,5420,,1,0,129,0,5480,independent verification 2 empty no_coherent_motion
+rgbd_10,G0,miss_1,1815,close,,,,,,,,0,0,0,1395,1440,2130,0,,,,,,,0,0,114,114,2695,unreachable pose [0.16501891 0.36222168 1.01691419] residual [-5.96051144e-04 1.85893225e-03 4.33880228e-05 -3.17654602e-04 8.32002670e-05 -7.11452215e-04]
+rgbd_10,G1,intersection,2722,place,2722,place,R_gripper_link1+shell,2722,place,R_gripper_link1+shell,2722,1,0,1,1395,1440,2130,2,2775,6110,4965,1,5420,,1,0,231,102,6205,unreachable pose [ 0.70785817 -0.41243146 0.94296926] residual [ 8.99135296e-04 6.18529070e-05 7.85378829e-04 2.25306784e-03 -4.24845692e-03 -2.24500941e-03]
+rgbd_10,G2,intersection,2735,place,2735,place,R_gripper_link1+shell,2735,place,R_gripper_link1+shell,2735,1,0,1,1395,1440,2130,1,2775,,4965,0,,,1,0,129,0,4965,no exposed foot edge
+rgbd_10,G3,intersection,2735,place,2735,place,R_gripper_link1+shell,2735,place,R_gripper_link1+shell,2735,1,0,1,1395,1440,2130,1,2775,,4965,0,,,1,0,129,0,4965,no exposed foot edge
+rgbd_11,G0,miss_1,1815,close,,,,,,,,0,0,0,1395,1440,2130,0,,,,,,,0,0,114,114,2695,unreachable pose [0.16226891 0.36111384 1.01318052] residual [-4.41477484e-04 1.54007748e-03 7.28193938e-05 -2.95381934e-04 6.36956347e-05 -9.81275416e-04]
+rgbd_11,G1,miss_1,1815,close,,,,,,,,0,0,0,1395,1440,2130,0,,,,,,,0,0,112,112,2685,unreachable pose [0.16613563 0.35569595 1.02318732] residual [-3.75389353e-04 1.21348620e-03 4.88886519e-05 -2.15549000e-04 5.69202010e-05 -5.78239298e-04]
+rgbd_11,G2,IK,6130,release,,,,,,,,1,0,0,1395,1440,2130,2,2775,6110,4965,1,5420,,1,1,231,0,6130,unreachable pose [ 0.67562228 -0.40371558 1.02013285] residual [ 1.12656758e-03 8.08430731e-05 9.87052835e-04 3.60918367e-03 -2.60470303e-03 -3.90599167e-03]
+rgbd_11,G3,IK,6130,release,,,,,,,,1,0,0,1395,1440,2130,2,2775,6110,4965,1,5420,,1,1,231,0,6130,unreachable pose [ 0.67562228 -0.40371558 1.02013285] residual [ 1.12656758e-03 8.08430731e-05 9.87052835e-04 3.60918367e-03 -2.60470303e-03 -3.90599167e-03]
+rgbd_12,G0,S0_score,1440,S0,5388,insert,R_gripper_link2+shell,5388,insert,R_gripper_link2+shell,5388,1,0,1,1395,1440,2130,1,2775,,4965,1,5420,,1,0,129,0,5420,empty second pinch
+rgbd_12,G1,S0_score,1440,S0,,,,,,,,1,0,0,1395,1440,2130,2,2775,6110,4965,1,5420,,1,0,231,102,6180,unreachable pose [ 0.68672117 -0.39033422 0.97782955] residual [ 0.00309072 0.00025298 0.00267021 0.00913214 -0.00959344 -0.00966175]
+rgbd_12,G2,S0_score,1440,S0,,,,,,,,1,0,0,1395,1440,2130,1,2775,,4965,1,,,1,0,129,0,5395,"('speed', array([0. , 0. , 0. , 0. , 0.00749327, 0.93375256, 0.11189019, 1.30099504, 0.22318287, 0.75162885, 0.7898973 ]))"
+rgbd_12,G3,S0_score,1440,S0,,,,,,,,1,0,0,1395,1440,2130,1,2775,,4965,1,,,1,0,129,0,5395,"('speed', array([0. , 0. , 0. , 0. , 0.00749327, 0.93375256, 0.11189019, 1.30099504, 0.22318287, 0.75162885, 0.7898973 ]))"
+rgbd_13,G0,miss_1,1815,close,,,,,,,,0,0,0,1395,1440,2130,0,,,,,,,0,0,114,114,2695,unreachable pose [0.16300099 0.35974182 1.01334254] residual [-1.28248896e-05 3.94375468e-05 -4.63926409e-06 -1.00088794e-05 -3.23835962e-06 1.39458234e-07]
+rgbd_13,G1,intersection,2702,place,2702,place,R_gripper_link1+shell,2702,place,R_gripper_link1+shell,2702,1,0,1,1395,1440,2130,1,2775,,4965,1,5420,,1,0,129,0,5420,empty second pinch
+rgbd_13,G2,intersection,2700,place,2700,place,R_gripper_link1+shell,2700,place,R_gripper_link1+shell,2700,1,0,1,1395,1440,2130,2,2775,6110,4965,1,5420,,1,0,231,102,6200,unreachable pose [ 0.70885755 -0.42293222 0.97069067] residual [ 4.32836798e-04 2.89070245e-05 3.79811546e-04 1.11173454e-03 -1.96185933e-03 -1.11766769e-03]
+rgbd_13,G3,intersection,2700,place,2700,place,R_gripper_link1+shell,2700,place,R_gripper_link1+shell,2700,1,0,1,1395,1440,2130,1,2775,,4965,1,5420,,1,0,129,0,5480,independent verification 2 empty no_coherent_motion
+rgbd_14,G0,miss_1,1815,close,,,,,,,,0,0,0,1395,1440,2130,0,,,,,,,0,0,110,110,2675,unreachable pose [0.1738393 0.35198811 1.04302737] residual [-3.65018452e-04 1.21902801e-03 9.43128305e-05 -2.22915283e-04 6.31076768e-05 -6.19312688e-04]
+rgbd_14,G1,miss_1,1815,close,,,,,,,,0,0,0,1395,1440,,0,,,,,,,0,0,0,0,1815,empty first pinch
+rgbd_14,G2,S1_score,4965,settle_S1,5395,refine,R_gripper_link2+shell,5395,refine,R_gripper_link2+shell,5395,1,0,1,1395,1440,2130,1,2775,,4965,1,5420,,1,0,129,0,5420,empty second pinch
+rgbd_14,G3,S1_score,4965,settle_S1,5395,refine,R_gripper_link2+shell,5395,refine,R_gripper_link2+shell,5395,1,0,1,1395,1440,2130,1,2775,,4965,1,5420,,1,0,129,0,5480,independent verification 2 empty no_coherent_motion
+rgbd_15,G0,miss_1,1815,close,,,,,,,,0,0,0,1395,1440,2130,0,,,,,,,0,0,112,112,2685,unreachable pose [0.16603272 0.35556197 1.02341191] residual [-3.35610557e-04 1.07216541e-03 3.17686322e-05 -1.94296898e-04 4.33172511e-05 -4.60153407e-04]
+rgbd_15,G1,intersection,5378,insert,5378,insert,R_gripper_link2+shell,5378,insert,R_gripper_link2+shell,5378,1,0,1,1426,1440,2130,1,2775,,4965,1,5420,,1,0,129,0,5420,empty second pinch
+rgbd_15,G2,intersection,5397,refine,5397,refine,R_gripper_link1+shell,5397,refine,R_gripper_link1+shell,5397,1,0,1,1426,1440,2130,1,2775,,4965,1,5420,,1,0,129,0,5420,empty second pinch
+rgbd_15,G3,intersection,5397,refine,5397,refine,R_gripper_link1+shell,5397,refine,R_gripper_link1+shell,5397,1,0,1,1426,1440,2130,1,2775,,4965,1,5420,,1,0,129,0,5480,independent verification 2 empty no_coherent_motion
+rgbd_16,G0,miss_1,1815,close,,,,,,,,0,0,0,1395,1440,2130,0,,,,,,,0,0,111,111,2680,unreachable pose [0.1740241 0.35544456 1.04602823] residual [-9.18650946e-05 2.98005924e-04 -1.98478734e-05 -7.55519664e-05 -2.32479075e-05 6.26226209e-07]
+rgbd_16,G1,miss_1,1815,close,,,,,,,,0,0,0,1395,1440,2130,0,,,,,,,0,0,111,111,2680,unreachable pose [0.17211499 0.35597908 1.04770309] residual [-5.12020534e-04 1.65912724e-03 1.28091466e-04 -2.98042765e-04 8.39264588e-05 -7.36569736e-04]
+rgbd_16,G2,S1_score,4965,settle_S1,5368,insert,R_gripper_link2+shell,5368,insert,R_gripper_link2+shell,5368,1,0,1,1395,1440,2130,1,2775,,4965,1,5420,,1,0,129,0,5420,empty second pinch
+rgbd_16,G3,S1_score,4965,settle_S1,5368,insert,R_gripper_link2+shell,5368,insert,R_gripper_link2+shell,5368,1,0,1,1395,1440,2130,1,2775,,4965,1,5420,,1,0,129,0,5480,independent verification 2 empty no_coherent_motion
+rgbd_17,G0,miss_1,1815,close,,,,,,,,0,0,0,1395,1440,,0,,,,,,,0,0,0,0,1815,empty first pinch
+rgbd_17,G1,intersection,1812,close,1812,close,R_gripper_link2+shell,1812,close,R_gripper_link2+shell,,0,0,0,1395,1440,,0,,,,,,,0,0,0,0,1815,empty first pinch
+rgbd_17,G2,intersection,1814,close,1814,close,R_gripper_link2+shell,1814,close,R_gripper_link2+shell,2691,0,1,1,1395,1440,2130,1,2775,,4965,1,5420,,1,0,129,0,5420,empty second pinch
+rgbd_17,G3,intersection,1814,close,1814,close,R_gripper_link2+shell,1814,close,R_gripper_link2+shell,2691,0,1,1,1395,1440,2130,1,2775,,4965,1,5420,,1,0,129,0,5480,independent verification 2 empty no_coherent_motion
+rgbd_18,G0,miss_1,1815,close,,,,,,,,0,0,0,1395,1440,2130,0,,,,,,,0,0,120,120,2725,unreachable pose [0.15738615 0.37299677 0.99598976] residual [-5.92784944e-06 1.81256853e-05 -2.45946201e-06 -4.60608661e-06 -1.49216326e-06 1.04517173e-07]
+rgbd_18,G1,intersection,2740,place,2740,place,R_gripper_link1+shell,2740,place,R_gripper_link1+shell,2740,1,0,1,1395,1440,2130,1,2775,,4965,0,,,1,0,129,0,4965,no exposed foot edge
+rgbd_18,G2,intersection,2695,place,2695,place,R_gripper_link1+shell,2695,place,R_gripper_link1+shell,2695,1,0,1,1395,1440,2130,1,2775,,4965,1,5420,,1,0,129,0,5420,empty second pinch
+rgbd_18,G3,intersection,2695,place,2695,place,R_gripper_link1+shell,2695,place,R_gripper_link1+shell,2695,1,0,1,1395,1440,2130,1,2775,,4965,1,5420,,1,0,129,0,5480,independent verification 2 empty no_coherent_motion
+rgbd_19,G0,intersection,1814,close,1814,close,R_gripper_link2+shell,1814,close,R_gripper_link2+shell,,0,0,0,1395,1440,,0,,,,,,,0,0,0,0,1815,empty first pinch
+rgbd_19,G1,S1_score,4965,settle_S1,5379,insert,R_gripper_link2+shell,5379,insert,R_gripper_link2+shell,5379,1,0,1,1395,1440,2130,2,2775,6110,4965,1,5420,,1,0,231,102,6215,unreachable pose [ 0.71086542 -0.4337665 0.97061556] residual [ 0.00184071 0.00013374 0.00159235 0.00449545 -0.00900801 -0.00444018]
+rgbd_19,G2,S1_score,4965,settle_S1,,,,,,,,1,0,0,1395,1440,2130,1,2775,,4965,1,5420,,1,0,129,0,5420,empty second pinch
+rgbd_19,G3,S1_score,4965,settle_S1,,,,,,,,1,0,0,1395,1440,2130,1,2775,,4965,1,5420,,1,0,129,0,5480,independent verification 2 empty no_coherent_motion

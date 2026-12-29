@@ -59,13 +59,13 @@ def payload(root,folder,all_movies=False):
          rescans=load('online/rescan') if (s/'online/rescan.csv').is_file() else [],
          jaw=load('online/jaw'),cuts=load('online/jaw_sections'),cad=load('online/jaw_cad'),
          section=get(s/'online/jaw_traces.json'),flat=get(s/'online/jaw.json')['flat_mm'],
-         timing=load('timing_episodes'),insertion=load('online/insertion'),matched=selected_rows,onsets=hits,windows=windows)
+         timing=load('timing_episodes'),insertion=load('online/insertion'),edge_cuts=load('online/slots'),matched=selected_rows,onsets=hits,windows=windows)
 
 def make(root,out,all_movies=False):
     data=payload(root,Path(os.path.relpath(root,out.parent)).as_posix(),all_movies)
     assert len(data['runs'])==80 and len(data['slots'])==20 and len(data['stats'])==192
     assert len(data['timing'])==80 and len(data['sequence'])==80
-    assert len(data['insertion'])==len(data['closes'])==len(data['jaw'])==len(data['section']['cloth'])
+    assert len(data['insertion'])==len(data['edge_cuts'])==len(data['closes'])==len(data['jaw'])==len(data['section']['cloth'])
     assert len(data['matched'])==4*len(data['closes'])
     assert len(data['windows'])==sum(1+r['s1_reached']+r['s2_reached'] for r in data['runs'])
     if all_movies:assert len(data['films'])==20

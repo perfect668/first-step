@@ -166,6 +166,31 @@ def windows(g,grasp,cc):
            for tag in ('insert_mm','abs_slot_mm','margin_mm','old_local_max_mm','new_local_max_mm')
            for suffix,q in (('p50',.5),('p95',.95))})
 
+def window_breakdown(cc):
+    """Describe the two measured sections of the commanded edge.
+
+    This is independent of capture's search over all boundaries and of the
+    fallback vertex. Record overlapping reasons together, count each close once.
+    Neither try a different window nor infer the captured material from these flags.
+    """
+    by=defaultdict(list)
+    for c in cc:
+        if not c['span']:
+            label='no_span'
+            assert all(c[k] is None for k in ('insert_mm','upper_mm','abs_slot_mm','margin_mm'))
+        else:
+            low,high,off=c['insert_mm'],c['upper_mm'],c['abs_slot_mm']
+            assert low<=high and 0<=off
+            assert abs(min(low,12-high,2-off)-c['margin_mm'])<1.e-7
+            flags=[name for name,fail in [('shallow',low<0),('deep',high>12),('offset',off>2)] if fail]
+            label='+'.join(flags) or 'inside'
+        by[c['group'],c['grasp'],label,c['actual_method']].append(c)
+    for (g,grasp,label,observed),rows in sorted(by.items()):
+        upper=[c['upper_mm'] for c in rows if c['span']]
+        yield dict(group=g,grasp=grasp,selected_edge=label,actual_method=observed,
+                   n=len(rows),n_input_edge_bound=sum(c['input_edge_bound'] for c in rows),
+                   max_depth_mm=max(upper,default=None),ids=identifiers(rows))
+
 def transition(cc,label):
     data=[]
     for s in (1,2,0):
@@ -212,6 +237,8 @@ def choose(rr,cc,pairs):
         put(region,sorted(set(k for p in primary for k in p[region+'_ids'].split())))
     put('G0_empty_fp',[c['key'] for c in cc if c['group']=='G0' and c['grasp']==1 and c['fp']])
     put('G0_bound',[c['key'] for c in cc if c['group']=='G0' and c['grasp']==1 and c['actual']])
+    put('G2_hit_before_handoff',[r['key'] for r in rr if r['group']=='G2' and r['first_actual']
+        and r['knee_tick'] is not None and r['first_finger'] is not None and r['first_finger']<=r['knee_tick']])
     for p in primary:
         for region in ['gain','loss']:put(p['pair']+'_'+region,p[region+'_ids'].split())
     for key in ('fixed_fp','rejected_fp','fixed_fn','rejected_tp','lost_tp'):
@@ -383,6 +410,7 @@ def run(base,keys,check=False):
                 out['failure_groups'].append(dict(group=g,scope=tag,reason=reason,n=len(rows),of=len(sub),ids=identifiers(rows)))
         for tag in ('primary','strict','first_actual','second_actual','passed'):
             out['ids'].append(dict(group=g,metric=tag,ids=identifiers([r for r in part if r[tag]])))
+    out['window_breakdown']=list(window_breakdown(cc))
     out['transitions']=transition([c for c in cc if c['group']=='G3'],'new')
     for p in pair:
         # Exact two-sided sign test is descriptive. Pairs, not adjacent frames, are the units.

@@ -1,0 +1,21 @@
+group,metric,ids
+G0,primary,rgbd_12
+G0,strict,rgbd_12
+G0,first_actual,rgbd_12 rgbd_19
+G0,second_actual,
+G0,passed,
+G1,primary,rgbd_00 rgbd_01 rgbd_02 rgbd_03 rgbd_04 rgbd_05 rgbd_06 rgbd_07 rgbd_08 rgbd_09 rgbd_10 rgbd_12 rgbd_13 rgbd_15 rgbd_18 rgbd_19
+G1,strict,rgbd_00 rgbd_01 rgbd_02 rgbd_03 rgbd_04 rgbd_05 rgbd_06 rgbd_07 rgbd_08 rgbd_09 rgbd_10 rgbd_12 rgbd_13 rgbd_15 rgbd_18 rgbd_19
+G1,first_actual,rgbd_00 rgbd_01 rgbd_02 rgbd_03 rgbd_04 rgbd_05 rgbd_06 rgbd_07 rgbd_08 rgbd_09 rgbd_10 rgbd_12 rgbd_13 rgbd_15 rgbd_18 rgbd_19
+G1,second_actual,
+G1,passed,
+G2,primary,rgbd_00 rgbd_01 rgbd_02 rgbd_03 rgbd_04 rgbd_05 rgbd_06 rgbd_07 rgbd_08 rgbd_09 rgbd_10 rgbd_11 rgbd_12 rgbd_13 rgbd_14 rgbd_15 rgbd_16 rgbd_18 rgbd_19
+G2,strict,rgbd_00 rgbd_01 rgbd_02 rgbd_03 rgbd_04 rgbd_05 rgbd_06 rgbd_07 rgbd_08 rgbd_09 rgbd_10 rgbd_11 rgbd_12 rgbd_13 rgbd_14 rgbd_15 rgbd_16 rgbd_18 rgbd_19
+G2,first_actual,rgbd_00 rgbd_01 rgbd_02 rgbd_03 rgbd_04 rgbd_05 rgbd_06 rgbd_07 rgbd_08 rgbd_09 rgbd_10 rgbd_11 rgbd_12 rgbd_13 rgbd_14 rgbd_15 rgbd_16 rgbd_17 rgbd_18 rgbd_19
+G2,second_actual,rgbd_01 rgbd_02 rgbd_03 rgbd_11
+G2,passed,
+G3,primary,rgbd_00 rgbd_01 rgbd_02 rgbd_03 rgbd_04 rgbd_05 rgbd_06 rgbd_07 rgbd_08 rgbd_09 rgbd_10 rgbd_11 rgbd_12 rgbd_13 rgbd_14 rgbd_15 rgbd_16 rgbd_18 rgbd_19
+G3,strict,rgbd_00 rgbd_01 rgbd_02 rgbd_03 rgbd_04 rgbd_05 rgbd_06 rgbd_07 rgbd_08 rgbd_09 rgbd_10 rgbd_11 rgbd_12 rgbd_13 rgbd_14 rgbd_15 rgbd_16 rgbd_18 rgbd_19
+G3,first_actual,rgbd_00 rgbd_01 rgbd_02 rgbd_03 rgbd_04 rgbd_05 rgbd_06 rgbd_07 rgbd_08 rgbd_09 rgbd_10 rgbd_11 rgbd_12 rgbd_13 rgbd_14 rgbd_15 rgbd_16 rgbd_17 rgbd_18 rgbd_19
+G3,second_actual,rgbd_01 rgbd_02 rgbd_03 rgbd_11
+G3,passed,

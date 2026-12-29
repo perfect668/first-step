@@ -1,0 +1,49 @@
+pool,grasp,actual,old,new,eligible,n,exact,closures
+new,1,1,held,held,20,20,20,rgbd_00/1 rgbd_01/1 rgbd_02/1 rgbd_03/1 rgbd_04/1 rgbd_05/1 rgbd_06/1 rgbd_07/1 rgbd_08/1 rgbd_09/1 rgbd_10/1 rgbd_11/1 rgbd_12/1 rgbd_13/1 rgbd_14/1 rgbd_15/1 rgbd_16/1 rgbd_17/1 rgbd_18/1 rgbd_19/1
+new,1,1,held,empty,20,0,0,
+new,1,1,held,reject,20,0,0,
+new,1,1,held,incomplete,20,0,0,
+new,1,1,empty,held,0,0,0,
+new,1,1,empty,empty,0,0,0,
+new,1,1,empty,reject,0,0,0,
+new,1,1,empty,incomplete,0,0,0,
+new,1,0,held,held,0,0,0,
+new,1,0,held,empty,0,0,0,
+new,1,0,held,reject,0,0,0,
+new,1,0,held,incomplete,0,0,0,
+new,1,0,empty,held,0,0,0,
+new,1,0,empty,empty,0,0,0,
+new,1,0,empty,reject,0,0,0,
+new,1,0,empty,incomplete,0,0,0,
+new,2,1,held,held,3,3,2,rgbd_02/2 rgbd_03/2 rgbd_11/2
+new,2,1,held,empty,3,0,0,
+new,2,1,held,reject,3,0,0,
+new,2,1,held,incomplete,3,0,0,
+new,2,1,empty,held,1,1,0,rgbd_01/2
+new,2,1,empty,empty,1,0,0,
+new,2,1,empty,reject,1,0,0,
+new,2,1,empty,incomplete,1,0,0,
+new,2,0,held,held,4,0,0,
+new,2,0,held,empty,4,4,0,rgbd_05/2 rgbd_08/2 rgbd_09/2 rgbd_13/2
+new,2,0,held,reject,4,0,0,
+new,2,0,held,incomplete,4,0,0,
+new,2,0,empty,held,9,0,0,
+new,2,0,empty,empty,9,9,0,rgbd_04/2 rgbd_06/2 rgbd_07/2 rgbd_14/2 rgbd_15/2 rgbd_16/2 rgbd_17/2 rgbd_18/2 rgbd_19/2
+new,2,0,empty,reject,9,0,0,
+new,2,0,empty,incomplete,9,0,0,
+new,0,1,held,held,23,23,22,rgbd_00/1 rgbd_01/1 rgbd_02/1 rgbd_02/2 rgbd_03/1 rgbd_03/2 rgbd_04/1 rgbd_05/1 rgbd_06/1 rgbd_07/1 rgbd_08/1 rgbd_09/1 rgbd_10/1 rgbd_11/1 rgbd_11/2 rgbd_12/1 rgbd_13/1 rgbd_14/1 rgbd_15/1 rgbd_16/1 rgbd_17/1 rgbd_18/1 rgbd_19/1
+new,0,1,held,empty,23,0,0,
+new,0,1,held,reject,23,0,0,
+new,0,1,held,incomplete,23,0,0,
+new,0,1,empty,held,1,1,0,rgbd_01/2
+new,0,1,empty,empty,1,0,0,
+new,0,1,empty,reject,1,0,0,
+new,0,1,empty,incomplete,1,0,0,
+new,0,0,held,held,4,0,0,
+new,0,0,held,empty,4,4,0,rgbd_05/2 rgbd_08/2 rgbd_09/2 rgbd_13/2
+new,0,0,held,reject,4,0,0,
+new,0,0,held,incomplete,4,0,0,
+new,0,0,empty,held,9,0,0,
+new,0,0,empty,empty,9,9,0,rgbd_04/2 rgbd_06/2 rgbd_07/2 rgbd_14/2 rgbd_15/2 rgbd_16/2 rgbd_17/2 rgbd_18/2 rgbd_19/2
+new,0,0,empty,reject,9,0,0,
+new,0,0,empty,incomplete,9,0,0,

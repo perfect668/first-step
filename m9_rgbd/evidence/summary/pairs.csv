@@ -1,0 +1,29 @@
+metric,pair,gain,loss,both_pass,both_fail,gain_ids,loss_ids,both_pass_ids,both_fail_ids
+primary,G1-G0,15,0,1,4,rgbd_00 rgbd_01 rgbd_02 rgbd_03 rgbd_04 rgbd_05 rgbd_06 rgbd_07 rgbd_08 rgbd_09 rgbd_10 rgbd_13 rgbd_15 rgbd_18 rgbd_19,,rgbd_12,rgbd_11 rgbd_14 rgbd_16 rgbd_17
+primary,G2-G1,3,0,16,1,rgbd_11 rgbd_14 rgbd_16,,rgbd_00 rgbd_01 rgbd_02 rgbd_03 rgbd_04 rgbd_05 rgbd_06 rgbd_07 rgbd_08 rgbd_09 rgbd_10 rgbd_12 rgbd_13 rgbd_15 rgbd_18 rgbd_19,rgbd_17
+primary,G3-G2,0,0,19,1,,,rgbd_00 rgbd_01 rgbd_02 rgbd_03 rgbd_04 rgbd_05 rgbd_06 rgbd_07 rgbd_08 rgbd_09 rgbd_10 rgbd_11 rgbd_12 rgbd_13 rgbd_14 rgbd_15 rgbd_16 rgbd_18 rgbd_19,rgbd_17
+primary,G3-G0,18,0,1,1,rgbd_00 rgbd_01 rgbd_02 rgbd_03 rgbd_04 rgbd_05 rgbd_06 rgbd_07 rgbd_08 rgbd_09 rgbd_10 rgbd_11 rgbd_13 rgbd_14 rgbd_15 rgbd_16 rgbd_18 rgbd_19,,rgbd_12,rgbd_17
+strict,G1-G0,15,0,1,4,rgbd_00 rgbd_01 rgbd_02 rgbd_03 rgbd_04 rgbd_05 rgbd_06 rgbd_07 rgbd_08 rgbd_09 rgbd_10 rgbd_13 rgbd_15 rgbd_18 rgbd_19,,rgbd_12,rgbd_11 rgbd_14 rgbd_16 rgbd_17
+strict,G2-G1,3,0,16,1,rgbd_11 rgbd_14 rgbd_16,,rgbd_00 rgbd_01 rgbd_02 rgbd_03 rgbd_04 rgbd_05 rgbd_06 rgbd_07 rgbd_08 rgbd_09 rgbd_10 rgbd_12 rgbd_13 rgbd_15 rgbd_18 rgbd_19,rgbd_17
+strict,G3-G2,0,0,19,1,,,rgbd_00 rgbd_01 rgbd_02 rgbd_03 rgbd_04 rgbd_05 rgbd_06 rgbd_07 rgbd_08 rgbd_09 rgbd_10 rgbd_11 rgbd_12 rgbd_13 rgbd_14 rgbd_15 rgbd_16 rgbd_18 rgbd_19,rgbd_17
+strict,G3-G0,18,0,1,1,rgbd_00 rgbd_01 rgbd_02 rgbd_03 rgbd_04 rgbd_05 rgbd_06 rgbd_07 rgbd_08 rgbd_09 rgbd_10 rgbd_11 rgbd_13 rgbd_14 rgbd_15 rgbd_16 rgbd_18 rgbd_19,,rgbd_12,rgbd_17
+first_actual,G1-G0,14,0,2,4,rgbd_00 rgbd_01 rgbd_02 rgbd_03 rgbd_04 rgbd_05 rgbd_06 rgbd_07 rgbd_08 rgbd_09 rgbd_10 rgbd_13 rgbd_15 rgbd_18,,rgbd_12 rgbd_19,rgbd_11 rgbd_14 rgbd_16 rgbd_17
+first_actual,G2-G1,4,0,16,0,rgbd_11 rgbd_14 rgbd_16 rgbd_17,,rgbd_00 rgbd_01 rgbd_02 rgbd_03 rgbd_04 rgbd_05 rgbd_06 rgbd_07 rgbd_08 rgbd_09 rgbd_10 rgbd_12 rgbd_13 rgbd_15 rgbd_18 rgbd_19,
+first_actual,G3-G2,0,0,20,0,,,rgbd_00 rgbd_01 rgbd_02 rgbd_03 rgbd_04 rgbd_05 rgbd_06 rgbd_07 rgbd_08 rgbd_09 rgbd_10 rgbd_11 rgbd_12 rgbd_13 rgbd_14 rgbd_15 rgbd_16 rgbd_17 rgbd_18 rgbd_19,
+first_actual,G3-G0,18,0,2,0,rgbd_00 rgbd_01 rgbd_02 rgbd_03 rgbd_04 rgbd_05 rgbd_06 rgbd_07 rgbd_08 rgbd_09 rgbd_10 rgbd_11 rgbd_13 rgbd_14 rgbd_15 rgbd_16 rgbd_17 rgbd_18,,rgbd_12 rgbd_19,
+second_actual,G1-G0,0,0,0,20,,,,rgbd_00 rgbd_01 rgbd_02 rgbd_03 rgbd_04 rgbd_05 rgbd_06 rgbd_07 rgbd_08 rgbd_09 rgbd_10 rgbd_11 rgbd_12 rgbd_13 rgbd_14 rgbd_15 rgbd_16 rgbd_17 rgbd_18 rgbd_19
+second_actual,G2-G1,4,0,0,16,rgbd_01 rgbd_02 rgbd_03 rgbd_11,,,rgbd_00 rgbd_04 rgbd_05 rgbd_06 rgbd_07 rgbd_08 rgbd_09 rgbd_10 rgbd_12 rgbd_13 rgbd_14 rgbd_15 rgbd_16 rgbd_17 rgbd_18 rgbd_19
+second_actual,G3-G2,0,0,4,16,,,rgbd_01 rgbd_02 rgbd_03 rgbd_11,rgbd_00 rgbd_04 rgbd_05 rgbd_06 rgbd_07 rgbd_08 rgbd_09 rgbd_10 rgbd_12 rgbd_13 rgbd_14 rgbd_15 rgbd_16 rgbd_17 rgbd_18 rgbd_19
+second_actual,G3-G0,4,0,0,16,rgbd_01 rgbd_02 rgbd_03 rgbd_11,,,rgbd_00 rgbd_04 rgbd_05 rgbd_06 rgbd_07 rgbd_08 rgbd_09 rgbd_10 rgbd_12 rgbd_13 rgbd_14 rgbd_15 rgbd_16 rgbd_17 rgbd_18 rgbd_19
+s1_reached,G1-G0,15,0,1,4,rgbd_00 rgbd_01 rgbd_02 rgbd_03 rgbd_04 rgbd_05 rgbd_06 rgbd_07 rgbd_08 rgbd_09 rgbd_10 rgbd_13 rgbd_15 rgbd_18 rgbd_19,,rgbd_12,rgbd_11 rgbd_14 rgbd_16 rgbd_17
+s1_reached,G2-G1,4,0,16,0,rgbd_11 rgbd_14 rgbd_16 rgbd_17,,rgbd_00 rgbd_01 rgbd_02 rgbd_03 rgbd_04 rgbd_05 rgbd_06 rgbd_07 rgbd_08 rgbd_09 rgbd_10 rgbd_12 rgbd_13 rgbd_15 rgbd_18 rgbd_19,
+s1_reached,G3-G2,0,0,20,0,,,rgbd_00 rgbd_01 rgbd_02 rgbd_03 rgbd_04 rgbd_05 rgbd_06 rgbd_07 rgbd_08 rgbd_09 rgbd_10 rgbd_11 rgbd_12 rgbd_13 rgbd_14 rgbd_15 rgbd_16 rgbd_17 rgbd_18 rgbd_19,
+s1_reached,G3-G0,19,0,1,0,rgbd_00 rgbd_01 rgbd_02 rgbd_03 rgbd_04 rgbd_05 rgbd_06 rgbd_07 rgbd_08 rgbd_09 rgbd_10 rgbd_11 rgbd_13 rgbd_14 rgbd_15 rgbd_16 rgbd_17 rgbd_18 rgbd_19,,rgbd_12,
+s2_reached,G1-G0,4,0,0,16,rgbd_01 rgbd_02 rgbd_04 rgbd_09,,,rgbd_00 rgbd_03 rgbd_05 rgbd_06 rgbd_07 rgbd_08 rgbd_10 rgbd_11 rgbd_12 rgbd_13 rgbd_14 rgbd_15 rgbd_16 rgbd_17 rgbd_18 rgbd_19
+s2_reached,G2-G1,2,3,1,14,rgbd_03 rgbd_05,rgbd_01 rgbd_04 rgbd_09,rgbd_02,rgbd_00 rgbd_06 rgbd_07 rgbd_08 rgbd_10 rgbd_11 rgbd_12 rgbd_13 rgbd_14 rgbd_15 rgbd_16 rgbd_17 rgbd_18 rgbd_19
+s2_reached,G3-G2,1,1,2,16,rgbd_01,rgbd_05,rgbd_02 rgbd_03,rgbd_00 rgbd_04 rgbd_06 rgbd_07 rgbd_08 rgbd_09 rgbd_10 rgbd_11 rgbd_12 rgbd_13 rgbd_14 rgbd_15 rgbd_16 rgbd_17 rgbd_18 rgbd_19
+s2_reached,G3-G0,3,0,0,17,rgbd_01 rgbd_02 rgbd_03,,,rgbd_00 rgbd_04 rgbd_05 rgbd_06 rgbd_07 rgbd_08 rgbd_09 rgbd_10 rgbd_11 rgbd_12 rgbd_13 rgbd_14 rgbd_15 rgbd_16 rgbd_17 rgbd_18 rgbd_19
+passed,G1-G0,0,0,0,20,,,,rgbd_00 rgbd_01 rgbd_02 rgbd_03 rgbd_04 rgbd_05 rgbd_06 rgbd_07 rgbd_08 rgbd_09 rgbd_10 rgbd_11 rgbd_12 rgbd_13 rgbd_14 rgbd_15 rgbd_16 rgbd_17 rgbd_18 rgbd_19
+passed,G2-G1,0,0,0,20,,,,rgbd_00 rgbd_01 rgbd_02 rgbd_03 rgbd_04 rgbd_05 rgbd_06 rgbd_07 rgbd_08 rgbd_09 rgbd_10 rgbd_11 rgbd_12 rgbd_13 rgbd_14 rgbd_15 rgbd_16 rgbd_17 rgbd_18 rgbd_19
+passed,G3-G2,0,0,0,20,,,,rgbd_00 rgbd_01 rgbd_02 rgbd_03 rgbd_04 rgbd_05 rgbd_06 rgbd_07 rgbd_08 rgbd_09 rgbd_10 rgbd_11 rgbd_12 rgbd_13 rgbd_14 rgbd_15 rgbd_16 rgbd_17 rgbd_18 rgbd_19
+passed,G3-G0,0,0,0,20,,,,rgbd_00 rgbd_01 rgbd_02 rgbd_03 rgbd_04 rgbd_05 rgbd_06 rgbd_07 rgbd_08 rgbd_09 rgbd_10 rgbd_11 rgbd_12 rgbd_13 rgbd_14 rgbd_15 rgbd_16 rgbd_17 rgbd_18 rgbd_19

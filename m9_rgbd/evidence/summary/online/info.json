@@ -1,0 +1,16 @@
+{
+  "source": "d4e97a496f1ec7b34cb6f86a5e746149d5333017bb8792c4c7be40e1ff313238",
+  "episodes": 80,
+  "closes": 128,
+  "counts": {
+    "target": 1152,
+    "sequence": 80,
+    "frames": 36342,
+    "rescan": 57,
+    "intersections": 112,
+    "probes": 37,
+    "probe_traces": 37,
+    "target_stats": 720,
+    "frames_stats": 108
+  }
+}

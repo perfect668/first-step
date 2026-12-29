@@ -1,0 +1,14 @@
+{
+  "n": 128,
+  "source": "a39e2dc62f108818cca9c092c27621d18f48f1b0e515ff77a6c0c6383ab6c763",
+  "sha256": "1d8c212d23fbab88ba0e0344b37ecb5a9de2485b9ce8c261c913210e579d399c",
+  "x_mm": [
+    -8,
+    0,
+    8
+  ],
+  "depth": "-tool Z, mm",
+  "y": "tool Y, mm",
+  "endpoints": "tool XYZ, mm",
+  "estimate": "q_used at physical closure, before verification"
+}

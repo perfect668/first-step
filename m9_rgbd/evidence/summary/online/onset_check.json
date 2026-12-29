@@ -1,0 +1,15 @@
+{
+  "episodes": 80,
+  "source": "e33c464fbdd9101f3d7d2f384622f8b20d95c83a87987bc0f68ec5ef5ee9e325",
+  "lib": "d0ec5687d222b4f965f8c9bc06fe9ad8231998c5db6c687b845cc677d7925c49",
+  "counts": {
+    "settling": 147,
+    "onset_faces": 66,
+    "onsets": 62
+  },
+  "hashes": {
+    "settling": "4cf8f5e6df0dda7b9dd92cc02c6de0462081bc1bfca93f394621877777a4c4ac",
+    "onset_faces": "edd1e0a41e38e009bb082d7f196f13c4f521460e03d750fdd2c2bb242cfd868d",
+    "onsets": "619d67d22c0efb04de41ef4ac4640a10be76ca20c4e1e853e21922de416e2e1f"
+  }
+}

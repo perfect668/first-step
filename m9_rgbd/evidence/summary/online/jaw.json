@@ -1,0 +1,15 @@
+{
+  "source": "e074500918c33e8688c63c1070f9e8a7ed79067e82c680d5177e550887d7d693",
+  "hashes": {
+    "jaw.csv": "d2ed59b80f4e56dc2d3a236fe717dca16bbbfdee49517702838de84d5bd78496",
+    "jaw_sections.csv": "54649674c1a93f42c5e5c7c6e8b0548f13ea60914a87bb7bbadb860473e53a42",
+    "jaw_cad.csv": "18572ab53bbad53e6d821559c8b7fc21c1f0b86d7ba140467fe0451e81da83a9",
+    "jaw_traces.json": "5b1c29196f1cb37e543c9e282e831ef2711f7dbbcd001eae2b933be5e286868a"
+  },
+  "n": 128,
+  "edge_count": 62,
+  "flat_mm": 10.022178238684782,
+  "central_width_mm": 18.0,
+  "normal_gap_mm": 4.0,
+  "window_mm": 12.0
+}

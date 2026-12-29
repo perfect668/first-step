@@ -1,0 +1,26 @@
+group,grasp,selected_edge,actual_method,n,n_input_edge_bound,max_depth_mm,ids
+G0,1,inside,linear_edge,2,2,2.8279253113738294,rgbd_12 rgbd_19
+G0,1,shallow,empty,2,0,-1.1072383077483132,rgbd_04 rgbd_10
+G0,1,shallow+offset,empty,16,0,-1.4839481631268177,rgbd_00 rgbd_01 rgbd_02 rgbd_03 rgbd_05 rgbd_06 rgbd_07 rgbd_08 rgbd_09 rgbd_11 rgbd_13 rgbd_14 rgbd_15 rgbd_16 rgbd_17 rgbd_18
+G0,2,no_span,empty,1,0,,rgbd_12
+G1,1,inside,linear_edge,16,16,0.8910423967538542,rgbd_00 rgbd_01 rgbd_02 rgbd_03 rgbd_04 rgbd_05 rgbd_06 rgbd_07 rgbd_08 rgbd_09 rgbd_10 rgbd_12 rgbd_13 rgbd_15 rgbd_18 rgbd_19
+G1,1,offset,empty,1,0,0.9132675504735338,rgbd_17
+G1,1,shallow,empty,3,0,-0.0028332719640364315,rgbd_11 rgbd_14 rgbd_16
+G1,2,no_span,empty,7,0,,rgbd_01 rgbd_02 rgbd_04 rgbd_07 rgbd_12 rgbd_13 rgbd_19
+G1,2,offset,empty,1,0,4.443569625258172,rgbd_05
+G1,2,shallow,empty,1,0,2.4340279172744275,rgbd_09
+G1,2,shallow+offset,empty,4,0,3.6215534071642788,rgbd_03 rgbd_06 rgbd_10 rgbd_15
+G2,1,inside,linear_edge,20,20,1.3301603418564287,rgbd_00 rgbd_01 rgbd_02 rgbd_03 rgbd_04 rgbd_05 rgbd_06 rgbd_07 rgbd_08 rgbd_09 rgbd_10 rgbd_11 rgbd_12 rgbd_13 rgbd_14 rgbd_15 rgbd_16 rgbd_17 rgbd_18 rgbd_19
+G2,2,inside,linear_edge,2,2,3.5709440748148973,rgbd_03 rgbd_11
+G2,2,no_span,empty,6,0,,rgbd_06 rgbd_07 rgbd_14 rgbd_16 rgbd_18 rgbd_19
+G2,2,no_span,vertex,2,0,,rgbd_01 rgbd_02
+G2,2,offset,empty,4,0,8.943985356859509,rgbd_05 rgbd_08 rgbd_13 rgbd_15
+G2,2,shallow,empty,2,0,-1.623141817926819,rgbd_09 rgbd_17
+G2,2,shallow+offset,empty,1,0,-8.750751446639846,rgbd_04
+G3,1,inside,linear_edge,20,20,1.3301603418564287,rgbd_00 rgbd_01 rgbd_02 rgbd_03 rgbd_04 rgbd_05 rgbd_06 rgbd_07 rgbd_08 rgbd_09 rgbd_10 rgbd_11 rgbd_12 rgbd_13 rgbd_14 rgbd_15 rgbd_16 rgbd_17 rgbd_18 rgbd_19
+G3,2,inside,linear_edge,2,2,3.5709440748148973,rgbd_03 rgbd_11
+G3,2,no_span,empty,6,0,,rgbd_06 rgbd_07 rgbd_14 rgbd_16 rgbd_18 rgbd_19
+G3,2,no_span,vertex,2,0,,rgbd_01 rgbd_02
+G3,2,offset,empty,4,0,8.943985356859509,rgbd_05 rgbd_08 rgbd_13 rgbd_15
+G3,2,shallow,empty,2,0,-1.623141817926819,rgbd_09 rgbd_17
+G3,2,shallow+offset,empty,1,0,-8.750751446639846,rgbd_04

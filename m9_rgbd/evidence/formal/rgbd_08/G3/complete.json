@@ -1,0 +1,62 @@
+{
+  "utc": "2026-12-29T12:04:48.359374+00:00",
+  "seal": "20d12939a5f9932ff136b98f592c4761dcaef1bc1c29805bd5c7c3ad16946053",
+  "execution_s": 193.86054253578186,
+  "post_s": 11.868094205856323,
+  "wall_s": 205.72863674163818,
+  "result": {
+    "name": "G3",
+    "shift_mm": 12.6083,
+    "passed": false,
+    "reasons": [
+      "independent verification 2 empty no_coherent_motion",
+      "robot surface intersection",
+      "settling timeout",
+      "two effective pinches and releases required",
+      "S2 not reached or coverage low"
+    ],
+    "closed": [
+      [
+        1395,
+        1426
+      ],
+      []
+    ],
+    "released": 1,
+    "last": 5480
+  },
+  "files": {
+    "acquire.json": "42e430df61a7f4c1c23829297d4ffcd7fd2b2727eb78f894b81100f2a951ee7a",
+    "audit.json": "ed4d3906b1b93bb35145dfb57ab7a54fad4d7b6f1409ae6bf8c79de9cab02684",
+    "camera.json": "318112a810adc3d9a6bc1020e6ca8801e933e6ea82a78a6f70b2f888d70b64d2",
+    "commands.npz": "75e7b850146e5a03c8ff9dc0d8d75e9cec3883d2ac4f40b5548a7aff908c4c36",
+    "condition.json": "daad96475458b43eade638d921dfbd5d901e1dc232aefdd0a135b65ae011b7e4",
+    "config.json": "4b53ec125d9475092667438b92da6adc13e95e0a6673af7b912f255a8ed39f04",
+    "coverage.npz": "61b8731f262811ea795c15c2f430f1564d11b17017a816cf032ce6b1a122a8a8",
+    "estimate.npz": "f4ee03305fb5be7e05ae4f9e0119d5c2ff8802d2c201d69b14110f742533003f",
+    "events.json": "6cf3744d9f4e31b9263271a5b06f920f5e52a2b469b0b762b30f1c94d1279c20",
+    "executed.json": "590507717856d0386e02b38706321196f3ae5fbcafd6aace22dcd1c26f028aac",
+    "frames.npz": "4dd5f658a04a0676a9b03ef7c236835c20bf42fdf873ffb5568762c6a25c0f61",
+    "initial.json": "b39d33fd39c9ad388d293ad3ce5ad010153b8b2cf4105771f071fac1c612d8c6",
+    "intersections.npz": "b2ad1e622e294c031932860590916e492093dff14ad283cdce8ca5b3bf77bd33",
+    "masks.npz": "ae21d7e2a337680c1fc6ba1778dc2437176825c500ac108d82fdd86301d3e4cf",
+    "mesh.npz": "e47e15e64e6d040eec41c90da18fd33835a7a9f5480ea3da106e647d9f5704bb",
+    "motion.npz": "48409fc4d2c1284b63fc220c84d0829d39700badfad8724b85cdcfd6ca870a25",
+    "network.npz": "c36f2ea0e11e20e848e73255162351c9e1eba0eeeb9c1887372b160501c42274",
+    "observer.json": "4558c61ab94314eb3eaf4ee8f7f346f2ece139cf093f6359e78787333a666a2e",
+    "push.json": "e54ede3e818e0283036a740ed0d446568f99cc93e57bf4b929d69a77f664e6a3",
+    "q120.json": "03012de7def573b0691c2a26c1062c215640aa26dd5a126d0f7f1c23efc90432",
+    "q120.zst": "f23b09796e404d5b1ab93062f466ede41fc3cdb6fe73e5d32fac669facace482",
+    "record.json": "71f1561dd4252e8400c3b98566cdb1e2a41c226d62a7f0376fc0fbaea2afe56d",
+    "result.json": "f504f35a208b7ceca7e0c8240d1af028e2f1dce3fda64931823e6c196164a446",
+    "scores.json": "b5ec52b58d03e8671b40a2bd156336b9baf07c6017ba30c7a9fdccc10698b5c9",
+    "settling0.npz": "e7244dd7b44c5bc8569e29aab4498bb28eeb611d72701dba386bf61cb328a4d2",
+    "states.json": "39ccfdcb6ac4df1cd519ff70de4aad953631eeb0cdafe5be3ff32b0f3c0bc85a",
+    "strain.json": "429e0f56f1d0aa2e4d5aa736020d3ac82d70f8cb9671f3f1beb9cf8d8c99a43f",
+    "strain.npz": "fdb83761cdb95b5f82ee44e37255b8136a01c7d37eb018fe0aef80b21bd75102",
+    "support.json": "be668eedcc0091f196b1f8b8cff74662ffeb177c85ec59967bfa87ca063cec3a",
+    "support_checks.npz": "f2e48c40619031cd3379a9f700a8fd61f879334c2af9a810af224e8922ce07e7",
+    "timing.json": "782011e3115c767a3eb382573ebc74ae448129073fc90571798515624f76ff5a",
+    "windows.npz": "a8389e883cd3c2fa5c9d82673a779fdf633b0c2c936c1f38fdcf2289adb66e50"
+  }
+}

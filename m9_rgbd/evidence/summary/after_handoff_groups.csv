@@ -1,0 +1,15 @@
+group,event,n,of_handoffs,S0_not_safe,ids
+G0,intersection_insert,1,1,1,rgbd_12
+G1,intersection_place,8,16,1,rgbd_00 rgbd_02 rgbd_05 rgbd_06 rgbd_09 rgbd_10 rgbd_13 rgbd_18
+G1,S1_score,3,16,0,rgbd_03 rgbd_04 rgbd_19
+G1,miss_2,2,16,1,rgbd_01 rgbd_12
+G1,intersection_insert,2,16,0,rgbd_07 rgbd_15
+G1,selection_2,1,16,0,rgbd_08
+G2,S1_score,9,19,2,rgbd_01 rgbd_03 rgbd_05 rgbd_07 rgbd_08 rgbd_12 rgbd_14 rgbd_16 rgbd_19
+G2,intersection_place,7,19,0,rgbd_00 rgbd_02 rgbd_06 rgbd_09 rgbd_10 rgbd_13 rgbd_18
+G2,intersection_refine,2,19,0,rgbd_04 rgbd_15
+G2,IK,1,19,0,rgbd_11
+G3,S1_score,9,19,2,rgbd_01 rgbd_03 rgbd_05 rgbd_07 rgbd_08 rgbd_12 rgbd_14 rgbd_16 rgbd_19
+G3,intersection_place,7,19,0,rgbd_00 rgbd_02 rgbd_06 rgbd_09 rgbd_10 rgbd_13 rgbd_18
+G3,intersection_refine,2,19,0,rgbd_04 rgbd_15
+G3,IK,1,19,0,rgbd_11

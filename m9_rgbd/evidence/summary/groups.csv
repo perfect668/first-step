@@ -1,0 +1,5 @@
+group,planned,completed,S0_safe,reached_close1,first_actual,first_edge,first_vertex,first_exact,first_fp,first_fn,first_reject,reached_knee,held_at_knee,held_but_finger_hit,primary,strict,network,empty_calls,episodes_with_empty_calls,released_1,S1_reached,S1_stable,S1_target,S1_safe,rescanned,selected_second,reached_close2,second_actual,second_edge,second_vertex,second_exact,second_fp,second_fn,second_reject,released_2,S2_reached,S2_stable,S2_target,S2_safe,intersected,finger_hit,penetration,both_actual,primary_then_finger_hit,primary_then_S1_safe,primary_then_second,passed
+G0,20,20,18,20,2,2,0,1,12,1,0,13,1,0,1,1,1503,1374,12,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,2,2,0,0,1,1,0,0
+G1,20,20,18,20,16,16,0,16,2,0,0,18,16,0,16,16,3001,937,9,16,16,6,13,6,16,13,13,0,0,0,0,7,0,0,7,4,0,0,0,14,14,0,0,13,6,0,0
+G2,20,20,18,20,20,20,0,20,0,0,0,20,20,1,19,19,3235,401,4,20,20,8,17,6,20,19,17,4,2,2,2,4,1,0,6,3,3,2,2,16,16,0,4,15,5,4,0
+G3,20,20,18,20,20,20,0,20,0,0,0,20,20,1,19,19,2929,0,0,20,20,8,17,6,20,19,17,4,2,2,2,0,0,0,4,3,3,3,3,16,16,0,4,15,5,4,0

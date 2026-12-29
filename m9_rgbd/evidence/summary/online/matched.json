@@ -1,0 +1,11 @@
+{
+  "source": "670c59445c63a976e60c800db4e8e747a112b8644bf9afc2c9c427c0b459e964",
+  "episodes": 80,
+  "frames": 393,
+  "observed": 393,
+  "hashes": {
+    "matched_frames.csv": "5b9d4999b1b74d9d4a67b72502e78fe8a7ebd18ae5842779a6fc09d4a34404e6",
+    "matched_effects.csv": "d6d59c180a882121dd17a46bbb6115da4c5790e64c3909404049b450902fe13f",
+    "probe_context.csv": "711b506b0e932a25f13727e7661684b44e2019decc81171b7fd5297e40bdb2df"
+  }
+}

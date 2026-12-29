@@ -386,6 +386,11 @@ def insertion(s,closes):
             equal_float(a[field],sum(float(a[tag+'_'+axis]) for tag in ('command','ik','visual','movement')))
         equal_float(a['visual_z'],by[k]['approach'])
         equal_float(a['visual_y'],by[k]['normal'])
+        assert int(a['span'])==c['span'] and a['actual_method']==c['actual_method']
+        assert int(a['input_edge_bound'])==c['input_edge_bound']
+        for column,field in [('pad_max_mm','upper_mm'),('max_normal_mm','abs_slot_mm'),('margin_mm','margin_mm')]:
+            if c['span']:equal_float(a[column],c[field])
+            else:assert not a[column] and c[field] is None
         if c['span']:
             equal_float(a['pad_min_mm'],c['insert_mm'])
             equal_float(a['pad_min_mm'],float(a['mid_depth_mm'])+float(a['pad_min_minus_mid_mm']))
@@ -402,6 +407,56 @@ def insertion(s,closes):
             else:assert x[tag]==''
             if a and tag.startswith('p'):equal_float(x['abs_'+tag],summarize93.qtile([abs(v) for v in a],p))
     print('Checked depth decomposition of',len(data),'closures')
+
+def slots(s,closes):
+    d=s/'online'
+    info=get(d/'slots.json')
+    checked(HERE,'slot93.py',info['source'])
+    checked(d,'slots.csv',info['sha256'])
+    data=read_csv(d/'slots.csv')
+    assert len(data)==len(closes)==info['n'] and info['x_mm']==[-8,0,8]
+    cuts=read_csv(d/'jaw_sections.csv')
+    refs={(r['key'],r['group'],int(r['grasp']),float(r['x_mm'])):r for r in cuts}
+    pairs=0
+    for a,c in zip(data,closes):
+        k=a['key'],a['group'],int(a['grasp'])
+        assert k==(c['key'],c['group'],c['grasp']) and int(a['tick'])==c['tick']
+        assert list(map(int,a['edge'].split()))==c['edge']
+        for tag in ('measured','estimate'):
+            u,v=[[float(a[f'{tag}_{j}_{axis}']) for axis in 'xyz'] for j in (0,1)]
+            assert all(math.isfinite(z) for z in u+v)
+            actual=tag=='measured'
+            two=[]
+            for name,x in zip(('minus','center','plus'),info['x_mm']):
+                d0=a[f'{tag}_{name}_depth']
+                y0=a[f'{tag}_{name}_y']
+                if u[0]==v[0] or not min(u[0],v[0])<=x<=max(u[0],v[0]):
+                    assert not d0 and not y0
+                    continue
+                # Weighted distances from the opposite endpoint, independent
+                # of which endpoint happened to be on the negative-X side.
+                def expected(i):
+                    return (abs(v[0]-x)*u[i]+abs(u[0]-x)*v[i])/abs(v[0]-u[0])
+                equal_float(d0,-expected(2))
+                equal_float(y0,expected(1))
+                if x:two.append((float(d0),float(y0)))
+                if actual and c['input_edge_bound']:
+                    ref=refs[(*k,x)]
+                    equal_float(d0,ref['depth_mm'])
+                    equal_float(y0,ref['y_mm'])
+                    pairs+=1
+            field='insert_mm' if actual else 'est_insert_mm'
+            assert (len(two)==2)==(c[field] is not None)
+            if len(two)==2:
+                low,high=min(x[0] for x in two),max(x[0] for x in two)
+                max_y=max(abs(x[1]) for x in two)
+                equal_float(low,c[field])
+                equal_float(min(low,12-high,2-max_y),c['margin_mm' if actual else 'est_margin_mm'])
+                if actual:
+                    equal_float(high,c['upper_mm'])
+                    equal_float(max_y,c['abs_slot_mm'])
+    assert pairs==3*sum(c['input_edge_bound'] for c in closes)
+    print('Verified',len(data),'target and visual edge pairs with',pairs,'bound sections')
 
 def jaw(s,closes):
     d=s/'online'
@@ -542,7 +597,9 @@ def results(base,keys):
     assert len(replay)==len(rcheck)==len(full)==80
     for r,a,b in zip(full,rcheck,replay):
         assert all(t['key']==r['key'] and t['group']==r['group'] for t in (a,b))
-        assert r['proof']==a['input']==b['proof'] and int(a['passed'])==r['passed']
+        assert r['proof']==a['input']==b['proof']
+        # reaudit.csv writes a Python boolean, episodes.json uses the integer flag.
+        assert r['passed'] in (0,1) and a['passed']==str(bool(r['passed']))
         assert int(a['frames120'])==r['last_tick']-1439 and a['matched']=='True'
         assert int(a['observations'])==int(b['exposures'])==r['decision_frames']
         assert int(b['clock'])==r['last_tick'] and int(b['images'])==4*r['decision_frames']
@@ -570,6 +627,7 @@ def results(base,keys):
     matched(s,full,cc)
     insertion(s,cc)
     jaw(s,cc)
+    slots(s,cc)
     cross(s)
     spatial(s,full,get(base/'freeze.json'))
     print('Deep pairs, M5 checks and camera-policy replay verified',len(attempt)-80,'extra attempts')
@@ -669,13 +727,14 @@ def deep(base,jobs):
         equal(closes,base/'summary/closes.json')
         # Repeat both material-depth and CAD calculations against the original
         # closed-pose archives. Do not use saved diagram coordinates as input.
-        import jaw93,insertion93,cross93
+        import jaw93,insertion93,cross93,slot93
         new=Path(work)/'metrology'
         new.mkdir()
         insertion93.run(base/'formal',episodes,closes,new)
+        slot93.run(base/'formal',episodes,closes,new)
         jaw93.run(base/'formal',closes,new)
         cross93.run(base/'formal',new,base/'summary/online')
-        for name in ('insertion.json','jaw.json','cross.json'):
+        for name in ('insertion.json','jaw.json','cross.json','slots.json'):
             assert get(new/name)==get(base/'summary/online'/name)
         with ProcessPoolExecutor(jobs) as pool:
             for i,r in enumerate(pool.map(one,paths),1):

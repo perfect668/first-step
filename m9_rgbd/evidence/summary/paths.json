@@ -1,0 +1,9 @@
+{
+  "Z": "/root/gpufree-data/silr-enjade/results/m9_rgbd_20261229T0917Z",
+  "M7": "/root/gpufree-data/silr-enjade/results/m7_20261226T1444Z",
+  "CONTROL": "/root/gpufree-data/silr-enjade/results/m7_20261226T1444Z_rgbd/rig-v2/control",
+  "M8": "/root/gpufree-data/silr-enjade/results/m8_20261227T0544Z",
+  "M9": "/root/gpufree-data/silr-enjade/results/m9_20261227T1439Z",
+  "GIT": "/root/gpufree-data/silr-enjade/first-step",
+  "M5_LIB": "/root/gpufree-data/silr-enjade/results/m7_20261226T1444Z/lib"
+}

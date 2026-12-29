@@ -9,7 +9,7 @@ from overlay93 import make as plate
 import film93,overlay93
 TITLE='同初态四组对照   ·   无扰动'
 CORE=('gain','loss','G0_empty_fp','G2-G1_gain','G2-G1_loss','G3-G2_gain','G3-G2_loss',
-      'probe_fixed_fp','probe_fixed_fn','second_actual','head_clean_regrasp_gain','head_clean_regrasp_loss','passed','G0_bound')
+      'probe_fixed_fp','probe_fixed_fn','second_actual','head_clean_regrasp_gain','head_clean_regrasp_loss','passed','G0_bound','G2_hit_before_handoff')
 MEDIA=Z/'media'
 BASE=Z/'formal'
 S=Z/'summary'
@@ -82,6 +82,7 @@ def stills(chosen,movies):
     for tag in ('head_clean_regrasp_gain','head_clean_regrasp_loss'):
         for g in ('G1','G2'):add(chosen.get(tag),g,2)
     add(chosen.get('G0_bound'),'G0',1)
+    add(chosen.get('G2_hit_before_handoff'),'G2',1)
     if not selected:add(movies[0],'G0',1)
     out=[]
     for k,g,n in selected:

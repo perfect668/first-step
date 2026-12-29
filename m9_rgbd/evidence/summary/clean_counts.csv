@@ -1,0 +1,9 @@
+group,grasp,all_cases,reached,actual,actual_clean_from_S0,actual_clean_in_stage,exact_clean_in_stage
+G0,1,20,20,2,1,1,1
+G1,1,20,20,16,16,16,16
+G2,1,20,20,20,19,19,19
+G3,1,20,20,20,19,19,19
+G0,2,20,1,0,0,0,0
+G1,2,20,13,0,0,0,0
+G2,2,20,17,4,2,3,2
+G3,2,20,17,4,2,3,2

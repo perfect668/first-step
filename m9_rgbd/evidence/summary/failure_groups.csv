@@ -1,0 +1,41 @@
+group,scope,reason,n,of,ids
+G0,all,miss_1,17,20,rgbd_00 rgbd_01 rgbd_02 rgbd_03 rgbd_04 rgbd_06 rgbd_07 rgbd_08 rgbd_09 rgbd_10 rgbd_11 rgbd_13 rgbd_14 rgbd_15 rgbd_16 rgbd_17 rgbd_18
+G0,all,S0_score,2,20,rgbd_05 rgbd_12
+G0,all,intersection_close,1,20,rgbd_19
+G0,primary,S0_score,1,1,rgbd_12
+G1,all,intersection_place,7,20,rgbd_00 rgbd_02 rgbd_06 rgbd_09 rgbd_10 rgbd_13 rgbd_18
+G1,all,S1_score,3,20,rgbd_03 rgbd_04 rgbd_19
+G1,all,miss_1,3,20,rgbd_11 rgbd_14 rgbd_16
+G1,all,S0_score,2,20,rgbd_05 rgbd_12
+G1,all,intersection_insert,2,20,rgbd_07 rgbd_15
+G1,all,intersection_close,1,20,rgbd_17
+G1,all,miss_2,1,20,rgbd_01
+G1,all,selection_2,1,20,rgbd_08
+G1,primary,intersection_place,7,16,rgbd_00 rgbd_02 rgbd_06 rgbd_09 rgbd_10 rgbd_13 rgbd_18
+G1,primary,S1_score,3,16,rgbd_03 rgbd_04 rgbd_19
+G1,primary,S0_score,2,16,rgbd_05 rgbd_12
+G1,primary,intersection_insert,2,16,rgbd_07 rgbd_15
+G1,primary,miss_2,1,16,rgbd_01
+G1,primary,selection_2,1,16,rgbd_08
+G2,all,S1_score,7,20,rgbd_01 rgbd_03 rgbd_07 rgbd_08 rgbd_14 rgbd_16 rgbd_19
+G2,all,intersection_place,7,20,rgbd_00 rgbd_02 rgbd_06 rgbd_09 rgbd_10 rgbd_13 rgbd_18
+G2,all,S0_score,2,20,rgbd_05 rgbd_12
+G2,all,intersection_refine,2,20,rgbd_04 rgbd_15
+G2,all,IK,1,20,rgbd_11
+G2,all,intersection_close,1,20,rgbd_17
+G2,primary,S1_score,7,19,rgbd_01 rgbd_03 rgbd_07 rgbd_08 rgbd_14 rgbd_16 rgbd_19
+G2,primary,intersection_place,7,19,rgbd_00 rgbd_02 rgbd_06 rgbd_09 rgbd_10 rgbd_13 rgbd_18
+G2,primary,S0_score,2,19,rgbd_05 rgbd_12
+G2,primary,intersection_refine,2,19,rgbd_04 rgbd_15
+G2,primary,IK,1,19,rgbd_11
+G3,all,S1_score,7,20,rgbd_01 rgbd_03 rgbd_07 rgbd_08 rgbd_14 rgbd_16 rgbd_19
+G3,all,intersection_place,7,20,rgbd_00 rgbd_02 rgbd_06 rgbd_09 rgbd_10 rgbd_13 rgbd_18
+G3,all,S0_score,2,20,rgbd_05 rgbd_12
+G3,all,intersection_refine,2,20,rgbd_04 rgbd_15
+G3,all,IK,1,20,rgbd_11
+G3,all,intersection_close,1,20,rgbd_17
+G3,primary,S1_score,7,19,rgbd_01 rgbd_03 rgbd_07 rgbd_08 rgbd_14 rgbd_16 rgbd_19
+G3,primary,intersection_place,7,19,rgbd_00 rgbd_02 rgbd_06 rgbd_09 rgbd_10 rgbd_13 rgbd_18
+G3,primary,S0_score,2,19,rgbd_05 rgbd_12
+G3,primary,intersection_refine,2,19,rgbd_04 rgbd_15
+G3,primary,IK,1,19,rgbd_11

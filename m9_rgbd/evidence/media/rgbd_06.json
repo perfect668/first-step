@@ -1,0 +1,27 @@
+{
+  "key": "rgbd_06",
+  "label": "同初态四组对照   ·   无扰动",
+  "source": "ac45d1cd8ae71162d4d37a0ff01aa86ab9a2beb5ee29e26a42044ef9991fcfde",
+  "file": {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "24/1",
+    "duration": "35.708333",
+    "nb_frames": "857",
+    "sha256": "3a008e54b69f92b1e65d18ea4f978fa697b600ffa76f4790d4961d80fbc292d6"
+  },
+  "bytes": 7032288,
+  "rate": 24,
+  "tick0": 1440,
+  "tick1": 5480,
+  "stride": 5,
+  "hold_frames": 48,
+  "seconds": 778.4480040519848,
+  "runs": {
+    "G0": "f3322638334bf5235f96285d61e4eac250e26ad3c18f026d59217487b84afbb0",
+    "G1": "46a29f621f7d6826907e6ce8ae9c05a7a30b72bf88a67a3dae9e4e0824c01ef6",
+    "G2": "58c201fb223c6d3ad55f4969f0c90f4feb275462809e3f0c5fec848d8fb597e3",
+    "G3": "81fa322cfe5eb1e2503261c114353c33e16f9638770c5c028bbc18f9668c8aee"
+  }
+}

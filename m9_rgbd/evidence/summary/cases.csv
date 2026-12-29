@@ -1,0 +1,25 @@
+category,first,count,all_ids
+gain,rgbd_00,18,rgbd_00 rgbd_01 rgbd_02 rgbd_03 rgbd_04 rgbd_05 rgbd_06 rgbd_07 rgbd_08 rgbd_09 rgbd_10 rgbd_11 rgbd_13 rgbd_14 rgbd_15 rgbd_16 rgbd_18 rgbd_19
+loss,,0,
+G0_empty_fp,rgbd_00,12,rgbd_00 rgbd_02 rgbd_07 rgbd_08 rgbd_09 rgbd_10 rgbd_11 rgbd_13 rgbd_14 rgbd_15 rgbd_16 rgbd_18
+G0_bound,rgbd_12,2,rgbd_12 rgbd_19
+G2_hit_before_handoff,rgbd_17,1,rgbd_17
+G1-G0_gain,rgbd_00,15,rgbd_00 rgbd_01 rgbd_02 rgbd_03 rgbd_04 rgbd_05 rgbd_06 rgbd_07 rgbd_08 rgbd_09 rgbd_10 rgbd_13 rgbd_15 rgbd_18 rgbd_19
+G1-G0_loss,,0,
+G2-G1_gain,rgbd_11,3,rgbd_11 rgbd_14 rgbd_16
+G2-G1_loss,,0,
+G3-G2_gain,,0,
+G3-G2_loss,,0,
+G3-G0_gain,rgbd_00,18,rgbd_00 rgbd_01 rgbd_02 rgbd_03 rgbd_04 rgbd_05 rgbd_06 rgbd_07 rgbd_08 rgbd_09 rgbd_10 rgbd_11 rgbd_13 rgbd_14 rgbd_15 rgbd_16 rgbd_18 rgbd_19
+G3-G0_loss,,0,
+probe_fixed_fp,rgbd_05,4,rgbd_05 rgbd_08 rgbd_09 rgbd_13
+probe_rejected_fp,,0,
+probe_fixed_fn,rgbd_01,1,rgbd_01
+probe_rejected_tp,,0,
+probe_lost_tp,,0,
+second_reached,rgbd_01,19,rgbd_01 rgbd_02 rgbd_03 rgbd_04 rgbd_05 rgbd_06 rgbd_07 rgbd_08 rgbd_09 rgbd_10 rgbd_11 rgbd_12 rgbd_13 rgbd_14 rgbd_15 rgbd_16 rgbd_17 rgbd_18 rgbd_19
+second_actual,rgbd_01,4,rgbd_01 rgbd_02 rgbd_03 rgbd_11
+s2_reached,rgbd_01,6,rgbd_01 rgbd_02 rgbd_03 rgbd_04 rgbd_05 rgbd_09
+passed,,0,
+head_clean_regrasp_gain,rgbd_03,2,rgbd_03 rgbd_11
+head_clean_regrasp_loss,,0,

@@ -1,0 +1,49 @@
+group,checkpoint,planned,eligible,remaining,lost,remaining_ids,lost_ids
+G0,S0,20,20,18,2,rgbd_00 rgbd_01 rgbd_02 rgbd_03 rgbd_04 rgbd_06 rgbd_07 rgbd_08 rgbd_09 rgbd_10 rgbd_11 rgbd_13 rgbd_14 rgbd_15 rgbd_16 rgbd_17 rgbd_18 rgbd_19,rgbd_05 rgbd_12
+G0,handoff,20,18,0,18,,rgbd_00 rgbd_01 rgbd_02 rgbd_03 rgbd_04 rgbd_06 rgbd_07 rgbd_08 rgbd_09 rgbd_10 rgbd_11 rgbd_13 rgbd_14 rgbd_15 rgbd_16 rgbd_17 rgbd_18 rgbd_19
+G0,release1,20,0,0,0,,
+G0,S1_no_intersection,20,0,0,0,,
+G0,S1_score,20,0,0,0,,
+G0,selected,20,0,0,0,,
+G0,actual_regrasp,20,0,0,0,,
+G0,held_regrasp,20,0,0,0,,
+G0,release2,20,0,0,0,,
+G0,S2_no_intersection,20,0,0,0,,
+G0,S2_score,20,0,0,0,,
+G0,full_m5,20,0,0,0,,
+G1,S0,20,20,18,2,rgbd_00 rgbd_01 rgbd_02 rgbd_03 rgbd_04 rgbd_06 rgbd_07 rgbd_08 rgbd_09 rgbd_10 rgbd_11 rgbd_13 rgbd_14 rgbd_15 rgbd_16 rgbd_17 rgbd_18 rgbd_19,rgbd_05 rgbd_12
+G1,handoff,20,18,14,4,rgbd_00 rgbd_01 rgbd_02 rgbd_03 rgbd_04 rgbd_06 rgbd_07 rgbd_08 rgbd_09 rgbd_10 rgbd_13 rgbd_15 rgbd_18 rgbd_19,rgbd_11 rgbd_14 rgbd_16 rgbd_17
+G1,release1,20,14,7,7,rgbd_01 rgbd_03 rgbd_04 rgbd_07 rgbd_08 rgbd_15 rgbd_19,rgbd_00 rgbd_02 rgbd_06 rgbd_09 rgbd_10 rgbd_13 rgbd_18
+G1,S1_no_intersection,20,7,7,0,rgbd_01 rgbd_03 rgbd_04 rgbd_07 rgbd_08 rgbd_15 rgbd_19,
+G1,S1_score,20,7,4,3,rgbd_01 rgbd_07 rgbd_08 rgbd_15,rgbd_03 rgbd_04 rgbd_19
+G1,selected,20,4,3,1,rgbd_01 rgbd_07 rgbd_15,rgbd_08
+G1,actual_regrasp,20,3,0,3,,rgbd_01 rgbd_07 rgbd_15
+G1,held_regrasp,20,0,0,0,,
+G1,release2,20,0,0,0,,
+G1,S2_no_intersection,20,0,0,0,,
+G1,S2_score,20,0,0,0,,
+G1,full_m5,20,0,0,0,,
+G2,S0,20,20,18,2,rgbd_00 rgbd_01 rgbd_02 rgbd_03 rgbd_04 rgbd_06 rgbd_07 rgbd_08 rgbd_09 rgbd_10 rgbd_11 rgbd_13 rgbd_14 rgbd_15 rgbd_16 rgbd_17 rgbd_18 rgbd_19,rgbd_05 rgbd_12
+G2,handoff,20,18,17,1,rgbd_00 rgbd_01 rgbd_02 rgbd_03 rgbd_04 rgbd_06 rgbd_07 rgbd_08 rgbd_09 rgbd_10 rgbd_11 rgbd_13 rgbd_14 rgbd_15 rgbd_16 rgbd_18 rgbd_19,rgbd_17
+G2,release1,20,17,10,7,rgbd_01 rgbd_03 rgbd_04 rgbd_07 rgbd_08 rgbd_11 rgbd_14 rgbd_15 rgbd_16 rgbd_19,rgbd_00 rgbd_02 rgbd_06 rgbd_09 rgbd_10 rgbd_13 rgbd_18
+G2,S1_no_intersection,20,10,10,0,rgbd_01 rgbd_03 rgbd_04 rgbd_07 rgbd_08 rgbd_11 rgbd_14 rgbd_15 rgbd_16 rgbd_19,
+G2,S1_score,20,10,3,7,rgbd_04 rgbd_11 rgbd_15,rgbd_01 rgbd_03 rgbd_07 rgbd_08 rgbd_14 rgbd_16 rgbd_19
+G2,selected,20,3,3,0,rgbd_04 rgbd_11 rgbd_15,
+G2,actual_regrasp,20,3,1,2,rgbd_11,rgbd_04 rgbd_15
+G2,held_regrasp,20,1,1,0,rgbd_11,
+G2,release2,20,1,1,0,rgbd_11,
+G2,S2_no_intersection,20,1,0,1,,rgbd_11
+G2,S2_score,20,0,0,0,,
+G2,full_m5,20,0,0,0,,
+G3,S0,20,20,18,2,rgbd_00 rgbd_01 rgbd_02 rgbd_03 rgbd_04 rgbd_06 rgbd_07 rgbd_08 rgbd_09 rgbd_10 rgbd_11 rgbd_13 rgbd_14 rgbd_15 rgbd_16 rgbd_17 rgbd_18 rgbd_19,rgbd_05 rgbd_12
+G3,handoff,20,18,17,1,rgbd_00 rgbd_01 rgbd_02 rgbd_03 rgbd_04 rgbd_06 rgbd_07 rgbd_08 rgbd_09 rgbd_10 rgbd_11 rgbd_13 rgbd_14 rgbd_15 rgbd_16 rgbd_18 rgbd_19,rgbd_17
+G3,release1,20,17,10,7,rgbd_01 rgbd_03 rgbd_04 rgbd_07 rgbd_08 rgbd_11 rgbd_14 rgbd_15 rgbd_16 rgbd_19,rgbd_00 rgbd_02 rgbd_06 rgbd_09 rgbd_10 rgbd_13 rgbd_18
+G3,S1_no_intersection,20,10,10,0,rgbd_01 rgbd_03 rgbd_04 rgbd_07 rgbd_08 rgbd_11 rgbd_14 rgbd_15 rgbd_16 rgbd_19,
+G3,S1_score,20,10,3,7,rgbd_04 rgbd_11 rgbd_15,rgbd_01 rgbd_03 rgbd_07 rgbd_08 rgbd_14 rgbd_16 rgbd_19
+G3,selected,20,3,3,0,rgbd_04 rgbd_11 rgbd_15,
+G3,actual_regrasp,20,3,1,2,rgbd_11,rgbd_04 rgbd_15
+G3,held_regrasp,20,1,1,0,rgbd_11,
+G3,release2,20,1,1,0,rgbd_11,
+G3,S2_no_intersection,20,1,0,1,,rgbd_11
+G3,S2_score,20,0,0,0,,
+G3,full_m5,20,0,0,0,,
