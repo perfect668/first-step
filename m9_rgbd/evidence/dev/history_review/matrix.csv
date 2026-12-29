@@ -1,0 +1,7 @@
+pool,grasp,rule,n,positives,negatives,tp,tn,fp,fn,reject_positive,reject_negative,exact,fixed_fp,rejected_fp,fixed_fn,lost_tp,rejected_tp,added_fp
+history,2,old,12,6,6,2,6,0,4,0,0,1,,,,,,
+history,2,motion,12,6,6,6,4,1,0,0,1,,,,,,,
+history,2,new,12,6,6,4,4,0,0,2,2,3,0,0,2,0,0,0
+history,0,old,12,6,6,2,6,0,4,0,0,1,,,,,,
+history,0,motion,12,6,6,6,4,1,0,0,1,,,,,,,
+history,0,new,12,6,6,4,4,0,0,2,2,3,0,0,2,0,0,0

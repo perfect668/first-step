@@ -1,0 +1,399 @@
+"""Evidence check. The default needs only Python 3.10+ standard library.
+--server checks retained files, paired states and repeat scores in the H1 environment.
+"""
+from pathlib import Path
+from collections import Counter
+from itertools import combinations,product
+import argparse,csv,hashlib,os,sys,json,tempfile,math
+import summarize93
+from summarize93 import read_csv,get,GROUPS
+
+HERE=Path(__file__).resolve().parent
+if not __debug__:raise RuntimeError('Use an interpreter with assertions enabled (no -O).')
+
+def sha(p):
+    h=hashlib.sha256()
+    with Path(p).open('rb') as f:
+        for chunk in iter(lambda:f.read(1<<20),b''):h.update(chunk)
+    return h.hexdigest()
+
+def checked(base,name,h,length=None):
+    p=base/name
+    assert p.resolve().is_relative_to(base.resolve()) and p.is_file(),p
+    if length is not None:assert p.stat().st_size==int(length),p
+    assert sha(p)==h,p
+
+def design(base):
+    freeze=get(base/'freeze.json')
+    source=get(HERE/'base.json')
+    assert source['commit']==freeze['baseline']['base']
+    assert len(freeze['sources'])==30 and len(source['source'])==186
+    for f,h in freeze['sources'].items():checked(HERE,f,h)
+    for f,h in freeze['references'].items():checked(base,f,h)
+    checked(base,'placements.json',freeze['placements'])
+    mark=get(base/'dedup.json')
+    assert mark['previous']>=198 and mark['manifest']==freeze['placements']
+    assert mark['duplicate_poses']==mark['duplicate_seeds']==0
+    campaign=get(base/'placements.json')
+    assert campaign['rows']==freeze['records'] and campaign['groups']==list(GROUPS)
+    assert freeze['protocol']['paired']==campaign['n']==20
+    assert freeze['protocol']['attempts']==80 and not freeze['protocol']['disturb'] and not freeze['protocol']['mppi']
+    assert freeze['settings']==get(HERE/'config.json')==get(base/'dev/guard2/run.json')['rules']
+    assert len(set(r['seed'] for r in campaign['rows']))==20
+    assert len({(r['x_mm'],r['y_mm'],r['yaw_deg']) for r in campaign['rows']})==20
+    scenes=[r['id'] for r in campaign['rows']]
+    assert scenes==['rgbd_%02d'%k for k in range(20)]
+    info=get(base/'inventory.json')
+    inv=read_csv(base/'inventory.csv')
+    assert len(inv)==len(set(x['episode'] for x in inv))==152
+    seen=set()
+    for split,n,f,u in [('train',48,55681,49309),('validation',4,25634,20141),('comparison',6,10727,9185)]:
+        group=[x for x in inv if x['pool']==split]
+        keys=set(r['scene'] for r in group)
+        assert keys.isdisjoint(seen) and len(keys)==n
+        seen|=keys
+        assert all(int(r['streams'])==4 for r in group)
+        assert sum(int(r['frames']) for r in group)==f==info['pools'][split]['frames']
+        assert sum(int(r['unique']) for r in group)==u==info['pools'][split]['unique']
+        p=read_csv(base/('prior_'+split+'.csv'))
+        assert [(r['episode'],r['n']) for r in p]==[(r['episode'],r['frames']) for r in group]
+        if split!='train':assert max(float(r['m8_max_abs_mm']) for r in p)<.002
+    align=read_csv(base/'qa/alignment.csv')
+    assert len(align)==84 and len(set(r['tick'] for r in align))==21
+    for r in align:
+        assert r['live']==r['independent'] and int(r['mismatch'])==0
+        assert abs(float(r['time_s'])-int(r['tick'])/120)<1e-9 and float(r['max_px'])<.01
+        if 'depth' in r['view']:assert r['depth_diff_codes']=='0'
+    stock=get(base/'dev/gpilot/stock.json')
+    assert stock['matched_images']==6 and stock['counts']['motion']==376
+    for g in ('G0','G3'):
+        swap=get(base/('dev/gpilot/tr00_'+g+'_swap.json'))
+        assert swap['estimates_equal'] and swap['decisions_match']
+        assert swap['actual_sidecars']!=swap['replaced_sidecars']
+        if g=='G3':assert swap['n_verified']==2
+    print('Protocol and 152 upstream episode records verified',freeze['commit'])
+    return scenes
+
+def diagnostic(base):
+    s=base/'summary/clips'
+    x=get(s/'meta.json')
+    assert x['clips']==156 and x['records']==3744
+    checked(HERE,'audit_clips93.py',x['source'])
+    for obj in x['archive_hashes']:
+        for f,h in obj.items():checked(s,f,h)
+    rec=read_csv(s/'classifications.csv')
+    assert len(rec)==4*x['clips']
+    for pool,n in [('train',107),('validation',37),('history',12)]:
+        for mode in ('V0','VT','VH','VB'):
+            part=[r for r in rec if r['pool']==pool and r['mode']==mode]
+            assert len(part)==n
+            assert all((not int(r['extension'])) or (len(r['prefix120'])==64 and r['verified24']) for r in part)
+    matrix=read_csv(s/'matrix.csv')
+    assert len(matrix)==x['matrices']
+    for cell in matrix:
+        sub=[r for r in rec if r['pool']==cell['pool'] and r['mode']==cell['mode']
+             and cell['grasp'] in ('0',r['grasp']) and (cell['by']=='all' or r[cell['by']]==cell['value'])]
+        for r in sub:r['actual']=int(r['actual']);r['group']='clip';r['old_exact']=int(r['old_exact']);r['new_exact']=int(r['new_exact'])
+        mat=summarize93.confusion(sub,'clip',0,cell['rule'])
+        for k,v in mat.items():
+            if k not in ('group','incomplete','grasp'):assert cell[k]==str(v),(k,cell,v)
+    print('Independent diagnostics verified',x['clips'],'snapshots',len(matrix),'matrix rows')
+
+def sensitivity(base):
+    """Verify paired inputs, equality to the nominal closure and all quantiles.
+    No image is altered by this check and the test population stays sealed.
+    """
+    s=base/'summary/clips'
+    orig=[r for r in read_csv(s/'geometry.csv') if r['pool']=='validation' and r['step']=='track'
+          and r['version']=='used' and r['mode']=='VB']
+    ref={r['key']:r for r in orig}
+    assert len(ref)==len(orig)==37
+    assert len({r['scene'] for r in orig})==4
+    cases=('nominal','drop_tiles_25pct','head_Zext_minus2','head_Zext_plus2','optical_minus2','optical_plus2')
+    detail=read_csv(s/'sensitivity_detail.csv')
+    assert Counter((r['key'],r['case']) for r in detail)==Counter(product(ref,cases))
+    def almost(a,b):
+        assert math.isclose(float(a),float(b),rel_tol=1.e-10,abs_tol=1.e-7),(a,b)
+    measures=('midpoint','height','normal','approach','height_abs','normal_abs','approach_abs','angle',
+              'missing_top','missing_head')
+    nominal={r['key']:r for r in detail if r['case']=='nominal'}
+    for r in detail:
+        same=ref[r['key']]
+        for k in ('pool','scene','mode','version','grasp'):assert same[k]==r[k]
+        assert r['tick']==same['frame'] and r['closure']==same['tick']
+        assert int(r['closure'])-int(r['tick'])=={'1':10,'2':5}[r['grasp']]
+        for k in ('height','approach','normal'):almost(r[k+'_abs'],abs(float(r[k])))
+        for k in ('missing_top','missing_head'):
+            orig_rate=nominal[r['key']][k]
+            assert 0<=float(r[k])<=1
+            if r['case']=='drop_tiles_25pct':assert float(r[k])>float(orig_rate)
+            else:almost(r[k],orig_rate)
+        if r['case']=='nominal':
+            for k in measures[:-2]+('endpoint','tangent'):almost(r[k],same[k])
+    report=read_csv(s/'sensitivity.csv')
+    assert Counter((r['grasp'],r['case']) for r in report)==Counter(product(('1','2'),cases))
+    for row in report:
+        sub=[r for r in detail if r['case']==row['case'] and r['grasp']==row['grasp']]
+        assert int(row['n'])==len(sub)=={'1':4,'2':33}[row['grasp']]
+        assert int(row['scenes'])==len({r['scene'] for r in sub})
+        assert int(row['fallback'])==sum(int(r['fallback']) for r in sub)
+        for k in measures:
+            for tail,q in (('median',.50),('p95',.95)):
+                almost(row[k+'_'+tail],summarize93.qtile([float(r[k]) for r in sub],q))
+    print('Sensitivity verified',len(ref),'matched validation frames,',len(report),'subgroups')
+
+def offline(base):
+    d=base/'summary/offline'
+    indexes=get(d/'aggregate.json')
+    assert not indexes['preview'] and indexes['frames']==92042 and indexes['episodes']==152
+    checked(HERE,'offline_tables93.py',indexes['source'])
+    for k,a in indexes['tables'].items():
+        checked(d,k+'.csv',a['sha'])
+        with (d/(k+'.csv')).open(encoding='utf-8',newline='') as f:
+            assert sum(1 for _ in csv.DictReader(f))==a['rows']
+    m=read_csv(d/'manifest.csv')
+    assert sum(int(r['n']) for r in m)==92042
+    assert sum(int(r['unique']) for r in m)==78635
+    assert {int(x['idx']) for x in m}==set(range(152))
+    kk=read_csv(d/'keyframes.csv')
+    assert len(kk)==192
+    for pool,scope,grasp,step in product(('train','validation','comparison'),('unique','all'),('1','2'),('track','close')):
+        sub=[x for x in kk if (x['pool'],x['scope'],x['grasp'],x['step'])==(pool,scope,grasp,step)]
+        assert len({x['n'] for x in sub})==1 and int(sub[0]['n'])>=1
+        assert {(x['mode'],x['version']) for x in sub}==set(product(('V0','VT','VH','VB'),('fused','used')))
+        assert all(x['axes']==('closure' if step=='track' else 'current') for x in sub)
+    print('Offline contrasts verified',len(kk),'keyframe rows, 92,042 ticks')
+
+def equal_float(a,b,eps=1.e-7):
+    assert math.isclose(float(a),float(b),rel_tol=1.e-9,abs_tol=eps),(a,b)
+
+def timing(s,rr,cc):
+    stats=read_csv(s/'timing.csv')
+    timings=read_csv(s/'timing_episodes.csv')
+    episodes={(r['key'],r['group']):r for r in rr}
+    assert len(episodes)==len(timings)==len(rr)
+    metrics={}
+    for r in stats:
+        key=r['group'],r['unit'],r['feature']
+        assert key not in metrics
+        assert 0<=float(r['median'])<=float(r['p95'])+1.e-7<=float(r['max'])+1.e-6 and int(r['n'])>0
+        metrics[key]=r
+    for r in timings:
+        a=episodes[r['key'],r['group']]
+        assert int(r['obs'])==a['decision_frames'] and int(r['n_actions'])==a['network']
+        assert int(r['completed_network_cycles'])<=a['network']
+        equal_float(a['wall_s'],r['wall_s'])
+        equal_float(a['total_sim_s'],r['simulated_s'])
+        equal_float(a['sim_s'],r['sim_after_S0_s'])
+    for g in (*GROUPS,'all'):
+        v=[r for r in timings if g in ('all',r['group'])]
+        assert len(v)==(len(rr) if g=='all' else len(rr)//4)
+        for key in ('execution_s','post_s','wall_s','simulated_s','peak_MiB'):
+            z=metrics[g,'episode',key]
+            vals=[float(r[key]) for r in v]
+            assert int(z['n'])==len(vals)
+            for statistic,p in [('median',.50),('p95',.95),('max',1.)]:
+                equal_float(z[statistic],summarize93.qtile(vals,p))
+        total=sum(int(t['obs']) for t in v)
+        for key in ('render_ms','transport_plus_rpc_ms','fusion_ms','geometry_ms','vision_ms','vision_rpc_ms'):
+            assert int(metrics[g,'exposure',key]['n'])==total
+        count=sum(int(t['completed_network_cycles']) for t in v)
+        if count:assert int(metrics[g,'network_call','cycle_ms']['n'])==count
+    probes=read_csv(s/'timing_probes.csv')
+    events={(r['key'],r['grasp']):r for r in cc if r['group']=='G3' and r['probe_end'] is not None}
+    assert len(probes)==len(events)==sum(int(r['probes']) for r in timings)
+    for r in probes:
+        x=events[r['key'],int(r['grasp'])]
+        assert (r['group'],r['decision'])==('G3',x['new'])
+        assert x['probe_end']==int(r['end'])==int(r['start'])+60==x['tick']+60 and float(r['sim_s'])==.5
+        assert int(r['extra_commands_if_old_empty'])==(12 if x['old']=='empty' else 0)
+    print('Verified timing',len(timings),'episodes,',len(probes),'probes')
+
+def matched(s,rr,cc):
+    d=s/'online'
+    info=get(d/'info.json')
+    checked(HERE,'online_tables93.py',info['source'])
+    assert info['episodes']==len(rr) and info['closes']==len(cc)
+    for k,count in info['counts'].items():
+        if k=='frames':assert count==sum(r['decision_frames']*3 for r in rr)
+        elif k=='probe_traces':assert len(get(d/'probe_traces.json'))==count
+        elif count:assert len(read_csv(d/(k+'.csv')))==count,k
+    meta=get(d/'matched.json')
+    checked(HERE,'matched93.py',meta['source'])
+    for k,h in meta['hashes'].items():checked(d,k,h)
+    data=read_csv(d/'matched_frames.csv')
+    assert len(data)==meta['frames']*4 and meta['episodes']==len(rr)
+    assert meta['frames']==meta['observed']==len(rr)+sum(r['s1_reached'] for r in rr)+2*len(cc)
+    targets={(r['key'],r['group'],r['grasp'],r['step']):r for r in read_csv(d/'target.csv') if r['version']=='used'}
+    close={(r['key'],r['group'],str(r['grasp'])):r for r in cc}
+    bins={}
+    scans={}
+    for r in data:
+        key=r['key'],r['source'],r['grasp'],r['step']
+        mode=r['mode']
+        row=bins.setdefault(key,{})
+        assert mode not in row
+        row[mode]=r
+        assert int(r['executed'])==int(mode=={'G0':'V0','G1':'VT','G2':'VB','G3':'VB'}[key[1]])
+        if mode in ('V0','VT'):assert not int(r['head_colour'])
+        if key[2:]==('1','scan'):scans.setdefault((key[0],mode),set()).add(r['q_used'])
+        if key[2:]==('2','scan'):
+            ref=set(r['ref_ids'].split())
+            est=set(r['estimated_ids'].split())
+            assert len(est)==int(r['estimated_segments']) and len(ref)==int(r['ref_segments'])
+            assert len(est|ref)==int(r['distinct_segments']) and len(est&ref)==int(r['common_segments'])
+        ref=close.get(key[:3])
+        if ref:
+            assert int(r['axes_tick'])==ref['tick'] and list(map(int,r['edge'].split()))==ref['edge']
+            if int(r['executed']):
+                a=targets[key]
+                assert a['tick']==r['tick']
+                for k in ('midpoint','angle','approach_abs','normal_abs','height_abs'):equal_float(r[k],a[k])
+        else:
+            assert key[3]=='scan' and not r['edge'] and not r['axes_tick'] and not r['midpoint']
+    assert len(scans)==len(rr) and all(len(x)==1 for x in scans.values())
+    assert len(bins)==meta['observed']
+    for group in bins.values():
+        assert set(group)=={'V0','VT','VH','VB'}
+        assert len({(r['image_packet'],r['q0'],r['tick'],r['edge']) for r in group.values()})==1
+    for r in read_csv(d/'matched_effects.csv'):
+        key=r['source'],r['grasp'],r['step']
+        metric=r['metric']
+        new,old=r['pair'].split('-')
+        eligible=[(k[0],x) for k,x in bins.items() if k[1:]==key]
+        sub=[(i,float(x[old][metric]),float(x[new][metric])) for i,x in eligible if x[old][metric]]
+        assert len(eligible)==int(r['included']) and len(sub)==int(r['n']) and len(sub)>0
+        for col,values in [('old',[a for i,a,b in sub]),('new',[b for i,a,b in sub])]:
+            for p,prob in [('p50',.50),('p95',.95)]:equal_float(r[col+'_'+p],summarize93.qtile(values,prob))
+        equal_float(r['paired_delta_p50'],summarize93.qtile([b-a for i,a,b in sub],.50))
+        for label,op in [('lower',float.__lt__),('higher',float.__gt__),('tied',float.__eq__)]:
+            keys=[i for i,a,b in sub if op(b,a)]
+            assert len(keys)==int(r[label]) and keys==r[label+'_ids'].split()
+    print('Matched frames checked',len(bins),'archived states, 4 input masks each')
+
+def results(base,keys):
+    s=base/'summary'
+    seal=sha(base/'freeze.json')
+    q=get(base/'progress.json')
+    assert q['n']==80 and not q['current'] and q['seal']==seal
+    summarize93.run(s,keys,True)
+    full=get(s/'episodes.json')
+    rcheck=read_csv(s/'reaudit.csv')
+    replay=read_csv(s/'rerender.csv')
+    assert len(replay)==len(rcheck)==len(full)==80
+    for r,a,b in zip(full,rcheck,replay):
+        assert all(t['key']==r['key'] and t['group']==r['group'] for t in (a,b))
+        assert r['proof']==a['input']==b['proof'] and int(a['passed'])==r['passed']
+        assert int(a['frames120'])==r['last_tick']-1439 and a['matched']=='True'
+        assert int(a['observations'])==int(b['exposures'])==r['decision_frames']
+        assert int(b['clock'])==r['last_tick'] and int(b['images'])==4*r['decision_frames']
+        assert int(b['by_digest'])+int(b['native_archived'])==r['decision_frames']
+        assert int(a['actions'])==int(b['actions'])==r['network']
+        assert all(int(b[k])==1 for k in ('model','commands_match','observer_match','network_match'))
+        assert max(float(b['max_pose_difference']),float(a['pose_max']))<2e-12
+        assert sha(HERE/'reaudit93.py')==a['source'] and sha(HERE/'rerender93.py')==b['source']
+        complete=base/'formal'/r['key']/r['group']/'complete.json'
+        assert sha(complete)==r['proof'] and get(complete)['seal']==seal
+    attempt=read_csv(s/'attempts.csv')
+    assert Counter((z['id'],z['group']) for z in attempt if z['outcome']=='complete')==Counter(product(keys,GROUPS))
+    assert all(z['seal']==seal and z['start']>get(base/'freeze.json')['frozen_utc'] for z in attempt)
+    checks=get(s/'checks.json')
+    assert checks['deep'] and checks['n']==len(checks['rows'])==120
+    for k in keys:
+        part=[r for r in checks['rows'] if r['key']==k]
+        assert [(r['group1'],r['group2']) for r in part]==list(combinations(GROUPS,2))
+        assert len({(r['top_rgb'],r['S0']) for r in part})==1
+        assert all(r['matched_streams']==4*r['common_state'] and r['common_state']>=1 for r in part)
+        assert part[-1]['prefix']==1 and len(part[-1]['prefix120'])==64
+    cc=get(s/'closes.json')
+    timing(s,full,cc)
+    matched(s,full,cc)
+    print('Deep pairs, M5 checks and camera-policy replay verified',len(attempt)-80,'extra attempts')
+
+def media(base):
+    s=base/'summary'
+    rr=read_csv(s/'movies.csv')
+    plates=read_csv(s/'plates.csv')
+    for ref in rr:
+        fn=ref['key']
+        checked(base,'media/'+fn+'.json',ref['meta'])
+        checked(base,'media/'+fn+'.jpg',ref['poster'])
+        v=get(base/'media'/(fn+'.json'))
+        checked(HERE,'film93.py',v['source'])
+        assert v['file']['sha256']==ref['sha256'] and v['bytes']==int(ref['bytes'])
+        assert (v['tick1']-v['tick0'])//5+1+v['hold_frames']==int(ref['n'])
+        if int(ref['featured']) or (base/'media'/(fn+'.mp4')).is_file():
+            checked(base,'media/'+fn+'.mp4',ref['sha256'],ref['bytes'])
+        for g,h in v['runs'].items():checked(base,'formal/'+fn+'/'+g+'/complete.json',h)
+    for i,r in enumerate(plates):
+        folder=base/'overlays'/r['name']
+        checked(HERE,'overlay93.py',r['source'])
+        checked(folder,'evidence.json',r['proof'])
+        checked(folder.parent,folder.name+'.png',r['png'])
+        v=get(folder/'evidence.json')
+        assert r['key']==v['scene'] and v['tick']==int(r['tick'])
+        for f,h in v['png'].items():
+            if i<2 or (folder/f).exists():checked(folder,f,h)
+    print('Checked',sum(int(x['featured']) for x in rr),'featured movies and',len(plates),'overlays')
+
+def check_retained(base):
+    where=get(base/'summary/paths.json')
+    assert Path(where['Z']).resolve()==base.resolve()
+    for table in ('inputs','server_files'):
+        page=read_csv(base/'summary'/(table+'.csv'))
+        for r in page:checked(Path(where[r.get('root','Z')]),r['file'],r['sha256'],r['bytes'])
+        print('Checked',len(page),table,'files, bytes',sum(int(r['bytes']) for r in page),flush=True)
+
+def deep(base,jobs):
+    from freeze93 import validate
+    from paired93 import quartet
+    from evaluate93 import score
+    from reaudit93 import one
+    from concurrent.futures import ProcessPoolExecutor
+    plan=validate()
+    pairs=[];episodes=[];closes=[]
+    with tempfile.TemporaryDirectory(dir=base/'tmp',prefix='readonly_review_') as work:
+        paths=[]
+        for scene in plan['records']:
+            paths_source=base/'formal'/scene['id']
+            pairs.extend(quartet(base/'formal',scene,sha(base/'freeze.json'),True))
+            for g in GROUPS:
+                r,c=score(paths_source/g)
+                episodes.append(r)
+                closes.extend(c)
+                # Only link input folders into isolated scratch. The M5 checker
+                # writes a new receipt below work/, never replacing cached results.
+                target=Path(work)/'formal'/scene['id']/g
+                target.parent.mkdir(parents=True,exist_ok=True)
+                target.symlink_to(paths_source/g,target_is_directory=True)
+                paths.append(target)
+        def equal(a,p):assert json.loads(json.dumps(a,default=lambda x:x.tolist()))==get(p),p
+        assert pairs==get(base/'summary/checks.json')['rows']
+        equal(episodes,base/'summary/episodes.json')
+        equal(closes,base/'summary/closes.json')
+        with ProcessPoolExecutor(jobs) as pool:
+            for i,r in enumerate(pool.map(one,paths),1):
+                assert r['matched']
+                if i%8==0:print('M5 checked',i,flush=True)
+    print('All archived pairs, M5 scores, decisions and failure lists reproduced')
+
+def main():
+    p=argparse.ArgumentParser()
+    p.add_argument('--base',type=Path,default=HERE/'evidence')
+    p.add_argument('--server',action='store_true',help='Rehash preserved trajectories and inputs, independently recalculate scores')
+    p.add_argument('--stage',choices=['design','offline','all'],default='all')
+    p.add_argument('-j',type=int,default=3)
+    args=p.parse_args()
+    base=Path(os.environ['Z']) if args.server else args.base
+    keys=design(base)
+    diagnostic(base)
+    sensitivity(base)
+    if args.stage!='design':offline(base)
+    if args.stage=='all':
+        results(base,keys)
+        media(base)
+        if args.server:
+            check_retained(base)
+            deep(base,args.j)
+    print('PASS',args.stage)
+if __name__=='__main__':main()

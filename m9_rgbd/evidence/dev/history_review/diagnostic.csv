@@ -1,0 +1,13 @@
+pool,scene,key,grasp,tick,extension,actual,actual_ids,actual_method,old,old_ids,old_method,old_exact,old_local_max_mm,motion,new,new_ids,new_method,new_exact,new_local_max_mm,reason,candidates,support,offset_residual,views,top,head
+history,tr00,000,2,4175,1,0,[],empty,empty,[],empty,0,,insufficient,reject,[],none,0,,insufficient_motion,0,,,"[True, True, True, True]",weak,weak
+history,tr00,001,2,4175,1,1,"[1865, 1866]",linear_edge,empty,[],empty,0,,held,held,"[1865, 1866]",linear_edge,1,0.9194066605330028,recovered,1,10,3.2733505268804666,"[True, True, True, True]",moving,moving
+history,ab01,002,2,4040,1,0,[],empty,empty,[],empty,0,,empty,empty,[],none,0,,no_coherent_motion,0,,,"[True, True, False, False]",weak,still
+history,ab01,003,2,4040,1,1,"[1860, 1861]",linear_edge,empty,[],empty,0,,held,reject,[],none,0,,no_legal_material,0,,,"[True, True, True, True]",moving,moving
+history,ab02,004,2,4125,1,0,[],empty,empty,[],empty,0,,empty,empty,[],none,0,,no_coherent_motion,0,,,"[False, False, False, False]",still,still
+history,ab02,005,2,4125,1,1,"[1863, 1864]",linear_edge,empty,[],empty,0,,held,reject,[],none,0,,no_legal_material,0,,,"[False, False, False, False]",moving,moving
+history,ab03,006,2,4710,1,0,[],empty,empty,[],empty,0,,empty,empty,[],none,0,,no_coherent_motion,0,,,"[False, False, True, True]",still,still
+history,ab03,007,2,4710,1,0,[],empty,empty,[],empty,0,,empty,empty,[],none,0,,no_coherent_motion,0,,,"[False, True, True, True]",still,still
+history,ab04,008,2,4070,1,1,[1863],vertex,held,[1863],vertex,1,4.09618576903432,held,held,[1863],vertex,1,4.09618576903432,retained,1,11,1.6904910460058384,"[True, True, True, True]",moving,moving
+history,ab04,009,2,4070,1,1,"[1864, 1865]",linear_edge,empty,[],empty,0,,held,held,"[1864, 1865]",linear_edge,1,1.2633726957597036,recovered,1,12,1.114440244930792,"[True, True, True, True]",moving,weak
+history,ab05,010,2,4510,1,0,[],empty,empty,[],empty,0,,held,reject,[],none,0,,no_legal_material,0,,,"[False, True, False, False]",still,moving
+history,ab05,011,2,4510,1,1,"[1866, 1867]",linear_edge,held,[1864],vertex,0,,held,held,[1864],vertex,0,,retained,1,3,12.199716011282405,"[False, False, False, False]",moving,weak

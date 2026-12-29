@@ -1,0 +1,625 @@
+pool,key,grasp,episode,scene,tick,extension,visible,top_n,head_n,target,actual_method,actual,actual_ids,mode,old,old_method,old_ids,old_exact,old_local_max_mm,new,new_method,new_ids,new_exact,new_local_max_mm,motion,reason,prefix120,verified24
+train,000,1,teacher/tr00,tr00,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,000,1,teacher/tr00,tr00,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VT,held,linear_edge,"[1395, 1426]",1,2.433868727867335,held,linear_edge,"[1395, 1426]",1,2.433868727867335,,,,
+train,000,1,teacher/tr00,tr00,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VH,held,linear_edge,"[1395, 1426]",1,2.278001526009337,held,linear_edge,"[1395, 1426]",1,2.278001526009337,,,,
+train,000,1,teacher/tr00,tr00,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VB,held,linear_edge,"[1395, 1426]",1,2.1011736036630952,held,linear_edge,"[1395, 1426]",1,2.1011736036630952,held,retained,,
+train,001,2,teacher/tr00,tr00,4175,0,head_only,1,2,"[1865, 1866]",linear_edge,1,"[1865, 1866]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,001,2,teacher/tr00,tr00,4175,0,head_only,1,2,"[1865, 1866]",linear_edge,1,"[1865, 1866]",VT,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,001,2,teacher/tr00,tr00,4175,0,head_only,1,2,"[1865, 1866]",linear_edge,1,"[1865, 1866]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,001,2,teacher/tr00,tr00,4175,0,head_only,1,2,"[1865, 1866]",linear_edge,1,"[1865, 1866]",VB,empty,empty,[],0,,held,linear_edge,"[1865, 1866]",1,0.919406660533499,held,recovered,,
+train,002,2,imitation/round1/tr00,tr00,4295,0,head_only,1,2,"[1865, 1866]",linear_edge,1,"[1865, 1866]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,002,2,imitation/round1/tr00,tr00,4295,0,head_only,1,2,"[1865, 1866]",linear_edge,1,"[1865, 1866]",VT,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,002,2,imitation/round1/tr00,tr00,4295,0,head_only,1,2,"[1865, 1866]",linear_edge,1,"[1865, 1866]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,002,2,imitation/round1/tr00,tr00,4295,0,head_only,1,2,"[1865, 1866]",linear_edge,1,"[1865, 1866]",VB,empty,empty,[],0,,held,linear_edge,"[1865, 1866]",1,1.743563555790401,held,recovered,,
+train,003,2,pilot/direct,tr00,4595,0,head_only,1,2,"[1865, 1866]",linear_edge,1,"[1865, 1866]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,003,2,pilot/direct,tr00,4595,0,head_only,1,2,"[1865, 1866]",linear_edge,1,"[1865, 1866]",VT,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,003,2,pilot/direct,tr00,4595,0,head_only,1,2,"[1865, 1866]",linear_edge,1,"[1865, 1866]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,003,2,pilot/direct,tr00,4595,0,head_only,1,2,"[1865, 1866]",linear_edge,1,"[1865, 1866]",VB,empty,empty,[],0,,reject,none,[],0,,held,no_legal_material,,
+train,004,2,pilot/early,tr00,4105,1,head_only,1,2,"[1865, 1866]",empty,0,[],V0,empty,empty,[],0,,empty,empty,[],0,,,,1ca7d53f6847484a745c799239f3c6a186d3fb24166ba65f26bfd31924e30026,534
+train,004,2,pilot/early,tr00,4105,1,head_only,1,2,"[1865, 1866]",empty,0,[],VT,empty,empty,[],0,,empty,empty,[],0,,,,1ca7d53f6847484a745c799239f3c6a186d3fb24166ba65f26bfd31924e30026,534
+train,004,2,pilot/early,tr00,4105,1,head_only,1,2,"[1865, 1866]",empty,0,[],VH,held,linear_edge,"[1865, 1866]",0,,held,linear_edge,"[1865, 1866]",0,,,,1ca7d53f6847484a745c799239f3c6a186d3fb24166ba65f26bfd31924e30026,534
+train,004,2,pilot/early,tr00,4105,1,head_only,1,2,"[1865, 1866]",empty,0,[],VB,empty,empty,[],0,,empty,none,[],0,,empty,no_coherent_motion,1ca7d53f6847484a745c799239f3c6a186d3fb24166ba65f26bfd31924e30026,534
+train,005,2,pilot/second,tr00,4660,0,head_only,1,2,"[1865, 1866]",linear_edge,1,"[1865, 1866]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,005,2,pilot/second,tr00,4660,0,head_only,1,2,"[1865, 1866]",linear_edge,1,"[1865, 1866]",VT,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,005,2,pilot/second,tr00,4660,0,head_only,1,2,"[1865, 1866]",linear_edge,1,"[1865, 1866]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,005,2,pilot/second,tr00,4660,0,head_only,1,2,"[1865, 1866]",linear_edge,1,"[1865, 1866]",VB,empty,empty,[],0,,held,linear_edge,"[1865, 1866]",1,2.2772955459226716,held,recovered,,
+train,006,1,teacher/extra00,extra00,1815,0,both,2,2,"[1395, 1426]",linear_edge,1,"[1395, 1426]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,006,1,teacher/extra00,extra00,1815,0,both,2,2,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VT,held,linear_edge,"[1395, 1426]",1,2.2082521744827086,held,linear_edge,"[1395, 1426]",1,2.2082521744827086,,,,
+train,006,1,teacher/extra00,extra00,1815,0,both,2,2,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VH,held,linear_edge,"[1395, 1426]",1,2.0367796303259267,held,linear_edge,"[1395, 1426]",1,2.0367796303259267,,,,
+train,006,1,teacher/extra00,extra00,1815,0,both,2,2,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VB,held,linear_edge,"[1395, 1426]",1,1.9117130187830635,held,linear_edge,"[1395, 1426]",1,1.9117130187830635,held,retained,,
+train,007,2,teacher/extra00,extra00,4265,1,top_only,2,1,"[1865, 1866]",empty,0,[],V0,empty,empty,[],0,,empty,empty,[],0,,,,91b9c6aef0d1c95635738482bdca38b9d4114f5d2ce0925d04f6a4c1a67347a5,566
+train,007,2,teacher/extra00,extra00,4265,1,top_only,2,1,"[1865, 1866]",empty,0,[],VT,empty,empty,[],0,,empty,empty,[],0,,,,91b9c6aef0d1c95635738482bdca38b9d4114f5d2ce0925d04f6a4c1a67347a5,566
+train,007,2,teacher/extra00,extra00,4265,1,top_only,2,1,"[1865, 1866]",empty,0,[],VH,empty,empty,[],0,,empty,empty,[],0,,,,91b9c6aef0d1c95635738482bdca38b9d4114f5d2ce0925d04f6a4c1a67347a5,566
+train,007,2,teacher/extra00,extra00,4265,1,top_only,2,1,"[1865, 1866]",empty,0,[],VB,empty,empty,[],0,,empty,none,[],0,,empty,no_coherent_motion,91b9c6aef0d1c95635738482bdca38b9d4114f5d2ce0925d04f6a4c1a67347a5,566
+train,008,1,teacher/extra01,extra01,1815,1,both,2,2,"[1395, 1426]",empty,0,[],V0,empty,empty,[],0,,empty,empty,[],0,,,,3d81e02e28136c9a290b8e6fce0452fd41eab560f5bdbb732751147d48c13add,76
+train,008,1,teacher/extra01,extra01,1815,1,both,2,2,"[1395, 1426]",empty,0,[],VT,empty,empty,[],0,,empty,empty,[],0,,,,3d81e02e28136c9a290b8e6fce0452fd41eab560f5bdbb732751147d48c13add,76
+train,008,1,teacher/extra01,extra01,1815,1,both,2,2,"[1395, 1426]",empty,0,[],VH,empty,empty,[],0,,empty,empty,[],0,,,,3d81e02e28136c9a290b8e6fce0452fd41eab560f5bdbb732751147d48c13add,76
+train,008,1,teacher/extra01,extra01,1815,1,both,2,2,"[1395, 1426]",empty,0,[],VB,empty,empty,[],0,,empty,none,[],0,,empty,no_coherent_motion,3d81e02e28136c9a290b8e6fce0452fd41eab560f5bdbb732751147d48c13add,76
+train,009,1,teacher/extra02,extra02,1815,0,both,2,2,"[1395, 1426]",linear_edge,1,"[1395, 1426]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,009,1,teacher/extra02,extra02,1815,0,both,2,2,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VT,held,linear_edge,"[1395, 1426]",1,1.2194848273371346,held,linear_edge,"[1395, 1426]",1,1.2194848273371346,,,,
+train,009,1,teacher/extra02,extra02,1815,0,both,2,2,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VH,held,linear_edge,"[1395, 1426]",1,1.065964289571915,held,linear_edge,"[1395, 1426]",1,1.065964289571915,,,,
+train,009,1,teacher/extra02,extra02,1815,0,both,2,2,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VB,held,linear_edge,"[1395, 1426]",1,0.92543216310009,held,linear_edge,"[1395, 1426]",1,0.92543216310009,held,retained,,
+train,010,2,teacher/extra02,extra02,4040,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,010,2,teacher/extra02,extra02,4040,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VT,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,010,2,teacher/extra02,extra02,4040,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,010,2,teacher/extra02,extra02,4040,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VB,empty,empty,[],0,,reject,none,[],0,,held,no_legal_material,,
+train,011,1,teacher/extra03,extra03,1815,0,both,2,2,"[1395, 1426]",linear_edge,1,"[1395, 1426]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,011,1,teacher/extra03,extra03,1815,0,both,2,2,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VT,held,linear_edge,"[1395, 1426]",1,2.444823295585032,held,linear_edge,"[1395, 1426]",1,2.444823295585032,,,,
+train,011,1,teacher/extra03,extra03,1815,0,both,2,2,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VH,held,linear_edge,"[1395, 1426]",1,2.3441131874293935,held,linear_edge,"[1395, 1426]",1,2.3441131874293935,,,,
+train,011,1,teacher/extra03,extra03,1815,0,both,2,2,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VB,held,linear_edge,"[1395, 1426]",1,2.1636439849555287,held,linear_edge,"[1395, 1426]",1,2.1636439849555287,held,retained,,
+train,012,2,teacher/extra03,extra03,4185,1,neither_complete,1,0,"[1864, 1865]",empty,0,[],V0,empty,empty,[],0,,empty,empty,[],0,,,,2259b62db30523a5617a75f3cca9f5b04bcaf42bde45bca3f22ee1021ef35674,550
+train,012,2,teacher/extra03,extra03,4185,1,neither_complete,1,0,"[1864, 1865]",empty,0,[],VT,empty,empty,[],0,,empty,empty,[],0,,,,2259b62db30523a5617a75f3cca9f5b04bcaf42bde45bca3f22ee1021ef35674,550
+train,012,2,teacher/extra03,extra03,4185,1,neither_complete,1,0,"[1864, 1865]",empty,0,[],VH,empty,empty,[],0,,empty,empty,[],0,,,,2259b62db30523a5617a75f3cca9f5b04bcaf42bde45bca3f22ee1021ef35674,550
+train,012,2,teacher/extra03,extra03,4185,1,neither_complete,1,0,"[1864, 1865]",empty,0,[],VB,empty,empty,[],0,,empty,none,[],0,,empty,no_coherent_motion,2259b62db30523a5617a75f3cca9f5b04bcaf42bde45bca3f22ee1021ef35674,550
+train,013,2,imitation/round1/extra03,extra03,4070,0,neither_complete,1,0,"[1864, 1865]",linear_edge,1,"[1864, 1865]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,013,2,imitation/round1/extra03,extra03,4070,0,neither_complete,1,0,"[1864, 1865]",linear_edge,1,"[1864, 1865]",VT,held,linear_edge,"[1864, 1865]",1,4.172280294568083,held,linear_edge,"[1864, 1865]",1,4.172280294568083,,,,
+train,013,2,imitation/round1/extra03,extra03,4070,0,neither_complete,1,0,"[1864, 1865]",linear_edge,1,"[1864, 1865]",VH,held,linear_edge,"[1864, 1865]",1,6.720825212662079,held,linear_edge,"[1864, 1865]",1,6.720825212662079,,,,
+train,013,2,imitation/round1/extra03,extra03,4070,0,neither_complete,1,0,"[1864, 1865]",linear_edge,1,"[1864, 1865]",VB,held,linear_edge,"[1864, 1865]",1,4.07947718166434,held,linear_edge,"[1864, 1865]",1,4.07947718166434,held,retained,,
+train,014,1,teacher/extra04,extra04,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,014,1,teacher/extra04,extra04,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VT,held,linear_edge,"[1395, 1426]",1,1.7330802057492423,held,linear_edge,"[1395, 1426]",1,1.7330802057492423,,,,
+train,014,1,teacher/extra04,extra04,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,014,1,teacher/extra04,extra04,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VB,empty,empty,[],0,,held,linear_edge,"[1395, 1426]",1,1.9936415655202626,held,recovered,,
+train,015,2,teacher/extra04,extra04,4040,0,neither_complete,1,1,"[1867, 1868]",linear_edge,1,"[1867, 1868]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,015,2,teacher/extra04,extra04,4040,0,neither_complete,1,1,"[1867, 1868]",linear_edge,1,"[1867, 1868]",VT,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,015,2,teacher/extra04,extra04,4040,0,neither_complete,1,1,"[1867, 1868]",linear_edge,1,"[1867, 1868]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,015,2,teacher/extra04,extra04,4040,0,neither_complete,1,1,"[1867, 1868]",linear_edge,1,"[1867, 1868]",VB,empty,empty,[],0,,reject,none,[],0,,held,no_legal_material,,
+train,016,2,imitation/round1/extra04,extra04,4040,1,neither_complete,1,1,"[1867, 1868]",empty,0,[],V0,empty,empty,[],0,,empty,empty,[],0,,,,69bec83cda83a3cf668a367a978e018d461c56ac0e1f4330547b21df1c6c6ad9,521
+train,016,2,imitation/round1/extra04,extra04,4040,1,neither_complete,1,1,"[1867, 1868]",empty,0,[],VT,empty,empty,[],0,,empty,empty,[],0,,,,69bec83cda83a3cf668a367a978e018d461c56ac0e1f4330547b21df1c6c6ad9,521
+train,016,2,imitation/round1/extra04,extra04,4040,1,neither_complete,1,1,"[1867, 1868]",empty,0,[],VH,empty,empty,[],0,,empty,empty,[],0,,,,69bec83cda83a3cf668a367a978e018d461c56ac0e1f4330547b21df1c6c6ad9,521
+train,016,2,imitation/round1/extra04,extra04,4040,1,neither_complete,1,1,"[1867, 1868]",empty,0,[],VB,empty,empty,[],0,,empty,none,[],0,,empty,no_coherent_motion,69bec83cda83a3cf668a367a978e018d461c56ac0e1f4330547b21df1c6c6ad9,521
+train,017,1,teacher/extra05,extra05,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,017,1,teacher/extra05,extra05,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VT,held,linear_edge,"[1395, 1426]",1,0.9353097595427036,held,linear_edge,"[1395, 1426]",1,0.9353097595427036,,,,
+train,017,1,teacher/extra05,extra05,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VH,held,linear_edge,"[1395, 1426]",1,1.0226288895934081,held,linear_edge,"[1395, 1426]",1,1.0226288895934081,,,,
+train,017,1,teacher/extra05,extra05,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VB,held,linear_edge,"[1395, 1426]",1,0.9087809809985633,held,linear_edge,"[1395, 1426]",1,0.9087809809985633,held,retained,,
+train,018,1,teacher/extra06,extra06,1815,0,both,2,2,"[1395, 1426]",linear_edge,1,"[1395, 1426]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,018,1,teacher/extra06,extra06,1815,0,both,2,2,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VT,held,linear_edge,"[1395, 1426]",1,1.9873257543483276,held,linear_edge,"[1395, 1426]",1,1.9873257543483276,,,,
+train,018,1,teacher/extra06,extra06,1815,0,both,2,2,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VH,held,linear_edge,"[1395, 1426]",1,1.5201417268686648,held,linear_edge,"[1395, 1426]",1,1.5201417268686648,,,,
+train,018,1,teacher/extra06,extra06,1815,0,both,2,2,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VB,held,linear_edge,"[1395, 1426]",1,1.3900061082864914,held,linear_edge,"[1395, 1426]",1,1.3900061082864914,held,retained,,
+train,019,2,teacher/extra06,extra06,4040,0,head_only,1,2,"[1863, 1864]",linear_edge,1,"[1863, 1864]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,019,2,teacher/extra06,extra06,4040,0,head_only,1,2,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VT,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,019,2,teacher/extra06,extra06,4040,0,head_only,1,2,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,019,2,teacher/extra06,extra06,4040,0,head_only,1,2,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VB,empty,empty,[],0,,reject,none,[],0,,held,no_legal_material,,
+train,020,2,imitation/round1/extra06,extra06,4065,0,head_only,1,2,"[1863, 1864]",linear_edge,1,"[1863, 1864]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,020,2,imitation/round1/extra06,extra06,4065,0,head_only,1,2,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VT,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,020,2,imitation/round1/extra06,extra06,4065,0,head_only,1,2,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VH,held,linear_edge,"[1863, 1864]",1,1.616165388695361,held,linear_edge,"[1863, 1864]",1,1.616165388695361,,,,
+train,020,2,imitation/round1/extra06,extra06,4065,0,head_only,1,2,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VB,empty,empty,[],0,,held,linear_edge,"[1863, 1864]",1,1.6615597097779886,held,recovered,,
+train,021,1,teacher/extra07,extra07,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,021,1,teacher/extra07,extra07,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VT,held,linear_edge,"[1395, 1426]",1,0.711287962702941,held,linear_edge,"[1395, 1426]",1,0.711287962702941,,,,
+train,021,1,teacher/extra07,extra07,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VH,held,linear_edge,"[1395, 1426]",1,0.8317128210819889,held,linear_edge,"[1395, 1426]",1,0.8317128210819889,,,,
+train,021,1,teacher/extra07,extra07,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VB,held,linear_edge,"[1395, 1426]",1,0.6971845288269695,held,linear_edge,"[1395, 1426]",1,0.6971845288269695,held,retained,,
+train,022,2,teacher/extra07,extra07,5420,1,neither_complete,1,1,"[1866, 1867]",empty,0,[],V0,empty,empty,[],0,,empty,empty,[],0,,,,ee03b85f401654389477d66b0a8403e748503a4a163740c1f367f4dcb3739cb7,797
+train,022,2,teacher/extra07,extra07,5420,1,neither_complete,1,1,"[1866, 1867]",empty,0,[],VT,empty,empty,[],0,,empty,empty,[],0,,,,ee03b85f401654389477d66b0a8403e748503a4a163740c1f367f4dcb3739cb7,797
+train,022,2,teacher/extra07,extra07,5420,1,neither_complete,1,1,"[1866, 1867]",empty,0,[],VH,empty,empty,[],0,,empty,empty,[],0,,,,ee03b85f401654389477d66b0a8403e748503a4a163740c1f367f4dcb3739cb7,797
+train,022,2,teacher/extra07,extra07,5420,1,neither_complete,1,1,"[1866, 1867]",empty,0,[],VB,empty,empty,[],0,,empty,none,[],0,,empty,no_coherent_motion,ee03b85f401654389477d66b0a8403e748503a4a163740c1f367f4dcb3739cb7,797
+train,023,2,imitation/round1/extra07,extra07,4850,0,head_only,1,2,"[1863, 1864]",linear_edge,1,"[1863, 1864]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,023,2,imitation/round1/extra07,extra07,4850,0,head_only,1,2,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VT,held,linear_edge,"[1863, 1864]",1,1.4903197422266437,held,linear_edge,"[1863, 1864]",1,1.4903197422266437,,,,
+train,023,2,imitation/round1/extra07,extra07,4850,0,head_only,1,2,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VH,held,linear_edge,"[1863, 1864]",1,1.6584269728193064,held,linear_edge,"[1863, 1864]",1,1.6584269728193064,,,,
+train,023,2,imitation/round1/extra07,extra07,4850,0,head_only,1,2,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VB,held,linear_edge,"[1863, 1864]",1,1.888363302471915,held,linear_edge,"[1863, 1864]",1,1.888363302471915,held,retained,,
+train,024,1,teacher/extra08,extra08,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,024,1,teacher/extra08,extra08,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VT,held,linear_edge,"[1395, 1426]",1,0.38377488641524704,held,linear_edge,"[1395, 1426]",1,0.38377488641524704,,,,
+train,024,1,teacher/extra08,extra08,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VH,held,linear_edge,"[1395, 1426]",1,0.3334297107630709,held,linear_edge,"[1395, 1426]",1,0.3334297107630709,,,,
+train,024,1,teacher/extra08,extra08,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VB,held,linear_edge,"[1395, 1426]",1,0.4932469792351952,held,linear_edge,"[1395, 1426]",1,0.4932469792351952,held,retained,,
+train,025,2,teacher/extra08,extra08,4040,0,neither_complete,1,1,"[1860, 1861]",linear_edge,1,"[1860, 1861]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,025,2,teacher/extra08,extra08,4040,0,neither_complete,1,1,"[1860, 1861]",linear_edge,1,"[1860, 1861]",VT,held,linear_edge,"[1860, 1861]",1,1.025978960479924,held,linear_edge,"[1860, 1861]",1,1.025978960479924,,,,
+train,025,2,teacher/extra08,extra08,4040,0,neither_complete,1,1,"[1860, 1861]",linear_edge,1,"[1860, 1861]",VH,held,linear_edge,"[1860, 1861]",1,0.6051399586114309,held,linear_edge,"[1860, 1861]",1,0.6051399586114309,,,,
+train,025,2,teacher/extra08,extra08,4040,0,neither_complete,1,1,"[1860, 1861]",linear_edge,1,"[1860, 1861]",VB,held,linear_edge,"[1860, 1861]",1,0.6669215364695149,held,linear_edge,"[1860, 1861]",1,0.6669215364695149,held,retained,,
+train,026,2,imitation/round1/extra08,extra08,5420,0,neither_complete,1,0,"[1864, 1865]",linear_edge,1,"[1864, 1865]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,026,2,imitation/round1/extra08,extra08,5420,0,neither_complete,1,0,"[1864, 1865]",linear_edge,1,"[1864, 1865]",VT,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,026,2,imitation/round1/extra08,extra08,5420,0,neither_complete,1,0,"[1864, 1865]",linear_edge,1,"[1864, 1865]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,026,2,imitation/round1/extra08,extra08,5420,0,neither_complete,1,0,"[1864, 1865]",linear_edge,1,"[1864, 1865]",VB,empty,empty,[],0,,reject,none,[],0,,held,no_legal_material,,
+train,027,1,teacher/extra09,extra09,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,027,1,teacher/extra09,extra09,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VT,held,linear_edge,"[1395, 1426]",1,0.7111871387951302,held,linear_edge,"[1395, 1426]",1,0.7111871387951302,,,,
+train,027,1,teacher/extra09,extra09,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VH,held,linear_edge,"[1395, 1426]",1,0.5304061216502184,held,linear_edge,"[1395, 1426]",1,0.5304061216502184,,,,
+train,027,1,teacher/extra09,extra09,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VB,held,linear_edge,"[1395, 1426]",1,0.39326651490194847,held,linear_edge,"[1395, 1426]",1,0.39326651490194847,held,retained,,
+train,028,2,teacher/extra09,extra09,5095,1,head_only,1,2,"[1865, 1866]",empty,0,[],V0,held,linear_edge,"[1865, 1866]",0,,held,linear_edge,"[1865, 1866]",0,,,,28c88d7f06ee3a89f9e30e4718153f8e7286e8b5d22a3a2182d275c5cecb1d9e,732
+train,028,2,teacher/extra09,extra09,5095,1,head_only,1,2,"[1865, 1866]",empty,0,[],VT,empty,empty,[],0,,empty,empty,[],0,,,,28c88d7f06ee3a89f9e30e4718153f8e7286e8b5d22a3a2182d275c5cecb1d9e,732
+train,028,2,teacher/extra09,extra09,5095,1,head_only,1,2,"[1865, 1866]",empty,0,[],VH,empty,empty,[],0,,empty,empty,[],0,,,,28c88d7f06ee3a89f9e30e4718153f8e7286e8b5d22a3a2182d275c5cecb1d9e,732
+train,028,2,teacher/extra09,extra09,5095,1,head_only,1,2,"[1865, 1866]",empty,0,[],VB,empty,empty,[],0,,empty,none,[],0,,empty,no_coherent_motion,28c88d7f06ee3a89f9e30e4718153f8e7286e8b5d22a3a2182d275c5cecb1d9e,732
+train,029,2,imitation/round1/extra09,extra09,4315,0,neither_complete,1,1,"[1865, 1866]",linear_edge,1,"[1865, 1866]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,029,2,imitation/round1/extra09,extra09,4315,0,neither_complete,1,1,"[1865, 1866]",linear_edge,1,"[1865, 1866]",VT,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,029,2,imitation/round1/extra09,extra09,4315,0,neither_complete,1,1,"[1865, 1866]",linear_edge,1,"[1865, 1866]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,029,2,imitation/round1/extra09,extra09,4315,0,neither_complete,1,1,"[1865, 1866]",linear_edge,1,"[1865, 1866]",VB,empty,empty,[],0,,reject,none,[],0,,held,no_legal_material,,
+train,030,1,teacher/extra10,extra10,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",V0,held,linear_edge,"[1395, 1426]",1,2.584720467921927,held,linear_edge,"[1395, 1426]",1,2.584720467921927,,,,
+train,030,1,teacher/extra10,extra10,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VT,held,linear_edge,"[1395, 1426]",1,0.2057276397293949,held,linear_edge,"[1395, 1426]",1,0.2057276397293949,,,,
+train,030,1,teacher/extra10,extra10,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VH,held,linear_edge,"[1395, 1426]",1,0.22737818338005422,held,linear_edge,"[1395, 1426]",1,0.22737818338005422,,,,
+train,030,1,teacher/extra10,extra10,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VB,held,linear_edge,"[1395, 1426]",1,0.42139937547005024,held,linear_edge,"[1395, 1426]",1,0.42139937547005024,held,retained,,
+train,031,2,teacher/extra10,extra10,4040,0,neither_complete,1,1,"[1865, 1866]",linear_edge,1,"[1865, 1866]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,031,2,teacher/extra10,extra10,4040,0,neither_complete,1,1,"[1865, 1866]",linear_edge,1,"[1865, 1866]",VT,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,031,2,teacher/extra10,extra10,4040,0,neither_complete,1,1,"[1865, 1866]",linear_edge,1,"[1865, 1866]",VH,held,linear_edge,"[1865, 1866]",1,3.763730034102508,held,linear_edge,"[1865, 1866]",1,3.763730034102508,,,,
+train,031,2,teacher/extra10,extra10,4040,0,neither_complete,1,1,"[1865, 1866]",linear_edge,1,"[1865, 1866]",VB,held,linear_edge,"[1865, 1866]",1,3.0198272054789204,held,linear_edge,"[1865, 1866]",1,3.0198272054789204,held,retained,,
+train,032,2,imitation/round1/extra10,extra10,4040,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,032,2,imitation/round1/extra10,extra10,4040,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VT,held,linear_edge,"[1863, 1864]",1,3.9584721004794963,held,linear_edge,"[1863, 1864]",1,3.9584721004794963,,,,
+train,032,2,imitation/round1/extra10,extra10,4040,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,032,2,imitation/round1/extra10,extra10,4040,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VB,empty,empty,[],0,,reject,none,[],0,,held,no_legal_material,,
+train,033,1,teacher/extra11,extra11,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,033,1,teacher/extra11,extra11,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VT,held,linear_edge,"[1395, 1426]",1,0.09410435700368325,held,linear_edge,"[1395, 1426]",1,0.09410435700368325,,,,
+train,033,1,teacher/extra11,extra11,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VH,held,linear_edge,"[1395, 1426]",1,0.2375783569080567,held,linear_edge,"[1395, 1426]",1,0.2375783569080567,,,,
+train,033,1,teacher/extra11,extra11,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VB,held,linear_edge,"[1395, 1426]",1,0.4222537385790927,held,linear_edge,"[1395, 1426]",1,0.4222537385790927,held,retained,,
+train,034,2,teacher/extra11,extra11,4040,0,neither_complete,1,1,"[1864, 1865]",linear_edge,1,"[1864, 1865]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,034,2,teacher/extra11,extra11,4040,0,neither_complete,1,1,"[1864, 1865]",linear_edge,1,"[1864, 1865]",VT,held,linear_edge,"[1864, 1865]",1,2.5287584197651793,held,linear_edge,"[1864, 1865]",1,2.5287584197651793,,,,
+train,034,2,teacher/extra11,extra11,4040,0,neither_complete,1,1,"[1864, 1865]",linear_edge,1,"[1864, 1865]",VH,held,linear_edge,"[1864, 1865]",1,2.9838622044730707,held,linear_edge,"[1864, 1865]",1,2.9838622044730707,,,,
+train,034,2,teacher/extra11,extra11,4040,0,neither_complete,1,1,"[1864, 1865]",linear_edge,1,"[1864, 1865]",VB,held,linear_edge,"[1864, 1865]",1,3.0015695263492512,held,linear_edge,"[1864, 1865]",1,3.0015695263492512,held,retained,,
+train,035,2,imitation/round1/extra11,extra11,4040,0,neither_complete,1,0,"[1863, 1864]",linear_edge,1,"[1863, 1864]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,035,2,imitation/round1/extra11,extra11,4040,0,neither_complete,1,0,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VT,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,035,2,imitation/round1/extra11,extra11,4040,0,neither_complete,1,0,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,035,2,imitation/round1/extra11,extra11,4040,0,neither_complete,1,0,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VB,empty,empty,[],0,,reject,none,[],0,,held,no_legal_material,,
+train,036,1,teacher/extra12,extra12,1815,0,both,2,2,"[1364, 1395]",linear_edge,1,"[1364, 1395]",V0,held,linear_edge,"[1364, 1395]",1,4.107596700336969,held,linear_edge,"[1364, 1395]",1,4.107596700336969,,,,
+train,036,1,teacher/extra12,extra12,1815,0,both,2,2,"[1364, 1395]",linear_edge,1,"[1364, 1395]",VT,held,linear_edge,"[1364, 1395]",1,1.254554175637022,held,linear_edge,"[1364, 1395]",1,1.254554175637022,,,,
+train,036,1,teacher/extra12,extra12,1815,0,both,2,2,"[1364, 1395]",linear_edge,1,"[1364, 1395]",VH,held,linear_edge,"[1364, 1395]",1,1.1243877590244906,held,linear_edge,"[1364, 1395]",1,1.1243877590244906,,,,
+train,036,1,teacher/extra12,extra12,1815,0,both,2,2,"[1364, 1395]",linear_edge,1,"[1364, 1395]",VB,held,linear_edge,"[1364, 1395]",1,0.9219138521050972,held,linear_edge,"[1364, 1395]",1,0.9219138521050972,held,retained,,
+train,037,2,teacher/extra12,extra12,4095,0,neither_complete,1,1,"[1867, 1868]",linear_edge,1,"[1867, 1868]",V0,held,linear_edge,"[1867, 1868]",1,3.8105351398359275,held,linear_edge,"[1867, 1868]",1,3.8105351398359275,,,,
+train,037,2,teacher/extra12,extra12,4095,0,neither_complete,1,1,"[1867, 1868]",linear_edge,1,"[1867, 1868]",VT,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,037,2,teacher/extra12,extra12,4095,0,neither_complete,1,1,"[1867, 1868]",linear_edge,1,"[1867, 1868]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,037,2,teacher/extra12,extra12,4095,0,neither_complete,1,1,"[1867, 1868]",linear_edge,1,"[1867, 1868]",VB,empty,empty,[],0,,reject,none,[],0,,held,no_legal_material,,
+train,038,1,teacher/extra13,extra13,1815,0,both,2,2,"[1395, 1426]",linear_edge,1,"[1395, 1426]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,038,1,teacher/extra13,extra13,1815,0,both,2,2,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VT,held,linear_edge,"[1395, 1426]",1,1.8073299416977342,held,linear_edge,"[1395, 1426]",1,1.8073299416977342,,,,
+train,038,1,teacher/extra13,extra13,1815,0,both,2,2,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VH,held,linear_edge,"[1395, 1426]",1,1.730443439354725,held,linear_edge,"[1395, 1426]",1,1.730443439354725,,,,
+train,038,1,teacher/extra13,extra13,1815,0,both,2,2,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VB,held,linear_edge,"[1395, 1426]",1,1.537780556273763,held,linear_edge,"[1395, 1426]",1,1.537780556273763,held,retained,,
+train,039,2,teacher/extra13,extra13,4340,0,neither_complete,1,1,"[1861, 1862]",linear_edge,1,"[1861, 1862]",V0,held,linear_edge,"[1861, 1862]",1,4.633166300181972,held,linear_edge,"[1861, 1862]",1,4.633166300181972,,,,
+train,039,2,teacher/extra13,extra13,4340,0,neither_complete,1,1,"[1861, 1862]",linear_edge,1,"[1861, 1862]",VT,held,linear_edge,"[1861, 1862]",1,2.2891433148712803,held,linear_edge,"[1861, 1862]",1,2.2891433148712803,,,,
+train,039,2,teacher/extra13,extra13,4340,0,neither_complete,1,1,"[1861, 1862]",linear_edge,1,"[1861, 1862]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,039,2,teacher/extra13,extra13,4340,0,neither_complete,1,1,"[1861, 1862]",linear_edge,1,"[1861, 1862]",VB,empty,empty,[],0,,reject,none,[],0,,held,no_legal_material,,
+train,040,2,imitation/round1/extra13,extra13,4310,0,head_only,1,2,"[1865, 1866]",linear_edge,1,"[1865, 1866]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,040,2,imitation/round1/extra13,extra13,4310,0,head_only,1,2,"[1865, 1866]",linear_edge,1,"[1865, 1866]",VT,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,040,2,imitation/round1/extra13,extra13,4310,0,head_only,1,2,"[1865, 1866]",linear_edge,1,"[1865, 1866]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,040,2,imitation/round1/extra13,extra13,4310,0,head_only,1,2,"[1865, 1866]",linear_edge,1,"[1865, 1866]",VB,empty,empty,[],0,,reject,none,[],0,,held,no_legal_material,,
+train,041,1,teacher/extra14,extra14,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,041,1,teacher/extra14,extra14,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VT,held,linear_edge,"[1395, 1426]",1,2.1485090594719507,held,linear_edge,"[1395, 1426]",1,2.1485090594719507,,,,
+train,041,1,teacher/extra14,extra14,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VH,held,linear_edge,"[1395, 1426]",1,2.2226817351100228,held,linear_edge,"[1395, 1426]",1,2.2226817351100228,,,,
+train,041,1,teacher/extra14,extra14,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VB,held,linear_edge,"[1395, 1426]",1,2.074600718450442,held,linear_edge,"[1395, 1426]",1,2.074600718450442,held,retained,,
+train,042,2,teacher/extra14,extra14,4085,1,top_only,2,1,"[1865, 1866]",empty,0,[],V0,empty,empty,[],0,,empty,empty,[],0,,,,d5fb0692996af0857a6c6b5e047ef1b169873abccb3f36f4abf0d490e5817945,530
+train,042,2,teacher/extra14,extra14,4085,1,top_only,2,1,"[1865, 1866]",empty,0,[],VT,empty,empty,[],0,,empty,empty,[],0,,,,d5fb0692996af0857a6c6b5e047ef1b169873abccb3f36f4abf0d490e5817945,530
+train,042,2,teacher/extra14,extra14,4085,1,top_only,2,1,"[1865, 1866]",empty,0,[],VH,empty,empty,[],0,,empty,empty,[],0,,,,d5fb0692996af0857a6c6b5e047ef1b169873abccb3f36f4abf0d490e5817945,530
+train,042,2,teacher/extra14,extra14,4085,1,top_only,2,1,"[1865, 1866]",empty,0,[],VB,empty,empty,[],0,,empty,none,[],0,,empty,no_coherent_motion,d5fb0692996af0857a6c6b5e047ef1b169873abccb3f36f4abf0d490e5817945,530
+train,043,2,imitation/round1/extra14,extra14,4530,0,neither_complete,1,1,"[1861, 1862]",linear_edge,1,"[1861, 1862]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,043,2,imitation/round1/extra14,extra14,4530,0,neither_complete,1,1,"[1861, 1862]",linear_edge,1,"[1861, 1862]",VT,held,linear_edge,"[1861, 1862]",1,2.6686991044815818,held,linear_edge,"[1861, 1862]",1,2.6686991044815818,,,,
+train,043,2,imitation/round1/extra14,extra14,4530,0,neither_complete,1,1,"[1861, 1862]",linear_edge,1,"[1861, 1862]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,043,2,imitation/round1/extra14,extra14,4530,0,neither_complete,1,1,"[1861, 1862]",linear_edge,1,"[1861, 1862]",VB,empty,empty,[],0,,reject,none,[],0,,held,no_legal_material,,
+train,044,1,teacher/extra15,extra15,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",V0,held,linear_edge,"[1395, 1426]",1,4.020359821922191,held,linear_edge,"[1395, 1426]",1,4.020359821922191,,,,
+train,044,1,teacher/extra15,extra15,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VT,held,linear_edge,"[1395, 1426]",1,1.1662070819105292,held,linear_edge,"[1395, 1426]",1,1.1662070819105292,,,,
+train,044,1,teacher/extra15,extra15,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VH,held,linear_edge,"[1395, 1426]",1,1.2300541097939002,held,linear_edge,"[1395, 1426]",1,1.2300541097939002,,,,
+train,044,1,teacher/extra15,extra15,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VB,held,linear_edge,"[1395, 1426]",1,1.1048826088280295,held,linear_edge,"[1395, 1426]",1,1.1048826088280295,held,retained,,
+train,045,2,teacher/extra15,extra15,5420,1,neither_complete,1,1,"[1860, 1861]",empty,0,[],V0,empty,empty,[],0,,empty,empty,[],0,,,,4b05e1f25367f0e4e4d630cab76b6e41ae0bb074e4eb890913d6d9d99b96e204,797
+train,045,2,teacher/extra15,extra15,5420,1,neither_complete,1,1,"[1860, 1861]",empty,0,[],VT,empty,empty,[],0,,empty,empty,[],0,,,,4b05e1f25367f0e4e4d630cab76b6e41ae0bb074e4eb890913d6d9d99b96e204,797
+train,045,2,teacher/extra15,extra15,5420,1,neither_complete,1,1,"[1860, 1861]",empty,0,[],VH,empty,empty,[],0,,empty,empty,[],0,,,,4b05e1f25367f0e4e4d630cab76b6e41ae0bb074e4eb890913d6d9d99b96e204,797
+train,045,2,teacher/extra15,extra15,5420,1,neither_complete,1,1,"[1860, 1861]",empty,0,[],VB,empty,empty,[],0,,reject,none,[],0,,insufficient,insufficient_motion,4b05e1f25367f0e4e4d630cab76b6e41ae0bb074e4eb890913d6d9d99b96e204,797
+train,046,2,imitation/round1/extra15,extra15,4050,0,neither_complete,1,1,"[1860, 1861]",linear_edge,1,"[1860, 1861]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,046,2,imitation/round1/extra15,extra15,4050,0,neither_complete,1,1,"[1860, 1861]",linear_edge,1,"[1860, 1861]",VT,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,046,2,imitation/round1/extra15,extra15,4050,0,neither_complete,1,1,"[1860, 1861]",linear_edge,1,"[1860, 1861]",VH,held,linear_edge,"[1860, 1861]",1,1.2778608256854196,held,linear_edge,"[1860, 1861]",1,1.2778608256854196,,,,
+train,046,2,imitation/round1/extra15,extra15,4050,0,neither_complete,1,1,"[1860, 1861]",linear_edge,1,"[1860, 1861]",VB,held,linear_edge,"[1860, 1861]",1,1.168538666445801,held,linear_edge,"[1860, 1861]",1,1.168538666445801,held,retained,,
+train,047,1,teacher/extra16,extra16,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,047,1,teacher/extra16,extra16,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VT,held,linear_edge,"[1395, 1426]",1,1.1122479013800461,held,linear_edge,"[1395, 1426]",1,1.1122479013800461,,,,
+train,047,1,teacher/extra16,extra16,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VH,held,linear_edge,"[1395, 1426]",1,0.9842456178335548,held,linear_edge,"[1395, 1426]",1,0.9842456178335548,,,,
+train,047,1,teacher/extra16,extra16,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VB,held,linear_edge,"[1395, 1426]",1,0.7955806948029759,held,linear_edge,"[1395, 1426]",1,0.7955806948029759,held,retained,,
+train,048,2,teacher/extra16,extra16,4040,0,neither_complete,1,1,"[1865, 1866]",linear_edge,1,"[1865, 1866]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,048,2,teacher/extra16,extra16,4040,0,neither_complete,1,1,"[1865, 1866]",linear_edge,1,"[1865, 1866]",VT,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,048,2,teacher/extra16,extra16,4040,0,neither_complete,1,1,"[1865, 1866]",linear_edge,1,"[1865, 1866]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,048,2,teacher/extra16,extra16,4040,0,neither_complete,1,1,"[1865, 1866]",linear_edge,1,"[1865, 1866]",VB,empty,empty,[],0,,reject,none,[],0,,held,no_legal_material,,
+train,049,2,imitation/round1/extra16,extra16,4085,1,neither_complete,1,1,"[1865, 1866]",empty,0,[],V0,empty,empty,[],0,,empty,empty,[],0,,,,536c6d022e9b26840bd0561316a3be4b7f7ea6118a9c7a03a6972ef30017f4ee,530
+train,049,2,imitation/round1/extra16,extra16,4085,1,neither_complete,1,1,"[1865, 1866]",empty,0,[],VT,empty,empty,[],0,,empty,empty,[],0,,,,536c6d022e9b26840bd0561316a3be4b7f7ea6118a9c7a03a6972ef30017f4ee,530
+train,049,2,imitation/round1/extra16,extra16,4085,1,neither_complete,1,1,"[1865, 1866]",empty,0,[],VH,empty,empty,[],0,,empty,empty,[],0,,,,536c6d022e9b26840bd0561316a3be4b7f7ea6118a9c7a03a6972ef30017f4ee,530
+train,049,2,imitation/round1/extra16,extra16,4085,1,neither_complete,1,1,"[1865, 1866]",empty,0,[],VB,empty,empty,[],0,,empty,none,[],0,,empty,no_coherent_motion,536c6d022e9b26840bd0561316a3be4b7f7ea6118a9c7a03a6972ef30017f4ee,530
+train,050,1,teacher/extra17,extra17,1815,0,top_only,2,1,"[1426, 1457]",linear_edge,1,"[1426, 1457]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,050,1,teacher/extra17,extra17,1815,0,top_only,2,1,"[1426, 1457]",linear_edge,1,"[1426, 1457]",VT,held,linear_edge,"[1426, 1457]",1,3.8148293524697094,held,linear_edge,"[1426, 1457]",1,3.8148293524697094,,,,
+train,050,1,teacher/extra17,extra17,1815,0,top_only,2,1,"[1426, 1457]",linear_edge,1,"[1426, 1457]",VH,held,linear_edge,"[1426, 1457]",1,3.8558383720644263,held,linear_edge,"[1426, 1457]",1,3.8558383720644263,,,,
+train,050,1,teacher/extra17,extra17,1815,0,top_only,2,1,"[1426, 1457]",linear_edge,1,"[1426, 1457]",VB,held,linear_edge,"[1426, 1457]",1,3.5967450020494365,held,linear_edge,"[1426, 1457]",1,3.5967450020494365,held,retained,,
+train,051,2,teacher/extra17,extra17,4815,0,neither_complete,1,0,"[1864, 1865]",linear_edge,1,"[1864, 1865]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,051,2,teacher/extra17,extra17,4815,0,neither_complete,1,0,"[1864, 1865]",linear_edge,1,"[1864, 1865]",VT,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,051,2,teacher/extra17,extra17,4815,0,neither_complete,1,0,"[1864, 1865]",linear_edge,1,"[1864, 1865]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,051,2,teacher/extra17,extra17,4815,0,neither_complete,1,0,"[1864, 1865]",linear_edge,1,"[1864, 1865]",VB,empty,empty,[],0,,reject,none,[],0,,held,no_legal_material,,
+train,052,1,teacher/extra18,extra18,1815,0,both,2,2,"[1395, 1426]",linear_edge,1,"[1395, 1426]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,052,1,teacher/extra18,extra18,1815,0,both,2,2,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VT,held,linear_edge,"[1395, 1426]",1,1.9332305659550013,held,linear_edge,"[1395, 1426]",1,1.9332305659550013,,,,
+train,052,1,teacher/extra18,extra18,1815,0,both,2,2,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VH,held,linear_edge,"[1395, 1426]",1,1.933140312390157,held,linear_edge,"[1395, 1426]",1,1.933140312390157,,,,
+train,052,1,teacher/extra18,extra18,1815,0,both,2,2,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VB,held,linear_edge,"[1395, 1426]",1,1.7823131528737342,held,linear_edge,"[1395, 1426]",1,1.7823131528737342,held,retained,,
+train,053,2,teacher/extra18,extra18,4040,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,053,2,teacher/extra18,extra18,4040,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VT,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,053,2,teacher/extra18,extra18,4040,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,053,2,teacher/extra18,extra18,4040,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VB,empty,empty,[],0,,reject,none,[],0,,held,no_legal_material,,
+train,054,2,imitation/round1/extra18,extra18,4135,0,head_only,1,2,"[1863, 1864]",linear_edge,1,"[1863, 1864]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,054,2,imitation/round1/extra18,extra18,4135,0,head_only,1,2,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VT,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,054,2,imitation/round1/extra18,extra18,4135,0,head_only,1,2,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,054,2,imitation/round1/extra18,extra18,4135,0,head_only,1,2,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VB,empty,empty,[],0,,reject,none,[],0,,held,no_legal_material,,
+train,055,1,teacher/extra19,extra19,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,055,1,teacher/extra19,extra19,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VT,held,linear_edge,"[1395, 1426]",1,0.10367953403611846,held,linear_edge,"[1395, 1426]",1,0.10367953403611846,,,,
+train,055,1,teacher/extra19,extra19,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VH,held,linear_edge,"[1395, 1426]",1,0.2219222207353047,held,linear_edge,"[1395, 1426]",1,0.2219222207353047,,,,
+train,055,1,teacher/extra19,extra19,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VB,held,linear_edge,"[1395, 1426]",1,0.4615156285634373,held,linear_edge,"[1395, 1426]",1,0.4615156285634373,held,retained,,
+train,056,1,teacher/extra20,extra20,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",V0,held,linear_edge,"[1395, 1426]",1,3.743268848577425,held,linear_edge,"[1395, 1426]",1,3.743268848577425,,,,
+train,056,1,teacher/extra20,extra20,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VT,held,linear_edge,"[1395, 1426]",1,0.9456890371381809,held,linear_edge,"[1395, 1426]",1,0.9456890371381809,,,,
+train,056,1,teacher/extra20,extra20,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VH,held,linear_edge,"[1395, 1426]",1,0.8652464237332066,held,linear_edge,"[1395, 1426]",1,0.8652464237332066,,,,
+train,056,1,teacher/extra20,extra20,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VB,held,linear_edge,"[1395, 1426]",1,1.0193230312513994,held,linear_edge,"[1395, 1426]",1,1.0193230312513994,held,retained,,
+train,057,1,teacher/extra21,extra21,1815,1,top_only,2,1,"[1395, 1426]",empty,0,[],V0,empty,empty,[],0,,empty,empty,[],0,,,,3d9ed1cce4336302f7738be0812f36157b19b316ca463b5e095dab91c0aa043f,76
+train,057,1,teacher/extra21,extra21,1815,1,top_only,2,1,"[1395, 1426]",empty,0,[],VT,held,linear_edge,"[1395, 1426]",0,,held,linear_edge,"[1395, 1426]",0,,,,3d9ed1cce4336302f7738be0812f36157b19b316ca463b5e095dab91c0aa043f,76
+train,057,1,teacher/extra21,extra21,1815,1,top_only,2,1,"[1395, 1426]",empty,0,[],VH,empty,empty,[],0,,empty,empty,[],0,,,,3d9ed1cce4336302f7738be0812f36157b19b316ca463b5e095dab91c0aa043f,76
+train,057,1,teacher/extra21,extra21,1815,1,top_only,2,1,"[1395, 1426]",empty,0,[],VB,empty,empty,[],0,,empty,none,[],0,,empty,no_coherent_motion,3d9ed1cce4336302f7738be0812f36157b19b316ca463b5e095dab91c0aa043f,76
+train,058,1,teacher/extra22,extra22,1815,0,both,2,2,"[1395, 1426]",linear_edge,1,"[1395, 1426]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,058,1,teacher/extra22,extra22,1815,0,both,2,2,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VT,held,linear_edge,"[1395, 1426]",1,1.6855790703110585,held,linear_edge,"[1395, 1426]",1,1.6855790703110585,,,,
+train,058,1,teacher/extra22,extra22,1815,0,both,2,2,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VH,held,linear_edge,"[1395, 1426]",1,1.578500550811674,held,linear_edge,"[1395, 1426]",1,1.578500550811674,,,,
+train,058,1,teacher/extra22,extra22,1815,0,both,2,2,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VB,held,linear_edge,"[1395, 1426]",1,1.3513123939972902,held,linear_edge,"[1395, 1426]",1,1.3513123939972902,held,retained,,
+train,059,2,imitation/round1/extra22,extra22,4040,1,neither_complete,1,1,"[1864, 1865]",empty,0,[],V0,empty,empty,[],0,,empty,empty,[],0,,,,cd20bc9a203ad24fcd816d17ee6a8b19a4012d09769fee48203c822efc74538a,521
+train,059,2,imitation/round1/extra22,extra22,4040,1,neither_complete,1,1,"[1864, 1865]",empty,0,[],VT,empty,empty,[],0,,empty,empty,[],0,,,,cd20bc9a203ad24fcd816d17ee6a8b19a4012d09769fee48203c822efc74538a,521
+train,059,2,imitation/round1/extra22,extra22,4040,1,neither_complete,1,1,"[1864, 1865]",empty,0,[],VH,empty,empty,[],0,,empty,empty,[],0,,,,cd20bc9a203ad24fcd816d17ee6a8b19a4012d09769fee48203c822efc74538a,521
+train,059,2,imitation/round1/extra22,extra22,4040,1,neither_complete,1,1,"[1864, 1865]",empty,0,[],VB,held,linear_edge,"[1864, 1865]",0,,empty,none,[],0,,empty,no_coherent_motion,cd20bc9a203ad24fcd816d17ee6a8b19a4012d09769fee48203c822efc74538a,521
+train,060,1,teacher/extra23,extra23,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,060,1,teacher/extra23,extra23,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VT,held,linear_edge,"[1395, 1426]",1,0.762204008074424,held,linear_edge,"[1395, 1426]",1,0.762204008074424,,,,
+train,060,1,teacher/extra23,extra23,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VH,held,linear_edge,"[1395, 1426]",1,0.7763227546589092,held,linear_edge,"[1395, 1426]",1,0.7763227546589092,,,,
+train,060,1,teacher/extra23,extra23,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VB,held,linear_edge,"[1395, 1426]",1,0.4882714419106269,held,linear_edge,"[1395, 1426]",1,0.4882714419106269,held,retained,,
+train,061,2,teacher/extra23,extra23,4065,0,top_only,2,0,"[1862, 1863]",linear_edge,1,"[1862, 1863]",V0,held,linear_edge,"[1862, 1863]",1,6.709813160920316,held,linear_edge,"[1862, 1863]",1,6.709813160920316,,,,
+train,061,2,teacher/extra23,extra23,4065,0,top_only,2,0,"[1862, 1863]",linear_edge,1,"[1862, 1863]",VT,held,linear_edge,"[1862, 1863]",1,2.5390779638132304,held,linear_edge,"[1862, 1863]",1,2.5390779638132304,,,,
+train,061,2,teacher/extra23,extra23,4065,0,top_only,2,0,"[1862, 1863]",linear_edge,1,"[1862, 1863]",VH,held,linear_edge,"[1862, 1863]",1,3.0002879033537364,held,linear_edge,"[1862, 1863]",1,3.0002879033537364,,,,
+train,061,2,teacher/extra23,extra23,4065,0,top_only,2,0,"[1862, 1863]",linear_edge,1,"[1862, 1863]",VB,held,linear_edge,"[1862, 1863]",1,2.9679412448711737,held,linear_edge,"[1862, 1863]",1,2.9679412448711737,held,retained,,
+train,062,2,imitation/round1/extra23,extra23,4300,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,062,2,imitation/round1/extra23,extra23,4300,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VT,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,062,2,imitation/round1/extra23,extra23,4300,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,062,2,imitation/round1/extra23,extra23,4300,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VB,empty,empty,[],0,,reject,none,[],0,,held,no_legal_material,,
+train,063,1,teacher/tr01,tr01,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,063,1,teacher/tr01,tr01,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VT,held,linear_edge,"[1395, 1426]",1,3.1927448594652477,held,linear_edge,"[1395, 1426]",1,3.1927448594652477,,,,
+train,063,1,teacher/tr01,tr01,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VH,held,linear_edge,"[1395, 1426]",1,3.0399778868951803,held,linear_edge,"[1395, 1426]",1,3.0399778868951803,,,,
+train,063,1,teacher/tr01,tr01,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VB,held,linear_edge,"[1395, 1426]",1,2.935369897552413,held,linear_edge,"[1395, 1426]",1,2.935369897552413,held,retained,,
+train,064,2,teacher/tr01,tr01,4040,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,064,2,teacher/tr01,tr01,4040,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VT,held,linear_edge,"[1863, 1864]",1,2.002879500142595,held,linear_edge,"[1863, 1864]",1,2.002879500142595,,,,
+train,064,2,teacher/tr01,tr01,4040,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VH,held,linear_edge,"[1863, 1864]",1,2.662724780673374,held,linear_edge,"[1863, 1864]",1,2.662724780673374,,,,
+train,064,2,teacher/tr01,tr01,4040,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VB,held,linear_edge,"[1863, 1864]",1,2.4585516458565118,held,linear_edge,"[1863, 1864]",1,2.4585516458565118,held,retained,,
+train,065,2,imitation/round1/tr01,tr01,4160,0,neither_complete,1,1,"[1861, 1862]",linear_edge,1,"[1861, 1862]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,065,2,imitation/round1/tr01,tr01,4160,0,neither_complete,1,1,"[1861, 1862]",linear_edge,1,"[1861, 1862]",VT,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,065,2,imitation/round1/tr01,tr01,4160,0,neither_complete,1,1,"[1861, 1862]",linear_edge,1,"[1861, 1862]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,065,2,imitation/round1/tr01,tr01,4160,0,neither_complete,1,1,"[1861, 1862]",linear_edge,1,"[1861, 1862]",VB,empty,empty,[],0,,reject,none,[],0,,held,no_legal_material,,
+train,066,1,teacher/tr02,tr02,1815,0,both,2,2,"[1395, 1426]",linear_edge,1,"[1395, 1426]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,066,1,teacher/tr02,tr02,1815,0,both,2,2,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VT,held,linear_edge,"[1395, 1426]",1,1.7592031822643703,held,linear_edge,"[1395, 1426]",1,1.7592031822643703,,,,
+train,066,1,teacher/tr02,tr02,1815,0,both,2,2,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VH,held,linear_edge,"[1395, 1426]",1,1.7261189462313777,held,linear_edge,"[1395, 1426]",1,1.7261189462313777,,,,
+train,066,1,teacher/tr02,tr02,1815,0,both,2,2,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VB,held,linear_edge,"[1395, 1426]",1,1.6351576162401495,held,linear_edge,"[1395, 1426]",1,1.6351576162401495,held,retained,,
+train,067,2,teacher/tr02,tr02,4480,0,neither_complete,1,0,"[1866, 1867]",linear_edge,1,"[1866, 1867]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,067,2,teacher/tr02,tr02,4480,0,neither_complete,1,0,"[1866, 1867]",linear_edge,1,"[1866, 1867]",VT,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,067,2,teacher/tr02,tr02,4480,0,neither_complete,1,0,"[1866, 1867]",linear_edge,1,"[1866, 1867]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,067,2,teacher/tr02,tr02,4480,0,neither_complete,1,0,"[1866, 1867]",linear_edge,1,"[1866, 1867]",VB,empty,empty,[],0,,reject,none,[],0,,insufficient,insufficient_motion,,
+train,068,2,imitation/round1/tr02,tr02,4070,0,neither_complete,1,1,"[1866, 1867]",linear_edge,1,"[1866, 1867]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,068,2,imitation/round1/tr02,tr02,4070,0,neither_complete,1,1,"[1866, 1867]",linear_edge,1,"[1866, 1867]",VT,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,068,2,imitation/round1/tr02,tr02,4070,0,neither_complete,1,1,"[1866, 1867]",linear_edge,1,"[1866, 1867]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,068,2,imitation/round1/tr02,tr02,4070,0,neither_complete,1,1,"[1866, 1867]",linear_edge,1,"[1866, 1867]",VB,empty,empty,[],0,,empty,none,[],0,,empty,no_coherent_motion,,
+train,069,1,teacher/tr03,tr03,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,069,1,teacher/tr03,tr03,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VT,held,linear_edge,"[1395, 1426]",1,1.7095284086838236,held,linear_edge,"[1395, 1426]",1,1.7095284086838236,,,,
+train,069,1,teacher/tr03,tr03,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VH,held,linear_edge,"[1395, 1426]",1,1.7234024672736334,held,linear_edge,"[1395, 1426]",1,1.7234024672736334,,,,
+train,069,1,teacher/tr03,tr03,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VB,empty,empty,[],0,,held,linear_edge,"[1395, 1426]",1,1.376349343479258,held,recovered,,
+train,070,2,teacher/tr03,tr03,4040,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,070,2,teacher/tr03,tr03,4040,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VT,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,070,2,teacher/tr03,tr03,4040,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,070,2,teacher/tr03,tr03,4040,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VB,empty,empty,[],0,,reject,none,[],0,,held,no_legal_material,,
+train,071,2,imitation/round1/tr03,tr03,4040,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,071,2,imitation/round1/tr03,tr03,4040,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VT,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,071,2,imitation/round1/tr03,tr03,4040,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,071,2,imitation/round1/tr03,tr03,4040,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VB,empty,empty,[],0,,reject,none,[],0,,held,no_legal_material,,
+train,072,1,teacher/tr04,tr04,1815,1,both,2,2,"[1395, 1426]",empty,0,[],V0,empty,empty,[],0,,empty,empty,[],0,,,,86855789c07ba679f4b3a6e2e1d4f1bfdc2a6bd957ddb4b8137fd01a93eded7c,76
+train,072,1,teacher/tr04,tr04,1815,1,both,2,2,"[1395, 1426]",empty,0,[],VT,empty,empty,[],0,,empty,empty,[],0,,,,86855789c07ba679f4b3a6e2e1d4f1bfdc2a6bd957ddb4b8137fd01a93eded7c,76
+train,072,1,teacher/tr04,tr04,1815,1,both,2,2,"[1395, 1426]",empty,0,[],VH,empty,empty,[],0,,empty,empty,[],0,,,,86855789c07ba679f4b3a6e2e1d4f1bfdc2a6bd957ddb4b8137fd01a93eded7c,76
+train,072,1,teacher/tr04,tr04,1815,1,both,2,2,"[1395, 1426]",empty,0,[],VB,empty,empty,[],0,,empty,none,[],0,,empty,no_coherent_motion,86855789c07ba679f4b3a6e2e1d4f1bfdc2a6bd957ddb4b8137fd01a93eded7c,76
+train,073,1,teacher/tr05,tr05,1815,0,both,2,2,"[1364, 1395]",linear_edge,1,"[1364, 1395]",V0,held,linear_edge,"[1364, 1395]",1,5.857276696269724,held,linear_edge,"[1364, 1395]",1,5.857276696269724,,,,
+train,073,1,teacher/tr05,tr05,1815,0,both,2,2,"[1364, 1395]",linear_edge,1,"[1364, 1395]",VT,held,linear_edge,"[1364, 1395]",1,1.02431008876961,held,linear_edge,"[1364, 1395]",1,1.02431008876961,,,,
+train,073,1,teacher/tr05,tr05,1815,0,both,2,2,"[1364, 1395]",linear_edge,1,"[1364, 1395]",VH,held,linear_edge,"[1364, 1395]",1,0.958674899737454,held,linear_edge,"[1364, 1395]",1,0.958674899737454,,,,
+train,073,1,teacher/tr05,tr05,1815,0,both,2,2,"[1364, 1395]",linear_edge,1,"[1364, 1395]",VB,held,linear_edge,"[1364, 1395]",1,1.2186311558064584,held,linear_edge,"[1364, 1395]",1,1.2186311558064584,held,retained,,
+train,074,1,teacher/tr06,tr06,1815,1,top_only,2,1,"[1395, 1426]",empty,0,[],V0,empty,empty,[],0,,empty,empty,[],0,,,,f31b6a7b8970bc0e1d0359b7470b8cfe49a92e062931afaa29718f2712d1e9b3,76
+train,074,1,teacher/tr06,tr06,1815,1,top_only,2,1,"[1395, 1426]",empty,0,[],VT,empty,empty,[],0,,empty,empty,[],0,,,,f31b6a7b8970bc0e1d0359b7470b8cfe49a92e062931afaa29718f2712d1e9b3,76
+train,074,1,teacher/tr06,tr06,1815,1,top_only,2,1,"[1395, 1426]",empty,0,[],VH,empty,empty,[],0,,empty,empty,[],0,,,,f31b6a7b8970bc0e1d0359b7470b8cfe49a92e062931afaa29718f2712d1e9b3,76
+train,074,1,teacher/tr06,tr06,1815,1,top_only,2,1,"[1395, 1426]",empty,0,[],VB,empty,empty,[],0,,empty,none,[],0,,empty,no_coherent_motion,f31b6a7b8970bc0e1d0359b7470b8cfe49a92e062931afaa29718f2712d1e9b3,76
+train,075,1,teacher/tr07,tr07,1815,0,both,2,2,"[1395, 1426]",linear_edge,1,"[1395, 1426]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,075,1,teacher/tr07,tr07,1815,0,both,2,2,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VT,held,linear_edge,"[1395, 1426]",1,0.5021369553057085,held,linear_edge,"[1395, 1426]",1,0.5021369553057085,,,,
+train,075,1,teacher/tr07,tr07,1815,0,both,2,2,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VH,held,linear_edge,"[1395, 1426]",1,0.6189185252846064,held,linear_edge,"[1395, 1426]",1,0.6189185252846064,,,,
+train,075,1,teacher/tr07,tr07,1815,0,both,2,2,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VB,held,linear_edge,"[1395, 1426]",1,0.9059004014258932,held,linear_edge,"[1395, 1426]",1,0.9059004014258932,held,retained,,
+train,076,2,teacher/tr07,tr07,4040,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,076,2,teacher/tr07,tr07,4040,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VT,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,076,2,teacher/tr07,tr07,4040,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,076,2,teacher/tr07,tr07,4040,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VB,empty,empty,[],0,,held,linear_edge,"[1863, 1864]",1,1.8993319373824307,held,recovered,,
+train,077,2,imitation/round1/tr07,tr07,4040,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,077,2,imitation/round1/tr07,tr07,4040,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VT,held,linear_edge,"[1863, 1864]",1,1.5810438734993413,held,linear_edge,"[1863, 1864]",1,1.5810438734993413,,,,
+train,077,2,imitation/round1/tr07,tr07,4040,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VH,held,linear_edge,"[1863, 1864]",1,2.6135009221668404,held,linear_edge,"[1863, 1864]",1,2.6135009221668404,,,,
+train,077,2,imitation/round1/tr07,tr07,4040,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VB,held,linear_edge,"[1863, 1864]",1,3.0050591302698226,held,linear_edge,"[1863, 1864]",1,3.0050591302698226,held,retained,,
+train,078,1,teacher/tr08,tr08,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",V0,held,linear_edge,"[1395, 1426]",1,8.176812417472389,held,linear_edge,"[1395, 1426]",1,8.176812417472389,,,,
+train,078,1,teacher/tr08,tr08,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VT,held,linear_edge,"[1395, 1426]",1,1.589820311495018,held,linear_edge,"[1395, 1426]",1,1.589820311495018,,,,
+train,078,1,teacher/tr08,tr08,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VH,held,linear_edge,"[1395, 1426]",1,1.2846149232895778,held,linear_edge,"[1395, 1426]",1,1.2846149232895778,,,,
+train,078,1,teacher/tr08,tr08,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VB,held,linear_edge,"[1395, 1426]",1,1.5413520286788505,held,linear_edge,"[1395, 1426]",1,1.5413520286788505,held,retained,,
+train,079,2,teacher/tr08,tr08,4185,1,head_only,1,2,"[1865, 1866]",empty,0,[],V0,empty,empty,[],0,,empty,empty,[],0,,,,79d74b5866d15696e679ed14495f417d9d2a762904d062b6f8bfa18972952d2a,550
+train,079,2,teacher/tr08,tr08,4185,1,head_only,1,2,"[1865, 1866]",empty,0,[],VT,empty,empty,[],0,,empty,empty,[],0,,,,79d74b5866d15696e679ed14495f417d9d2a762904d062b6f8bfa18972952d2a,550
+train,079,2,teacher/tr08,tr08,4185,1,head_only,1,2,"[1865, 1866]",empty,0,[],VH,empty,empty,[],0,,empty,empty,[],0,,,,79d74b5866d15696e679ed14495f417d9d2a762904d062b6f8bfa18972952d2a,550
+train,079,2,teacher/tr08,tr08,4185,1,head_only,1,2,"[1865, 1866]",empty,0,[],VB,empty,empty,[],0,,empty,none,[],0,,empty,no_coherent_motion,79d74b5866d15696e679ed14495f417d9d2a762904d062b6f8bfa18972952d2a,550
+train,080,1,teacher/tr09,tr09,1815,0,both,2,2,"[1395, 1426]",linear_edge,1,"[1395, 1426]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,080,1,teacher/tr09,tr09,1815,0,both,2,2,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VT,held,linear_edge,"[1395, 1426]",1,1.9384681462261446,held,linear_edge,"[1395, 1426]",1,1.9384681462261446,,,,
+train,080,1,teacher/tr09,tr09,1815,0,both,2,2,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VH,held,linear_edge,"[1395, 1426]",1,1.70929803769446,held,linear_edge,"[1395, 1426]",1,1.70929803769446,,,,
+train,080,1,teacher/tr09,tr09,1815,0,both,2,2,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VB,held,linear_edge,"[1395, 1426]",1,1.5574923896201265,held,linear_edge,"[1395, 1426]",1,1.5574923896201265,held,retained,,
+train,081,2,imitation/round1/tr09,tr09,4120,0,neither_complete,1,1,"[1865, 1866]",linear_edge,1,"[1865, 1866]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,081,2,imitation/round1/tr09,tr09,4120,0,neither_complete,1,1,"[1865, 1866]",linear_edge,1,"[1865, 1866]",VT,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,081,2,imitation/round1/tr09,tr09,4120,0,neither_complete,1,1,"[1865, 1866]",linear_edge,1,"[1865, 1866]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,081,2,imitation/round1/tr09,tr09,4120,0,neither_complete,1,1,"[1865, 1866]",linear_edge,1,"[1865, 1866]",VB,empty,empty,[],0,,held,linear_edge,"[1865, 1866]",1,1.8315308284681657,held,recovered,,
+train,082,1,teacher/tr11,tr11,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,082,1,teacher/tr11,tr11,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VT,held,linear_edge,"[1395, 1426]",1,0.3777310902308881,held,linear_edge,"[1395, 1426]",1,0.3777310902308881,,,,
+train,082,1,teacher/tr11,tr11,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VH,held,linear_edge,"[1395, 1426]",1,0.2942307627956123,held,linear_edge,"[1395, 1426]",1,0.2942307627956123,,,,
+train,082,1,teacher/tr11,tr11,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VB,held,linear_edge,"[1395, 1426]",1,0.6709912009157339,held,linear_edge,"[1395, 1426]",1,0.6709912009157339,held,retained,,
+train,083,2,teacher/tr11,tr11,4040,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,083,2,teacher/tr11,tr11,4040,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VT,held,linear_edge,"[1863, 1864]",1,2.664997593772709,held,linear_edge,"[1863, 1864]",1,2.664997593772709,,,,
+train,083,2,teacher/tr11,tr11,4040,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VH,held,linear_edge,"[1863, 1864]",1,2.031509534013839,held,linear_edge,"[1863, 1864]",1,2.031509534013839,,,,
+train,083,2,teacher/tr11,tr11,4040,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VB,held,linear_edge,"[1863, 1864]",1,2.1169391734631433,held,linear_edge,"[1863, 1864]",1,2.1169391734631433,held,retained,,
+train,084,2,imitation/round1/tr11,tr11,4040,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,084,2,imitation/round1/tr11,tr11,4040,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VT,held,linear_edge,"[1863, 1864]",1,1.2918611912807765,held,linear_edge,"[1863, 1864]",1,1.2918611912807765,,,,
+train,084,2,imitation/round1/tr11,tr11,4040,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,084,2,imitation/round1/tr11,tr11,4040,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VB,held,linear_edge,"[1863, 1864]",1,3.2574881766004413,held,linear_edge,"[1863, 1864]",1,3.2574881766004413,held,retained,,
+train,085,1,teacher/tr12,tr12,1815,1,top_only,2,1,"[1395, 1426]",empty,0,[],V0,empty,empty,[],0,,empty,empty,[],0,,,,68a8a8e29b35d5454788324e59283841a11816a43df66ce1a5a27be04c60f18e,76
+train,085,1,teacher/tr12,tr12,1815,1,top_only,2,1,"[1395, 1426]",empty,0,[],VT,empty,empty,[],0,,empty,empty,[],0,,,,68a8a8e29b35d5454788324e59283841a11816a43df66ce1a5a27be04c60f18e,76
+train,085,1,teacher/tr12,tr12,1815,1,top_only,2,1,"[1395, 1426]",empty,0,[],VH,empty,empty,[],0,,empty,empty,[],0,,,,68a8a8e29b35d5454788324e59283841a11816a43df66ce1a5a27be04c60f18e,76
+train,085,1,teacher/tr12,tr12,1815,1,top_only,2,1,"[1395, 1426]",empty,0,[],VB,empty,empty,[],0,,empty,none,[],0,,empty,no_coherent_motion,68a8a8e29b35d5454788324e59283841a11816a43df66ce1a5a27be04c60f18e,76
+train,086,1,teacher/tr13,tr13,1815,1,both,2,2,"[1395, 1426]",empty,0,[],V0,empty,empty,[],0,,empty,empty,[],0,,,,2a84f69bcbdcc8b341dd639dd4876a10561ed2d0a2069d7d365ee47e97106a5a,76
+train,086,1,teacher/tr13,tr13,1815,1,both,2,2,"[1395, 1426]",empty,0,[],VT,empty,empty,[],0,,empty,empty,[],0,,,,2a84f69bcbdcc8b341dd639dd4876a10561ed2d0a2069d7d365ee47e97106a5a,76
+train,086,1,teacher/tr13,tr13,1815,1,both,2,2,"[1395, 1426]",empty,0,[],VH,empty,empty,[],0,,empty,empty,[],0,,,,2a84f69bcbdcc8b341dd639dd4876a10561ed2d0a2069d7d365ee47e97106a5a,76
+train,086,1,teacher/tr13,tr13,1815,1,both,2,2,"[1395, 1426]",empty,0,[],VB,empty,empty,[],0,,empty,none,[],0,,empty,no_coherent_motion,2a84f69bcbdcc8b341dd639dd4876a10561ed2d0a2069d7d365ee47e97106a5a,76
+train,087,1,teacher/tr14,tr14,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,087,1,teacher/tr14,tr14,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VT,held,linear_edge,"[1395, 1426]",1,1.936929038064429,held,linear_edge,"[1395, 1426]",1,1.936929038064429,,,,
+train,087,1,teacher/tr14,tr14,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VH,held,linear_edge,"[1395, 1426]",1,1.77590211674879,held,linear_edge,"[1395, 1426]",1,1.77590211674879,,,,
+train,087,1,teacher/tr14,tr14,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VB,held,linear_edge,"[1395, 1426]",1,1.6152190246509004,held,linear_edge,"[1395, 1426]",1,1.6152190246509004,held,retained,,
+train,088,2,teacher/tr14,tr14,5085,1,neither_complete,1,1,"[1863, 1864]",empty,0,[],V0,empty,empty,[],0,,empty,empty,[],0,,,,f1c0fb124198a0c0c514de25852046976e1f49ba2c92463e1428cf3c9ad9feaf,730
+train,088,2,teacher/tr14,tr14,5085,1,neither_complete,1,1,"[1863, 1864]",empty,0,[],VT,empty,empty,[],0,,empty,empty,[],0,,,,f1c0fb124198a0c0c514de25852046976e1f49ba2c92463e1428cf3c9ad9feaf,730
+train,088,2,teacher/tr14,tr14,5085,1,neither_complete,1,1,"[1863, 1864]",empty,0,[],VH,empty,empty,[],0,,empty,empty,[],0,,,,f1c0fb124198a0c0c514de25852046976e1f49ba2c92463e1428cf3c9ad9feaf,730
+train,088,2,teacher/tr14,tr14,5085,1,neither_complete,1,1,"[1863, 1864]",empty,0,[],VB,empty,empty,[],0,,reject,none,[],0,,insufficient,insufficient_motion,f1c0fb124198a0c0c514de25852046976e1f49ba2c92463e1428cf3c9ad9feaf,730
+train,089,2,imitation/round1/tr14,tr14,4040,0,neither_complete,1,1,"[1865, 1866]",linear_edge,1,"[1865, 1866]",V0,held,linear_edge,"[1865, 1866]",1,4.011889126136881,held,linear_edge,"[1865, 1866]",1,4.011889126136881,,,,
+train,089,2,imitation/round1/tr14,tr14,4040,0,neither_complete,1,1,"[1865, 1866]",linear_edge,1,"[1865, 1866]",VT,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,089,2,imitation/round1/tr14,tr14,4040,0,neither_complete,1,1,"[1865, 1866]",linear_edge,1,"[1865, 1866]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,089,2,imitation/round1/tr14,tr14,4040,0,neither_complete,1,1,"[1865, 1866]",linear_edge,1,"[1865, 1866]",VB,empty,empty,[],0,,reject,none,[],0,,held,no_legal_material,,
+train,090,1,teacher/tr15,tr15,1815,0,both,2,2,"[1395, 1426]",linear_edge,1,"[1395, 1426]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,090,1,teacher/tr15,tr15,1815,0,both,2,2,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VT,held,linear_edge,"[1395, 1426]",1,1.5485642377713777,held,linear_edge,"[1395, 1426]",1,1.5485642377713777,,,,
+train,090,1,teacher/tr15,tr15,1815,0,both,2,2,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VH,held,linear_edge,"[1395, 1426]",1,1.3564769612298004,held,linear_edge,"[1395, 1426]",1,1.3564769612298004,,,,
+train,090,1,teacher/tr15,tr15,1815,0,both,2,2,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VB,held,linear_edge,"[1395, 1426]",1,1.2218146152195637,held,linear_edge,"[1395, 1426]",1,1.2218146152195637,held,retained,,
+train,091,2,teacher/tr15,tr15,4105,0,neither_complete,1,1,"[1864, 1865]",linear_edge,1,"[1864, 1865]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,091,2,teacher/tr15,tr15,4105,0,neither_complete,1,1,"[1864, 1865]",linear_edge,1,"[1864, 1865]",VT,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,091,2,teacher/tr15,tr15,4105,0,neither_complete,1,1,"[1864, 1865]",linear_edge,1,"[1864, 1865]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,091,2,teacher/tr15,tr15,4105,0,neither_complete,1,1,"[1864, 1865]",linear_edge,1,"[1864, 1865]",VB,empty,empty,[],0,,reject,none,[],0,,held,no_legal_material,,
+train,092,2,imitation/round1/tr15,tr15,4990,0,neither_complete,1,0,"[1864, 1865]",linear_edge,1,"[1864, 1865]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,092,2,imitation/round1/tr15,tr15,4990,0,neither_complete,1,0,"[1864, 1865]",linear_edge,1,"[1864, 1865]",VT,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,092,2,imitation/round1/tr15,tr15,4990,0,neither_complete,1,0,"[1864, 1865]",linear_edge,1,"[1864, 1865]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,092,2,imitation/round1/tr15,tr15,4990,0,neither_complete,1,0,"[1864, 1865]",linear_edge,1,"[1864, 1865]",VB,empty,empty,[],0,,held,linear_edge,"[1864, 1865]",1,6.506680513184424,held,recovered,,
+train,093,1,teacher/tr17,tr17,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,093,1,teacher/tr17,tr17,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VT,held,linear_edge,"[1395, 1426]",1,1.528437964074735,held,linear_edge,"[1395, 1426]",1,1.528437964074735,,,,
+train,093,1,teacher/tr17,tr17,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VH,held,linear_edge,"[1395, 1426]",1,1.2742422697372346,held,linear_edge,"[1395, 1426]",1,1.2742422697372346,,,,
+train,093,1,teacher/tr17,tr17,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VB,held,linear_edge,"[1395, 1426]",1,1.1927466198207863,held,linear_edge,"[1395, 1426]",1,1.1927466198207863,held,retained,,
+train,094,2,teacher/tr17,tr17,4090,0,neither_complete,1,1,"[1860, 1861]",linear_edge,1,"[1860, 1861]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,094,2,teacher/tr17,tr17,4090,0,neither_complete,1,1,"[1860, 1861]",linear_edge,1,"[1860, 1861]",VT,held,linear_edge,"[1860, 1861]",1,4.131264082081853,held,linear_edge,"[1860, 1861]",1,4.131264082081853,,,,
+train,094,2,teacher/tr17,tr17,4090,0,neither_complete,1,1,"[1860, 1861]",linear_edge,1,"[1860, 1861]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,094,2,teacher/tr17,tr17,4090,0,neither_complete,1,1,"[1860, 1861]",linear_edge,1,"[1860, 1861]",VB,held,linear_edge,"[1860, 1861]",1,3.299478959169072,held,linear_edge,"[1860, 1861]",1,3.299478959169072,held,retained,,
+train,095,2,imitation/round1/tr17,tr17,4135,0,neither_complete,1,1,"[1860, 1861]",linear_edge,1,"[1860, 1861]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,095,2,imitation/round1/tr17,tr17,4135,0,neither_complete,1,1,"[1860, 1861]",linear_edge,1,"[1860, 1861]",VT,held,linear_edge,"[1860, 1861]",1,2.8814390653962527,held,linear_edge,"[1860, 1861]",1,2.8814390653962527,,,,
+train,095,2,imitation/round1/tr17,tr17,4135,0,neither_complete,1,1,"[1860, 1861]",linear_edge,1,"[1860, 1861]",VH,held,linear_edge,"[1860, 1861]",1,5.981267686522958,held,linear_edge,"[1860, 1861]",1,5.981267686522958,,,,
+train,095,2,imitation/round1/tr17,tr17,4135,0,neither_complete,1,1,"[1860, 1861]",linear_edge,1,"[1860, 1861]",VB,empty,empty,[],0,,held,linear_edge,"[1860, 1861]",1,1.6886169425920925,held,recovered,,
+train,096,1,teacher/tr18,tr18,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,096,1,teacher/tr18,tr18,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VT,held,linear_edge,"[1395, 1426]",1,2.146252256323832,held,linear_edge,"[1395, 1426]",1,2.146252256323832,,,,
+train,096,1,teacher/tr18,tr18,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VH,held,linear_edge,"[1395, 1426]",1,2.0652243315210246,held,linear_edge,"[1395, 1426]",1,2.0652243315210246,,,,
+train,096,1,teacher/tr18,tr18,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VB,held,linear_edge,"[1395, 1426]",1,1.9609119937063617,held,linear_edge,"[1395, 1426]",1,1.9609119937063617,held,retained,,
+train,097,2,teacher/tr18,tr18,4575,1,neither_complete,1,0,"[1866, 1867]",empty,0,[],V0,empty,empty,[],0,,empty,empty,[],0,,,,de3ef0ecb2d66299e2ebc830f29f669576c55e6320811b5ea3a064a41ae3e4b0,628
+train,097,2,teacher/tr18,tr18,4575,1,neither_complete,1,0,"[1866, 1867]",empty,0,[],VT,empty,empty,[],0,,empty,empty,[],0,,,,de3ef0ecb2d66299e2ebc830f29f669576c55e6320811b5ea3a064a41ae3e4b0,628
+train,097,2,teacher/tr18,tr18,4575,1,neither_complete,1,0,"[1866, 1867]",empty,0,[],VH,empty,empty,[],0,,empty,empty,[],0,,,,de3ef0ecb2d66299e2ebc830f29f669576c55e6320811b5ea3a064a41ae3e4b0,628
+train,097,2,teacher/tr18,tr18,4575,1,neither_complete,1,0,"[1866, 1867]",empty,0,[],VB,empty,empty,[],0,,empty,none,[],0,,empty,no_coherent_motion,de3ef0ecb2d66299e2ebc830f29f669576c55e6320811b5ea3a064a41ae3e4b0,628
+train,098,2,imitation/round1/tr18,tr18,4385,1,neither_complete,1,1,"[1861, 1862]",empty,0,[],V0,empty,empty,[],0,,empty,empty,[],0,,,,499472db91f56352985d7efc9f365f76783e0f5837aa42ea6a2dba022acebfbe,590
+train,098,2,imitation/round1/tr18,tr18,4385,1,neither_complete,1,1,"[1861, 1862]",empty,0,[],VT,empty,empty,[],0,,empty,empty,[],0,,,,499472db91f56352985d7efc9f365f76783e0f5837aa42ea6a2dba022acebfbe,590
+train,098,2,imitation/round1/tr18,tr18,4385,1,neither_complete,1,1,"[1861, 1862]",empty,0,[],VH,empty,empty,[],0,,empty,empty,[],0,,,,499472db91f56352985d7efc9f365f76783e0f5837aa42ea6a2dba022acebfbe,590
+train,098,2,imitation/round1/tr18,tr18,4385,1,neither_complete,1,1,"[1861, 1862]",empty,0,[],VB,empty,empty,[],0,,empty,none,[],0,,empty,no_coherent_motion,499472db91f56352985d7efc9f365f76783e0f5837aa42ea6a2dba022acebfbe,590
+train,099,1,teacher/tr19,tr19,1815,1,top_only,2,1,"[1395, 1426]",empty,0,[],V0,empty,empty,[],0,,empty,empty,[],0,,,,f14858789b9f62ec9ac1638b4adc4c3f0073e324fb799763ff05170b55aa411d,76
+train,099,1,teacher/tr19,tr19,1815,1,top_only,2,1,"[1395, 1426]",empty,0,[],VT,empty,empty,[],0,,empty,empty,[],0,,,,f14858789b9f62ec9ac1638b4adc4c3f0073e324fb799763ff05170b55aa411d,76
+train,099,1,teacher/tr19,tr19,1815,1,top_only,2,1,"[1395, 1426]",empty,0,[],VH,empty,empty,[],0,,empty,empty,[],0,,,,f14858789b9f62ec9ac1638b4adc4c3f0073e324fb799763ff05170b55aa411d,76
+train,099,1,teacher/tr19,tr19,1815,1,top_only,2,1,"[1395, 1426]",empty,0,[],VB,empty,empty,[],0,,empty,none,[],0,,empty,no_coherent_motion,f14858789b9f62ec9ac1638b4adc4c3f0073e324fb799763ff05170b55aa411d,76
+train,100,1,teacher/tr20,tr20,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",V0,held,linear_edge,"[1395, 1426]",1,4.765811637567588,held,linear_edge,"[1395, 1426]",1,4.765811637567588,,,,
+train,100,1,teacher/tr20,tr20,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VT,held,linear_edge,"[1395, 1426]",1,0.7858896734643411,held,linear_edge,"[1395, 1426]",1,0.7858896734643411,,,,
+train,100,1,teacher/tr20,tr20,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,100,1,teacher/tr20,tr20,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VB,empty,empty,[],0,,held,linear_edge,"[1395, 1426]",1,0.6375901942228391,held,recovered,,
+train,101,1,teacher/tr21,tr21,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,101,1,teacher/tr21,tr21,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VT,held,linear_edge,"[1395, 1426]",1,1.9318580230306375,held,linear_edge,"[1395, 1426]",1,1.9318580230306375,,,,
+train,101,1,teacher/tr21,tr21,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VH,held,linear_edge,"[1395, 1426]",1,1.7243242091140631,held,linear_edge,"[1395, 1426]",1,1.7243242091140631,,,,
+train,101,1,teacher/tr21,tr21,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VB,held,linear_edge,"[1395, 1426]",1,1.545066152604245,held,linear_edge,"[1395, 1426]",1,1.545066152604245,held,retained,,
+train,102,2,teacher/tr21,tr21,4040,1,neither_complete,1,1,"[1863, 1864]",empty,0,[],V0,empty,empty,[],0,,empty,empty,[],0,,,,b43f8bfd76aa0a29ccd55db46acd05c14be1a630053a8f280324d620f475ac0d,521
+train,102,2,teacher/tr21,tr21,4040,1,neither_complete,1,1,"[1863, 1864]",empty,0,[],VT,empty,empty,[],0,,empty,empty,[],0,,,,b43f8bfd76aa0a29ccd55db46acd05c14be1a630053a8f280324d620f475ac0d,521
+train,102,2,teacher/tr21,tr21,4040,1,neither_complete,1,1,"[1863, 1864]",empty,0,[],VH,empty,empty,[],0,,empty,empty,[],0,,,,b43f8bfd76aa0a29ccd55db46acd05c14be1a630053a8f280324d620f475ac0d,521
+train,102,2,teacher/tr21,tr21,4040,1,neither_complete,1,1,"[1863, 1864]",empty,0,[],VB,empty,empty,[],0,,empty,none,[],0,,empty,no_coherent_motion,b43f8bfd76aa0a29ccd55db46acd05c14be1a630053a8f280324d620f475ac0d,521
+train,103,1,teacher/tr22,tr22,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,103,1,teacher/tr22,tr22,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VT,held,linear_edge,"[1395, 1426]",1,2.0162486103533803,held,linear_edge,"[1395, 1426]",1,2.0162486103533803,,,,
+train,103,1,teacher/tr22,tr22,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VH,held,linear_edge,"[1395, 1426]",1,1.6886394475430064,held,linear_edge,"[1395, 1426]",1,1.6886394475430064,,,,
+train,103,1,teacher/tr22,tr22,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VB,held,linear_edge,"[1395, 1426]",1,1.547124936409929,held,linear_edge,"[1395, 1426]",1,1.547124936409929,held,retained,,
+train,104,2,teacher/tr22,tr22,4420,0,neither_complete,1,1,"[1864, 1865]",linear_edge,1,"[1864, 1865]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,104,2,teacher/tr22,tr22,4420,0,neither_complete,1,1,"[1864, 1865]",linear_edge,1,"[1864, 1865]",VT,held,linear_edge,"[1864, 1865]",1,3.9833987529494994,held,linear_edge,"[1864, 1865]",1,3.9833987529494994,,,,
+train,104,2,teacher/tr22,tr22,4420,0,neither_complete,1,1,"[1864, 1865]",linear_edge,1,"[1864, 1865]",VH,held,linear_edge,"[1864, 1865]",1,3.5043016032041643,held,linear_edge,"[1864, 1865]",1,3.5043016032041643,,,,
+train,104,2,teacher/tr22,tr22,4420,0,neither_complete,1,1,"[1864, 1865]",linear_edge,1,"[1864, 1865]",VB,held,linear_edge,"[1864, 1865]",1,2.9582958950894747,held,linear_edge,"[1864, 1865]",1,2.9582958950894747,held,retained,,
+train,105,2,imitation/round1/tr22,tr22,4350,0,neither_complete,1,1,"[1864, 1865]",linear_edge,1,"[1864, 1865]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,105,2,imitation/round1/tr22,tr22,4350,0,neither_complete,1,1,"[1864, 1865]",linear_edge,1,"[1864, 1865]",VT,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,105,2,imitation/round1/tr22,tr22,4350,0,neither_complete,1,1,"[1864, 1865]",linear_edge,1,"[1864, 1865]",VH,held,linear_edge,"[1864, 1865]",1,2.8128919199922207,held,linear_edge,"[1864, 1865]",1,2.8128919199922207,,,,
+train,105,2,imitation/round1/tr22,tr22,4350,0,neither_complete,1,1,"[1864, 1865]",linear_edge,1,"[1864, 1865]",VB,held,linear_edge,"[1864, 1865]",1,2.2120729215497335,held,linear_edge,"[1864, 1865]",1,2.2120729215497335,held,retained,,
+train,106,1,teacher/tr23,tr23,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+train,106,1,teacher/tr23,tr23,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VT,held,linear_edge,"[1395, 1426]",1,2.891098546754236,held,linear_edge,"[1395, 1426]",1,2.891098546754236,,,,
+train,106,1,teacher/tr23,tr23,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VH,held,linear_edge,"[1395, 1426]",1,2.6846556354590523,held,linear_edge,"[1395, 1426]",1,2.6846556354590523,,,,
+train,106,1,teacher/tr23,tr23,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VB,held,linear_edge,"[1395, 1426]",1,2.5517194187066856,held,linear_edge,"[1395, 1426]",1,2.5517194187066856,held,retained,,
+validation,000,1,teacher/va00,va00,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,000,1,teacher/va00,va00,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VT,held,linear_edge,"[1395, 1426]",1,2.7972446262020325,held,linear_edge,"[1395, 1426]",1,2.7972446262020325,,,,
+validation,000,1,teacher/va00,va00,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VH,held,linear_edge,"[1395, 1426]",1,2.3994920039541734,held,linear_edge,"[1395, 1426]",1,2.3994920039541734,,,,
+validation,000,1,teacher/va00,va00,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VB,held,linear_edge,"[1395, 1426]",1,2.2883824412422427,held,linear_edge,"[1395, 1426]",1,2.2883824412422427,held,retained,,
+validation,001,2,teacher/va00,va00,4150,0,neither_complete,1,1,"[1860, 1861]",linear_edge,1,"[1860, 1861]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,001,2,teacher/va00,va00,4150,0,neither_complete,1,1,"[1860, 1861]",linear_edge,1,"[1860, 1861]",VT,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,001,2,teacher/va00,va00,4150,0,neither_complete,1,1,"[1860, 1861]",linear_edge,1,"[1860, 1861]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,001,2,teacher/va00,va00,4150,0,neither_complete,1,1,"[1860, 1861]",linear_edge,1,"[1860, 1861]",VB,empty,empty,[],0,,held,linear_edge,"[1860, 1861]",1,1.1717224077852353,held,recovered,,
+validation,002,2,validation/bc3500/va00,va00,4205,0,neither_complete,1,1,"[1861, 1862]",linear_edge,1,"[1861, 1862]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,002,2,validation/bc3500/va00,va00,4205,0,neither_complete,1,1,"[1861, 1862]",linear_edge,1,"[1861, 1862]",VT,held,linear_edge,"[1861, 1862]",1,2.2337843236652666,held,linear_edge,"[1861, 1862]",1,2.2337843236652666,,,,
+validation,002,2,validation/bc3500/va00,va00,4205,0,neither_complete,1,1,"[1861, 1862]",linear_edge,1,"[1861, 1862]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,002,2,validation/bc3500/va00,va00,4205,0,neither_complete,1,1,"[1861, 1862]",linear_edge,1,"[1861, 1862]",VB,held,linear_edge,"[1861, 1862]",1,3.164206207899979,held,linear_edge,"[1861, 1862]",1,3.164206207899979,held,retained,,
+validation,003,2,validation/bc6500/va00,va00,4500,1,neither_complete,1,1,"[1860, 1861]",empty,0,[],V0,empty,empty,[],0,,empty,empty,[],0,,,,a2ce37128a83d144050fe2131e629d90e8723f08e1eb786bf47effe343d3ab0e,613
+validation,003,2,validation/bc6500/va00,va00,4500,1,neither_complete,1,1,"[1860, 1861]",empty,0,[],VT,empty,empty,[],0,,empty,empty,[],0,,,,a2ce37128a83d144050fe2131e629d90e8723f08e1eb786bf47effe343d3ab0e,613
+validation,003,2,validation/bc6500/va00,va00,4500,1,neither_complete,1,1,"[1860, 1861]",empty,0,[],VH,empty,empty,[],0,,empty,empty,[],0,,,,a2ce37128a83d144050fe2131e629d90e8723f08e1eb786bf47effe343d3ab0e,613
+validation,003,2,validation/bc6500/va00,va00,4500,1,neither_complete,1,1,"[1860, 1861]",empty,0,[],VB,empty,empty,[],0,,empty,none,[],0,,empty,no_coherent_motion,a2ce37128a83d144050fe2131e629d90e8723f08e1eb786bf47effe343d3ab0e,613
+validation,004,2,validation/blind6500/va00,va00,4075,1,top_only,2,0,"[1867, 1868]",empty,0,[],V0,empty,empty,[],0,,empty,empty,[],0,,,,91faeecc225c7c6a3fb931088d1662d532bab241061378aaf43e2626d1a94a51,528
+validation,004,2,validation/blind6500/va00,va00,4075,1,top_only,2,0,"[1867, 1868]",empty,0,[],VT,empty,empty,[],0,,empty,empty,[],0,,,,91faeecc225c7c6a3fb931088d1662d532bab241061378aaf43e2626d1a94a51,528
+validation,004,2,validation/blind6500/va00,va00,4075,1,top_only,2,0,"[1867, 1868]",empty,0,[],VH,empty,empty,[],0,,empty,empty,[],0,,,,91faeecc225c7c6a3fb931088d1662d532bab241061378aaf43e2626d1a94a51,528
+validation,004,2,validation/blind6500/va00,va00,4075,1,top_only,2,0,"[1867, 1868]",empty,0,[],VB,empty,empty,[],0,,empty,none,[],0,,empty,no_coherent_motion,91faeecc225c7c6a3fb931088d1662d532bab241061378aaf43e2626d1a94a51,528
+validation,005,2,validation/online3500/va00,va00,4160,0,neither_complete,1,1,"[1860, 1861]",linear_edge,1,"[1860, 1861]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,005,2,validation/online3500/va00,va00,4160,0,neither_complete,1,1,"[1860, 1861]",linear_edge,1,"[1860, 1861]",VT,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,005,2,validation/online3500/va00,va00,4160,0,neither_complete,1,1,"[1860, 1861]",linear_edge,1,"[1860, 1861]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,005,2,validation/online3500/va00,va00,4160,0,neither_complete,1,1,"[1860, 1861]",linear_edge,1,"[1860, 1861]",VB,empty,empty,[],0,,reject,none,[],0,,held,no_legal_material,,
+validation,006,2,validation/online6500/va00,va00,4040,0,neither_complete,1,1,"[1866, 1867]",linear_edge,1,"[1866, 1867]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,006,2,validation/online6500/va00,va00,4040,0,neither_complete,1,1,"[1866, 1867]",linear_edge,1,"[1866, 1867]",VT,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,006,2,validation/online6500/va00,va00,4040,0,neither_complete,1,1,"[1866, 1867]",linear_edge,1,"[1866, 1867]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,006,2,validation/online6500/va00,va00,4040,0,neither_complete,1,1,"[1866, 1867]",linear_edge,1,"[1866, 1867]",VB,empty,empty,[],0,,reject,none,[],0,,held,no_legal_material,,
+validation,007,2,validation/regular14000/va00,va00,4725,1,neither_complete,1,1,"[1862, 1863]",empty,0,[],V0,empty,empty,[],0,,empty,empty,[],0,,,,a3ef32956d8ecf23073df2e42a78c4a579dc833dfe7ea6e62637ae9b312748c0,658
+validation,007,2,validation/regular14000/va00,va00,4725,1,neither_complete,1,1,"[1862, 1863]",empty,0,[],VT,empty,empty,[],0,,empty,empty,[],0,,,,a3ef32956d8ecf23073df2e42a78c4a579dc833dfe7ea6e62637ae9b312748c0,658
+validation,007,2,validation/regular14000/va00,va00,4725,1,neither_complete,1,1,"[1862, 1863]",empty,0,[],VH,empty,empty,[],0,,empty,empty,[],0,,,,a3ef32956d8ecf23073df2e42a78c4a579dc833dfe7ea6e62637ae9b312748c0,658
+validation,007,2,validation/regular14000/va00,va00,4725,1,neither_complete,1,1,"[1862, 1863]",empty,0,[],VB,empty,empty,[],0,,empty,none,[],0,,empty,no_coherent_motion,a3ef32956d8ecf23073df2e42a78c4a579dc833dfe7ea6e62637ae9b312748c0,658
+validation,008,2,validation/regular6500/va00,va00,4100,0,neither_complete,1,0,"[1867, 1868]",linear_edge,1,"[1867, 1868]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,008,2,validation/regular6500/va00,va00,4100,0,neither_complete,1,0,"[1867, 1868]",linear_edge,1,"[1867, 1868]",VT,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,008,2,validation/regular6500/va00,va00,4100,0,neither_complete,1,0,"[1867, 1868]",linear_edge,1,"[1867, 1868]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,008,2,validation/regular6500/va00,va00,4100,0,neither_complete,1,0,"[1867, 1868]",linear_edge,1,"[1867, 1868]",VB,empty,empty,[],0,,reject,none,[],0,,held,no_legal_material,,
+validation,009,1,teacher/va01,va01,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",V0,held,linear_edge,"[1395, 1426]",1,3.0280137253085386,held,linear_edge,"[1395, 1426]",1,3.0280137253085386,,,,
+validation,009,1,teacher/va01,va01,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VT,held,linear_edge,"[1395, 1426]",1,0.166786300232685,held,linear_edge,"[1395, 1426]",1,0.166786300232685,,,,
+validation,009,1,teacher/va01,va01,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VH,held,linear_edge,"[1395, 1426]",1,0.20874390145606242,held,linear_edge,"[1395, 1426]",1,0.20874390145606242,,,,
+validation,009,1,teacher/va01,va01,1815,0,top_only,2,1,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VB,held,linear_edge,"[1395, 1426]",1,0.36150716297007723,held,linear_edge,"[1395, 1426]",1,0.36150716297007723,held,retained,,
+validation,010,2,teacher/va01,va01,4090,0,neither_complete,1,1,"[1864, 1865]",linear_edge,1,"[1864, 1865]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,010,2,teacher/va01,va01,4090,0,neither_complete,1,1,"[1864, 1865]",linear_edge,1,"[1864, 1865]",VT,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,010,2,teacher/va01,va01,4090,0,neither_complete,1,1,"[1864, 1865]",linear_edge,1,"[1864, 1865]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,010,2,teacher/va01,va01,4090,0,neither_complete,1,1,"[1864, 1865]",linear_edge,1,"[1864, 1865]",VB,empty,empty,[],0,,reject,none,[],0,,held,no_legal_material,,
+validation,011,2,validation/bc3500/va01,va01,4500,1,neither_complete,1,1,"[1864, 1865]",empty,0,[],V0,empty,empty,[],0,,empty,empty,[],0,,,,ade167cc31b4ee6e7bf381152352708b8fc083185f47b79d9a7df5c027c60707,613
+validation,011,2,validation/bc3500/va01,va01,4500,1,neither_complete,1,1,"[1864, 1865]",empty,0,[],VT,empty,empty,[],0,,empty,empty,[],0,,,,ade167cc31b4ee6e7bf381152352708b8fc083185f47b79d9a7df5c027c60707,613
+validation,011,2,validation/bc3500/va01,va01,4500,1,neither_complete,1,1,"[1864, 1865]",empty,0,[],VH,empty,empty,[],0,,empty,empty,[],0,,,,ade167cc31b4ee6e7bf381152352708b8fc083185f47b79d9a7df5c027c60707,613
+validation,011,2,validation/bc3500/va01,va01,4500,1,neither_complete,1,1,"[1864, 1865]",empty,0,[],VB,empty,empty,[],0,,empty,none,[],0,,empty,no_coherent_motion,ade167cc31b4ee6e7bf381152352708b8fc083185f47b79d9a7df5c027c60707,613
+validation,012,2,validation/bc6500/va01,va01,4040,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,012,2,validation/bc6500/va01,va01,4040,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VT,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,012,2,validation/bc6500/va01,va01,4040,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,012,2,validation/bc6500/va01,va01,4040,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VB,empty,empty,[],0,,reject,none,[],0,,held,no_legal_material,,
+validation,013,2,validation/blind6500/va01,va01,4255,0,top_only,2,1,"[1860, 1861]",linear_edge,1,"[1860, 1861]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,013,2,validation/blind6500/va01,va01,4255,0,top_only,2,1,"[1860, 1861]",linear_edge,1,"[1860, 1861]",VT,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,013,2,validation/blind6500/va01,va01,4255,0,top_only,2,1,"[1860, 1861]",linear_edge,1,"[1860, 1861]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,013,2,validation/blind6500/va01,va01,4255,0,top_only,2,1,"[1860, 1861]",linear_edge,1,"[1860, 1861]",VB,empty,empty,[],0,,held,linear_edge,"[1860, 1861]",1,1.1238499003888816,held,recovered,,
+validation,014,2,validation/online3500/va01,va01,4615,0,neither_complete,1,0,"[1864, 1865]",linear_edge,1,"[1864, 1865]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,014,2,validation/online3500/va01,va01,4615,0,neither_complete,1,0,"[1864, 1865]",linear_edge,1,"[1864, 1865]",VT,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,014,2,validation/online3500/va01,va01,4615,0,neither_complete,1,0,"[1864, 1865]",linear_edge,1,"[1864, 1865]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,014,2,validation/online3500/va01,va01,4615,0,neither_complete,1,0,"[1864, 1865]",linear_edge,1,"[1864, 1865]",VB,empty,empty,[],0,,reject,none,[],0,,held,no_legal_material,,
+validation,015,2,validation/online6500/va01,va01,4095,0,head_only,1,2,"[1865, 1866]",linear_edge,1,"[1865, 1866]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,015,2,validation/online6500/va01,va01,4095,0,head_only,1,2,"[1865, 1866]",linear_edge,1,"[1865, 1866]",VT,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,015,2,validation/online6500/va01,va01,4095,0,head_only,1,2,"[1865, 1866]",linear_edge,1,"[1865, 1866]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,015,2,validation/online6500/va01,va01,4095,0,head_only,1,2,"[1865, 1866]",linear_edge,1,"[1865, 1866]",VB,empty,empty,[],0,,reject,none,[],0,,held,no_legal_material,,
+validation,016,2,validation/regular14000/va01,va01,4185,1,head_only,1,2,"[1864, 1865]",empty,0,[],V0,empty,empty,[],0,,empty,empty,[],0,,,,38a1a388f56ed521ba429fe1b4ef7e298c756c1a814db0a3ff4108bfe05d89b7,550
+validation,016,2,validation/regular14000/va01,va01,4185,1,head_only,1,2,"[1864, 1865]",empty,0,[],VT,empty,empty,[],0,,empty,empty,[],0,,,,38a1a388f56ed521ba429fe1b4ef7e298c756c1a814db0a3ff4108bfe05d89b7,550
+validation,016,2,validation/regular14000/va01,va01,4185,1,head_only,1,2,"[1864, 1865]",empty,0,[],VH,empty,empty,[],0,,empty,empty,[],0,,,,38a1a388f56ed521ba429fe1b4ef7e298c756c1a814db0a3ff4108bfe05d89b7,550
+validation,016,2,validation/regular14000/va01,va01,4185,1,head_only,1,2,"[1864, 1865]",empty,0,[],VB,empty,empty,[],0,,empty,none,[],0,,empty,no_coherent_motion,38a1a388f56ed521ba429fe1b4ef7e298c756c1a814db0a3ff4108bfe05d89b7,550
+validation,017,2,validation/regular6500/va01,va01,4825,1,neither_complete,1,1,"[1865, 1866]",empty,0,[],V0,empty,empty,[],0,,empty,empty,[],0,,,,fef7463120207445f6eebc3df7492a5233e28d57ed58445473e2aaa30ccd1687,678
+validation,017,2,validation/regular6500/va01,va01,4825,1,neither_complete,1,1,"[1865, 1866]",empty,0,[],VT,empty,empty,[],0,,empty,empty,[],0,,,,fef7463120207445f6eebc3df7492a5233e28d57ed58445473e2aaa30ccd1687,678
+validation,017,2,validation/regular6500/va01,va01,4825,1,neither_complete,1,1,"[1865, 1866]",empty,0,[],VH,empty,empty,[],0,,empty,empty,[],0,,,,fef7463120207445f6eebc3df7492a5233e28d57ed58445473e2aaa30ccd1687,678
+validation,017,2,validation/regular6500/va01,va01,4825,1,neither_complete,1,1,"[1865, 1866]",empty,0,[],VB,empty,empty,[],0,,empty,none,[],0,,empty,no_coherent_motion,fef7463120207445f6eebc3df7492a5233e28d57ed58445473e2aaa30ccd1687,678
+validation,018,1,teacher/va02,va02,1815,0,both,2,2,"[1395, 1426]",linear_edge,1,"[1395, 1426]",V0,held,linear_edge,"[1395, 1426]",1,3.076711494015988,held,linear_edge,"[1395, 1426]",1,3.076711494015988,,,,
+validation,018,1,teacher/va02,va02,1815,0,both,2,2,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VT,held,linear_edge,"[1395, 1426]",1,2.2929210777544156,held,linear_edge,"[1395, 1426]",1,2.2929210777544156,,,,
+validation,018,1,teacher/va02,va02,1815,0,both,2,2,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VH,held,linear_edge,"[1395, 1426]",1,2.3425588795759036,held,linear_edge,"[1395, 1426]",1,2.3425588795759036,,,,
+validation,018,1,teacher/va02,va02,1815,0,both,2,2,"[1395, 1426]",linear_edge,1,"[1395, 1426]",VB,held,linear_edge,"[1395, 1426]",1,2.4167027730667714,held,linear_edge,"[1395, 1426]",1,2.4167027730667714,held,retained,,
+validation,019,2,teacher/va02,va02,4040,0,top_only,2,0,"[1864, 1865]",linear_edge,1,"[1864, 1865]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,019,2,teacher/va02,va02,4040,0,top_only,2,0,"[1864, 1865]",linear_edge,1,"[1864, 1865]",VT,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,019,2,teacher/va02,va02,4040,0,top_only,2,0,"[1864, 1865]",linear_edge,1,"[1864, 1865]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,019,2,teacher/va02,va02,4040,0,top_only,2,0,"[1864, 1865]",linear_edge,1,"[1864, 1865]",VB,empty,empty,[],0,,reject,none,[],0,,held,conflicting_material,,
+validation,020,2,pretest/online/va02/B,va02,4040,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,020,2,pretest/online/va02/B,va02,4040,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VT,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,020,2,pretest/online/va02/B,va02,4040,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,020,2,pretest/online/va02/B,va02,4040,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VB,empty,empty,[],0,,reject,none,[],0,,held,no_legal_material,,
+validation,021,2,pretest/online/va02/C,va02,4135,0,head_only,1,2,"[1863, 1864]",linear_edge,1,"[1863, 1864]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,021,2,pretest/online/va02/C,va02,4135,0,head_only,1,2,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VT,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,021,2,pretest/online/va02/C,va02,4135,0,head_only,1,2,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VH,held,linear_edge,"[1863, 1864]",1,1.6975496575046813,held,linear_edge,"[1863, 1864]",1,1.6975496575046813,,,,
+validation,021,2,pretest/online/va02/C,va02,4135,0,head_only,1,2,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VB,empty,empty,[],0,,held,linear_edge,"[1863, 1864]",1,2.5335150855097646,held,recovered,,
+validation,022,2,validation/bc3500/va02,va02,4765,1,neither_complete,1,1,"[1863, 1864]",empty,0,[],V0,empty,empty,[],0,,empty,empty,[],0,,,,000c0603318d0877819f3a18b8c5a6d30306572cbd01440259325c2f0fa98180,666
+validation,022,2,validation/bc3500/va02,va02,4765,1,neither_complete,1,1,"[1863, 1864]",empty,0,[],VT,empty,empty,[],0,,empty,empty,[],0,,,,000c0603318d0877819f3a18b8c5a6d30306572cbd01440259325c2f0fa98180,666
+validation,022,2,validation/bc3500/va02,va02,4765,1,neither_complete,1,1,"[1863, 1864]",empty,0,[],VH,empty,empty,[],0,,empty,empty,[],0,,,,000c0603318d0877819f3a18b8c5a6d30306572cbd01440259325c2f0fa98180,666
+validation,022,2,validation/bc3500/va02,va02,4765,1,neither_complete,1,1,"[1863, 1864]",empty,0,[],VB,empty,empty,[],0,,empty,none,[],0,,empty,no_coherent_motion,000c0603318d0877819f3a18b8c5a6d30306572cbd01440259325c2f0fa98180,666
+validation,023,2,validation/bc6500/va02,va02,4110,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,023,2,validation/bc6500/va02,va02,4110,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VT,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,023,2,validation/bc6500/va02,va02,4110,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,023,2,validation/bc6500/va02,va02,4110,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VB,empty,empty,[],0,,reject,none,[],0,,held,no_legal_material,,
+validation,024,2,validation/blind6500/va02,va02,4050,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,024,2,validation/blind6500/va02,va02,4050,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VT,held,linear_edge,"[1863, 1864]",1,2.121109050186754,held,linear_edge,"[1863, 1864]",1,2.121109050186754,,,,
+validation,024,2,validation/blind6500/va02,va02,4050,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,024,2,validation/blind6500/va02,va02,4050,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VB,empty,empty,[],0,,reject,none,[],0,,held,no_legal_material,,
+validation,025,2,validation/online3500/va02,va02,4355,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,025,2,validation/online3500/va02,va02,4355,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VT,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,025,2,validation/online3500/va02,va02,4355,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,025,2,validation/online3500/va02,va02,4355,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VB,empty,empty,[],0,,held,linear_edge,"[1863, 1864]",1,2.3959652228267663,held,recovered,,
+validation,026,2,validation/regular14000/va02,va02,4090,0,head_only,1,2,"[1863, 1864]",linear_edge,1,"[1863, 1864]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,026,2,validation/regular14000/va02,va02,4090,0,head_only,1,2,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VT,held,linear_edge,"[1863, 1864]",1,1.5591256689104613,held,linear_edge,"[1863, 1864]",1,1.5591256689104613,,,,
+validation,026,2,validation/regular14000/va02,va02,4090,0,head_only,1,2,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,026,2,validation/regular14000/va02,va02,4090,0,head_only,1,2,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VB,empty,empty,[],0,,reject,none,[],0,,held,no_legal_material,,
+validation,027,2,validation/regular6500/va02,va02,4155,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,027,2,validation/regular6500/va02,va02,4155,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VT,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,027,2,validation/regular6500/va02,va02,4155,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,027,2,validation/regular6500/va02,va02,4155,0,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VB,empty,empty,[],0,,held,linear_edge,"[1863, 1864]",1,2.3371473255914608,held,recovered,,
+validation,028,1,teacher/va03,va03,1815,0,top_only,2,1,"[1426, 1457]",linear_edge,1,"[1426, 1457]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,028,1,teacher/va03,va03,1815,0,top_only,2,1,"[1426, 1457]",linear_edge,1,"[1426, 1457]",VT,held,linear_edge,"[1426, 1457]",1,0.4334031042014263,held,linear_edge,"[1426, 1457]",1,0.4334031042014263,,,,
+validation,028,1,teacher/va03,va03,1815,0,top_only,2,1,"[1426, 1457]",linear_edge,1,"[1426, 1457]",VH,held,linear_edge,"[1426, 1457]",1,0.30710343464672374,held,linear_edge,"[1426, 1457]",1,0.30710343464672374,,,,
+validation,028,1,teacher/va03,va03,1815,0,top_only,2,1,"[1426, 1457]",linear_edge,1,"[1426, 1457]",VB,held,linear_edge,"[1426, 1457]",1,0.45338272558649784,held,linear_edge,"[1426, 1457]",1,0.45338272558649784,held,retained,,
+validation,029,2,teacher/va03,va03,4265,0,neither_complete,1,1,"[1864, 1865]",linear_edge,1,"[1864, 1865]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,029,2,teacher/va03,va03,4265,0,neither_complete,1,1,"[1864, 1865]",linear_edge,1,"[1864, 1865]",VT,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,029,2,teacher/va03,va03,4265,0,neither_complete,1,1,"[1864, 1865]",linear_edge,1,"[1864, 1865]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,029,2,teacher/va03,va03,4265,0,neither_complete,1,1,"[1864, 1865]",linear_edge,1,"[1864, 1865]",VB,empty,empty,[],0,,reject,none,[],0,,held,no_legal_material,,
+validation,030,2,validation/bc3500/va03,va03,4185,0,neither_complete,1,1,"[1864, 1865]",linear_edge,1,"[1864, 1865]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,030,2,validation/bc3500/va03,va03,4185,0,neither_complete,1,1,"[1864, 1865]",linear_edge,1,"[1864, 1865]",VT,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,030,2,validation/bc3500/va03,va03,4185,0,neither_complete,1,1,"[1864, 1865]",linear_edge,1,"[1864, 1865]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,030,2,validation/bc3500/va03,va03,4185,0,neither_complete,1,1,"[1864, 1865]",linear_edge,1,"[1864, 1865]",VB,empty,empty,[],0,,reject,none,[],0,,held,no_legal_material,,
+validation,031,2,validation/bc6500/va03,va03,4355,0,head_only,1,2,"[1866, 1867]",linear_edge,1,"[1866, 1867]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,031,2,validation/bc6500/va03,va03,4355,0,head_only,1,2,"[1866, 1867]",linear_edge,1,"[1866, 1867]",VT,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,031,2,validation/bc6500/va03,va03,4355,0,head_only,1,2,"[1866, 1867]",linear_edge,1,"[1866, 1867]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,031,2,validation/bc6500/va03,va03,4355,0,head_only,1,2,"[1866, 1867]",linear_edge,1,"[1866, 1867]",VB,empty,empty,[],0,,reject,none,[],0,,held,no_legal_material,,
+validation,032,2,validation/blind6500/va03,va03,4265,1,neither_complete,1,1,"[1868, 1869]",empty,0,[],V0,empty,empty,[],0,,empty,empty,[],0,,,,d5829d3ec0ba8382979ba655db95fdaba1099c5b37df9635c1daf7af67132e70,566
+validation,032,2,validation/blind6500/va03,va03,4265,1,neither_complete,1,1,"[1868, 1869]",empty,0,[],VT,empty,empty,[],0,,empty,empty,[],0,,,,d5829d3ec0ba8382979ba655db95fdaba1099c5b37df9635c1daf7af67132e70,566
+validation,032,2,validation/blind6500/va03,va03,4265,1,neither_complete,1,1,"[1868, 1869]",empty,0,[],VH,empty,empty,[],0,,empty,empty,[],0,,,,d5829d3ec0ba8382979ba655db95fdaba1099c5b37df9635c1daf7af67132e70,566
+validation,032,2,validation/blind6500/va03,va03,4265,1,neither_complete,1,1,"[1868, 1869]",empty,0,[],VB,empty,empty,[],0,,empty,none,[],0,,empty,no_coherent_motion,d5829d3ec0ba8382979ba655db95fdaba1099c5b37df9635c1daf7af67132e70,566
+validation,033,2,validation/online3500/va03,va03,4175,0,neither_complete,1,1,"[1860, 1861]",linear_edge,1,"[1860, 1861]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,033,2,validation/online3500/va03,va03,4175,0,neither_complete,1,1,"[1860, 1861]",linear_edge,1,"[1860, 1861]",VT,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,033,2,validation/online3500/va03,va03,4175,0,neither_complete,1,1,"[1860, 1861]",linear_edge,1,"[1860, 1861]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,033,2,validation/online3500/va03,va03,4175,0,neither_complete,1,1,"[1860, 1861]",linear_edge,1,"[1860, 1861]",VB,empty,empty,[],0,,reject,none,[],0,,held,no_legal_material,,
+validation,034,2,validation/online6500/va03,va03,4765,0,neither_complete,1,0,"[1864, 1865]",linear_edge,1,"[1864, 1865]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,034,2,validation/online6500/va03,va03,4765,0,neither_complete,1,0,"[1864, 1865]",linear_edge,1,"[1864, 1865]",VT,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,034,2,validation/online6500/va03,va03,4765,0,neither_complete,1,0,"[1864, 1865]",linear_edge,1,"[1864, 1865]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,034,2,validation/online6500/va03,va03,4765,0,neither_complete,1,0,"[1864, 1865]",linear_edge,1,"[1864, 1865]",VB,empty,empty,[],0,,reject,none,[],0,,held,no_legal_material,,
+validation,035,2,validation/regular14000/va03,va03,5005,0,neither_complete,1,1,"[1866, 1867]",linear_edge,1,"[1866, 1867]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,035,2,validation/regular14000/va03,va03,5005,0,neither_complete,1,1,"[1866, 1867]",linear_edge,1,"[1866, 1867]",VT,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,035,2,validation/regular14000/va03,va03,5005,0,neither_complete,1,1,"[1866, 1867]",linear_edge,1,"[1866, 1867]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,035,2,validation/regular14000/va03,va03,5005,0,neither_complete,1,1,"[1866, 1867]",linear_edge,1,"[1866, 1867]",VB,empty,empty,[],0,,reject,none,[],0,,held,no_legal_material,,
+validation,036,2,validation/regular6500/va03,va03,4040,0,neither_complete,1,1,"[1868, 1869]",linear_edge,1,"[1868, 1869]",V0,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,036,2,validation/regular6500/va03,va03,4040,0,neither_complete,1,1,"[1868, 1869]",linear_edge,1,"[1868, 1869]",VT,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,036,2,validation/regular6500/va03,va03,4040,0,neither_complete,1,1,"[1868, 1869]",linear_edge,1,"[1868, 1869]",VH,empty,empty,[],0,,empty,empty,[],0,,,,,
+validation,036,2,validation/regular6500/va03,va03,4040,0,neither_complete,1,1,"[1868, 1869]",linear_edge,1,"[1868, 1869]",VB,empty,empty,[],0,,reject,none,[],0,,held,no_segment_for_recovery,,
+history,000,2,dev/m91/again/tr00/RGB,tr00,4175,1,neither_complete,1,1,"[1865, 1866]",empty,0,[],V0,empty,empty,[],0,,empty,empty,[],0,,,,25ac7dfb71a05f8a5af0ede6bba212b371d53fa8d4dfcaa88e76161a7a7e070d,548
+history,000,2,dev/m91/again/tr00/RGB,tr00,4175,1,neither_complete,1,1,"[1865, 1866]",empty,0,[],VT,empty,empty,[],0,,empty,empty,[],0,,,,25ac7dfb71a05f8a5af0ede6bba212b371d53fa8d4dfcaa88e76161a7a7e070d,548
+history,000,2,dev/m91/again/tr00/RGB,tr00,4175,1,neither_complete,1,1,"[1865, 1866]",empty,0,[],VH,empty,empty,[],0,,empty,empty,[],0,,,,25ac7dfb71a05f8a5af0ede6bba212b371d53fa8d4dfcaa88e76161a7a7e070d,548
+history,000,2,dev/m91/again/tr00/RGB,tr00,4175,1,neither_complete,1,1,"[1865, 1866]",empty,0,[],VB,empty,empty,[],0,,reject,none,[],0,,insufficient,insufficient_motion,25ac7dfb71a05f8a5af0ede6bba212b371d53fa8d4dfcaa88e76161a7a7e070d,548
+history,001,2,dev/m91/again/tr00/oracle,tr00,4175,1,head_only,1,2,"[1865, 1866]",linear_edge,1,"[1865, 1866]",V0,empty,empty,[],0,,empty,empty,[],0,,,,25ac7dfb71a05f8a5af0ede6bba212b371d53fa8d4dfcaa88e76161a7a7e070d,548
+history,001,2,dev/m91/again/tr00/oracle,tr00,4175,1,head_only,1,2,"[1865, 1866]",linear_edge,1,"[1865, 1866]",VT,empty,empty,[],0,,empty,empty,[],0,,,,25ac7dfb71a05f8a5af0ede6bba212b371d53fa8d4dfcaa88e76161a7a7e070d,548
+history,001,2,dev/m91/again/tr00/oracle,tr00,4175,1,head_only,1,2,"[1865, 1866]",linear_edge,1,"[1865, 1866]",VH,empty,empty,[],0,,empty,empty,[],0,,,,25ac7dfb71a05f8a5af0ede6bba212b371d53fa8d4dfcaa88e76161a7a7e070d,548
+history,001,2,dev/m91/again/tr00/oracle,tr00,4175,1,head_only,1,2,"[1865, 1866]",linear_edge,1,"[1865, 1866]",VB,empty,empty,[],0,,held,linear_edge,"[1865, 1866]",1,0.9194066605330028,held,recovered,25ac7dfb71a05f8a5af0ede6bba212b371d53fa8d4dfcaa88e76161a7a7e070d,548
+history,002,2,dev/m91/again/ab01/RGB,ab01,4040,1,neither_complete,0,0,"[1860, 1861]",empty,0,[],V0,empty,empty,[],0,,empty,empty,[],0,,,,3178ef320735e356582325f345c1d1061863096910bbc84cbd2c5ebeaf46d702,521
+history,002,2,dev/m91/again/ab01/RGB,ab01,4040,1,neither_complete,0,0,"[1860, 1861]",empty,0,[],VT,empty,empty,[],0,,empty,empty,[],0,,,,3178ef320735e356582325f345c1d1061863096910bbc84cbd2c5ebeaf46d702,521
+history,002,2,dev/m91/again/ab01/RGB,ab01,4040,1,neither_complete,0,0,"[1860, 1861]",empty,0,[],VH,empty,empty,[],0,,empty,empty,[],0,,,,3178ef320735e356582325f345c1d1061863096910bbc84cbd2c5ebeaf46d702,521
+history,002,2,dev/m91/again/ab01/RGB,ab01,4040,1,neither_complete,0,0,"[1860, 1861]",empty,0,[],VB,empty,empty,[],0,,empty,none,[],0,,empty,no_coherent_motion,3178ef320735e356582325f345c1d1061863096910bbc84cbd2c5ebeaf46d702,521
+history,003,2,dev/m91/again/ab01/oracle,ab01,4040,1,neither_complete,1,1,"[1860, 1861]",linear_edge,1,"[1860, 1861]",V0,empty,empty,[],0,,empty,empty,[],0,,,,3178ef320735e356582325f345c1d1061863096910bbc84cbd2c5ebeaf46d702,521
+history,003,2,dev/m91/again/ab01/oracle,ab01,4040,1,neither_complete,1,1,"[1860, 1861]",linear_edge,1,"[1860, 1861]",VT,empty,empty,[],0,,empty,empty,[],0,,,,3178ef320735e356582325f345c1d1061863096910bbc84cbd2c5ebeaf46d702,521
+history,003,2,dev/m91/again/ab01/oracle,ab01,4040,1,neither_complete,1,1,"[1860, 1861]",linear_edge,1,"[1860, 1861]",VH,empty,empty,[],0,,empty,empty,[],0,,,,3178ef320735e356582325f345c1d1061863096910bbc84cbd2c5ebeaf46d702,521
+history,003,2,dev/m91/again/ab01/oracle,ab01,4040,1,neither_complete,1,1,"[1860, 1861]",linear_edge,1,"[1860, 1861]",VB,empty,empty,[],0,,reject,none,[],0,,held,no_legal_material,3178ef320735e356582325f345c1d1061863096910bbc84cbd2c5ebeaf46d702,521
+history,004,2,dev/m91/again/ab02/RGB,ab02,4125,1,both,2,2,"[1864, 1865]",empty,0,[],V0,held,linear_edge,"[1864, 1865]",0,,held,linear_edge,"[1864, 1865]",0,,,,e3c877a403adfa8f1596f45058528740dc1d7536630d7897f6198c6672d0c2d7,538
+history,004,2,dev/m91/again/ab02/RGB,ab02,4125,1,both,2,2,"[1864, 1865]",empty,0,[],VT,empty,empty,[],0,,empty,empty,[],0,,,,e3c877a403adfa8f1596f45058528740dc1d7536630d7897f6198c6672d0c2d7,538
+history,004,2,dev/m91/again/ab02/RGB,ab02,4125,1,both,2,2,"[1864, 1865]",empty,0,[],VH,empty,empty,[],0,,empty,empty,[],0,,,,e3c877a403adfa8f1596f45058528740dc1d7536630d7897f6198c6672d0c2d7,538
+history,004,2,dev/m91/again/ab02/RGB,ab02,4125,1,both,2,2,"[1864, 1865]",empty,0,[],VB,empty,empty,[],0,,empty,none,[],0,,empty,no_coherent_motion,e3c877a403adfa8f1596f45058528740dc1d7536630d7897f6198c6672d0c2d7,538
+history,005,2,dev/m91/again/ab02/oracle,ab02,4125,1,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",V0,empty,empty,[],0,,empty,empty,[],0,,,,e3c877a403adfa8f1596f45058528740dc1d7536630d7897f6198c6672d0c2d7,538
+history,005,2,dev/m91/again/ab02/oracle,ab02,4125,1,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VT,empty,empty,[],0,,empty,empty,[],0,,,,e3c877a403adfa8f1596f45058528740dc1d7536630d7897f6198c6672d0c2d7,538
+history,005,2,dev/m91/again/ab02/oracle,ab02,4125,1,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VH,empty,empty,[],0,,empty,empty,[],0,,,,e3c877a403adfa8f1596f45058528740dc1d7536630d7897f6198c6672d0c2d7,538
+history,005,2,dev/m91/again/ab02/oracle,ab02,4125,1,neither_complete,1,1,"[1863, 1864]",linear_edge,1,"[1863, 1864]",VB,empty,empty,[],0,,reject,none,[],0,,held,no_legal_material,e3c877a403adfa8f1596f45058528740dc1d7536630d7897f6198c6672d0c2d7,538
+history,006,2,dev/m91/again/ab03/RGB,ab03,4710,1,neither_complete,1,1,"[1864, 1865]",empty,0,[],V0,empty,empty,[],0,,empty,empty,[],0,,,,c949cb393d0f88459c442564dacafd998f456a3ae20518219ef3fe7bfde3067e,655
+history,006,2,dev/m91/again/ab03/RGB,ab03,4710,1,neither_complete,1,1,"[1864, 1865]",empty,0,[],VT,empty,empty,[],0,,empty,empty,[],0,,,,c949cb393d0f88459c442564dacafd998f456a3ae20518219ef3fe7bfde3067e,655
+history,006,2,dev/m91/again/ab03/RGB,ab03,4710,1,neither_complete,1,1,"[1864, 1865]",empty,0,[],VH,empty,empty,[],0,,empty,empty,[],0,,,,c949cb393d0f88459c442564dacafd998f456a3ae20518219ef3fe7bfde3067e,655
+history,006,2,dev/m91/again/ab03/RGB,ab03,4710,1,neither_complete,1,1,"[1864, 1865]",empty,0,[],VB,empty,empty,[],0,,empty,none,[],0,,empty,no_coherent_motion,c949cb393d0f88459c442564dacafd998f456a3ae20518219ef3fe7bfde3067e,655
+history,007,2,dev/m91/again/ab03/oracle,ab03,4710,1,neither_complete,1,0,"[1861, 1862]",empty,0,[],V0,empty,empty,[],0,,empty,empty,[],0,,,,c949cb393d0f88459c442564dacafd998f456a3ae20518219ef3fe7bfde3067e,655
+history,007,2,dev/m91/again/ab03/oracle,ab03,4710,1,neither_complete,1,0,"[1861, 1862]",empty,0,[],VT,empty,empty,[],0,,empty,empty,[],0,,,,c949cb393d0f88459c442564dacafd998f456a3ae20518219ef3fe7bfde3067e,655
+history,007,2,dev/m91/again/ab03/oracle,ab03,4710,1,neither_complete,1,0,"[1861, 1862]",empty,0,[],VH,empty,empty,[],0,,empty,empty,[],0,,,,c949cb393d0f88459c442564dacafd998f456a3ae20518219ef3fe7bfde3067e,655
+history,007,2,dev/m91/again/ab03/oracle,ab03,4710,1,neither_complete,1,0,"[1861, 1862]",empty,0,[],VB,empty,empty,[],0,,empty,none,[],0,,empty,no_coherent_motion,c949cb393d0f88459c442564dacafd998f456a3ae20518219ef3fe7bfde3067e,655
+history,008,2,dev/m91/again/ab04/RGB,ab04,4070,1,neither_complete,0,1,"[1863, 1864]",vertex,1,[1863],V0,held,linear_edge,"[1863, 1864]",0,,held,linear_edge,"[1863, 1864]",0,,,,e421bd7901edd2d687c504957f0af2e7466dc027adce235f2131e5d87d2b4727,527
+history,008,2,dev/m91/again/ab04/RGB,ab04,4070,1,neither_complete,0,1,"[1863, 1864]",vertex,1,[1863],VT,empty,empty,[],0,,empty,empty,[],0,,,,e421bd7901edd2d687c504957f0af2e7466dc027adce235f2131e5d87d2b4727,527
+history,008,2,dev/m91/again/ab04/RGB,ab04,4070,1,neither_complete,0,1,"[1863, 1864]",vertex,1,[1863],VH,held,vertex,[1863],1,3.8115919572318098,held,vertex,[1863],1,3.8115919572318098,,,e421bd7901edd2d687c504957f0af2e7466dc027adce235f2131e5d87d2b4727,527
+history,008,2,dev/m91/again/ab04/RGB,ab04,4070,1,neither_complete,0,1,"[1863, 1864]",vertex,1,[1863],VB,held,vertex,[1863],1,4.09618576903432,held,vertex,[1863],1,4.09618576903432,held,retained,e421bd7901edd2d687c504957f0af2e7466dc027adce235f2131e5d87d2b4727,527
+history,009,2,dev/m91/again/ab04/oracle,ab04,4070,1,head_only,1,2,"[1864, 1865]",linear_edge,1,"[1864, 1865]",V0,empty,empty,[],0,,empty,empty,[],0,,,,e421bd7901edd2d687c504957f0af2e7466dc027adce235f2131e5d87d2b4727,527
+history,009,2,dev/m91/again/ab04/oracle,ab04,4070,1,head_only,1,2,"[1864, 1865]",linear_edge,1,"[1864, 1865]",VT,empty,empty,[],0,,empty,empty,[],0,,,,e421bd7901edd2d687c504957f0af2e7466dc027adce235f2131e5d87d2b4727,527
+history,009,2,dev/m91/again/ab04/oracle,ab04,4070,1,head_only,1,2,"[1864, 1865]",linear_edge,1,"[1864, 1865]",VH,empty,empty,[],0,,empty,empty,[],0,,,,e421bd7901edd2d687c504957f0af2e7466dc027adce235f2131e5d87d2b4727,527
+history,009,2,dev/m91/again/ab04/oracle,ab04,4070,1,head_only,1,2,"[1864, 1865]",linear_edge,1,"[1864, 1865]",VB,empty,empty,[],0,,held,linear_edge,"[1864, 1865]",1,1.2633726957597036,held,recovered,e421bd7901edd2d687c504957f0af2e7466dc027adce235f2131e5d87d2b4727,527
+history,010,2,dev/m91/again/ab05/RGB,ab05,4510,1,head_only,1,2,"[1866, 1867]",empty,0,[],V0,held,linear_edge,"[1866, 1867]",0,,held,linear_edge,"[1866, 1867]",0,,,,c7552e9c56512dcc7cd144ee2e5bc2e384e891a7414262cdc78539fe984b8688,615
+history,010,2,dev/m91/again/ab05/RGB,ab05,4510,1,head_only,1,2,"[1866, 1867]",empty,0,[],VT,empty,empty,[],0,,empty,empty,[],0,,,,c7552e9c56512dcc7cd144ee2e5bc2e384e891a7414262cdc78539fe984b8688,615
+history,010,2,dev/m91/again/ab05/RGB,ab05,4510,1,head_only,1,2,"[1866, 1867]",empty,0,[],VH,empty,empty,[],0,,empty,empty,[],0,,,,c7552e9c56512dcc7cd144ee2e5bc2e384e891a7414262cdc78539fe984b8688,615
+history,010,2,dev/m91/again/ab05/RGB,ab05,4510,1,head_only,1,2,"[1866, 1867]",empty,0,[],VB,empty,empty,[],0,,reject,none,[],0,,held,no_legal_material,c7552e9c56512dcc7cd144ee2e5bc2e384e891a7414262cdc78539fe984b8688,615
+history,011,2,dev/m91/again/ab05/oracle,ab05,4510,1,neither_complete,1,1,"[1866, 1867]",linear_edge,1,"[1866, 1867]",V0,held,vertex,[1864],0,,held,vertex,[1864],0,,,,c7552e9c56512dcc7cd144ee2e5bc2e384e891a7414262cdc78539fe984b8688,615
+history,011,2,dev/m91/again/ab05/oracle,ab05,4510,1,neither_complete,1,1,"[1866, 1867]",linear_edge,1,"[1866, 1867]",VT,empty,empty,[],0,,empty,empty,[],0,,,,c7552e9c56512dcc7cd144ee2e5bc2e384e891a7414262cdc78539fe984b8688,615
+history,011,2,dev/m91/again/ab05/oracle,ab05,4510,1,neither_complete,1,1,"[1866, 1867]",linear_edge,1,"[1866, 1867]",VH,empty,empty,[],0,,empty,empty,[],0,,,,c7552e9c56512dcc7cd144ee2e5bc2e384e891a7414262cdc78539fe984b8688,615
+history,011,2,dev/m91/again/ab05/oracle,ab05,4510,1,neither_complete,1,1,"[1866, 1867]",linear_edge,1,"[1866, 1867]",VB,held,vertex,[1864],0,,held,vertex,[1864],0,,held,retained,c7552e9c56512dcc7cd144ee2e5bc2e384e891a7414262cdc78539fe984b8688,615

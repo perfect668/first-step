@@ -1,0 +1,88 @@
+{
+  "rules": {
+    "version": 1,
+    "proposal": "two-step-guarded",
+    "weights": {
+      "prior": 0.01,
+      "bend": 0.12,
+      "length": 0.32,
+      "strip": 1.2,
+      "colour": 0.85,
+      "depth_jump": 1,
+      "coherence": 0.07,
+      "interior": 1
+    },
+    "probe": {
+      "commands": 12,
+      "reference": 14,
+      "min_mm": 4,
+      "slope": 0.165,
+      "corr": 0.55,
+      "fraction": 0.22,
+      "still_mm": 3,
+      "still_slope": 0.16,
+      "local_mm": 8,
+      "support": 1,
+      "anchor_steps": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "flow": {
+        "rise": 12,
+        "frames": 3,
+        "contrast": 0.22,
+        "support": 0.3,
+        "improve": 5
+      },
+      "both_corr": 0.25
+    },
+    "seed": 20261229093,
+    "group": {
+      "G0": [
+        "V0",
+        false
+      ],
+      "G1": [
+        "VT",
+        false
+      ],
+      "G2": [
+        "VB",
+        false
+      ],
+      "G3": [
+        "VB",
+        true
+      ]
+    },
+    "tuning_start": {
+      "prior": 0.008,
+      "bend": 0.034,
+      "length": 0.32,
+      "strip": 1.2,
+      "colour": 2.2,
+      "depth_jump": 1,
+      "coherence": 0.022,
+      "interior": 1
+    },
+    "passes": 3
+  },
+  "programs": {
+    "diagnostic93.py": "dce685ef8dc8a02e4519d0bf97a176fc0360e2faa206409080b87b9e483413b1",
+    "verify_grip93.py": "e350b995d7d1303e85882ebcabece72f4dc175106e5004f422bb8e9eec725d8a",
+    "motion93.py": "4e95146891e614e9ab5a050e65e2c966bcb85cd68d02b0c259cf83e3ffbd1173",
+    "fuse93.py": "09f887d22abde861af67cb22364ffa8a76fb3e8335f33a17a32bf279ec574570",
+    "surface93.so": "d3bcd4a0b80234acfc0a01e3e988cb138d5c39b9ceee2000b5d4a73fca1468a7"
+  },
+  "seconds": 106.34927575697657
+}

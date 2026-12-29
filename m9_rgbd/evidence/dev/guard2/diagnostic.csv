@@ -1,0 +1,145 @@
+pool,scene,key,grasp,tick,extension,actual,actual_ids,actual_method,old,old_ids,old_method,old_exact,old_local_max_mm,motion,new,new_ids,new_method,new_exact,new_local_max_mm,reason,candidates,support,offset_residual,views,top,head
+train,tr00,000,1,1815,0,1,"[1395, 1426]",linear_edge,held,"[1395, 1426]",linear_edge,1,2.1011736036630952,held,held,"[1395, 1426]",linear_edge,1,2.1011736036630952,retained,1,12,1.283080525620048,"[True, True, True, True]",moving,moving
+train,tr00,001,2,4175,0,1,"[1865, 1866]",linear_edge,empty,[],empty,0,,held,held,"[1865, 1866]",linear_edge,1,0.919406660533499,recovered,1,10,3.2733505268801952,"[True, True, True, True]",moving,moving
+train,tr00,002,2,4295,0,1,"[1865, 1866]",linear_edge,empty,[],empty,0,,held,held,"[1865, 1866]",linear_edge,1,1.743563555790401,recovered,1,11,3.0459609414021376,"[True, True, True, True]",moving,moving
+train,tr00,003,2,4595,0,1,"[1865, 1866]",linear_edge,empty,[],empty,0,,held,reject,[],none,0,,no_legal_material,0,,,"[True, True, True, True]",moving,moving
+train,tr00,004,2,4105,1,0,[],empty,empty,[],empty,0,,empty,empty,[],none,0,,no_coherent_motion,0,,,"[True, True, True, True]",still,still
+train,tr00,005,2,4660,0,1,"[1865, 1866]",linear_edge,empty,[],empty,0,,held,held,"[1865, 1866]",linear_edge,1,2.2772955459226716,recovered,1,12,2.314405751645105,"[True, True, True, True]",moving,moving
+train,extra00,006,1,1815,0,1,"[1395, 1426]",linear_edge,held,"[1395, 1426]",linear_edge,1,1.9117130187830635,held,held,"[1395, 1426]",linear_edge,1,1.9117130187830635,retained,1,9,1.040150880914822,"[True, True, True, True]",moving,moving
+train,extra00,007,2,4265,1,0,[],empty,empty,[],empty,0,,empty,empty,[],none,0,,no_coherent_motion,0,,,"[False, True, False, True]",still,still
+train,extra01,008,1,1815,1,0,[],empty,empty,[],empty,0,,empty,empty,[],none,0,,no_coherent_motion,0,,,"[True, True, True, True]",still,still
+train,extra02,009,1,1815,0,1,"[1395, 1426]",linear_edge,held,"[1395, 1426]",linear_edge,1,0.92543216310009,held,held,"[1395, 1426]",linear_edge,1,0.92543216310009,retained,1,11,1.1538511740602595,"[True, True, True, True]",moving,moving
+train,extra02,010,2,4040,0,1,"[1863, 1864]",linear_edge,empty,[],empty,0,,held,reject,[],none,0,,no_legal_material,0,,,"[True, True, True, True]",moving,moving
+train,extra03,011,1,1815,0,1,"[1395, 1426]",linear_edge,held,"[1395, 1426]",linear_edge,1,2.1636439849555287,held,held,"[1395, 1426]",linear_edge,1,2.1636439849555287,retained,1,12,1.4581338553007348,"[True, True, True, True]",moving,weak
+train,extra03,012,2,4185,1,0,[],empty,empty,[],empty,0,,empty,empty,[],none,0,,no_coherent_motion,0,,,"[True, False, True, False]",still,still
+train,extra03,013,2,4070,0,1,"[1864, 1865]",linear_edge,held,"[1864, 1865]",linear_edge,1,4.07947718166434,held,held,"[1864, 1865]",linear_edge,1,4.07947718166434,retained,1,8,4.419069497986102,"[True, False, True, False]",weak,weak
+train,extra04,014,1,1815,0,1,"[1395, 1426]",linear_edge,empty,[],empty,0,,held,held,"[1395, 1426]",linear_edge,1,1.9936415655202626,recovered,1,12,1.3978993490944727,"[True, True, True, True]",moving,moving
+train,extra04,015,2,4040,0,1,"[1867, 1868]",linear_edge,empty,[],empty,0,,held,reject,[],none,0,,no_legal_material,0,,,"[True, True, True, True]",weak,still
+train,extra04,016,2,4040,1,0,[],empty,empty,[],empty,0,,empty,empty,[],none,0,,no_coherent_motion,0,,,"[True, True, True, True]",still,still
+train,extra05,017,1,1815,0,1,"[1395, 1426]",linear_edge,held,"[1395, 1426]",linear_edge,1,0.9087809809985633,held,held,"[1395, 1426]",linear_edge,1,0.9087809809985633,retained,1,12,1.2143753521038967,"[True, True, True, True]",moving,moving
+train,extra06,018,1,1815,0,1,"[1395, 1426]",linear_edge,held,"[1395, 1426]",linear_edge,1,1.3900061082864914,held,held,"[1395, 1426]",linear_edge,1,1.3900061082864914,retained,1,12,1.1740050752257818,"[True, True, True, True]",moving,weak
+train,extra06,019,2,4040,0,1,"[1863, 1864]",linear_edge,empty,[],empty,0,,held,reject,[],none,0,,no_legal_material,0,,,"[True, True, True, True]",moving,weak
+train,extra06,020,2,4065,0,1,"[1863, 1864]",linear_edge,empty,[],empty,0,,held,held,"[1863, 1864]",linear_edge,1,1.6615597097779886,recovered,1,12,1.7165142863476177,"[True, True, True, True]",moving,still
+train,extra07,021,1,1815,0,1,"[1395, 1426]",linear_edge,held,"[1395, 1426]",linear_edge,1,0.6971845288269695,held,held,"[1395, 1426]",linear_edge,1,0.6971845288269695,retained,1,12,1.1377369521783496,"[True, True, True, True]",moving,moving
+train,extra07,022,2,5420,1,0,[],empty,empty,[],empty,0,,empty,empty,[],none,0,,no_coherent_motion,0,,,"[True, True, True, True]",still,still
+train,extra07,023,2,4850,0,1,"[1863, 1864]",linear_edge,held,"[1863, 1864]",linear_edge,1,1.888363302471915,held,held,"[1863, 1864]",linear_edge,1,1.888363302471915,retained,1,11,0.8806768320207337,"[True, True, True, False]",moving,moving
+train,extra08,024,1,1815,0,1,"[1395, 1426]",linear_edge,held,"[1395, 1426]",linear_edge,1,0.4932469792351952,held,held,"[1395, 1426]",linear_edge,1,0.4932469792351952,retained,1,12,1.3929712796598914,"[True, True, True, True]",moving,moving
+train,extra08,025,2,4040,0,1,"[1860, 1861]",linear_edge,held,"[1860, 1861]",linear_edge,1,0.6669215364695149,held,held,"[1860, 1861]",linear_edge,1,0.6669215364695149,retained,1,12,2.0072384574540565,"[True, True, True, True]",moving,moving
+train,extra08,026,2,5420,0,1,"[1864, 1865]",linear_edge,empty,[],empty,0,,held,reject,[],none,0,,no_legal_material,0,,,"[True, True, True, False]",moving,moving
+train,extra09,027,1,1815,0,1,"[1395, 1426]",linear_edge,held,"[1395, 1426]",linear_edge,1,0.39326651490194847,held,held,"[1395, 1426]",linear_edge,1,0.39326651490194847,retained,1,12,1.2942795436368135,"[True, True, True, True]",moving,moving
+train,extra09,028,2,5095,1,0,[],empty,empty,[],empty,0,,empty,empty,[],none,0,,no_coherent_motion,0,,,"[True, True, True, True]",still,still
+train,extra09,029,2,4315,0,1,"[1865, 1866]",linear_edge,empty,[],empty,0,,held,reject,[],none,0,,no_legal_material,0,,,"[True, True, True, False]",moving,sparse
+train,extra10,030,1,1815,0,1,"[1395, 1426]",linear_edge,held,"[1395, 1426]",linear_edge,1,0.42139937547005024,held,held,"[1395, 1426]",linear_edge,1,0.42139937547005024,retained,1,12,1.1131579313586084,"[True, True, True, True]",moving,moving
+train,extra10,031,2,4040,0,1,"[1865, 1866]",linear_edge,held,"[1865, 1866]",linear_edge,1,3.0198272054789204,held,held,"[1865, 1866]",linear_edge,1,3.0198272054789204,retained,1,12,3.0084728631250153,"[True, True, True, True]",moving,moving
+train,extra10,032,2,4040,0,1,"[1863, 1864]",linear_edge,empty,[],empty,0,,held,reject,[],none,0,,no_legal_material,0,,,"[True, True, True, False]",moving,sparse
+train,extra11,033,1,1815,0,1,"[1395, 1426]",linear_edge,held,"[1395, 1426]",linear_edge,1,0.4222537385790927,held,held,"[1395, 1426]",linear_edge,1,0.4222537385790927,retained,1,12,1.312969028944302,"[True, True, True, True]",moving,weak
+train,extra11,034,2,4040,0,1,"[1864, 1865]",linear_edge,held,"[1864, 1865]",linear_edge,1,3.0015695263492512,held,held,"[1864, 1865]",linear_edge,1,3.0015695263492512,retained,1,12,1.142445631610351,"[True, True, True, True]",moving,moving
+train,extra11,035,2,4040,0,1,"[1863, 1864]",linear_edge,empty,[],empty,0,,held,reject,[],none,0,,no_legal_material,0,,,"[True, False, True, False]",moving,weak
+train,extra12,036,1,1815,0,1,"[1364, 1395]",linear_edge,held,"[1364, 1395]",linear_edge,1,0.9219138521050972,held,held,"[1364, 1395]",linear_edge,1,0.9219138521050972,retained,1,12,1.0737722027295353,"[True, True, True, True]",moving,moving
+train,extra12,037,2,4095,0,1,"[1867, 1868]",linear_edge,empty,[],empty,0,,held,reject,[],none,0,,no_legal_material,0,,,"[True, True, True, True]",moving,moving
+train,extra13,038,1,1815,0,1,"[1395, 1426]",linear_edge,held,"[1395, 1426]",linear_edge,1,1.537780556273763,held,held,"[1395, 1426]",linear_edge,1,1.537780556273763,retained,1,12,0.8115738927654267,"[True, True, True, True]",moving,moving
+train,extra13,039,2,4340,0,1,"[1861, 1862]",linear_edge,empty,[],empty,0,,held,reject,[],none,0,,no_legal_material,0,,,"[True, True, True, True]",moving,moving
+train,extra13,040,2,4310,0,1,"[1865, 1866]",linear_edge,empty,[],empty,0,,held,reject,[],none,0,,no_legal_material,0,,,"[True, True, True, True]",moving,moving
+train,extra14,041,1,1815,0,1,"[1395, 1426]",linear_edge,held,"[1395, 1426]",linear_edge,1,2.074600718450442,held,held,"[1395, 1426]",linear_edge,1,2.074600718450442,retained,1,12,1.129037304433727,"[True, True, True, True]",moving,weak
+train,extra14,042,2,4085,1,0,[],empty,empty,[],empty,0,,empty,empty,[],none,0,,no_coherent_motion,0,,,"[False, True, False, True]",weak,still
+train,extra14,043,2,4530,0,1,"[1861, 1862]",linear_edge,empty,[],empty,0,,held,reject,[],none,0,,no_legal_material,0,,,"[True, True, True, True]",moving,moving
+train,extra15,044,1,1815,0,1,"[1395, 1426]",linear_edge,held,"[1395, 1426]",linear_edge,1,1.1048826088280295,held,held,"[1395, 1426]",linear_edge,1,1.1048826088280295,retained,1,12,1.1390201343234034,"[True, True, True, True]",moving,moving
+train,extra15,045,2,5420,1,0,[],empty,empty,[],empty,0,,insufficient,reject,[],none,0,,insufficient_motion,0,,,"[True, True, True, True]",weak,weak
+train,extra15,046,2,4050,0,1,"[1860, 1861]",linear_edge,held,"[1860, 1861]",linear_edge,1,1.168538666445801,held,held,"[1860, 1861]",linear_edge,1,1.168538666445801,retained,1,12,2.167297812805113,"[True, True, True, True]",moving,weak
+train,extra16,047,1,1815,0,1,"[1395, 1426]",linear_edge,held,"[1395, 1426]",linear_edge,1,0.7955806948029759,held,held,"[1395, 1426]",linear_edge,1,0.7955806948029759,retained,1,12,1.2102149806467697,"[True, True, True, True]",moving,moving
+train,extra16,048,2,4040,0,1,"[1865, 1866]",linear_edge,empty,[],empty,0,,held,reject,[],none,0,,no_legal_material,0,,,"[True, True, True, True]",moving,sparse
+train,extra16,049,2,4085,1,0,[],empty,empty,[],empty,0,,empty,empty,[],none,0,,no_coherent_motion,0,,,"[True, True, True, True]",still,sparse
+train,extra17,050,1,1815,0,1,"[1426, 1457]",linear_edge,held,"[1426, 1457]",linear_edge,1,3.5967450020494365,held,held,"[1426, 1457]",linear_edge,1,3.5967450020494365,retained,1,7,1.2725540817830638,"[True, True, True, True]",moving,weak
+train,extra17,051,2,4815,0,1,"[1864, 1865]",linear_edge,empty,[],empty,0,,held,reject,[],none,0,,no_legal_material,0,,,"[True, False, True, False]",moving,moving
+train,extra18,052,1,1815,0,1,"[1395, 1426]",linear_edge,held,"[1395, 1426]",linear_edge,1,1.7823131528737342,held,held,"[1395, 1426]",linear_edge,1,1.7823131528737342,retained,1,11,1.2378415518209138,"[True, True, True, True]",moving,weak
+train,extra18,053,2,4040,0,1,"[1863, 1864]",linear_edge,empty,[],empty,0,,held,reject,[],none,0,,no_legal_material,0,,,"[True, True, True, True]",moving,moving
+train,extra18,054,2,4135,0,1,"[1863, 1864]",linear_edge,empty,[],empty,0,,held,reject,[],none,0,,no_legal_material,0,,,"[True, True, True, True]",moving,moving
+train,extra19,055,1,1815,0,1,"[1395, 1426]",linear_edge,held,"[1395, 1426]",linear_edge,1,0.4615156285634373,held,held,"[1395, 1426]",linear_edge,1,0.4615156285634373,retained,1,12,0.9002535825215356,"[True, True, True, True]",moving,moving
+train,extra20,056,1,1815,0,1,"[1395, 1426]",linear_edge,held,"[1395, 1426]",linear_edge,1,1.0193230312513994,held,held,"[1395, 1426]",linear_edge,1,1.0193230312513994,retained,1,12,1.3398934743913762,"[True, True, True, True]",moving,moving
+train,extra21,057,1,1815,1,0,[],empty,empty,[],empty,0,,empty,empty,[],none,0,,no_coherent_motion,0,,,"[True, True, True, True]",still,still
+train,extra22,058,1,1815,0,1,"[1395, 1426]",linear_edge,held,"[1395, 1426]",linear_edge,1,1.3513123939972902,held,held,"[1395, 1426]",linear_edge,1,1.3513123939972902,retained,1,12,1.2171628352926755,"[True, True, True, True]",moving,moving
+train,extra22,059,2,4040,1,0,[],empty,held,"[1864, 1865]",linear_edge,0,,empty,empty,[],none,0,,no_coherent_motion,0,,,"[True, True, True, False]",still,still
+train,extra23,060,1,1815,0,1,"[1395, 1426]",linear_edge,held,"[1395, 1426]",linear_edge,1,0.4882714419106269,held,held,"[1395, 1426]",linear_edge,1,0.4882714419106269,retained,1,12,0.9666327693730843,"[True, True, True, True]",moving,moving
+train,extra23,061,2,4065,0,1,"[1862, 1863]",linear_edge,held,"[1862, 1863]",linear_edge,1,2.9679412448711737,held,held,"[1862, 1863]",linear_edge,1,2.9679412448711737,retained,1,8,4.7249071217077026,"[True, True, True, True]",weak,moving
+train,extra23,062,2,4300,0,1,"[1863, 1864]",linear_edge,empty,[],empty,0,,held,reject,[],none,0,,no_legal_material,0,,,"[True, True, True, True]",moving,moving
+train,tr01,063,1,1815,0,1,"[1395, 1426]",linear_edge,held,"[1395, 1426]",linear_edge,1,2.935369897552413,held,held,"[1395, 1426]",linear_edge,1,2.935369897552413,retained,1,12,1.1582410731273796,"[True, True, True, True]",moving,moving
+train,tr01,064,2,4040,0,1,"[1863, 1864]",linear_edge,held,"[1863, 1864]",linear_edge,1,2.4585516458565118,held,held,"[1863, 1864]",linear_edge,1,2.4585516458565118,retained,1,12,1.5616622880944593,"[True, True, True, True]",moving,moving
+train,tr01,065,2,4160,0,1,"[1861, 1862]",linear_edge,empty,[],empty,0,,held,reject,[],none,0,,no_legal_material,0,,,"[True, True, True, True]",moving,moving
+train,tr02,066,1,1815,0,1,"[1395, 1426]",linear_edge,held,"[1395, 1426]",linear_edge,1,1.6351576162401495,held,held,"[1395, 1426]",linear_edge,1,1.6351576162401495,retained,1,11,0.8790281027407899,"[True, True, True, True]",moving,weak
+train,tr02,067,2,4480,0,1,"[1866, 1867]",linear_edge,empty,[],empty,0,,insufficient,reject,[],none,0,,insufficient_motion,0,,,"[True, False, True, False]",weak,weak
+train,tr02,068,2,4070,0,1,"[1866, 1867]",linear_edge,empty,[],empty,0,,empty,empty,[],none,0,,no_coherent_motion,0,,,"[True, False, True, False]",still,weak
+train,tr03,069,1,1815,0,1,"[1395, 1426]",linear_edge,empty,[],empty,0,,held,held,"[1395, 1426]",linear_edge,1,1.376349343479258,recovered,1,12,1.0764591489842874,"[True, True, True, True]",moving,weak
+train,tr03,070,2,4040,0,1,"[1863, 1864]",linear_edge,empty,[],empty,0,,held,reject,[],none,0,,no_legal_material,0,,,"[True, True, True, True]",moving,moving
+train,tr03,071,2,4040,0,1,"[1863, 1864]",linear_edge,empty,[],empty,0,,held,reject,[],none,0,,no_legal_material,0,,,"[True, True, True, True]",moving,moving
+train,tr04,072,1,1815,1,0,[],empty,empty,[],empty,0,,empty,empty,[],none,0,,no_coherent_motion,0,,,"[True, True, True, True]",still,still
+train,tr05,073,1,1815,0,1,"[1364, 1395]",linear_edge,held,"[1364, 1395]",linear_edge,1,1.2186311558064584,held,held,"[1364, 1395]",linear_edge,1,1.2186311558064584,retained,1,12,1.3058282233075094,"[True, True, True, True]",moving,moving
+train,tr06,074,1,1815,1,0,[],empty,empty,[],empty,0,,empty,empty,[],none,0,,no_coherent_motion,0,,,"[True, True, True, True]",still,still
+train,tr07,075,1,1815,0,1,"[1395, 1426]",linear_edge,held,"[1395, 1426]",linear_edge,1,0.9059004014258932,held,held,"[1395, 1426]",linear_edge,1,0.9059004014258932,retained,1,12,1.0447959992657334,"[True, True, True, True]",moving,moving
+train,tr07,076,2,4040,0,1,"[1863, 1864]",linear_edge,empty,[],empty,0,,held,held,"[1863, 1864]",linear_edge,1,1.8993319373824307,recovered,1,8,2.551031222956741,"[True, True, True, True]",moving,moving
+train,tr07,077,2,4040,0,1,"[1863, 1864]",linear_edge,held,"[1863, 1864]",linear_edge,1,3.0050591302698226,held,held,"[1863, 1864]",linear_edge,1,3.0050591302698226,retained,1,9,4.753174810373568,"[True, True, True, False]",moving,moving
+train,tr08,078,1,1815,0,1,"[1395, 1426]",linear_edge,held,"[1395, 1426]",linear_edge,1,1.5413520286788505,held,held,"[1395, 1426]",linear_edge,1,1.5413520286788505,retained,1,12,1.9306541355444067,"[True, True, True, True]",moving,moving
+train,tr08,079,2,4185,1,0,[],empty,empty,[],empty,0,,empty,empty,[],none,0,,no_coherent_motion,0,,,"[True, True, True, True]",still,still
+train,tr09,080,1,1815,0,1,"[1395, 1426]",linear_edge,held,"[1395, 1426]",linear_edge,1,1.5574923896201265,held,held,"[1395, 1426]",linear_edge,1,1.5574923896201265,retained,1,12,0.9738814393482232,"[True, True, True, True]",moving,weak
+train,tr09,081,2,4120,0,1,"[1865, 1866]",linear_edge,empty,[],empty,0,,held,held,"[1865, 1866]",linear_edge,1,1.8315308284681657,recovered,1,12,3.709337740859795,"[True, True, True, False]",still,still
+train,tr11,082,1,1815,0,1,"[1395, 1426]",linear_edge,held,"[1395, 1426]",linear_edge,1,0.6709912009157339,held,held,"[1395, 1426]",linear_edge,1,0.6709912009157339,retained,1,12,1.291274151117394,"[True, True, True, True]",moving,moving
+train,tr11,083,2,4040,0,1,"[1863, 1864]",linear_edge,held,"[1863, 1864]",linear_edge,1,2.1169391734631433,held,held,"[1863, 1864]",linear_edge,1,2.1169391734631433,retained,1,9,1.1906201816035007,"[True, True, True, True]",moving,moving
+train,tr11,084,2,4040,0,1,"[1863, 1864]",linear_edge,held,"[1863, 1864]",linear_edge,1,3.2574881766004413,held,held,"[1863, 1864]",linear_edge,1,3.2574881766004413,retained,1,9,2.0156423578065574,"[True, True, True, True]",moving,moving
+train,tr12,085,1,1815,1,0,[],empty,empty,[],empty,0,,empty,empty,[],none,0,,no_coherent_motion,0,,,"[True, True, True, True]",still,still
+train,tr13,086,1,1815,1,0,[],empty,empty,[],empty,0,,empty,empty,[],none,0,,no_coherent_motion,0,,,"[True, True, True, True]",still,still
+train,tr14,087,1,1815,0,1,"[1395, 1426]",linear_edge,held,"[1395, 1426]",linear_edge,1,1.6152190246509004,held,held,"[1395, 1426]",linear_edge,1,1.6152190246509004,retained,1,12,1.2386880887983451,"[True, True, True, True]",moving,moving
+train,tr14,088,2,5085,1,0,[],empty,empty,[],empty,0,,insufficient,reject,[],none,0,,insufficient_motion,0,,,"[True, True, True, True]",sparse,sparse
+train,tr14,089,2,4040,0,1,"[1865, 1866]",linear_edge,empty,[],empty,0,,held,reject,[],none,0,,no_legal_material,0,,,"[True, True, True, True]",moving,sparse
+train,tr15,090,1,1815,0,1,"[1395, 1426]",linear_edge,held,"[1395, 1426]",linear_edge,1,1.2218146152195637,held,held,"[1395, 1426]",linear_edge,1,1.2218146152195637,retained,1,10,0.9258821841028055,"[True, True, True, True]",moving,weak
+train,tr15,091,2,4105,0,1,"[1864, 1865]",linear_edge,empty,[],empty,0,,held,reject,[],none,0,,no_legal_material,0,,,"[True, True, True, True]",moving,moving
+train,tr15,092,2,4990,0,1,"[1864, 1865]",linear_edge,empty,[],empty,0,,held,held,"[1864, 1865]",linear_edge,1,6.506680513184424,recovered,1,9,3.309653168753507,"[True, False, True, False]",moving,moving
+train,tr17,093,1,1815,0,1,"[1395, 1426]",linear_edge,held,"[1395, 1426]",linear_edge,1,1.1927466198207863,held,held,"[1395, 1426]",linear_edge,1,1.1927466198207863,retained,1,12,1.040021334339847,"[True, True, True, True]",moving,weak
+train,tr17,094,2,4090,0,1,"[1860, 1861]",linear_edge,held,"[1860, 1861]",linear_edge,1,3.299478959169072,held,held,"[1860, 1861]",linear_edge,1,3.299478959169072,retained,1,12,3.04631103347101,"[True, True, True, True]",moving,moving
+train,tr17,095,2,4135,0,1,"[1860, 1861]",linear_edge,empty,[],empty,0,,held,held,"[1860, 1861]",linear_edge,1,1.6886169425920925,recovered,1,9,3.0778192352261646,"[True, True, True, True]",moving,moving
+train,tr18,096,1,1815,0,1,"[1395, 1426]",linear_edge,held,"[1395, 1426]",linear_edge,1,1.9609119937063617,held,held,"[1395, 1426]",linear_edge,1,1.9609119937063617,retained,1,11,1.3317497702602537,"[True, True, True, True]",moving,weak
+train,tr18,097,2,4575,1,0,[],empty,empty,[],empty,0,,empty,empty,[],none,0,,no_coherent_motion,0,,,"[True, False, True, False]",still,still
+train,tr18,098,2,4385,1,0,[],empty,empty,[],empty,0,,empty,empty,[],none,0,,no_coherent_motion,0,,,"[True, True, True, True]",still,still
+train,tr19,099,1,1815,1,0,[],empty,empty,[],empty,0,,empty,empty,[],none,0,,no_coherent_motion,0,,,"[True, True, True, True]",still,still
+train,tr20,100,1,1815,0,1,"[1395, 1426]",linear_edge,empty,[],empty,0,,held,held,"[1395, 1426]",linear_edge,1,0.6375901942228391,recovered,1,12,1.3773255231041448,"[True, True, True, True]",moving,moving
+train,tr21,101,1,1815,0,1,"[1395, 1426]",linear_edge,held,"[1395, 1426]",linear_edge,1,1.545066152604245,held,held,"[1395, 1426]",linear_edge,1,1.545066152604245,retained,1,11,1.1628299244469802,"[True, True, True, True]",moving,moving
+train,tr21,102,2,4040,1,0,[],empty,empty,[],empty,0,,empty,empty,[],none,0,,no_coherent_motion,0,,,"[True, True, True, True]",still,still
+train,tr22,103,1,1815,0,1,"[1395, 1426]",linear_edge,held,"[1395, 1426]",linear_edge,1,1.547124936409929,held,held,"[1395, 1426]",linear_edge,1,1.547124936409929,retained,1,12,0.9680398781619929,"[True, True, True, True]",moving,moving
+train,tr22,104,2,4420,0,1,"[1864, 1865]",linear_edge,held,"[1864, 1865]",linear_edge,1,2.9582958950894747,held,held,"[1864, 1865]",linear_edge,1,2.9582958950894747,retained,1,9,3.936801733135333,"[True, True, True, True]",moving,moving
+train,tr22,105,2,4350,0,1,"[1864, 1865]",linear_edge,held,"[1864, 1865]",linear_edge,1,2.2120729215497335,held,held,"[1864, 1865]",linear_edge,1,2.2120729215497335,retained,1,4,13.733826107090568,"[True, True, True, True]",moving,moving
+train,tr23,106,1,1815,0,1,"[1395, 1426]",linear_edge,held,"[1395, 1426]",linear_edge,1,2.5517194187066856,held,held,"[1395, 1426]",linear_edge,1,2.5517194187066856,retained,1,11,1.3470587090763142,"[True, True, True, True]",moving,weak
+validation,va00,000,1,1815,0,1,"[1395, 1426]",linear_edge,held,"[1395, 1426]",linear_edge,1,2.2883824412422427,held,held,"[1395, 1426]",linear_edge,1,2.2883824412422427,retained,1,11,0.9162404348551187,"[True, True, True, True]",moving,moving
+validation,va00,001,2,4150,0,1,"[1860, 1861]",linear_edge,empty,[],empty,0,,held,held,"[1860, 1861]",linear_edge,1,1.1717224077852353,recovered,1,3,15.386042493298273,"[True, True, True, True]",moving,moving
+validation,va00,002,2,4205,0,1,"[1861, 1862]",linear_edge,held,"[1861, 1862]",linear_edge,1,3.164206207899979,held,held,"[1861, 1862]",linear_edge,1,3.164206207899979,retained,1,10,3.0221276684103877,"[True, True, True, False]",moving,moving
+validation,va00,003,2,4500,1,0,[],empty,empty,[],empty,0,,empty,empty,[],none,0,,no_coherent_motion,0,,,"[True, True, True, True]",still,still
+validation,va00,004,2,4075,1,0,[],empty,empty,[],empty,0,,empty,empty,[],none,0,,no_coherent_motion,0,,,"[True, False, True, True]",still,still
+validation,va00,005,2,4160,0,1,"[1860, 1861]",linear_edge,empty,[],empty,0,,held,reject,[],none,0,,no_legal_material,0,,,"[True, True, True, True]",moving,moving
+validation,va00,006,2,4040,0,1,"[1866, 1867]",linear_edge,empty,[],empty,0,,held,reject,[],none,0,,no_legal_material,0,,,"[False, True, False, True]",moving,moving
+validation,va00,007,2,4725,1,0,[],empty,empty,[],empty,0,,empty,empty,[],none,0,,no_coherent_motion,0,,,"[False, False, False, True]",still,still
+validation,va00,008,2,4100,0,1,"[1867, 1868]",linear_edge,empty,[],empty,0,,held,reject,[],none,0,,no_legal_material,0,,,"[True, True, True, True]",moving,moving
+validation,va01,009,1,1815,0,1,"[1395, 1426]",linear_edge,held,"[1395, 1426]",linear_edge,1,0.36150716297007723,held,held,"[1395, 1426]",linear_edge,1,0.36150716297007723,retained,1,12,1.4697134744813514,"[True, True, True, True]",moving,moving
+validation,va01,010,2,4090,0,1,"[1864, 1865]",linear_edge,empty,[],empty,0,,held,reject,[],none,0,,no_legal_material,0,,,"[True, True, True, True]",moving,moving
+validation,va01,011,2,4500,1,0,[],empty,empty,[],empty,0,,empty,empty,[],none,0,,no_coherent_motion,0,,,"[True, True, True, True]",still,still
+validation,va01,012,2,4040,0,1,"[1863, 1864]",linear_edge,empty,[],empty,0,,held,reject,[],none,0,,no_legal_material,0,,,"[True, False, True, False]",moving,still
+validation,va01,013,2,4255,0,1,"[1860, 1861]",linear_edge,empty,[],empty,0,,held,held,"[1860, 1861]",linear_edge,1,1.1238499003888816,recovered,1,12,3.982502152765827,"[True, True, True, True]",moving,moving
+validation,va01,014,2,4615,0,1,"[1864, 1865]",linear_edge,empty,[],empty,0,,held,reject,[],none,0,,no_legal_material,0,,,"[True, False, True, False]",moving,moving
+validation,va01,015,2,4095,0,1,"[1865, 1866]",linear_edge,empty,[],empty,0,,held,reject,[],none,0,,no_legal_material,0,,,"[False, False, False, False]",moving,moving
+validation,va01,016,2,4185,1,0,[],empty,empty,[],empty,0,,empty,empty,[],none,0,,no_coherent_motion,0,,,"[True, True, True, True]",still,still
+validation,va01,017,2,4825,1,0,[],empty,empty,[],empty,0,,empty,empty,[],none,0,,no_coherent_motion,0,,,"[False, True, False, False]",still,still
+validation,va02,018,1,1815,0,1,"[1395, 1426]",linear_edge,held,"[1395, 1426]",linear_edge,1,2.4167027730667714,held,held,"[1395, 1426]",linear_edge,1,2.4167027730667714,retained,1,12,1.3274520005614954,"[True, True, True, True]",moving,moving
+validation,va02,019,2,4040,0,1,"[1864, 1865]",linear_edge,empty,[],empty,0,,held,reject,[],none,0,,conflicting_material,2,,,"[True, True, True, True]",moving,moving
+validation,va02,020,2,4040,0,1,"[1863, 1864]",linear_edge,empty,[],empty,0,,held,reject,[],none,0,,no_legal_material,0,,,"[True, True, True, True]",moving,moving
+validation,va02,021,2,4135,0,1,"[1863, 1864]",linear_edge,empty,[],empty,0,,held,held,"[1863, 1864]",linear_edge,1,2.5335150855097646,recovered,1,10,2.94984399763264,"[True, True, True, True]",moving,moving
+validation,va02,022,2,4765,1,0,[],empty,empty,[],empty,0,,empty,empty,[],none,0,,no_coherent_motion,0,,,"[True, True, True, False]",still,still
+validation,va02,023,2,4110,0,1,"[1863, 1864]",linear_edge,empty,[],empty,0,,held,reject,[],none,0,,no_legal_material,0,,,"[True, True, True, True]",moving,moving
+validation,va02,024,2,4050,0,1,"[1863, 1864]",linear_edge,empty,[],empty,0,,held,reject,[],none,0,,no_legal_material,0,,,"[True, True, True, True]",moving,moving
+validation,va02,025,2,4355,0,1,"[1863, 1864]",linear_edge,empty,[],empty,0,,held,held,"[1863, 1864]",linear_edge,1,2.3959652228267663,recovered,1,12,1.7980064501991078,"[True, True, True, False]",moving,moving
+validation,va02,026,2,4090,0,1,"[1863, 1864]",linear_edge,empty,[],empty,0,,held,reject,[],none,0,,no_legal_material,0,,,"[True, True, True, True]",moving,moving
+validation,va02,027,2,4155,0,1,"[1863, 1864]",linear_edge,empty,[],empty,0,,held,held,"[1863, 1864]",linear_edge,1,2.3371473255914608,recovered,1,11,0.9214420835844026,"[True, True, True, True]",moving,moving
+validation,va03,028,1,1815,0,1,"[1426, 1457]",linear_edge,held,"[1426, 1457]",linear_edge,1,0.45338272558649784,held,held,"[1426, 1457]",linear_edge,1,0.45338272558649784,retained,1,12,1.547056212676512,"[True, True, True, True]",moving,weak
+validation,va03,029,2,4265,0,1,"[1864, 1865]",linear_edge,empty,[],empty,0,,held,reject,[],none,0,,no_legal_material,0,,,"[True, True, True, True]",moving,moving
+validation,va03,030,2,4185,0,1,"[1864, 1865]",linear_edge,empty,[],empty,0,,held,reject,[],none,0,,no_legal_material,0,,,"[False, False, False, False]",moving,moving
+validation,va03,031,2,4355,0,1,"[1866, 1867]",linear_edge,empty,[],empty,0,,held,reject,[],none,0,,no_legal_material,0,,,"[True, False, True, True]",moving,moving
+validation,va03,032,2,4265,1,0,[],empty,empty,[],empty,0,,empty,empty,[],none,0,,no_coherent_motion,0,,,"[True, True, True, False]",still,still
+validation,va03,033,2,4175,0,1,"[1860, 1861]",linear_edge,empty,[],empty,0,,held,reject,[],none,0,,no_legal_material,0,,,"[True, False, False, False]",moving,moving
+validation,va03,034,2,4765,0,1,"[1864, 1865]",linear_edge,empty,[],empty,0,,held,reject,[],none,0,,no_legal_material,0,,,"[True, False, True, False]",moving,moving
+validation,va03,035,2,5005,0,1,"[1866, 1867]",linear_edge,empty,[],empty,0,,held,reject,[],none,0,,no_legal_material,0,,,"[True, True, True, False]",moving,moving
+validation,va03,036,2,4040,0,1,"[1868, 1869]",linear_edge,empty,[],empty,0,,held,reject,[],none,0,,no_segment_for_recovery,1,,,"[True, True, True, False]",moving,weak

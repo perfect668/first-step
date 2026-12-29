@@ -1,0 +1,104 @@
+{
+  "reference": "/root/gpufree-data/silr-enjade/results/m9_20261227T1439Z/dev/first/normal/tr00/C",
+  "path": "/root/gpufree-data/silr-enjade/results/m9_rgbd_20261229T0917Z/dev/gpilot/tr00/G0",
+  "counts": {
+    "estimate": 6,
+    "frames": 76,
+    "commands": 75,
+    "motion": 376,
+    "intersections": 376
+  },
+  "q120": "2496c2fd00e0a2883a74fe25a21ab9d4488db907a74cf455d2990f0de9a14b65",
+  "rgb": "4448ceb97c5f4193339d78439699a83987b32d218bb6272fc73adf1813b528a7",
+  "matched_images": 6,
+  "selected": 1395,
+  "estimate": {
+    "tick": 1815,
+    "event": "estimated_close",
+    "T": [
+      [
+        -0.9956382273654097,
+        -0.022722783290964096,
+        -0.09048864750992958,
+        0.554666719272737
+      ],
+      [
+        -0.0905120172886125,
+        -1.8368008353996041e-09,
+        0.9958953633421258,
+        -0.3374271884107652
+      ],
+      [
+        -0.022629514687908685,
+        0.9997418042272268,
+        -0.0020566831252880934,
+        0.7258588062859341
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "width_m": 0.004,
+    "ids": [],
+    "local_m": [],
+    "method": "empty",
+    "samples_m": []
+  },
+  "close": {
+    "tick": 1815,
+    "event": "close",
+    "T": [
+      [
+        -0.9956382273654097,
+        -0.022722783290964096,
+        -0.09048864750992958,
+        0.554666719272737
+      ],
+      [
+        -0.0905120172886125,
+        -1.8368008353996041e-09,
+        0.9958953633421258,
+        -0.3374271884107652
+      ],
+      [
+        -0.022629514687908685,
+        0.9997418042272268,
+        -0.0020566831252880934,
+        0.7258588062859341
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "width_m": 0.004,
+    "ids": [],
+    "local_m": [],
+    "method": "empty",
+    "samples_m": [],
+    "world_m": []
+  },
+  "result": {
+    "name": "G0",
+    "shift_mm": 0.0,
+    "passed": false,
+    "reasons": [
+      "empty first pinch",
+      "two effective pinches and releases required",
+      "S1 not reached or coverage high",
+      "S2 not reached or coverage low"
+    ],
+    "closed": [
+      []
+    ],
+    "released": 0,
+    "last": 1815
+  },
+  "old": "43c3a240cdfbf3d49eda5703987f481ecfa3fed5fbb54f4d1b52a9897e90aa4e",
+  "new": "f6a373c64c2f91d52e37fe3f0159284e9868347b004e33150df509d88d09474f"
+}

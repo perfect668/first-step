@@ -1,0 +1,15 @@
+{
+  "path": "/root/gpufree-data/silr-enjade/results/m9_rgbd_20261229T0917Z/dev/gpilot/tr00/G0",
+  "group": "G0",
+  "n": 6,
+  "n_commands": 75,
+  "n_actions": 0,
+  "sha": "f6a373c64c2f91d52e37fe3f0159284e9868347b004e33150df509d88d09474f",
+  "inputs": "2d9192707ebe50745f6bc75878e4dba11b34feb3e7f16322f3e1dbafc57cc6b5",
+  "actual_sidecars": "1817a7b0b52f6c69fa3166414cb347c10d1882eefa1a257ad6fddc52b7f6dc85",
+  "replaced_sidecars": "e9c6310f9fa920020b400c9d84db7a296943f7553ebc929cfeeffcf12bfd4e6a",
+  "decisions_match": true,
+  "estimates_equal": true,
+  "n_verified": 0,
+  "stopped": "empty first pinch"
+}

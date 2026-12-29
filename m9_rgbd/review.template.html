@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; media-src 'self' file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>H1 · 同初态掀被与回盖复核</title>
+<style>
+:root{color-scheme:light dark;--bg:#f3f5f6;--card:#fff;--text:#112a39;--dim:#536a79;--rule:#d9e1e5;--key:#006f68;--wash:#e6f4ef;--bad:#b13424;--warn:#925511;--paper:#f7fafb;--logo:#0f293b;--aqua:#94ebd6;--accent:#075882}
+@media(prefers-color-scheme:dark){:root{--bg:#0b161e;--card:#152734;--text:#eef6fb;--dim:#afc6d6;--rule:#354958;--key:#86e1c9;--wash:#1b413d;--bad:#ff9d88;--warn:#ffc381;--paper:#11212c;--logo:#122a3d;--accent:#87cffb}}
+*{box-sizing:border-box}
+html{scroll-padding-top:8px}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.56 "Segoe UI","Microsoft YaHei","PingFang SC",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+header{background:var(--logo);color:white;border-bottom:4px solid #23aa92}
+.wrap,main{width:min(1450px,100%);padding:clamp(12px,2.5vw,32px);margin:auto}
+header .wrap{padding-top:22px;padding-bottom:20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(22px,2.6vw,32px);line-height:1.38;letter-spacing:.01em}
+.eyebrow{font-size:13px;font-weight:650;letter-spacing:.09em;color:var(--aqua);margin:0 0 4px}
+header p{color:#c5d7e1;margin-top:5px}
+header a{color:var(--aqua)}
+nav,.links,.row,.picks{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px}
+nav{font-size:14px;letter-spacing:.02em}
+a{color:var(--accent);text-underline-offset:.24em;text-decoration-thickness:1px;overflow-wrap:anywhere}
+a:not(:hover){text-decoration-color:color-mix(in srgb,currentColor 35%,transparent)}
+main{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;padding-top:18px}
+section{min-width:0;border-radius:12px;background:var(--card);border:1px solid var(--rule);padding:clamp(14px,1.9vw,24px)}
+h2{font-size:clamp(19px,1.8vw,23px);font-weight:670;line-height:1.42}
+h2 span{font-weight:550;color:var(--key);font-size:.8em;margin-right:9px;vertical-align:.09em}
+h3{font-size:16px}
+.small,small,.note{font-size:13px;color:var(--dim)}
+.note{margin-top:10px;max-width:103ch}
+.row{justify-content:space-between}
+.above{align-items:flex-start}
+.rail{overflow-x:auto;max-width:100%}
+table{width:100%;border-collapse:collapse;margin-top:12px}
+th,td{white-space:nowrap;text-align:right;padding:8px 10px;border-bottom:1px solid var(--rule);font-size:14px}
+td:first-child,th:first-child{text-align:left;padding-left:2px}
+th{font-size:13px;font-weight:550;color:var(--dim)}
+td:last-child,th:last-child{padding-right:3px}
+td strong{color:var(--key);font-size:1.15em}
+tbody tr:last-child td{border-bottom:0}
+tbody tr.active{background:var(--wash)}
+td.tl{text-align:left}
+.good{color:var(--key);font-weight:650}
+.bad{color:var(--bad);font-weight:650}
+.warn{color:var(--warn);font-weight:650}
+.neutral{color:var(--dim)}
+.caption{display:inline-block;min-width:2em;font-weight:700}
+button,select{font:inherit;line-height:1.4;background:var(--card);color:var(--text);padding:6px 11px;border:1px solid var(--rule);border-radius:7px;max-width:100%;min-height:34px}
+button{font-weight:560}
+button:hover,select:hover{border-color:var(--key);color:var(--key)}
+button[aria-pressed=true]{background:var(--wash);color:var(--key);border-color:var(--key)}
+button:disabled{color:var(--dim);opacity:.65}
+button.plain{font-size:14px;color:var(--accent);padding:2px 5px;min-height:27px;background:transparent;border-color:transparent;border-radius:4px;text-decoration:underline;text-underline-offset:3px;text-decoration-color:color-mix(in srgb,var(--accent) 40%,transparent)}
+button.plain:hover,button.plain[aria-pressed=true]{background:var(--wash);color:var(--key);text-decoration:none}
+button.plain[aria-pressed=true]{border-color:var(--key)}
+.picks{gap:8px}
+.picks label{display:flex;align-items:center;gap:6px;font-size:14px;color:var(--dim);max-width:100%}
+#selectScene{font-weight:650;color:var(--key)}
+#sceneHead{margin-top:16px;padding:11px 0 13px;border-top:1px solid var(--rule);letter-spacing:.015em}
+#sceneName{font-size:18px;font-weight:700}
+#examples{margin-top:10px}
+#scene{border-top:3px solid var(--key)}
+#layout{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(310px,1fr);align-items:start;gap:18px}
+#layout>div{min-width:0}
+#layout.noVideo{grid-template-columns:1fr}
+#layout.noVideo #panel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px 22px}
+#layout.noVideo #panel>.row{grid-column:1/-1}
+#layout.noVideo #panel .steps{margin-top:0;border-top:none;padding-top:0}
+#panel{background:var(--paper);padding:15px;border-radius:8px}
+#group{display:flex;gap:5px;flex-wrap:wrap}
+#group button{min-width:39px;padding:4px 8px}
+#vid{display:block;aspect-ratio:16/9;background:#0b1923;width:100%;border-radius:8px;color:white}
+#playerBar{margin-top:9px}
+#jump{display:flex;gap:6px;flex-wrap:wrap}
+#jump button{font-size:13px;min-height:31px;padding:5px 8px}
+#clock{min-width:9em;font-size:13px;color:var(--dim)}
+.lines{margin-top:11px}
+.lines>div{display:flex;justify-content:space-between;gap:9px;align-items:baseline;margin-top:6px}
+.lines span:first-child{color:var(--dim);flex-shrink:0}
+.lines b{text-align:right;font-weight:550;overflow-wrap:anywhere}
+.steps{margin-top:13px;border-top:1px solid var(--rule);padding-top:12px;font-size:14px}
+.steps p{margin:4px 0 0}
+#caseTable{margin-top:6px}
+#photo{margin-top:12px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+#photo:empty{display:none}
+figure{margin:0;min-width:0}
+figure img{height:auto;width:100%;display:block;border-radius:7px;border:1px solid var(--rule)}
+figcaption{display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:7px 0;font-size:13px}
+figcaption a{white-space:nowrap}
+.grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:24px}
+.grid>div{min-width:0}
+#pairRows td{padding-top:9px;padding-bottom:9px}
+#pairRows td:nth-child(2){color:var(--key)}
+#pairRows td:nth-child(3){color:var(--bad)}
+#pairRows button.plain{color:inherit;min-height:24px;text-decoration-thickness:1px}
+#pairKeys:empty{display:none}
+#pairKeys{gap:5px}
+#pairKeys button{font-size:13px;min-height:29px;padding:4px 8px}
+details{margin-top:10px;max-width:100%}
+summary{font-size:14px;color:var(--accent);width:fit-content}
+.emb{margin-top:12px}
+#qual td,#qual th{padding:6px 8px}
+#qual{margin-top:4px}
+#qual td:last-child{white-space:normal;min-width:92px}
+#contact{font-size:14px}
+#contact p+p{margin-top:7px}
+#trace{margin-top:12px}
+#numbers td{font-size:15px}
+#offline{margin-top:13px}
+#tLinks{margin-top:10px}
+footer{padding:0 4px 8px;color:var(--dim);font-size:13px;overflow-wrap:anywhere}
+[hidden]{display:none!important}
+@media(max-width:1120px){.grid{grid-template-columns:1fr}#layout{grid-template-columns:minmax(0,1fr)}#panel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px 18px}#panel>.row{grid-column:1/-1}#panel .steps{margin-top:0;border:0;padding:0}}
+@media(max-width:770px){#photo{grid-template-columns:minmax(0,1fr)}#panel,#layout.noVideo #panel{display:block}#panel .steps,#layout.noVideo #panel .steps{margin-top:12px;padding-top:10px;border-top:1px solid var(--rule)}main{gap:12px}.row{gap:9px}#group button{min-width:36px}td,th{padding:7px 8px}#numbers td{font-size:14px}#sceneHead{margin-top:10px}section{border-radius:8px}.small,.note{font-size:13px}#contact{font-size:14px}#panel{padding:12px}h3{font-size:15px}.wrap,main{padding:10px}}
+@media(pointer:coarse){button,select,#jump button,button.plain{min-height:44px;min-width:43px}select{font-size:16px}}
+@media print{body{background:white;color:black}section{border:0;padding:8px}.rail{overflow:visible}table{font-size:10px}th,td,#numbers td{font-size:10px;padding:3px}header{background:white;color:black}nav,#jump,#examples,video{display:none}.grid,#layout{grid-template-columns:1fr}section,figure{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div><div class="eyebrow">H1　/　M9.3-RGBD</div><h1>同初态掀被与回盖复核</h1>
+<p id="subtitle">右臂 · AGX 夹爪 · 无扰动 · 关闭 MPPI</p></div>
+<nav aria-label="复核导航"><a href="#score">配对结果</a><a href="#scene">轨迹</a><a href="#check">试提</a><a href="#geometry">定位</a><a href="#sources">原表</a></nav>
+</div></header>
+<main>
+<noscript>打开浏览器的本地脚本支持后可切换初态，也可直接查看 evidence/summary 下的 CSV。</noscript>
+<section id="score" class="grid">
+<div><h2><span>01</span>从首抓到回盖</h2>
+<div class="rail"><table id="numbers"><thead><tr><th>输入与判定</th><th>首抓实抓</th><th>接管</th><th>严格接管</th><th>S1 达标</th><th>重抓实抓 / 到达</th><th>整轮</th></tr></thead><tbody id="groupRows"></tbody></table></div>
+<p class="note" id="denominator"></p>
+</div>
+<div>
+<div class="row"><h2>同初态变化</h2><select id="metric" aria-label="配对指标"><option value="primary">首次接管</option><option value="strict">严格接管</option><option value="second_actual">重抓实抓</option><option value="passed">整轮通过</option></select></div>
+<div class="rail"><table><thead><tr><th>比较</th><th>新增</th><th>失去</th><th>同成</th><th>同败</th></tr></thead><tbody id="pairRows"></tbody></table></div>
+<div id="pairKeys" class="picks emb" aria-live="polite"></div><p class="note">接管要求首次调用 to_knee 时实抓与估计持被同时成立，此前含当步无夹指与被面相交。严格项还要求双点边段编号、顺序和类型一致。</p>
+</div>
+</section>
+<section id="scene">
+<div class="row">
+<h2><span>02</span>逐初态复盘</h2>
+<div class="picks"><label>初态<select id="selectScene"></select></label><button id="prev" aria-label="上一个初态">上一个</button><button id="next" aria-label="下一个初态">下一个</button></div>
+</div>
+<div id="examples" class="picks"></div>
+<div id="sceneHead" class="row" aria-live="polite"><strong id="sceneName"></strong><span id="coordinates" class="small"></span></div>
+<div id="layout">
+<div id="videoArea">
+<video id="vid" controls playsinline preload="metadata" muted aria-label="四组同步对照，床侧、俯视与夹口三种视角"></video>
+<div id="playerBar" class="row"><div id="jump"></div><span id="clock"></span></div>
+<p id="mediaNote" class="note"></p>
+</div>
+<div id="panel">
+<div class="row"><h3 id="activeGroup">接管详情</h3><div id="group" aria-label="选择对照组"></div></div>
+<div id="episode" class="lines" aria-live="polite"></div>
+<div class="steps" id="contact"></div>
+</div></div>
+<div class="rail" id="caseTable"><table><thead><tr><th>组别</th><th>首抓实 / 判</th><th>接管</th><th>空爪调用</th><th>首次相交 / 步</th><th>S1 覆盖</th><th>重抓实 / 判</th><th>S2 覆盖</th><th>整轮</th><th>首个问题</th></tr></thead><tbody id="caseRows"></tbody></table></div>
+<p class="note" id="movieStatus"></p>
+<details><summary>两次落稳与各区新增误露</summary>
+<div class="rail"><table><thead><tr><th>组 / 状态</th><th>物理步</th><th>右小腿覆盖</th><th>左小腿</th><th>右大腿</th><th>左大腿</th><th>躯干</th><th>落稳</th><th>阶段达标</th></tr></thead><tbody id="zones"></tbody></table></div>
+<p class="note">S1 右小腿覆盖须 ≤20%，S2 须 ≥90%。四个保护区各自以 S0 已覆盖部分为分母，新增误露须 ≤10%。未达项不计成功。</p>
+</details>
+<div id="photo"></div>
+</section>
+<section id="check">
+<div class="row"><h2><span>03</span>同一次闭合，试提改变了什么</h2>
+<div class="picks"><label>G3 闭合<select id="trialType"><option value="0">两次合计</option><option value="1">首抓</option><option value="2">重抓</option></select></label></div></div>
+<div class="rail"><table><thead><tr><th>判定环节</th><th>真抓</th><th>实空</th><th>真抓判持被</th><th>空爪判空</th><th>误报</th><th>漏报</th><th>拒判真抓</th><th>拒判空爪</th><th>材料全对</th></tr></thead><tbody id="matrix"></tbody></table></div>
+<p class="note" id="trialNote"></p><div id="trace"></div>
+</section>
+<section id="geometry">
+<h2><span>04</span>离线定位误差</h2>
+<div class="picks" id="offline">
+<label>分组<select id="pool"><option value="validation">验证</option><option value="comparison">历史对照</option><option value="train">训练侧</option></select></label>
+<label>对象<select id="grasp"><option value="1">首抓</option><option value="2">重抓</option></select></label>
+<label>时刻<select id="step"><option value="track">闭合前跟踪</option><option value="close">闭合瞬间</option></select></label>
+<label>计数<select id="scope"><option value="unique">同源去重</option><option value="all">全部帧</option></select></label>
+<label>网格<select id="version"><option value="used">控制输入</option><option value="fused">融合输出</option></select></label>
+</div>
+<div class="rail"><table><thead><tr><th>观测</th><th>中点</th><th>高度绝对值</th><th>进爪绝对值</th><th>法向绝对值</th><th>边方向角 °</th><th>抓取邻域</th></tr></thead><tbody id="geoRows"></tbody></table></div>
+<p id="sample" class="note"></p>
+</section>
+<section id="sources">
+<h2><span>05</span>逐项复核</h2><div id="tLinks" class="links"></div>
+<p class="note">所有轨迹均为 EnJade 仿真。实抓按原始几何绑定计，不包含真实织物摩擦、夹力或抗滑脱试验。真值和相交标注仅供复盘。</p>
+</section>
+<footer id="audit"></footer>
+</main>
+<script id="records" type="application/json">@@RECORDS@@</script>
+<script>
+'use strict';
+const $=s=>document.getElementById(s);
+const data=JSON.parse($('records').textContent),keys=data.slots.map(x=>x.id);
+const labels=['顶视 RGB','顶视 RGB-D','双视角 RGB-D','双视角 + 试提'];
+const phases={S0:'初态',S1:'掀开后',S2:'回盖后',place:'放下被角',to_knee:'移向膝侧',turn:'转向',clear_rim:'越过床沿',lift_edge:'提起被边',narrow:'收窄夹口',approach:'靠近',lower:'降低夹爪',align:'对准',close:'首抓闭合',release:'放开',let_go:'松手',return:'回位',withdraw:'撤手',stand_by:'等待',reorient:'转腕',reach_fold:'靠近折边',insert:'进爪',refine:'重抓对准',reclose:'重抓闭合',free_fold:'提起折边',spread:'铺展',to_foot:'移向床尾',drape:'盖回',settle_S1:'掀开落稳',settle_S2:'盖回落稳',park:'归位',clear_foot:'离开床尾',clear_fold:'离开折边'};
+const causes={intersection:'相交',miss_1:'首抓夹空',miss_2:'重抓夹空',empty_1:'首抓漏报',empty_2:'重抓漏报',reject_1:'首抓拒判',reject_2:'重抓拒判',passed:'通过',selection_1:'无可行首抓',selection_2:'无可行重抓',IK:'逆解失败',speed:'速度超限',S0_score:'初态检查',S1_score:'掀开检查',S2_score:'回盖检查',other_M5:'其他 M5 检查',policy_stop:'控制终止',incomplete_1:'首抓试提中断',incomplete_2:'重抓试提中断'};
+const trials={held:'持被',empty:'夹空',reject:'拒判',insufficient:'证据不足',incomplete:'试提未完成'};
+const reasons={retained:'保留原抓点',recovered:'按唯一候选恢复估计',no_coherent_motion:'没有一致随动',insufficient_motion:'随动证据不足',no_legal_material:'没有合法材料段',conflicting_material:'材料候选冲突',no_segment_for_recovery:'无法恢复双点段',untracked_segment:'与跟踪段不一致',original_disagreement:'与原判定冲突',unconfirmed_offset:'偏移未获确认'};
+const modes={V0:'顶视 RGB',VT:'顶视 RGB-D',VH:'顶视 RGB + 头部 RGB-D',VB:'双视角 RGB-D'};
+const viewing={moving:'随动',still:'静止',sparse:'稀疏',moving_reference:'参考区移动',weak:'弱证据'};
+const fmt=(x,n=2)=>x==null||x===''?'—':Number(x).toFixed(n);
+const pct=x=>x==null?'未达':fmt(x)+'%';
+const flag=(v,T='通过',F='失败')=>v==null?'<span class="neutral">未达</span>':'<span class="'+(v?'good':'bad')+'">'+(v?T:F)+'</span>';
+const tag=(s,c='neutral')=>'<span class="'+c+'">'+s+'</span>';
+const row=a=>'<tr>'+a.map(v=>'<td>'+v+'</td>').join('')+'</tr>';
+const makeLink=(path,s)=>'<a href="'+data.path+'/'+path+'">'+s+'</a>';
+const fill=(id,html)=>{$(id).innerHTML=html};
+const text=(id,t)=>{$(id).textContent=t};
+const chosen=(list,g=group)=>list.find(r=>r.key===key&&r.group===g);
+const findContact=(g,i)=>data.closes.find(c=>c.key===key&&c.group===g&&c.grasp===i);
+const idText=x=>x&&x.length?x.join('/'):'空';
+const physical=t=>t==null||t===''?'未达':t+' 步';
+const vid=$('vid');
+let group='G1',key=keys.includes(location.hash.substring(1))?location.hash.substring(1):keys[0],hasFilm=false;
+const groupKeys=data.groups.map(r=>r.group);
+text('subtitle','右臂 · AGX 夹爪 · '+keys.length+' 个铺放 · '+data.runs.length+' 回合 · 无扰动 · 关闭 MPPI');
+text('denominator','每组 '+keys.length+' 个新初态，未到达计未通过。重抓栏另列实际闭合数。点击配对表中的数字可查看初态编号。');
+fill('groupRows',data.groups.map((s,i)=>row(['<span class="caption">'+s.group+'</span>'+labels[i],s.first_actual,'<strong>'+s.primary+'</strong>',s.strict,s.S1_safe,s.second_actual+' / '+s.reached_close2,s.passed])).join(''));
+function pairTable(){
+ const pick=data.pairs.filter(v=>v.metric===$('metric').value);
+ const cats={gain:'新增',loss:'失去',both_pass:'同成',both_fail:'同败'};
+ fill('pairKeys','');
+ fill('pairRows',pick.map((r,i)=>row([r.pair.replace('-',' 对 '),...Object.keys(cats).map(cat=>
+  Number(r[cat])?'<button class="plain" data-case="'+i+'" data-bin="'+cat+'" aria-label="'+r.pair+' '+cats[cat]+' '+r[cat]+' 次，展开初态编号" aria-pressed="false">'+r[cat]+'</button>':'0')])).join(''));
+ const controls=$('pairRows').querySelectorAll('button');
+ controls.forEach(b=>b.onclick=()=>{
+  const showKeys=b.getAttribute('aria-pressed')==='false';
+  controls.forEach(t=>t.setAttribute('aria-pressed',String(t===b&&showKeys)));
+  const r=pick[Number(b.dataset.case)],cat=b.dataset.bin;
+  const ids=r[cat+'_ids'].split(' ').filter(Boolean);
+  fill('pairKeys',showKeys?'<span class="small">'+r.pair.replace('-',' 对 ')+'　'+cats[cat]+'</span>'+ids.map(id=>'<button data-open="'+id+'" aria-label="复核 '+id+'">'+id.slice(-2)+'</button>').join(''):'');
+  $('pairKeys').querySelectorAll('button').forEach(z=>z.onclick=()=>{show(z.dataset.open,r.pair.slice(0,2));$('scene').scrollIntoView()});
+ });
+}
+$('metric').onchange=pairTable;pairTable();
+function label(r){
+ const z=r.first_failure;
+ const seq=chosen(data.sequence,r.group);
+ const p=seq&&phases[seq.phase];
+ if(['S0_score','S1_score','S2_score'].includes(z)){
+  const s=z.slice(0,2);
+  return s+(r[s+'_stable']===0?' 未落稳':r[s+'_face']?' 盖到脸部':!r[s+'_target']?' 覆盖未达标':' 保护区误露');
+ }
+ return z==='intersection'&&p?p+'相交':causes[z]||z;
+}
+function veredict(c){
+ if(!c)return tag('未达');
+ const a=c.actual?(c.actual_ids.length===2?'双点':'单点'):'空';
+ const b=c.new==='held'?'持被':c.new==='empty'?'空':trials[c.new];
+ return tag(a+' / '+b,c.reject?'warn':c.fp||c.fn?'bad':c.actual&&!c.new_exact?'warn':c.actual?'good':'neutral');
+}
+function cover(r,stage){return r[stage+'_pct']==null?tag('未达'):tag(pct(r[stage+'_pct']),r[stage+'_safe']?'good':'bad')}
+function matrixCase(){
+ const ep=data.runs.filter(r=>r.key===key);
+ fill('caseRows',ep.map(r=>{
+  const cells=['<button class="plain" data-select="'+r.group+'" aria-pressed="'+(group===r.group)+'">'+r.group+'</button>',
+     veredict(findContact(r.group,1)),flag(r.primary),r.empty_calls||0,r.first_intersection==null?'无':tag(r.first_intersection,'bad'),
+     cover(r,'S1'),veredict(findContact(r.group,2)),cover(r,'S2'),flag(r.passed),label(r)];
+  return row(cells).replace('<tr>','<tr'+(group===r.group?' class="active"':'')+'>');
+ }).join(''));
+ $('caseRows').querySelectorAll('button').forEach(b=>b.onclick=()=>selectGroup(b.dataset.select));
+ fill('zones',ep.flatMap(r=>['S1','S2'].map(s=>row([r.group+' · '+s,r[s+'_tick']??'未达',pct(r[s+'_pct']),
+     ...['other_calf','right_thigh','left_thigh','trunk'].map(k=>r[s+'_'+k+'_pct']==null?'—':tag(pct(r[s+'_'+k+'_pct']),r[s+'_'+k+'_pct']>10?'bad':'neutral')),
+     flag(r[s+'_stable'],'稳','未稳'),flag(r[s+'_safe'])]))).join(''));
+}
+function summaries(r){
+ const profile=chosen(data.timing),event=chosen(data.sequence);
+ const call=r.knee_tick===null?'未到达':physical(r.knee_tick)+' · '+flag(r.primary);
+ let values=[['首次接管',call],['网络空爪调用 / 总数',r.empty_calls+' / '+r.network],
+  ['首次夹指相交',r.first_finger===null?'无':tag(physical(r.first_finger),'bad')],
+  ['首个问题',label(r)+(r.failure_tick?' · '+r.failure_tick+' 步':'')],
+  ['终止',physical(r.last_tick)+' · '+(phases[r.last_phase]||r.last_phase)],
+  ['总仿真 / 墙钟',fmt(r.total_sim_s,1)+' / '+fmt(r.wall_s,1)+' 秒']];
+ if(profile)values.push(['显存峰值',profile.peak_MiB+' MiB']);
+ let issues=values.map(([a,b])=>'<div><span>'+a+'</span><b>'+b+'</b></div>').join('');
+ fill('episode',issues);
+ let contact='';
+ for(let i of [1,2]){
+  let c=findContact(group,i);
+  let title=i===1?'首抓':'重抓';
+  if(!c){
+   const sc=chosen(data.rescans);
+   let desc='未到达闭合';
+   if(i===2&&sc)desc+=sc.reason==='selected'?'，已选中脚端边':('，'+sc.n_est+' 个候选，'+sc.blocked+' 个被拦下');
+   contact+='<p><b>'+title+'</b>　'+tag(desc)+'</p>';continue
+  }
+  const d=c.new==='reject'?'拒判':c.new==='incomplete'?'未完成':idText(c.new_ids);
+  const e=c.motion?idText(c.old_ids)+' → '+d:d;
+  contact+='<p><b>'+title+'</b>　'+veredict(c)+'　'+physical(c.tick)+'<br>目标 '+idText(c.edge)+'　实际 '+idText(c.actual_ids)+'<br>判断 '+e+'<br>';
+  contact+=c.span?'最浅夹入 '+fmt(c.insert_mm)+' mm，法向距离 '+fmt(c.abs_slot_mm)+' mm':'目标段未横跨两个样点';
+  if(c.motion)contact+='<br>试提 '+({held:'有随动',empty:'无随动',insufficient:'证据不足'}[c.motion]||c.motion)+'，'+(reasons[c.reason]||c.reason);
+  if(c.actual&&c.new==='held'&&!c.new_exact)contact+='<br>'+tag('材料编号或类型与实抓不符','warn');
+  if(c.actual&&c.actual_method==='vertex')contact+='<br>实际单点夹入 '+fmt(c.actual_depth_mm[0])+' mm';
+  contact+='</p>';
+ }
+ fill('contact',contact);
+ let marks=[['首抓',r.g1_tick],['接管',r.knee_tick],['首次相交',r.first_intersection],['放手',event?.release1],['S1',r.S1_tick],['重抓',r.g2_tick],['S2',r.S2_tick]];
+ for(const c of data.closes.filter(c=>c.key===key&&c.group===group&&c.probe_end))marks.push([c.grasp===1?'首抓验完':'重抓验完',c.probe_end]);
+ marks=marks.filter(m=>m[1]).sort((a,b)=>Number(a[1])-Number(b[1]));
+ fill('jump',marks.map(([a,b])=>'<button data-tick="'+b+'">'+a+'</button>').join(''));
+ $('jump').querySelectorAll('button').forEach(b=>b.onclick=()=>{
+  const t=Math.ceil((Number(b.dataset.tick)-1440)/5)/24;
+  vid.pause();vid.currentTime=t+0.001;
+  text('clock','定位 '+physical(b.dataset.tick));
+ });
+}
+function plots(){
+ const plates=data.plates.filter(r=>r.key===key&&r.group===group);
+ fill('photo',plates.map(p=>{
+  const url=data.path+'/overlays/'+p.name;
+  const native=p.raw?['kinect_top_rgb','kinect_top_depth','orbbec_head_rgb','orbbec_head_depth'].map((k,i)=>makeLink('overlays/'+p.name+'/'+k+'.png',['顶视 RGB','顶视 Z','头部 RGB','头部 Z'][i])).join(''):'';
+  return '<figure><a href="'+url+'.png"><img alt="'+p.group+' 第 '+p.tick+' 步夹口窗口与网格叠图" src="'+url+'.png"></a><figcaption>'+makeLink('overlays/'+p.name+'.png','全尺寸复核图')+makeLink('overlays/'+p.name+'/evidence.json','标定与坐标')+native+'</figcaption></figure>';
+ }).join(''));
+}
+function selectGroup(g){
+ group=g;
+ text('activeGroup',labels[Number(g[1])]);
+ $('examples').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.key===key&&b.dataset.g===g)));
+ $('group').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(group===b.dataset.group)));
+ matrixCase();summaries(chosen(data.runs));plots();
+}
+function show(k,g=group){
+ if(!keys.includes(k))return;
+ key=k;
+ $('selectScene').value=k;
+ try{history.replaceState(null,'','#'+k)}catch{}
+ $('prev').disabled=k===keys[0];$('next').disabled=k===keys.at(-1);
+ const rec=data.slots.find(r=>r.id===k);
+ text('sceneName',k.toUpperCase());
+ text('coordinates','X '+fmt(rec.x_mm,3)+' mm　Y '+fmt(rec.y_mm,3)+' mm　偏航 '+fmt(rec.yaw_deg,4)+'°　种子 '+rec.seed);
+ hasFilm=data.films.includes(k);
+ $('layout').classList.toggle('noVideo',!hasFilm);
+ $('videoArea').hidden=!hasFilm;
+ vid.pause();
+ if(hasFilm){vid.poster=data.path+'/media/'+k+'.jpg';vid.src=data.path+'/media/'+k+'.mp4'}else{vid.removeAttribute('src');vid.removeAttribute('poster')}
+ vid.load();
+ text('clock','');text('mediaNote','画面从第 1440 步起，24 帧/秒。定位时取包含事件的首个画面。红框标记距前一画面至当前画面内的夹指相交，已结束分支定格。');
+ text('movieStatus',(hasFilm?'':'该初态的影片在服务器 media/'+k+'.mp4。')+'实 / 判分别为执行端绑定和控制端判定。相交以 120 Hz 检查。红色覆盖率表示该阶段至少一项未通过。');
+ selectGroup(g);trace();
+}
+vid.ontimeupdate=()=>{
+ if(!hasFilm||!vid.currentSrc)return;
+ const end=Math.max(...data.runs.filter(r=>r.key===key).map(r=>r.last_tick));
+ const tick=Math.min(end,1440+Math.floor(vid.currentTime*24+.0001)*5);
+ text('clock',tick+' 步 · '+fmt(tick/120,3)+' s');
+};
+vid.onerror=()=>{if(hasFilm)text('mediaNote','视频暂时无法打开。请检查 evidence/media 中对应的 MP4 文件。')};
+$('selectScene').onchange=e=>show(e.target.value);
+$('prev').onclick=()=>show(keys[keys.indexOf(key)-1]);
+$('next').onclick=()=>show(keys[keys.indexOf(key)+1]);
+fill('group',groupKeys.map(g=>'<button data-group="'+g+'">'+g+'</button>').join(''));
+$('group').querySelectorAll('button').forEach(b=>b.onclick=()=>selectGroup(b.dataset.group));
+fill('selectScene',keys.map(k=>'<option value="'+k+'">'+k.toUpperCase()+(data.films.includes(k)?' · 视频':'')+'</option>').join(''));
+const examples=[['gain','首次改善','G1'],['loss','首次退步','G2'],['G0_empty_fp','空爪误报','G0'],['G2-G1_gain','头部新增','G2'],['G2-G1_loss','头部失去','G2'],['probe_fixed_fn','试提恢复','G3'],['probe_fixed_fp','试提纠正误报','G3'],['second_actual','重抓实抓',null],['passed','整轮通过',null]];
+fill('examples',examples.map(([c,n,g])=>{
+ const id=data.cases[c];
+ if(!id)return ['gain','loss','G0_empty_fp','passed'].includes(c)?'<span class="small">'+n+' · 无</span>':'';
+ if(!g)g=data.runs.find(r=>r.key===id&&r[c])?.group||'G3';
+ if(c==='gain'||c==='loss'){
+  const m=data.pairs.find(q=>q.metric==='primary'&&q[c+'_ids'].split(' ').includes(id));
+  if(m)g=m.pair.split('-')[0];
+ }
+ return '<button data-key="'+id+'" data-g="'+g+'">'+n+' '+id.slice(-2)+'</button>';
+}).join(''));
+$('examples').querySelectorAll('button').forEach(b=>b.onclick=()=>show(b.dataset.key,b.dataset.g));
+function trial(){
+ const x=data.confusion.filter(v=>v.group==='G3'&&v.grasp===$('trialType').value);
+ fill('matrix',x.map(v=>row([{old:'原闭合判断',motion:'仅随动证据',new:'最终判定'}[v.rule],v.positives,v.negatives,v.tp,v.tn,v.fp,v.fn,v.reject_positive,v.reject_negative,v.exact||'—'])).join(''));
+ const r=x.find(v=>v.rule==='new');
+ text('trialNote','原误报中 '+r.fixed_fp+' 次改判空、'+r.rejected_fp+' 次拒判。原漏报中 '+r.fixed_fn+' 次改为持被。原判对的真抓中 '+r.lost_tp+' 次改判空、'+r.rejected_tp+' 次拒判。拒判单列，未完成验证 '+r.incomplete+' 次。');
+ trace();
+}
+function trace(){
+ const list=data.traces.filter(r=>r.key===key&&($('trialType').value==='0'||Number($('trialType').value)===r.g));
+ fill('trace',list.map(v=>{
+  const name=key.toUpperCase()+' · G3 '+(v.g===1?'首抓':'重抓');
+  return '<details><summary>'+name+'试提　顶视'+viewing[v.top]+'，头部'+viewing[v.head]+'</summary><div class="rail"><table><thead><tr><th>物理步</th><th>夹爪上升 mm</th><th>顶视相对高度变化 mm</th><th>头部相对高度变化 mm</th></tr></thead><tbody>'+v.t.map(r=>row([r[0],fmt(r[1]),fmt(r[2]),fmt(r[3])])).join('')+'</tbody></table></div><p class="note">相对变化已扣除参考区运动。判定另用斜率、相关性、支持率、三维随动与材料候选复核。缺测记为 —。</p></details>';
+ }).join(''));
+}
+$('trialType').onchange=trial;trial();
+function geometry(){
+ const filters=['pool','step','grasp','version','scope'];
+ const rows=data.stats.filter(r=>filters.every(n=>r[n]===$(n).value));
+ const cell=v=>fmt(v[0])+' / '+fmt(v[1]);
+ fill('geoRows',rows.map(r=>row(['<span class="caption">'+r.mode+'</span>'+modes[r.mode],...['midpoint','height_abs','approach_abs','normal_abs','angle','target60'].map(k=>cell(r[k]))])).join(''));
+ text('sample',rows.length?rows[0].scenes+' 个铺放、'+rows[0].n+' 个目标边时刻。每格为中位数 / P95，距离单位 mm。各输入使用相同目标段和闭合坐标系。抓取邻域按材料坐标 60 mm 范围统计。静态定位不计作闭环实抓。':'这一组合没有可用片段。');
+}
+$('offline').onchange=geometry;geometry();
+fill('tLinks',[['episodes','逐回合'],['pairs','配对编号'],['closes','逐次闭合'],['online/rescan','重选候选'],['transitions','判定变化'],['online/intersections','相交区间'],['confusion','混淆矩阵'],['offline/keyframes','四输入误差'],['offline/coverage','保护区与覆盖'],['timing','耗时'],['checks','同初态校验'],['rerender','逐帧回放'],['server_files','服务器文件哈希']].map(([p,n])=>makeLink('summary/'+p+'.csv',n)).join(''));
+text('audit','冻结代码 '+data.commit+'　·　冻结记录 SHA-256　'+data.seal);
+show(key);
+</script>
+</body>
+</html>

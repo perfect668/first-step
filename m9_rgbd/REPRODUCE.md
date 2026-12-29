@@ -1,0 +1,82 @@
+# 复跑与复核
+
+## 先核对版本
+
+实验源文件在 [bf271bb](https://github.com/perfect668/first-step/commit/bf271bb1a3dce7844bc706847bb77e3c6f5b5159) 提交，[ac6749b](https://github.com/perfect668/first-step/commit/ac6749b3daca726ce3b86c88fa18148f26f0d6a7) 留下 [freeze.json](evidence/freeze.json)。首次正式运行在这两项之后。UTC 冻结时刻为 2026-12-29 10:02:31，第一回合于 10:09:52 开始。用于复跑的当前发布目录还包含冻结后的统计、画图和检查脚本。评分定义与控制逻辑均按冻结时的字节核对。
+
+在已下载的 `first-step` 仓库根目录使用 Python 3.10 或更高版本。下面两条命令只依赖标准库。不要用 `python -O`，它会关闭检查断言。
+
+```bash
+python -B m9_rgbd/verify93.py
+python -B m9_rgbd/build_review93.py
+```
+
+默认检查覆盖 30 个冻结文件和 23 份冻结前证据、152 条存档索引、四输入统计、诊断矩阵、80 条回合行、闭合记录、接管判定、所有配对编号、视频和叠图摘要。它能从发布的结果复算计数。逐步物理轨迹及上游数据保留在服务器，独立重算涉及它们的部分请用下一节。
+
+## 在原服务器复核本次结果
+
+```bash
+cd /root/gpufree-data/silr-enjade
+RUN93=m9_rgbd_20261229T0917Z JOBS93=4 bash first-step/m9_rgbd/reproduce93.sh review
+```
+
+此命令检查输入和存档文件，重读每个 120 Hz 状态，交叉核对同刻原图、机器人和夹口，重新运行旧 M5 检查并比较各次闭合、碰撞和分数。它在独立临时目录中写复核结果，无需开启推理服务，不调用新物理试验。每个原始回合在退出时先用原始位置和速度通过 `checks.check` 的完整计分。归档保留所有位置、120 Hz 的关节及夹持运动、24 Hz 的原始速度和 120 Hz 落稳窗口的均方速度、最大速度和位移范围。[独立复核](reaudit93.py)以这些充分统计量复算稳定性，另以原始速度按可获得的时刻交叉验证。未插补缺失速度。
+
+[全量图像回放](rerender93.py)是归档前另一步验证。按每回合的整段关节序列及同刻保存的被面位置，用 M7 的 `Render.frame` 独立再渲染每次已发生的曝光。逐路与原始哈希核对，有无损包的再逐像素比较。重新运行原先验、融合和整个控制器，每条命令与存档相同才允许回放指针前进。每一条网络输入及输出另用 [M7 权重逐次复算](reaudit93.py)。这些步骤都不再推动物理状态，检查表列出实际曝光和命令数。
+
+## 从同一批资产完整复跑
+
+保留实际服务器的 M0–M9 依赖、原生动态库、所有相机和场景资产及两个 Python 环境。把已发布的 `m9_rgbd/` 放到同一工作区的 `first-step/` 下，包含 `evidence/freeze.json` 与 `evidence/placements.json`。[上游环境](../m9/env9.sh)和[本轮路径设置](env.sh)须在导入模块前生效。建议实际服务使用原 L40 和相同的 PyTorch、CUDA、编译器与 FFmpeg。依赖完整列表可在[运行清单](evidence/inventory.json)和[源文件基线](base.json)中检查。
+
+```bash
+cd /root/gpufree-data/silr-enjade
+RUN93=m9_rgbd_replay01 JOBS93=6 ALL_FILMS93=1 bash first-step/m9_rgbd/reproduce93.sh all
+```
+
+- `all` 要求新建输出目录，不能把本次正式目录当作目标。通过同一分层生成程序复现冻结的 20 个初态，不扩样。脚本从 M7–M9 存档开始，不重训网络，不重新运行旧队列。
+- 默认仅重新制作指定类别的首例视频。`ALL_FILMS93=1` 制作全部初态视频。`JOBS93` 决定离线分析和复核并发，显存或主存紧张时减为 1 或 2。实际执行端串行，每条命令前进 5 个 120 Hz 物理步。
+- 冻结后如遇技术中断，使用相同的 `RUN93` 将最后的 `all` 改为 `resume`。检查每个完成标记的冻结值、分数及文件摘要。已有物理终止的回合不换样、不重新执行，已落盘执行结果的优先续计分。中断片段及每次尝试分别留在 `attempts/`。该入口不影响原 M9。
+- 上述命令为便于复核按顺序执行。实际实验把 CPU 离线拟合和影片制作同串行仿真并行安排，墙钟时长与设备负载会变化。不要用时延文件本身的字节是否完全一致衡量动力学是否复现。对照每步图像、网格、命令和状态的哈希以及最终的配对表。
+
+## 只重建一段复盘证据
+
+```bash
+cd /root/gpufree-data/silr-enjade
+export RUN93=m9_rgbd_20261229T0917Z
+source first-step/m9_rgbd/env.sh
+python -B "$D93/verify93.py" --base "$Z" --stage design
+python -B "$D93/verify93.py" --base "$Z" --stage offline
+python -B "$D93/summarize93.py" --check
+python -B "$D93/media93.py" --keys rgbd_00
+```
+
+视频存在时核对其来源和摘要，缺失时按完整四分支轨迹生成。每 5 步一帧，分支提前停止就定格，最长分支结束后额外停留 48 帧。首帧为 S0 第 1440 步。按视频秒数定位物理事件可用 `(tick - 1440) / 120`。视频红框按刚刚过去的 5 步内有无夹指与被面相交确定，显示的碰撞时刻来自 120 Hz 首次检测。床侧、右小腿俯视和夹口特写是复盘视角。真实控制器用的顶视和头部原始图像见叠图及对应文件夹。
+
+## 大文件在哪里
+
+服务器根目录为 `/root/gpufree-data/silr-enjade`，本次 `Z` 为 `results/m9_rgbd_20261229T0917Z`。路径按工作区根目录展开。
+
+| 内容 | 路径 |
+|---|---|
+| 历史同刻四流 | `results/m7_20261226T1444Z_rgbd/rig-v2/control/<episode>/` |
+| 同一执行轨迹 | `results/m7_20261226T1444Z/<episode>/` |
+| M7 动作权重 | `first-step/m7/models/online.npz` |
+| M8 输入与标签 | `results/m8_20261227T0544Z/{dataset.npz,truth.npy,visibility/}` |
+| M8 与 DINOv2 权重 | `results/m8_20261227T0544Z/weights/{visual.pt,dinov2_vits14_pretrain.pth}` |
+| 旧 M9 只读对照 | `results/m9_20261227T1439Z/` |
+| 正式回合 | `$Z/formal/rgbd_XX/Gn/`，含 `q120.zst`、`motion.npz`、`estimate.npz`、`images/`、评分及动作档案 |
+| 原始试提诊断 | `$Z/clips/{train,validation,history}/` |
+| 先验、四输入网格和误差 | `$Z/{prior,offline,reduced}/<pool>/<三位轨迹号>` |
+| 完整视频、夹口叠图、原图 | `$Z/{media,overlays}/` |
+| 复核与表格 | `$Z/{reaudit,rerender,summary,archive}/` |
+
+大文件摘要在 `summary/inputs.csv` 和 `summary/server_files.csv`。前者用 `summary/paths.json` 解析根路径，后者均相对 `Z`。每个 `formal/.../complete.json` 还单列该回合的输入和输出哈希。原图哈希在 `acquire.json`。离线网格为无损差分归档，按 [offline93.blocks](offline93.py) 分块读取，模式顺序 V0、VT、VH、VB，每个模式依次为 `fused` 与 `used`。V0 的 `fused` 即 `q0`。
+
+## 表格口径
+
+- `episodes.csv` 保留 M5 终止原因及未达项。`first_failure` 是按时间排出的首个可观察问题，`first_reason` 是原检查列表的第一项，两者可能不同。`clean_counts.csv` 的 `actual_clean_from_S0` 统计从初态到该次闭合无夹指相交的实抓，`actual_clean_in_stage` 在第二次闭合时改从 S1 起算。`clean_pairs.csv` 的 `both_reached` 只在两组均达到该次闭合时作补充对照。
+- `closes.csv` 的 `insert_mm` 和 `abs_slot_mm` 面向选定的材料段，分别是两个样点的最小夹入与最大法向距离。`margin_mm` 取两条夹入边界及法向边界的最小剩余量。超出窗口为负，未横跨两点留空。`actual_depth_mm` 记录实际绑定的样点，单点绑定仍有自己的深度。
+- `offline/edge.csv` 及 `edge_scene.csv` 的 `current` 指本帧工具系，`closure` 指同一轨迹该次闭合工具系。首抓 `track` 在闭合前 10 个物理步，重抓在前 5 步。偏差为估计减真实，工具 X 为边切向，Y 为法向，Z 为进爪方向。夹入量取 −Z。高度为床系 Z。边方向角为两个有序边向量的夹角，0° 到 180°。`visible_both` 要求两机分别看到两个端点。`neither` 指两机均看不全，允许部分可见。全被面误差的可见性按各个顶点计。
+- `offline/surface.csv` 报告逐帧平均顶点误差的分位数，并用 `mpve_mm` 列出按顶点数加权的均值。`target60` 和 `actual60` 为未变形材料坐标下相对目标段或真实绑定中心 60 mm 内的区域。`coverage.csv` 的偏差以百分点表示。`evidence.csv` 统计深度缺测、轮廓支持、冲突和回退，`shape.csv` 单列形变和相交。`unique` 依照 M8 去重标记，绝不把相邻帧当独立铺放。
+- `online/matched_frames.csv` 是冻结后的同帧检查。按原执行组分层，只在同一回合的同一次曝光，依次给重建程序 V0、VT、VH、VB 四种通道组合。先验、材料段和闭合夹爪系均固定，执行所用的那组输入须逐坐标复现在线值。S0 和已达的 S1 即使未走到闭合也保留整面和自由边误差，此时目标段留空。`online/matched_effects.csv` 的 `lower`、`higher`、`tied` 分别为误差变低、变高和不变的初态数。`paired_delta_p50` 先取同一初态新减旧再取中位数。`ref_segments` 与 `estimated_segments` 只用 `regrasp.search` 的不同段编号计数，未做避障和逆解，不代表能抓住。各来源分开报告，相同铺放不跨组累加。
+- `timing.csv` 中 `transport_plus_rpc_ms` 为曝光请求往返扣除渲染、打包、哈希与存档后的剩余开销，包含 IPC、调度和首次初始化。`warm_transport_plus_rpc_ms` 排除各回合首次曝光。`vision_ms` 是推理服务本身，`vision_rpc_ms` 包含调用。`cycle_ms` 从获取观测到命令的 5 个物理步返回，逆解失败的调用另记 `until_reject_ms`。分项有包含关系，不能相加。显存为约 0.5 秒采样的整卡峰值。计时中的 `sim_s` 从 S0 后起算，`total_sim_s` 包括最初的 12 秒落被。

@@ -1,0 +1,14 @@
+{
+  "source": "434f6a15428b83e0be96f9d2de62453969ac65c852fe7ee47c1adbe1b24cbd9d",
+  "elapsed": 225.84933498100145,
+  "clips": 156,
+  "records": 3744,
+  "matrices": 252,
+  "archive_hashes": [
+    {
+      "classifications.csv": "9f2ad2df940efd05a9d6d63d49b8d32a970b75bf347c2be2bbba29b5489a007d",
+      "geometry.csv": "c42addbafd6045bb667dc90b4e8379db5b0a2723f924fcfbabc5f64511295617",
+      "matrix.csv": "655284c1861dfcf2438af9f42467f9516f51f618156a5f5929beb0705c5cea08"
+    }
+  ]
+}

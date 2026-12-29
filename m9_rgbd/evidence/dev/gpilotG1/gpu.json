@@ -1,0 +1,19 @@
+{
+  "rc": 0,
+  "cmd": [
+    "python",
+    "-Bu",
+    "/root/gpufree-data/silr-enjade/first-step/m9_rgbd/online93.py",
+    "gpilot",
+    "tr00",
+    "G1"
+  ],
+  "seconds": 178.87765073776245,
+  "peak_MiB": 1424,
+  "start_MiB": 880,
+  "min_bytes": 35132080128,
+  "sensors_failed": [],
+  "start": 1798538337.0008779,
+  "end": 1798538515.8785286,
+  "n": 329
+}

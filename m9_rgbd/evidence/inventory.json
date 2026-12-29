@@ -1,0 +1,82 @@
+{
+  "base": "3e87c7a59fd280295ff0fa258e5532bc555c6863",
+  "sources": 186,
+  "weights": {
+    "weights": "aca05f6e3bf656cf56ef7faa3518d48720275a9f69ce53ab89bd74340ff405f6",
+    "dino": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+    "policy": "acb66825c628ae98d3915f74966e5abf0d8043a92e7abfcd750c91a4e8627e9f",
+    "calibration": "8f6fbe8e7fbe829cb6c54f9ba1d450c1f98cc68344d516385ae8f4fed0337305"
+  },
+  "upstream": {
+    "m9/eye.json": "5573e3cda1b4bf9a7aada5e6d6c37a0894f7210c6e60b9e7cdc49cef4b4326e3",
+    "m9/freeze.json": "ac867b73ecebcbebabdec4304766865af8f8426f41db98e558e82144a4dbdf81",
+    "m9/progress.json": "188eb844682e211850ad46677a19e6369f4fdea1018f701dba302f355616e615",
+    "m9/post_progress.json": "5007a6654852eae20f163ffb86a1c79cbbfd6503c8802859571184f52619629e",
+    "m9/completed_m9.json": "c50894c2baa19d867834196d1f300c40172f4329bc396dc1c802bd63cb07200c",
+    "m9/queue/ended.json": "61a274c94f1a265825676b0cf761a35ec3bc95f55074d2511fc4555439506dd7",
+    "m9/morning_report.md": "3491b07e232025d4816a2185fc0fdea4bd9ab6ea33008fab9b1e86f17b1661a6",
+    "m9/lib/separate9.so": "297614f4ad917d673c109f4f938a042f6f928bed55b9233df3727b82d730cf81"
+  },
+  "start": "2026-12-29T09:17:59.563199+00:00",
+  "workspace": "/root/gpufree-data/silr-enjade",
+  "machine": {
+    "sim": "Python 3.13.18",
+    "vision": "Python 3.11.18",
+    "gpu": "NVIDIA L40, 46068 MiB, 122 MiB, 0 %, 580.126.09",
+    "disk": "Filesystem      Size  Used Avail Use% Mounted on\n/dev/nvme4n1    148G  103G   39G  73% /root/gpufree-data\ntmpfs            60G   56M   60G   1% /dev/shm",
+    "jobs": ""
+  },
+  "sim": "/root/gpufree-data/silr-enjade/enjade/.build-env/bin/python",
+  "vision": "/root/gpufree-data/HexaShell/.venvs/bench-robotwin/bin/python",
+  "server_git": false,
+  "history": {
+    "normal": 80,
+    "branches": 26,
+    "m92_pairs": 110,
+    "blocks": 6
+  },
+  "m8": {
+    "dataset.npz": "fe049560925d5b5d468c6e5c8d37c5defd3e675c98581c9f356da34963aca278",
+    "train_weights.npz": "caa5ac9591cff1d35851a26f20249422085d45b56fdb6f79c44e98050a1cb7f7",
+    "truth.npy": "34d4ddc4128fd82dcca11f69d7255ce7187c4e37bb58c19784b43e2d928b2a66",
+    "episodes.json": "f45f9222d38dcd179bb8f277e150eebe8b7508c026c258dfc29a00f7e3061e96",
+    "calibration.json": "8f6fbe8e7fbe829cb6c54f9ba1d450c1f98cc68344d516385ae8f4fed0337305",
+    "evidence/mesh.npz": "bdc64bae5889da6306ac728cab2ecca24586bb8b2b48e068539f74feabaad0ca",
+    "evidence/mean_bed.npy": "3bdfe15ca7231dc5576717edf0632dd6396d4569a19b2d91b90f6a026fdad25f",
+    "evidence/training.json": "58c81ad64fec6afe1a7f854e01c5b473a31b620e52e60ae7c2b05d796e820f84",
+    "evidence/episodes.csv": "d36fbd2da5c3e95f027e6e9e2baff31a9ccf01b411997fcbac9b2b9cf1404677",
+    "evidence/decode_fit.csv": "de5bd26292d3f5378db03a8846cbfad30f28339f502a9660aed9ca3a5180d495",
+    "evidence/data.json": "a1a4df497a3ba6696859a7d7b9fa189c5bde7f6288326a185728fffb3e6890f1",
+    "evidence/encoder.json": "b77209bccd31838eae9f08c1ed6bfddb8702d55a3bc4684c1e8670432187dbd5",
+    "evidence/checks.csv": "c61adf33014c0008bc83173a416d7a5819750e673a83fc97986b8b5d7ef4b2cf",
+    "weights/dinov2_vits14_pretrain.pth": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+    "evidence/learning.csv": "2195110c281cb062982fe72a866c1eacc72c381becefc5ceed3f0c6425c01a69",
+    "evidence/best.json": "00dfac5abbbac526b3cc846c833c30bc29e0db714bc40488037213160d9a15db",
+    "evidence/trained.json": "f763bb2a921296d80709abea3dada4757df32bb699a5bf5f221dd4500126d269"
+  },
+  "pools": {
+    "train": {
+      "scenes": 48,
+      "episodes": 99,
+      "frames": 55681,
+      "unique": 49309,
+      "bytes": 8967580772
+    },
+    "validation": {
+      "scenes": 4,
+      "episodes": 35,
+      "frames": 25634,
+      "unique": 20141,
+      "bytes": 4128501504
+    },
+    "comparison": {
+      "scenes": 6,
+      "episodes": 18,
+      "frames": 10727,
+      "unique": 9185,
+      "bytes": 1699502842
+    }
+  },
+  "elapsed": 71.60761300197919,
+  "finished": "2026-12-29T09:19:11.030514+00:00"
+}
