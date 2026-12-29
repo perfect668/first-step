@@ -211,6 +211,7 @@ def choose(rr,cc,pairs):
     for region in ['gain','loss']:
         put(region,sorted(set(k for p in primary for k in p[region+'_ids'].split())))
     put('G0_empty_fp',[c['key'] for c in cc if c['group']=='G0' and c['grasp']==1 and c['fp']])
+    put('G0_bound',[c['key'] for c in cc if c['group']=='G0' and c['grasp']==1 and c['actual']])
     for p in primary:
         for region in ['gain','loss']:put(p['pair']+'_'+region,p[region+'_ids'].split())
     for key in ('fixed_fp','rejected_fp','fixed_fn','rejected_tp','lost_tp'):

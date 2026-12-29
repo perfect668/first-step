@@ -189,7 +189,7 @@ footer{padding:0 4px 8px;color:var(--dim);font-size:13px;overflow-wrap:anywhere}
 </details>
 <details id="jaw"><summary id="jawLabel">夹入深度分解</summary>
 <div class="rail"><table><thead><tr><th>阶段</th><th>目标投影</th><th>逆解残差</th><th>视觉偏差</th><th>材料移动项</th><th>实际中点</th><th>样点与中点差</th><th>两样点最浅</th><th>实抓最浅</th></tr></thead><tbody id="jawRows"></tbody></table></div>
-<p class="note">单位 mm。前四项相加为目标段的实际中点夹入，再加样点与中点差，得到两样点中较浅的一侧。最浅夹入为负表示至少一个样点没有进入夹口。目标段没有横跨两样点时留空。末列按实际绑定独立记录，包括单点。数值先计算后舍入。</p>
+<p class="note">单位 mm。前四项相加为目标段的实际中点夹入，再加样点与中点差，得到两样点中较浅的一侧。最浅夹入为负表示至少一个样点没有进入夹口。视频保留两位小数，极浅的夹入可能显示为 0.00 mm。目标段没有横跨两样点时留空。末列按实际绑定独立记录，包括单点。数值先计算后舍入。</p>
 </details>
 <details id="limits"><summary id="limitsLabel">夹指相交位置和落稳依据</summary>
 <div class="rail"><table><thead><tr><th>阶段</th><th>首步</th><th>动作</th><th>相对闭合 / 步</th><th>相对松手 / 步</th><th>当时绑定点</th><th>相交面所含绑定点</th><th>相交 |X| 范围 mm</th><th>最深 −Z mm</th><th>触及指尖端面</th><th>相交面数</th><th>相交步数</th></tr></thead><tbody id="hitRows"></tbody></table></div>
@@ -495,7 +495,7 @@ $('next').onclick=()=>show(keys[keys.indexOf(key)+1]);
 fill('group',groupKeys.map(g=>'<button data-group="'+g+'">'+g+'</button>').join(''));
 $('group').querySelectorAll('button').forEach(b=>b.onclick=()=>selectGroup(b.dataset.group));
 fill('selectScene',keys.map(k=>'<option value="'+k+'">'+k.toUpperCase()+(data.films.includes(k)?' · 视频':'')+'</option>').join(''));
-const examples=[['gain','首次改善','G1'],['loss','首次退步','G2'],['G0_empty_fp','空爪误报','G0'],['G2-G1_gain','头部新增','G2'],['G2-G1_loss','头部失去','G2'],['G3-G2_gain','试提新增','G3'],['G3-G2_loss','试提失去','G3'],['probe_fixed_fn','试提恢复','G3'],['probe_fixed_fp','试提纠正误报','G3'],['probe_rejected_tp','试提拒绝真抓','G3'],['probe_rejected_fp','试提拒绝误报','G3'],['second_actual','重抓实抓',null],['head_clean_regrasp_gain','头部新增无相交重抓','G2'],['head_clean_regrasp_loss','头部失去无相交重抓','G2'],['passed','整轮通过',null]];
+const examples=[['gain','首次改善','G1'],['loss','首次退步','G2'],['G0_empty_fp','空爪误报','G0'],['G0_bound','单目实抓','G0'],['G2-G1_gain','头部新增','G2'],['G2-G1_loss','头部失去','G2'],['G3-G2_gain','试提新增','G3'],['G3-G2_loss','试提失去','G3'],['probe_fixed_fn','试提恢复','G3'],['probe_fixed_fp','试提纠正误报','G3'],['probe_rejected_tp','试提拒绝真抓','G3'],['probe_rejected_fp','试提拒绝误报','G3'],['second_actual','重抓实抓',null],['head_clean_regrasp_gain','头部新增无相交重抓','G2'],['head_clean_regrasp_loss','头部失去无相交重抓','G2'],['passed','整轮通过',null]];
 fill('examples',examples.map(([c,n,g])=>{
  const id=data.cases[c];
  if(!id)return ['gain','loss','G0_empty_fp','passed'].includes(c)?'<span class="small">'+n+' · 无</span>':'';

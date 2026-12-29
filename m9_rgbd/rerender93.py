@@ -86,11 +86,67 @@ class Timeline(Replacement):
         np.testing.assert_array_equal(q,q0)
         return q,elapsed,crop
 
+class TerminalIK:
+    """Listen to the stock solver on replay, recording only its argument on failure.
+    Never substitute a goal, a joint solution or a different limit. A second
+    calculation is made after the controller has already terminated.
+    """
+    def __init__(self,ctrl):
+        self.ctrl=ctrl
+        self.r=ctrl.kin.r
+        self.original=self.r.solve
+        self.failed=None
+    def solve(self,target,seed):
+        try:return self.original(target,seed)
+        except ValueError as error:
+            self.failed=(self.ctrl.env.tick,str(error),self.r.base.copy(),target.copy(),seed.copy())
+            raise
+    def describe(self,stopped):
+        from scipy.spatial.transform import Rotation
+        row=dict(ik_terminal=0,ik_iterations=None,ik_joint=None,ik_side=None,ik_nearest_rad=None,
+                 ik_at_guard=None,ik_clipped_joints=None,ik_xyz_error_mm=None,ik_rot_error_deg=None,
+                 ik_goal_x=None,ik_goal_y=None,ik_goal_z=None)
+        if not stopped or not stopped.startswith('unreachable pose'):return row
+        t,error,base,goal,seed=self.failed
+        assert error==stopped and t==self.ctrl.env.tick
+        r=self.r
+        previous=r.forward
+        samples=[]
+        def record(q):
+            T,J=previous(q)
+            samples.append((q.copy(),T))
+            return T,J
+        # Replay the same exception with the same robot base and seed. No
+        # additional pose is executed, including on controller-side replay.
+        with patch.object(r,'base',base),patch.object(r,'forward',record):
+            try:self.original(goal,seed)
+            except ValueError as exc:assert str(exc)==error
+            else:raise AssertionError('changed IK termination')
+        assert len(samples)==90
+        angles=np.stack([q for q,_ in samples])
+        dist=np.stack([angles-r.lo,r.hi-angles],axis=2)
+        # Report the closest joint on the final attempted iterate. Count
+        # states at the inner 0.001 rad bound, not inferred applied forces.
+        last=dist[-1]
+        joint,side=np.unravel_index(last.argmin(),last.shape)
+        at_guard=np.isclose(dist,.001,rtol=0,atol=1.e-10).sum(0)
+        T=samples[-1][1]
+        row.update(ik_terminal=1,ik_iterations=len(samples),ik_joint=r.arm[joint],
+            ik_side=('lower','upper')[side],ik_nearest_rad=float(last[joint,side]),
+            ik_at_guard=int(at_guard[joint,side]),
+            ik_clipped_joints=' '.join(r.arm[j] for j in np.flatnonzero(at_guard.sum(1))),
+            ik_xyz_error_mm=float(np.linalg.norm(goal[:3,3]-T[:3,3])*1000),
+            ik_rot_error_deg=float(np.degrees(Rotation.from_matrix(goal[:3,:3]@T[:3,:3].T).magnitude())),
+            ik_goal_x=float(goal[0,3]),ik_goal_y=float(goal[1,3]),ik_goal_z=float(goal[2,3]))
+        return row
+
 def compare(p,net):
     port=Timeline(p,net)
     with patch.object(controller93,'predict',port.prediction):
         controller=Control(port,p.name)
-        try:stop=play(controller)
+        trace=TerminalIK(controller)
+        try:
+            with patch.object(trace.r,'solve',trace.solve):stop=play(controller)
         finally:controller.guard.close()
     assert port.step==len(port.commands['tick'])
     assert port.renders==port.predictions==len(port.frames)
@@ -111,7 +167,7 @@ def compare(p,net):
         estimates=len(seq),commands=port.step,actions=len(controller.actions),
         trials=sum(q['event']=='verified_close' for q in new),clock=port.tick,
         images_hash=digest(port.images),commands_match=1,observer_match=1,network_match=1,
-        proof=sha(p/'complete.json'),source=sha(__file__))
+        proof=sha(p/'complete.json'),source=sha(__file__),**trace.describe(stop))
 
 def work(job):
     p,root,net=job
@@ -136,7 +192,7 @@ def main():
     a=p.parse_args()
     if a.dev:
         paths=[Z/'dev/gpilot/tr00'/g for g in GROUPS]
-        dest=Z/'dev/gpilot/audit/replay'
+        dest=Z/'dev/gpilot/audit/replay_ik'
     else:
         assert SENSOR.is_socket() and read(Z/'progress.json')['n']==80
         assert len(read(Z/'summary/episodes.json'))==80

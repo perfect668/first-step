@@ -511,6 +511,25 @@ def cross(s):
         assert int(v['any_inner_plane'])==int(min(abs(abs(t)-float(r['gap_mm'])/2) for t in y)<=eps)
     print('Both triangles checked at each endpoint of',len(lines),'intersections')
 
+def inverse_check(r,b):
+    # Recompute the FK residual norms from the actual stop message at its
+    # logged decimal precision, independently of the replay-side diagnostic.
+    stop=r['stopped']
+    assert int(b['ik_terminal'])==int(stop.startswith('unreachable pose'))
+    if not int(b['ik_terminal']):
+        assert not b['ik_joint'] and not b['ik_xyz_error_mm']
+        return
+    import re
+    goal,delta=[[float(z) for z in t.split()] for t in re.findall(r'\[([^\]]+)\]',stop)]
+    assert len(goal)==3 and len(delta)==6
+    assert int(b['ik_iterations'])==90 and 0<=int(b['ik_at_guard'])<=90
+    assert b['ik_joint'] and b['ik_side'] in ('lower','upper')
+    if int(b['ik_at_guard']):assert b['ik_joint'] in b['ik_clipped_joints'].split()
+    assert float(b['ik_nearest_rad'])>=.001-1.e-9
+    for a,x in zip('xyz',goal):equal_float(b['ik_goal_'+a],x,1.e-6)
+    equal_float(b['ik_xyz_error_mm'],math.hypot(*delta[:3])*1000,1.e-4)
+    equal_float(b['ik_rot_error_deg'],math.degrees(math.hypot(*delta[3:])),1.e-5)
+
 def results(base,keys):
     s=base/'summary'
     seal=sha(base/'freeze.json')
@@ -532,6 +551,7 @@ def results(base,keys):
         assert all(int(b[k])==1 for k in ('model','commands_match','observer_match','network_match'))
         assert max(float(b['max_pose_difference']),float(a['pose_max']))<2e-12
         assert sha(HERE/'reaudit93.py')==a['source'] and sha(HERE/'rerender93.py')==b['source']
+        inverse_check(r,b)
         complete=base/'formal'/r['key']/r['group']/'complete.json'
         assert sha(complete)==r['proof'] and get(complete)['seal']==seal
     attempt=read_csv(s/'attempts.csv')
