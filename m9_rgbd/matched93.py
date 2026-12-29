@@ -132,6 +132,59 @@ def summaries(data):
                     lower_ids=ids(b<a),tied_ids=ids(a==b),higher_ids=ids(b>a)))
     return result
 
+def probe_context(base,episodes,closes):
+    """Separate comparison of *decisions* from any change of trajectory.
+    Only compare existing G2/G3 records. Keep non-arrival and divergence.
+    """
+    from clock7 import unpack
+    within={(r['key'],r['group'],r['grasp']):r for r in closes}
+    catalog={(r['key'],r['group']):r for r in episodes}
+    result=[]
+    for key in dict.fromkeys(r['key'] for r in episodes):
+        source={}
+        for group in ('G2','G3'):
+            p=base/key/group
+            q=unpack(p/'q120.zst')
+            m=load(p/'motion.npz')
+            u=load(p/'commands.npz') if (p/'commands.npz').exists() else {}
+            cap=read(p/'acquire.json')['render']
+            obs={a['tick']:a for a in cap}
+            source[group]={}
+            for n in (1,2):
+                row=within.get((key,group,n))
+                if not row:continue
+                t=row['tick']
+                z=t-1440+1
+                assert m['tick'][z-1]==t and (t-1440)%5==0
+                mask=u['tick']<t
+                # Full command stream differs in timing due to validation. Compare
+                # only issued tick, phase, kinematics and close/release flags.
+                changes=digest(*(u[k][mask] for k in sorted(u) if not k.endswith('_ms')))
+                robot=digest(*(m[k][:z] for k in sorted(m)))
+                material=digest(q[:z])
+                sensor=obs[t]['images']
+                sensor_code=' '.join(sensor[x] for x in CHANNELS)
+                s1=catalog[key,group]['S1_tick'] if n==2 else None
+                start=obs[s1]['images'] if s1 is not None else obs[1440]['images']
+                source[group][n]=dict(t=t,surface=material,robot=robot,actions=changes,scan=start,
+                    images=sensor_code,old=row['old'],actual=row['actual'],final=row['new'],
+                    old_info=[row[k] for k in ('old','old_method','old_ids')],
+                    grip=[row[k] for k in ('actual','actual_method','actual_ids','actual_depth_mm')])
+            del q,m,u
+        for n in (1,2):
+            left,right=(source[g].get(n,{}) for g in ('G2','G3'))
+            both=bool(left and right)
+            def eq(k):return int(left[k]==right[k]) if both else None
+            tests={k+'_equal':eq(k) for k in ('t','scan','surface','robot','actions','images','grip','old_info')}
+            matched=int(both and all(tests.values()))
+            if n==1:assert bool(left)==bool(right) and (not both or matched)
+            result.append(dict(key=key,grasp=n,G2_reached=int(bool(left)),G3_reached=int(bool(right)),
+                G2_tick=left.get('t'),G3_tick=right.get('t'),same_context=matched,**tests,
+                G2_prefix=left.get('surface'),G3_prefix=right.get('surface'),
+                G2_final=left.get('final'),G3_original=right.get('old'),G3_final=right.get('final'),
+                G2_actual=left.get('actual'),G3_actual=right.get('actual')))
+    return result
+
 def main():
     a=argparse.ArgumentParser()
     a.add_argument('--dev',action='store_true')
@@ -154,7 +207,8 @@ def main():
     dest.mkdir(exist_ok=True)
     table(dest/'matched_frames.csv',data)
     table(dest/'matched_effects.csv',reports)
+    table(dest/'probe_context.csv',probe_context(base,rr,cc))
     dump(dest/'matched.json',dict(source=sha(__file__),episodes=len(rr),frames=len(data)//4,
-         observed=sum(r['executed'] for r in data),hashes={k:sha(dest/k) for k in ['matched_frames.csv','matched_effects.csv']}))
+         observed=sum(r['executed'] for r in data),hashes={k:sha(dest/k) for k in ['matched_frames.csv','matched_effects.csv','probe_context.csv']}))
 
 if __name__=='__main__':main()

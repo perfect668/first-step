@@ -316,6 +316,42 @@ def after_handoff(base,rr,cc,seq,out):
             out['after_handoff_groups'].append(dict(group=group,event=label,n=n,of_handoffs=len(subset),
                 S0_not_safe=sum(not x['S0_safe'] for x in sub),ids=identifiers(sub)))
 
+def checkpoints(rr,seq,out):
+    """Nested descriptive counts. Leave the official primary and M5 totals alone."""
+    for r in rr:
+        k,g=r['key'],r['group']
+        a=seq[k,g]
+        issue=r['first_intersection']
+        clean=lambda t:t is not None and (issue is None or issue>t)
+        first_release=int(a['release1']) if a['release1'] else None
+        second_release=int(a['release2']) if a['release2'] else None
+        chain=dict(S0=int(r['S0_safe']),handoff=r['primary'] and clean(r['knee_tick']),
+              release1=int(a['first_grip_actual_through_release']) and clean(first_release),
+              S1_no_intersection=clean(r['S1_tick']),S1_score=r['S1_safe'],
+              selected=r['rescan'],actual_regrasp=r['second_actual'] and clean(r['g2_tick']),
+              held_regrasp=r['g2_new']=='held',release2=int(a['second_grip_actual_through_release']) and clean(second_release),
+              S2_no_intersection=clean(r['S2_tick']),S2_score=r['S2_safe'],full_m5=r['passed'])
+        item=dict(key=k,group=g)
+        ok=True
+        first_loss=''
+        for name,value in chain.items():
+            if ok and not value:first_loss=name
+            ok=bool(ok and value)
+            item[name]=int(ok)
+        item['first_missing']=first_loss
+        item['official_primary']=r['primary']
+        item['official_M5']=r['passed']
+        out['checkpoints'].append(item)
+    for g in GROUPS:
+        part=[x for x in out['checkpoints'] if x['group']==g]
+        survivors=part
+        for name in chain:
+            lost=[x for x in survivors if not x[name]]
+            n=len(survivors)
+            survivors=[x for x in survivors if x[name]]
+            out['progression'].append(dict(group=g,checkpoint=name,planned=len(part),eligible=n,
+               remaining=len(survivors),lost=len(lost),remaining_ids=identifiers(survivors),lost_ids=identifiers(lost)))
+
 def run(base,keys,check=False):
     rr=get(base/'episodes.json')
     cc=get(base/'closes.json')
@@ -357,6 +393,7 @@ def run(base,keys,check=False):
     out['cases']=choose(rr,cc,pair)
     clean_contacts(base,keys,rr,cc,out)
     after_handoff(base,rr,cc,seq,out)
+    checkpoints(rr,seq,out)
     # No-intersection regrasp is separate from both primary and full success.
     head=next(x for x in out['clean_pairs'] if x['pair']=='G2-G1' and x['grasp']==2
               and x['scope']=='all' and x['metric']=='actual_clean_from_S0')

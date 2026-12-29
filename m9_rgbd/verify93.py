@@ -226,6 +226,24 @@ def matched(s,rr,cc):
     assert meta['frames']==meta['observed']==len(rr)+sum(r['s1_reached'] for r in rr)+2*len(cc)
     targets={(r['key'],r['group'],r['grasp'],r['step']):r for r in read_csv(d/'target.csv') if r['version']=='used'}
     close={(r['key'],r['group'],str(r['grasp'])):r for r in cc}
+    probes=read_csv(d/'probe_context.csv')
+    assert len(probes)==len(rr)//2
+    assert Counter((v['key'],v['grasp']) for v in probes)==Counter(product({v['key'] for v in rr},('1','2')))
+    for v in probes:
+        for g in ('G2','G3'):
+            unit=close.get((v['key'],g,v['grasp']))
+            assert int(v[g+'_reached'])==int(bool(unit))
+            if unit:
+                assert int(v[g+'_tick'])==unit['tick'] and int(v[g+'_actual'])==unit['actual']
+                assert v[g+'_final']==unit['new']
+                assert len(v[g+'_prefix'])==64
+                if g=='G3':assert v['G3_original']==unit['old']
+        both=bool(int(v['G2_reached']) and int(v['G3_reached']))
+        assert bool(int(v['same_context']))==(both and all(y=='1' for x,y in v.items() if x.endswith('_equal')))
+        if both:
+            assert int(v['surface_equal'])==int(v['G2_prefix']==v['G3_prefix'])
+            if v['grasp']=='1':assert int(v['same_context'])
+            if int(v['same_context']):assert v['G3_original']==v['G2_final']
     bins={}
     scans={}
     for r in data:
@@ -350,6 +368,92 @@ def counted(base):
         assert r['all_errors_match']==r['coverage_match']=='1' and int(r['fields'])>=1
     print('Offline recomputation receipts',len(rec),'episodes,',v['blocks'],'lossless blocks')
 
+def insertion(s,closes):
+    d=s/'online'
+    info=get(d/'insertion.json')
+    checked(HERE,'insertion93.py',info['source'])
+    for f,h in info['hashes'].items():checked(d,f,h)
+    data=read_csv(d/'insertion.csv')
+    assert len(data)==len(closes)==info['n']
+    by={(r['key'],r['group'],r['grasp']):r for r in read_csv(d/'target.csv') if r['step']=='track' and r['version']=='used'}
+    for a,c in zip(data,closes):
+        k=a['key'],a['group'],a['grasp']
+        assert k==(c['key'],c['group'],str(c['grasp']))
+        assert int(a['tick'])==c['tick'] and a['track_tick']==by[k]['tick']
+        assert list(map(int,a['edge'].split()))==c['edge']
+        assert float(a['script_mm'])==(.23 if c['grasp']==1 else .40)
+        for axis,field in [('z','mid_depth_mm'),('y','mid_offset_y')]:
+            equal_float(a[field],sum(float(a[tag+'_'+axis]) for tag in ('command','ik','visual','movement')))
+        equal_float(a['visual_z'],by[k]['approach'])
+        equal_float(a['visual_y'],by[k]['normal'])
+        if c['span']:
+            equal_float(a['pad_min_mm'],c['insert_mm'])
+            equal_float(a['pad_min_mm'],float(a['mid_depth_mm'])+float(a['pad_min_minus_mid_mm']))
+        else:assert not a['pad_min_mm'] and not a['pad_min_minus_mid_mm']
+        if c['actual']:equal_float(min(c['actual_depth_mm']),a['bound_depth_mm'])
+        else:assert not a['bound_depth_mm']
+    for x in read_csv(d/'insertion_groups.csv'):
+        metric=x['metric']
+        sub=[r for r in data if (r['grasp'],r['group'])==(x['grasp'],x['group'])]
+        a=[float(r[metric]) for r in sub if r[metric]]
+        assert len(a)==int(x['n'])==len(sub)-int(x['n_absent'])
+        for tag,p in [('min',0),('p50',.5),('p95',.95),('max',1)]:
+            if a:equal_float(x[tag],summarize93.qtile(a,p))
+            else:assert x[tag]==''
+            if a and tag.startswith('p'):equal_float(x['abs_'+tag],summarize93.qtile([abs(v) for v in a],p))
+    print('Checked depth decomposition of',len(data),'closures')
+
+def jaw(s,closes):
+    d=s/'online'
+    info=get(d/'jaw.json')
+    checked(HERE,'jaw93.py',info['source'])
+    for f,h in info['hashes'].items():checked(d,f,h)
+    length=info['flat_mm']
+    assert info['normal_gap_mm']==4 and info['central_width_mm']==18 and info['window_mm']==12 and 10<length<10.1
+    plots=get(d/'jaw_traces.json')
+    cad=read_csv(d/'jaw_cad.csv')
+    for x in (-8.,0.,8.):
+        sec=[v for v in cad if float(v['x_mm'])==x]
+        assert len(sec)==17 and {10.,12.,20.,30.}<={float(v['insertion_mm']) for v in sec}
+        for v in sec:
+            gap=float(v['gap_mm'])
+            equal_float(gap,float(v['upper_y_mm'])-float(v['lower_y_mm']))
+            if float(v['insertion_mm'])<length:equal_float(gap,4,1.e-4)
+            else:assert gap>4
+    cuts=read_csv(d/'jaw_sections.csv')
+    records=read_csv(d/'jaw.csv')
+    assert len(plots['cloth'])==len(records)==len(closes)==info['n']
+    assert len(cuts)==3*info['edge_count']==3*sum(c['actual_method']=='linear_edge' for c in closes)
+    for c,r in zip(closes,records):
+        def idx(v):return v['key'],v['group'],int(v['grasp']),int(v['tick'])
+        k,g,n,t=idx(c)
+        graph=plots['cloth'][f'{k}-{g}-{n}']
+        assert len(graph)==3 and idx(r)==idx(c) and r['method']==c['actual_method']
+        assert list(map(int,r['actual_ids'].split()))==c['actual_ids']
+        if c['actual']:equal_float(min(c['actual_depth_mm']),r['depth_mm'])
+        else:assert not r['depth_mm']
+        paths=[e for e in cuts if idx(e)==idx(c)]
+        if len(c['actual_ids'])!=2:
+            assert not paths and not r['flat_run_limit_mm'] and not r['projected_mm2']
+            continue
+        assert [float(v['x_mm']) for v in paths]==[-8.,0.,8.]
+        for v,segments in zip(paths,graph):
+            depth=float(v['depth_mm'])
+            y=float(v['y_mm'])
+            equal_float(v['run_mm'],depth+float(v['end_z_mm']))
+            assert abs(y)<=2.000001 and 0<=depth<=12 and 0<=float(v['run_mm'])<=length+1.e-5
+            assert min(math.hypot(u-depth,w-y) for a in segments for u,w in a)<1.e-5
+            assert v['limit'] in ('flat','wall','turn','edge')
+            if v['limit']=='wall':equal_float(abs(float(v['end_y_mm'])),2,1.e-5)
+            if v['limit']=='flat':equal_float(v['run_mm'],length,1.e-5)
+        for a,b in zip(paths[::2],c['actual_depth_mm']):equal_float(a['depth_mm'],b,1.e-5)
+        equal_float(r['slope_center_deg'],paths[1]['slope_deg'])
+        v=min(paths,key=lambda w:float(w['end_z_mm']))
+        equal_float(r['flat_run_limit_mm'],float(r['depth_mm'])+float(v['end_z_mm']))
+        assert r['limited_by']==v['limit'] and r['limiting_x_mm']==v['x_mm']
+        assert 0<=float(r['projected_mm2'])<=float(r['connected_mm2'])+1.e-8 and float(r['other_mm2'])>=0
+    print('Measured CAD gaps and confirmed cross sections for',len(records),'closures')
+
 def results(base,keys):
     s=base/'summary'
     seal=sha(base/'freeze.json')
@@ -387,6 +491,8 @@ def results(base,keys):
     cc=get(s/'closes.json')
     timing(s,full,cc)
     matched(s,full,cc)
+    insertion(s,cc)
+    jaw(s,cc)
     spatial(s,full,get(base/'freeze.json'))
     print('Deep pairs, M5 checks and camera-policy replay verified',len(attempt)-80,'extra attempts')
 
@@ -451,6 +557,15 @@ def deep(base,jobs):
         assert pairs==get(base/'summary/checks.json')['rows']
         equal(episodes,base/'summary/episodes.json')
         equal(closes,base/'summary/closes.json')
+        # Repeat both material-depth and CAD calculations against the original
+        # closed-pose archives. Do not use saved diagram coordinates as input.
+        import jaw93,insertion93
+        new=Path(work)/'metrology'
+        new.mkdir()
+        insertion93.run(base/'formal',episodes,closes,new)
+        jaw93.run(base/'formal',closes,new)
+        for name in ('insertion.json','jaw.json'):
+            assert get(new/name)==get(base/'summary/online'/name)
         with ProcessPoolExecutor(jobs) as pool:
             for i,r in enumerate(pool.map(one,paths),1):
                 assert r['matched']

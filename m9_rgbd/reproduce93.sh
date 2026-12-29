@@ -102,6 +102,8 @@ run93 paired93 --deep
 run93 evaluate93
 run93 profile93
 run93 online_tables93
+run93 insertion93
+run93 jaw93
 OMP_THREAD_LIMIT=2 run93 localize93
 run93 matched93 -j "$NCPU93"
 run93 summarize93

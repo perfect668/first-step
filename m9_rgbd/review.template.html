@@ -106,6 +106,20 @@ summary{font-size:14px;color:var(--accent);width:fit-content}
 #qual td:last-child{white-space:normal;min-width:92px}
 #contact{font-size:14px}
 #contact p+p{margin-top:7px}
+#sliceTools{margin:15px 0 8px}
+#slicePanel{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(265px,1fr);gap:16px;align-items:center}
+#sliceTools .picks,#sliceGraph,#sheetText{min-width:0}
+#profileCanvas{display:block;width:100%;border-radius:8px;background:var(--paper)}
+#sheetText{margin:4px 0}
+#sheetText h3{font-size:17px;margin-bottom:4px}
+#sheetText .lines{margin-top:4px}
+#sheetText .lines>div{border-top:1px solid var(--rule);padding:5px 0}
+#profileKey{display:flex;gap:6px 16px;flex-wrap:wrap;font-size:13px;margin:7px 0 0 4px}
+#profileKey span::before{content:'';display:inline-block;width:20px;border-top:3px solid currentColor;margin-right:6px;vertical-align:middle}
+#profileKey .mat{color:var(--warn)}
+#profileKey .pad{color:var(--key)}
+#profileKey .pad::before{border-top-style:dashed}
+@media(max-width:860px){#slicePanel{grid-template-columns:minmax(0,1fr);gap:6px}}
 #trace{margin-top:12px}
 #numbers td{font-size:15px}
 #offline{margin-top:13px}
@@ -160,6 +174,22 @@ footer{padding:0 4px 8px;color:var(--dim);font-size:13px;overflow-wrap:anywhere}
 <details><summary>初态、两次落稳与各区新增误露</summary>
 <div class="rail"><table><thead><tr><th>组 / 状态</th><th>物理步</th><th>右小腿覆盖</th><th>左小腿</th><th>右大腿</th><th>左大腿</th><th>躯干</th><th>落稳</th><th>阶段达标</th></tr></thead><tbody id="zones"></tbody></table></div>
 <p class="note">S0、S2 右小腿覆盖须 ≥90%，S1 须 ≤20%。四个保护区各自以 S0 已覆盖部分为分母，新增误露须 ≤10%。未达项不计成功。</p>
+</details>
+<details id="sectionView"><summary id="sectionLabel">被边与夹指实测截面</summary>
+<div class="row" id="sliceTools"><div class="picks">
+<label>闭合<select id="jawNumber"><option value="1">首抓</option><option value="2">重抓</option></select></label>
+<label>截面 X<select id="slicePos"><option value="0">−8 mm</option><option value="1" selected>中心</option><option value="2">+8 mm</option></select></label>
+<label>范围<select id="sliceScale"><option value="0">指尖放大</option><option value="1">指面全段</option></select></label>
+</div><span class="small" id="sliceTick"></span></div>
+<div id="slicePanel"><div id="sliceGraph"><svg id="profileCanvas" role="img" aria-label="闭合时夹指 CAD 与真实被面在指定工具截面的交线"></svg>
+<div id="profileKey"><span>闭合夹指</span><span class="mat">被面中面</span><span class="pad">原判抓窗口</span></div></div>
+<div id="sheetText" aria-live="polite"></div></div>
+<p class="note">横轴从指尖向爪内量，单位 mm。圆点标出双点绑定那条材料边在本截面的位置。中心截面只用来复核。夹口宽 4 mm，平行指面延伸约 10 mm，原判定上限为 12 mm。</p>
+<p class="note">固定被形和朝向，从绑定边追踪同层布料。以三个截面中最先碰到指面、折返或离开平行段的位置估算浅端上限。投影只统计中央 18 mm 宽平行间隙内、与绑定边相连的网格。两项只供几何诊断，不能判断接触面积、受力或防滑性能。</p>
+</details>
+<details id="jaw"><summary id="jawLabel">夹入深度分解</summary>
+<div class="rail"><table><thead><tr><th>阶段</th><th>目标投影</th><th>逆解残差</th><th>视觉偏差</th><th>材料移动项</th><th>实际中点</th><th>样点与中点差</th><th>两样点最浅</th><th>实抓最浅</th></tr></thead><tbody id="jawRows"></tbody></table></div>
+<p class="note">单位 mm。前四项相加为目标段的实际中点夹入，再加样点与中点差，得到两样点中较浅的一侧。最浅夹入为负表示至少一个样点没有进入夹口。目标段没有横跨两样点时留空。末列按实际绑定独立记录，包括单点。数值先计算后舍入。</p>
 </details>
 <details id="limits"><summary id="limitsLabel">夹指相交位置和落稳依据</summary>
 <div class="rail"><table><thead><tr><th>阶段</th><th>首步</th><th>动作</th><th>相对闭合 / 步</th><th>相对松手 / 步</th><th>当时绑定点</th><th>相交面所含绑定点</th><th>相交面数</th><th>相交步数</th></tr></thead><tbody id="hitRows"></tbody></table></div>
@@ -223,7 +253,7 @@ const idText=x=>x&&x.length?x.join('/'):'空';
 const physical=t=>t==null||t===''?'未达':t+' 步';
 const vid=$('vid');
 const groupKeys=data.groups.map(r=>r.group);
-const [startKey,startGroup]=location.hash.substring(1).split('-');
+const [startKey,startGroup,startPanel]=location.hash.substring(1).split('-');
 let group=groupKeys.includes(startGroup)?startGroup:'G1',key=keys.includes(startKey)?startKey:keys[0],hasFilm=false;
 text('subtitle','右臂 · AGX 夹爪 · '+keys.length+' 个铺放 · '+data.runs.length+' 回合 · 无扰动 · 关闭 MPPI');
 text('denominator','每组 '+keys.length+' 个新初态，未到达计未通过。重抓栏另列实际闭合数。点击配对表中的数字可查看初态编号。');
@@ -324,8 +354,77 @@ function plots(){
   return '<figure><a href="'+url+'.png"><img alt="'+p.group+' 第 '+p.tick+' 步夹口窗口与网格叠图" src="'+url+'.png"></a><figcaption>'+makeLink('overlays/'+p.name+'.png','全尺寸复核图')+makeLink('overlays/'+p.name+'/evidence.json','标定与坐标')+native+'</figcaption></figure>';
  }).join(''));
 }
+function showJaw(){
+ const n=Number($('jawNumber').value),pos=Number($('slicePos').value);
+ const same=x=>x.key===key&&x.group===group&&Number(x.grasp)===n;
+ const c=data.jaw.find(same),piece=data.cuts.filter(same)[pos];
+ const name=key.toUpperCase()+' · '+group+' · '+(n===1?'首抓':'重抓');
+ text('sliceTick',name+' · '+physical(c?.tick));
+ $('sliceGraph').hidden=!c;
+ if(!c){fill('sheetText','该回合未到达这次闭合。');fill('profileCanvas','');return}
+ const item=(a,b)=>'<div><span>'+a+'</span><b>'+b+'</b></div>';
+ const x=[-8,0,8][pos];
+ const j=['minus','center','plus'][pos];
+ const reasons={wall:'指面',flat:'平行段末端',turn:'折返',edge:'被面边界'};
+ let html='<h3>'+({linear_edge:'双点绑定',vertex:'单点绑定',empty:'夹空',occluded:'有遮挡',ambiguous:'多解'}[c.method]||c.method)+'</h3><div class="lines">';
+ if(c.actual_ids)html+=item('材料编号',c.actual_ids.replace(' ',' / '))+item(piece?'双点浅端':'单点夹入',fmt(c.depth_mm,3)+' mm');
+ if(piece){
+  html+=item('本截面夹入',fmt(piece.depth_mm,3)+' mm')+item('被面与进爪轴夹角',fmt(piece.slope_deg,1)+'°')+
+    item('三截面静态浅端上限',fmt(c.flat_run_limit_mm,2)+' mm')+item('先受限于',reasons[c.limited_by]+' · X = '+Number(c.limiting_x_mm)+' mm')+
+    item('同层投影面积',fmt(c.projected_mm2,2)+' mm²');
+ }else{
+  const a=findContact(group,n);
+  if(a?.span)html+=item('原目标段浅端',fmt(a.insert_mm,3)+' mm');
+  html+='<p class="note">没有实际双点绑定。保留原始交线，未把目标段或单个顶点当成夹住的一整片布。</p>';
+ }
+ const d=data.cad.filter(r=>Number(r.x_mm)===x&&[10,20,30].includes(Number(r.insertion_mm)));
+ html+='</div><p class="note">距指尖 10 / 20 / 30 mm 处的闭爪间隙分别为 '+d.map(v=>fmt(v.gap_mm)).join(' / ')+' mm。</p>';
+ fill('sheetText',html);
+ const svg=$('profileCanvas'),width=svg.clientWidth||620;
+ const full=$('sliceScale').value==='1';
+ const left=full?32:7,right=full?10:5,dy=full?7.2:3.9;
+ const small=width<450;
+ const k=(width-28)/(left+right),h=2*dy*k+47;
+ const ox=14+k*left,oy=dy*k+14;
+ svg.setAttribute('viewBox','0 0 '+width+' '+h);
+ svg.setAttribute('height',h);
+ const path=(v,stroke,b=1,dash='')=>'<path d="'+v+'" stroke="var(--'+stroke+')" fill="none" stroke-width="'+b+'" stroke-linecap="round" stroke-dasharray="'+dash+'"/>';
+ const label=(x,y,s,col='dim',anchor='middle')=>'<text x="'+x+'" y="'+y+'" text-anchor="'+anchor+'" fill="var(--'+col+')" font-size="12">'+s+'</text>';
+ const segment=seg=>seg.map(line=>line.map(([d,y],i)=>(i?'L':'M')+(ox-k*d)+' '+(oy-k*y)).join('')).join('');
+ let out='';
+ const step=full?5:1;
+ for(let d=Math.ceil(-right/step)*step;d<=left;d+=step){
+  const x0=ox-d*k;
+  out+=path('M'+x0+' 8V'+(h-26),d===0?'dim':'rule',d===0?1.4:1,d===0?'4 4':'');
+  if(!small||!(d%(2*step)))out+=label(x0,h-9,d===0?'指尖':d);
+ }
+ for(let y=Math.ceil(-dy);y<=dy;y++)out+=path('M7 '+(oy-k*y)+'H'+(width-7),'rule');
+ out+='<rect x="'+(ox-12*k)+'" y="'+(oy-k*2)+'" width="'+(12*k)+'" height="'+(4*k)+'" fill="var(--wash)"/>';
+ out+=path('M'+ox+' '+(oy-2*k)+'h'+(-12*k)+'v'+(4*k)+'H'+ox+'Z','key',1.7,'5 4');
+ out+='<defs><clipPath id="profileClip"><rect x="0" y="4" width="'+width+'" height="'+(h-29)+'"/></clipPath></defs><g clip-path="url(#profileClip)">';
+ for(const finger of ['1','2'])out+=path(segment(data.section.cad[j+'_'+finger]),'text',2.4);
+ out+=path(segment(data.section.cloth[key+'-'+group+'-'+n][pos]),'warn',3.4);
+ if(piece)out+='<circle cx="'+(ox-Number(piece.depth_mm)*k)+'" cy="'+(oy-Number(piece.y_mm)*k)+'" r="4.4" fill="var(--warn)" stroke="var(--card)" stroke-width="1.4"/>';
+ out+='</g>';
+ if(!full||!small)out+=label(16,oy+4,'← 向爪内','key','start');
+ fill('profileCanvas',out);
+}
+for(const id of ['jawNumber','slicePos','sliceScale'])$(id).onchange=showJaw;
+$('sectionView').ontoggle=()=>{if($('sectionView').open)showJaw()};
+new ResizeObserver(()=>{if($('sectionView').open)showJaw()}).observe($('sectionView'));
+
 function detailsForGroup(){
  const here=key.toUpperCase()+' · '+group;
+ text('sectionLabel',here+'　被边与夹指实测截面');
+ showJaw();
+ text('jawLabel',here+'　实际夹入深度分解');
+ fill('jawRows',[1,2].map(n=>{
+  const j=data.insertion.find(x=>x.key===key&&x.group===group&&Number(x.grasp)===n);
+  const name=n===1?'首抓':'重抓';
+  if(!j)return row([name+' · 未达',...Array(8).fill('—')]);
+  const val=k=>k==='ik_z'&&Math.abs(Number(j[k]))<0.0001?'≈0':fmt(j[k],3);
+  return row([name,...['command_z','ik_z','visual_z','movement_z','mid_depth_mm','pad_min_minus_mid_mm','pad_min_mm','bound_depth_mm'].map(val)]);
+ }).join(''));
  text('limitsLabel',here+'　相交位置和落稳依据');
  text('alignedLabel',here+'　闭合前同一帧的四输入误差');
  const r=chosen(data.runs);
@@ -429,9 +528,13 @@ function geometry(){
  text('sample',rows.length?rows[0].scenes+' 个铺放、'+rows[0].n+' 个目标边时刻。每格为中位数 / P95，距离单位 mm。各输入使用相同目标段和闭合坐标系。抓取邻域按材料坐标 60 mm 范围统计。静态定位不计作闭环实抓。':'这一组合没有可用片段。');
 }
 $('offline').onchange=geometry;geometry();
-fill('tLinks',[['episodes','逐回合'],['pairs','配对编号'],['closes','逐次闭合'],['online/rescan','重选候选'],['transitions','判定变化'],['online/intersections','相交区间'],['online/onset_faces','相交面编号'],['online/settling','落稳依据'],['online/matched_effects','同帧输入对照'],['clean_counts','无相交实抓'],['confusion','混淆矩阵'],['offline/keyframes','四输入误差'],['offline/coverage','保护区与覆盖'],['timing','耗时'],['checks','同初态校验'],['rerender','逐帧回放'],['server_files','服务器文件哈希']].map(([p,n])=>makeLink('summary/'+p+'.csv',n)).join(''));
+fill('tLinks',[['episodes','逐回合'],['pairs','配对编号'],['closes','逐次闭合'],['online/rescan','重选候选'],['online/insertion','夹入分解'],['online/jaw','闭合几何'],['online/jaw_sections','同层截面'],['online/jaw_cad','指间净距'],['after_handoff','接管后首个问题'],['progression','逐段保留数'],['online/probe_context','两组闭合对齐'],['transitions','判定变化'],['online/intersections','相交区间'],['online/onset_faces','相交面编号'],['online/settling','落稳依据'],['online/matched_effects','同帧输入对照'],['clean_counts','无相交实抓'],['confusion','混淆矩阵'],['offline/keyframes','四输入误差'],['offline/coverage','保护区与覆盖'],['timing','耗时'],['checks','同初态校验'],['rerender','逐帧回放'],['server_files','服务器文件哈希']].map(([p,n])=>makeLink('summary/'+p+'.csv',n)).join(''));
 text('audit','冻结代码 '+data.commit+'　·　冻结记录 SHA-256　'+data.seal);
 show(key);
+if(['jaw','jaw2'].includes(startPanel)){
+ $('jawNumber').value=startPanel==='jaw2'?'2':'1';$('sectionView').open=true;
+ requestAnimationFrame(()=>{$('sectionView').scrollIntoView()});
+}
 </script>
 </body>
 </html>
