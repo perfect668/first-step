@@ -40,18 +40,27 @@ def payload(root,folder,all_movies=False):
     for r in plates:
         r['raw']=(root/'overlays'/r['name']/'kinect_top_rgb.png').exists()
     def load(name):return read_csv(s/(name+'.csv'))
+    # The matched rows cover the last observation before closing, with the
+    # recorded target and tool. S1 without a close is retained in the CSV.
+    selected_rows=[keep(r,'key source grasp tick mode executed midpoint height_abs normal_abs approach_abs angle')
+                   for r in load('online/matched_frames') if r['step']=='track']
+    windows=[keep(r,'key group stage rms_mm_s rms_extent_mm max_extent_mm limit_rms_mm_s limit_rms_extent_mm limit_max_extent_mm worst_material_id')
+             for r in load('online/settling')]
+    hits=load('online/onsets') if (s/'online/onsets.csv').is_file() else []
     return dict(path=folder,commit=info['commit'],seal=hashlib.sha256((root/'freeze.json').read_bytes()).hexdigest(),
          slots=slots,films=selected,plates=plates,traces=traces,
          cases={r['category']:r['first'] for r in load('cases')},groups=load('groups'),
          pairs=[r for r in load('pairs') if r['metric'] in ('primary','strict','second_actual','passed')],
          runs=runs,closes=closes,stats=stats,sequence=load('online/sequence'),confusion=load('confusion'),
          rescans=load('online/rescan') if (s/'online/rescan.csv').is_file() else [],
-         timing=load('timing_episodes'))
+         timing=load('timing_episodes'),matched=selected_rows,onsets=hits,windows=windows)
 
 def make(root,out,all_movies=False):
     data=payload(root,Path(os.path.relpath(root,out.parent)).as_posix(),all_movies)
     assert len(data['runs'])==80 and len(data['slots'])==20 and len(data['stats'])==192
     assert len(data['timing'])==80 and len(data['sequence'])==80
+    assert len(data['matched'])==4*len(data['closes'])
+    assert len(data['windows'])==sum(1+r['s1_reached']+r['s2_reached'] for r in data['runs'])
     if all_movies:assert len(data['films'])==20
     page=render(data)
     out.parent.mkdir(exist_ok=True,parents=True)

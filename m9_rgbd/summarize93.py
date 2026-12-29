@@ -268,6 +268,54 @@ def clean_contacts(base,keys,rr,cc,out):
                     out['clean_pairs'].append(dict(pair=new+'-'+old,grasp=n,scope=scope,n=len(ids),
                         metric=m,**{k:len(hist[k]) for k in BINS},**{k+'_ids':' '.join(hist[k]) for k in BINS}))
 
+def after_handoff(base,rr,cc,seq,out):
+    """Supplementary chronology among handoffs. A bad S0 remains a full failure.
+    Only timestamped events are ordered. No new rule is applied to the score.
+    """
+    hits=defaultdict(list)
+    path=base/'online/intersections.csv'
+    if path.is_file():
+        for h in read_csv(path):
+            hits[h['key'],h['group']].append(h)
+    for r in rr:
+        if not r['primary']:continue
+        key,g,t=r['key'],r['group'],r['knee_tick']
+        events=[]
+        def add(tick,label):
+            assert tick is not None and tick>=t
+            events.append((tick,len(events),label))
+        for h in hits[key,g]:
+            if int(h['end'])<t:continue
+            # Existing intervals are retained even if starting before the handoff.
+            phase=h['phase0'] if int(h['start'])>=t else 'preexisting'
+            add(max(t,int(h['start'])),'intersection_'+phase)
+        for name in ('S1','S2'):
+            if r[name+'_tick'] is not None and not r[name+'_safe']:add(r[name+'_tick'],name+'_score')
+        for v in cc:
+            if v['key']==key and v['group']==g and v['grasp']==2:
+                if not v['actual']:add(v['tick'],'miss_2')
+                elif v['new']!='held':add(v['probe_end'] or v['tick'],v['new']+'_2')
+        if r['stopped']:
+            msg=r['stopped']
+            reason=('selection_2' if 'no exposed' in msg else 'speed' if 'speed' in msg
+                    else 'IK' if 'unreachable' in msg or 'IK' in msg else 'policy_stop')
+            add(r['last_tick'],reason)
+        if events:step,_,label=min(events)
+        else:step,label=None,('passed' if r['passed'] else 'no_later_timed_event')
+        out['after_handoff'].append(dict(key=key,group=g,S0_safe=r['S0_safe'],knee_tick=t,
+            earliest_issue_overall=r['first_failure'],event=label,event_tick=step,
+            seconds_after_handoff=(step-t)/120 if step is not None else None,passed=r['passed'],
+            first_finger=r['first_finger'],first_finger_phase=seq[key,g]['finger_phase'],
+            S1_reached=r['s1_reached'],S1_stable=r['S1_stable'],S1_target=r['S1_target'],S1_safe=r['S1_safe'],
+            second_reached=r['second_reached'],second_actual=r['second_actual'],S2_safe=r['S2_safe']))
+    for group in GROUPS:
+        subset=[d for d in out['after_handoff'] if d['group']==group]
+        count=Counter(x['event'] for x in subset)
+        for label,n in count.most_common():
+            sub=[d for d in subset if d['event']==label]
+            out['after_handoff_groups'].append(dict(group=group,event=label,n=n,of_handoffs=len(subset),
+                S0_not_safe=sum(not x['S0_safe'] for x in sub),ids=identifiers(sub)))
+
 def run(base,keys,check=False):
     rr=get(base/'episodes.json')
     cc=get(base/'closes.json')
@@ -308,6 +356,14 @@ def run(base,keys,check=False):
              net=a-b,delta_pp=100*(a-b)/len(keys),discordant=n,sign_p_two_sided=pv if n else None))
     out['cases']=choose(rr,cc,pair)
     clean_contacts(base,keys,rr,cc,out)
+    after_handoff(base,rr,cc,seq,out)
+    # No-intersection regrasp is separate from both primary and full success.
+    head=next(x for x in out['clean_pairs'] if x['pair']=='G2-G1' and x['grasp']==2
+              and x['scope']=='all' and x['metric']=='actual_clean_from_S0')
+    for k in ('gain','loss'):
+        ids=head[k+'_ids'].split()
+        out['cases'].append(dict(category='head_clean_regrasp_'+k,first=ids[0] if ids else None,
+                                 count=len(ids),all_ids=head[k+'_ids']))
     for name,rows in out.items():save(base/(name+'.csv'),rows,check)
     print('Checked',len(rr),'episodes,',len(cc),'closures,',len(pair),'contrasts')
     for x in out['groups']:

@@ -3,9 +3,10 @@
 本目录只做 EnJade 连续仿真。假人、照护床、H1 右臂、AGX 夹爪、1.80 m 被子及原轨迹继承上游。执行端按原 M5 几何绑定计实抓。该结果不能说明真机摩擦、夹力、抗撕裂或防滑性能。
 
 - [预先固定的 20 个铺放](evidence/placements.csv)和[去重记录](evidence/dedup.json)
-- [方法、盲区与统计口径](PROTOCOL.md)
+- [方法、盲区与统计口径](PROTOCOL.md) 和[视觉校验与开发记录](VALIDATION.md)
+- [四输入离线定位结果](OFFLINE.md)与[逐帧复算清单](evidence/summary/recount.csv)
 - [配置](config.json)、[单回合](online93.py)、[有限队列](batch93.py)、[独立评分](evaluate93.py)、[配对审计](paired93.py)
-- [从已归档上游数据复跑](reproduce93.sh)
+- [复核和复跑说明](REPRODUCE.md)与[执行入口](reproduce93.sh)
 
 | 组 | 控制器能看到的图像 | 判抓 |
 |---|---|---|

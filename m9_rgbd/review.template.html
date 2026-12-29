@@ -157,9 +157,19 @@ footer{padding:0 4px 8px;color:var(--dim);font-size:13px;overflow-wrap:anywhere}
 </div></div>
 <div class="rail" id="caseTable"><table><thead><tr><th>组别</th><th>首抓实 / 判</th><th>接管</th><th>空爪调用</th><th>首次相交 / 步</th><th>S1 覆盖</th><th>重抓实 / 判</th><th>S2 覆盖</th><th>整轮</th><th>首个问题</th></tr></thead><tbody id="caseRows"></tbody></table></div>
 <p class="note" id="movieStatus"></p>
-<details><summary>两次落稳与各区新增误露</summary>
+<details><summary>初态、两次落稳与各区新增误露</summary>
 <div class="rail"><table><thead><tr><th>组 / 状态</th><th>物理步</th><th>右小腿覆盖</th><th>左小腿</th><th>右大腿</th><th>左大腿</th><th>躯干</th><th>落稳</th><th>阶段达标</th></tr></thead><tbody id="zones"></tbody></table></div>
-<p class="note">S1 右小腿覆盖须 ≤20%，S2 须 ≥90%。四个保护区各自以 S0 已覆盖部分为分母，新增误露须 ≤10%。未达项不计成功。</p>
+<p class="note">S0、S2 右小腿覆盖须 ≥90%，S1 须 ≤20%。四个保护区各自以 S0 已覆盖部分为分母，新增误露须 ≤10%。未达项不计成功。</p>
+</details>
+<details id="limits"><summary id="limitsLabel">夹指相交位置和落稳依据</summary>
+<div class="rail"><table><thead><tr><th>阶段</th><th>首步</th><th>动作</th><th>相对闭合 / 步</th><th>相对松手 / 步</th><th>当时绑定点</th><th>相交面所含绑定点</th><th>相交面数</th><th>相交步数</th></tr></thead><tbody id="hitRows"></tbody></table></div>
+<p class="note">记录从 S0、S1 开始各段中的首次夹指与被面相交。负数表示早于该事件。相交面中的绑定点只描述三角形顶点，不推断接触力。相交步数按每个阶段内的所有物理步去重。</p>
+<div class="rail"><table><thead><tr><th>落稳状态</th><th>均方根速度 mm/s</th><th>均方根位移范围 mm</th><th>最大位移范围 mm</th><th>最大位移顶点</th></tr></thead><tbody id="windowRows"></tbody></table></div>
+<p class="note">各格为末 0.5 秒的实测值 / 上限。三项都在限内才算落稳。显示精度只影响读数，判定用未舍入值。</p>
+</details>
+<details id="aligned"><summary id="alignedLabel">闭合前同一帧的四输入误差</summary>
+<div class="rail"><table><thead><tr><th>目标边</th><th>物理步</th><th>输入</th><th>中点</th><th>高度</th><th>法向</th><th>进爪</th><th>边方向角 °</th></tr></thead><tbody id="alignRows"></tbody></table></div>
+<p class="note">固定所选组的目标段、曝光、单目先验和闭合夹爪位姿。高度、法向、进爪均为绝对误差，距离按 mm 计。带“执行”标记的是当时在线输入，其他行为静态复核。未达闭合的阶段不设目标段。</p>
 </details>
 <div id="photo"></div>
 </section>
@@ -212,8 +222,9 @@ const findContact=(g,i)=>data.closes.find(c=>c.key===key&&c.group===g&&c.grasp==
 const idText=x=>x&&x.length?x.join('/'):'空';
 const physical=t=>t==null||t===''?'未达':t+' 步';
 const vid=$('vid');
-let group='G1',key=keys.includes(location.hash.substring(1))?location.hash.substring(1):keys[0],hasFilm=false;
 const groupKeys=data.groups.map(r=>r.group);
+const [startKey,startGroup]=location.hash.substring(1).split('-');
+let group=groupKeys.includes(startGroup)?startGroup:'G1',key=keys.includes(startKey)?startKey:keys[0],hasFilm=false;
 text('subtitle','右臂 · AGX 夹爪 · '+keys.length+' 个铺放 · '+data.runs.length+' 回合 · 无扰动 · 关闭 MPPI');
 text('denominator','每组 '+keys.length+' 个新初态，未到达计未通过。重抓栏另列实际闭合数。点击配对表中的数字可查看初态编号。');
 fill('groupRows',data.groups.map((s,i)=>row(['<span class="caption">'+s.group+'</span>'+labels[i],s.first_actual,'<strong>'+s.primary+'</strong>',s.strict,s.S1_safe,s.second_actual+' / '+s.reached_close2,s.passed])).join(''));
@@ -260,14 +271,14 @@ function matrixCase(){
   return row(cells).replace('<tr>','<tr'+(group===r.group?' class="active"':'')+'>');
  }).join(''));
  $('caseRows').querySelectorAll('button').forEach(b=>b.onclick=()=>selectGroup(b.dataset.select));
- fill('zones',ep.flatMap(r=>['S1','S2'].map(s=>row([r.group+' · '+s,r[s+'_tick']??'未达',pct(r[s+'_pct']),
+ fill('zones',ep.flatMap(r=>['S0','S1','S2'].map(s=>row([r.group+' · '+s,r[s+'_tick']??'未达',pct(r[s+'_pct']),
      ...['other_calf','right_thigh','left_thigh','trunk'].map(k=>r[s+'_'+k+'_pct']==null?'—':tag(pct(r[s+'_'+k+'_pct']),r[s+'_'+k+'_pct']>10?'bad':'neutral')),
      flag(r[s+'_stable'],'稳','未稳'),flag(r[s+'_safe'])]))).join(''));
 }
 function summaries(r){
  const profile=chosen(data.timing),event=chosen(data.sequence);
  const call=r.knee_tick===null?'未到达':physical(r.knee_tick)+' · '+flag(r.primary);
- let values=[['首次接管',call],['网络空爪调用 / 总数',r.empty_calls+' / '+r.network],
+ let values=[['初态右小腿覆盖 / 落稳',pct(r.S0_pct)+' · '+flag(r.S0_stable,'稳','未稳')],['首次接管',call],['网络空爪调用 / 总数',r.empty_calls+' / '+r.network],
   ['首次夹指相交',r.first_finger===null?'无':tag(physical(r.first_finger),'bad')],
   ['首个问题',label(r)+(r.failure_tick?' · '+r.failure_tick+' 步':'')],
   ['终止',physical(r.last_tick)+' · '+(phases[r.last_phase]||r.last_phase)],
@@ -313,18 +324,49 @@ function plots(){
   return '<figure><a href="'+url+'.png"><img alt="'+p.group+' 第 '+p.tick+' 步夹口窗口与网格叠图" src="'+url+'.png"></a><figcaption>'+makeLink('overlays/'+p.name+'.png','全尺寸复核图')+makeLink('overlays/'+p.name+'/evidence.json','标定与坐标')+native+'</figcaption></figure>';
  }).join(''));
 }
+function detailsForGroup(){
+ const here=key.toUpperCase()+' · '+group;
+ text('limitsLabel',here+'　相交位置和落稳依据');
+ text('alignedLabel',here+'　闭合前同一帧的四输入误差');
+ const r=chosen(data.runs);
+ const hits=data.onsets.filter(x=>x.key===key&&x.group===group);
+ const signs=v=>v===''?'—':Number(v)>0?'+'+v:v;
+ const entry=x=>x?x.split(' ').join('/'):'无';
+ fill('hitRows',[1,2].map(n=>{
+  const name=n===1?'掀开':'回盖';
+  const p=hits.find(h=>Number(h.grasp)===n);
+  if(!p)return row([name,n===2&&!r.s1_reached?'未达':'无相交',...Array(7).fill('—')]);
+  return row([name,p.tick,phases[p.phase]||p.phase,signs(p.relative_close),signs(p.relative_release),
+        entry(p.held),entry(p.bound_vertices_touched),p.faces,p.stage_hit_ticks]);
+ }).join(''));
+ const over=(x,k)=>tag(fmt(x[k],3)+' / '+x['limit_'+k],Number(x[k])>Number(x['limit_'+k])?'bad':'neutral');
+ fill('windowRows',['S0','S1','S2'].map(n=>{
+  const w=data.windows.find(x=>x.key===key&&x.group===group&&x.stage===n);
+  if(!w)return row([n+' · 未达',...Array(4).fill('—')]);
+  return row([n+' · '+flag(r[n+'_stable'],'稳','未稳'),...['rms_mm_s','rms_extent_mm','max_extent_mm'].map(k=>over(w,k)),w.worst_material_id]);
+ }).join(''));
+ const updates=data.matched.filter(x=>x.key===key&&x.source===group);
+ fill('alignRows',[1,2].map(n=>{
+  const source=updates.filter(x=>Number(x.grasp)===n);
+  const name=n===1?'首抓':'重抓';
+  if(!source.length)return row([name+' · 未达',...Array(7).fill('—')]);
+  return source.map(x=>row([name,x.tick,x.mode+(Number(x.executed)?' · 执行':''),
+      ...['midpoint','height_abs','normal_abs','approach_abs','angle'].map(k=>fmt(x[k],3))])
+     .replace('<tr>',Number(x.executed)?'<tr class="active">':'<tr>')).join('');
+ }).join(''));
+}
 function selectGroup(g){
  group=g;
  text('activeGroup',labels[Number(g[1])]);
  $('examples').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.key===key&&b.dataset.g===g)));
  $('group').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(group===b.dataset.group)));
- matrixCase();summaries(chosen(data.runs));plots();
+ matrixCase();summaries(chosen(data.runs));detailsForGroup();plots();
+ try{history.replaceState(null,'','#'+key+'-'+group)}catch{}
 }
 function show(k,g=group){
  if(!keys.includes(k))return;
  key=k;
  $('selectScene').value=k;
- try{history.replaceState(null,'','#'+k)}catch{}
  $('prev').disabled=k===keys[0];$('next').disabled=k===keys.at(-1);
  const rec=data.slots.find(r=>r.id===k);
  text('sceneName',k.toUpperCase());
@@ -352,7 +394,7 @@ $('next').onclick=()=>show(keys[keys.indexOf(key)+1]);
 fill('group',groupKeys.map(g=>'<button data-group="'+g+'">'+g+'</button>').join(''));
 $('group').querySelectorAll('button').forEach(b=>b.onclick=()=>selectGroup(b.dataset.group));
 fill('selectScene',keys.map(k=>'<option value="'+k+'">'+k.toUpperCase()+(data.films.includes(k)?' · 视频':'')+'</option>').join(''));
-const examples=[['gain','首次改善','G1'],['loss','首次退步','G2'],['G0_empty_fp','空爪误报','G0'],['G2-G1_gain','头部新增','G2'],['G2-G1_loss','头部失去','G2'],['probe_fixed_fn','试提恢复','G3'],['probe_fixed_fp','试提纠正误报','G3'],['second_actual','重抓实抓',null],['passed','整轮通过',null]];
+const examples=[['gain','首次改善','G1'],['loss','首次退步','G2'],['G0_empty_fp','空爪误报','G0'],['G2-G1_gain','头部新增','G2'],['G2-G1_loss','头部失去','G2'],['G3-G2_gain','试提新增','G3'],['G3-G2_loss','试提失去','G3'],['probe_fixed_fn','试提恢复','G3'],['probe_fixed_fp','试提纠正误报','G3'],['probe_rejected_tp','试提拒绝真抓','G3'],['probe_rejected_fp','试提拒绝误报','G3'],['second_actual','重抓实抓',null],['head_clean_regrasp_gain','头部新增无相交重抓','G2'],['head_clean_regrasp_loss','头部失去无相交重抓','G2'],['passed','整轮通过',null]];
 fill('examples',examples.map(([c,n,g])=>{
  const id=data.cases[c];
  if(!id)return ['gain','loss','G0_empty_fp','passed'].includes(c)?'<span class="small">'+n+' · 无</span>':'';
@@ -387,7 +429,7 @@ function geometry(){
  text('sample',rows.length?rows[0].scenes+' 个铺放、'+rows[0].n+' 个目标边时刻。每格为中位数 / P95，距离单位 mm。各输入使用相同目标段和闭合坐标系。抓取邻域按材料坐标 60 mm 范围统计。静态定位不计作闭环实抓。':'这一组合没有可用片段。');
 }
 $('offline').onchange=geometry;geometry();
-fill('tLinks',[['episodes','逐回合'],['pairs','配对编号'],['closes','逐次闭合'],['online/rescan','重选候选'],['transitions','判定变化'],['online/intersections','相交区间'],['confusion','混淆矩阵'],['offline/keyframes','四输入误差'],['offline/coverage','保护区与覆盖'],['timing','耗时'],['checks','同初态校验'],['rerender','逐帧回放'],['server_files','服务器文件哈希']].map(([p,n])=>makeLink('summary/'+p+'.csv',n)).join(''));
+fill('tLinks',[['episodes','逐回合'],['pairs','配对编号'],['closes','逐次闭合'],['online/rescan','重选候选'],['transitions','判定变化'],['online/intersections','相交区间'],['online/onset_faces','相交面编号'],['online/settling','落稳依据'],['online/matched_effects','同帧输入对照'],['clean_counts','无相交实抓'],['confusion','混淆矩阵'],['offline/keyframes','四输入误差'],['offline/coverage','保护区与覆盖'],['timing','耗时'],['checks','同初态校验'],['rerender','逐帧回放'],['server_files','服务器文件哈希']].map(([p,n])=>makeLink('summary/'+p+'.csv',n)).join(''));
 text('audit','冻结代码 '+data.commit+'　·　冻结记录 SHA-256　'+data.seal);
 show(key);
 </script>

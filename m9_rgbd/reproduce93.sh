@@ -102,6 +102,7 @@ run93 paired93 --deep
 run93 evaluate93
 run93 profile93
 run93 online_tables93
+OMP_THREAD_LIMIT=2 run93 localize93
 run93 matched93 -j "$NCPU93"
 run93 summarize93
 run93 reaudit93 -j "$NCPU93"
@@ -113,6 +114,7 @@ owned93=''
 run93 offline93 train validation comparison -j "$NCPU93"
 run93 reduce93 train validation comparison -j "$NCPU93"
 run93 offline_tables93
+run93 recount93 -j "$NCPU93" --write
 # Selected = one exemplar per applicable class. ALL_FILMS93=1 also renders all other quartets.
 if test "${ALL_FILMS93:-0}" = 1;then run93 media93 --all;else run93 media93 --selected;fi
 run93 export93 all

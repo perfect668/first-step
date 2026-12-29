@@ -271,6 +271,85 @@ def matched(s,rr,cc):
             assert len(keys)==int(r[label]) and keys==r[label+'_ids'].split()
     print('Matched frames checked',len(bins),'archived states, 4 input masks each')
 
+def spatial(s,rr,seal):
+    d=s/'online'
+    meta=get(d/'onset_check.json')
+    assert meta['episodes']==len(rr)
+    checked(HERE,'localize93.py',meta['source'])
+    assert meta['lib']==seal['lib']['intersect.so']
+    for k,h in meta['hashes'].items():checked(d,k+'.csv',h)
+    def read_table(k):
+        data=read_csv(d/(k+'.csv')) if meta['counts'][k] else []
+        assert len(data)==meta['counts'][k]
+        return data
+    limits=seal['body']['settling']
+    stable=read_table('settling')
+    index={(x['key'],x['group']):x for x in rr}
+    assert Counter((x['key'],x['group'],x['stage']) for x in stable)==Counter(
+        (a,b,t) for (a,b),y in index.items() for t in ('S0','S1','S2') if y[t+'_tick'] is not None)
+    for x in stable:
+        orig=index[x['key'],x['group']]
+        t=x['stage']
+        assert int(x['tick'])==orig[t+'_tick']==int(x['first_tick'])+int(limits['window'])
+        assert int(x['worst_material_id'])==31*int(x['row_i'])+int(x['column_j'])
+        excess=set()
+        for k in ('rms_mm_s','rms_extent_mm','max_extent_mm'):
+            equal_float(x['limit_'+k],limits[k])
+            if float(x[k])>limits[k]:excess.add(k)
+        assert int(x['stable'])==orig[t+'_stable']==int(not excess)
+        assert set(x['exceeded'].split())==excess
+    onsets=read_table('onsets')
+    faces=read_table('onset_faces')
+    def loc(r):return r['key'],r['group'],int(r['grasp'])
+    assert len(set(map(loc,onsets)))==len(onsets)
+    assert set(map(loc,onsets))==set(map(loc,faces))
+    for pair,r in index.items():
+        sub=[t for t in onsets if loc(t)[:2]==pair]
+        assert min([int(t['tick']) for t in sub],default=None)==r['first_finger']
+        assert sum(int(t['stage_hit_ticks']) for t in sub)==r['finger_ticks']
+    for x in onsets:
+        rr2=[t for t in faces if loc(t)==loc(x)]
+        ff={t['face'] for t in rr2}
+        inc={t['face'] for t in rr2 if t['shared_bound']}
+        assert len(ff)==int(x['faces']) and len(inc)==int(x['incident_faces'])
+        assert len(ff-inc)==int(x['nonincident_faces'])
+        assert int(x['any_bound_shared'])==int(bool(inc))
+        assert int(x['all_bound_shared'])==int(ff==inc)
+        assert Counter(t['link'] for t in rr2 if int(t['recorded_first']))==Counter(x['links'].split())
+        for t in rr2:
+            assert t['tick']==x['tick'] and t['phase']==x['phase']
+            assert t['bound']==x['held'] and t['selected']==x['target']
+            tri=set(t['tri'].split())
+            assert len(tri)==3 and 0<=int(t['face'])<3600
+            assert tri&set(t['bound'].split())==set(t['shared_bound'].split())
+            assert tri&set(t['selected'].split())==set(t['shared_selected'].split())
+    print('Verified',len(onsets),'stage onsets,',len(faces),'link/triangle overlaps,',len(stable),'settling windows')
+
+def counted(base):
+    s=base/'summary'
+    v=get(s/'recount.json')
+    checked(HERE,'recount93.py',v['source'])
+    checked(HERE,'reduce93.py',v['reduce'])
+    checked(s,'recount.csv',v['details'])
+    reported=get(s/'offline/aggregate.json')['tables']
+    assert v['tables']=={k+'.csv':x['sha'] for k,x in reported.items()}
+    rec=read_csv(s/'recount.csv')
+    assert v['episodes']==len(rec)==152
+    assert v['ticks']==sum(int(x['frames']) for x in rec)==92042
+    assert sum(int(x['unique']) for x in rec)==78635
+    assert sum(int(x['blocks']) for x in rec)==v['blocks']
+    assert sum(int(x['mask_parity_frames']) for x in rec)==v['mask_check_frames']
+    assets={x['idx']:x for x in read_csv(s/'offline/manifest.csv')}
+    assert {x['idx'] for x in rec}==set(assets)
+    for r in rec:
+        k=r['idx']
+        a=assets[k]
+        assert all(r[tag]==a[tag] for tag in ('unique','scene','episode','pool','archive','reduction'))
+        n=int(r['frames'])
+        assert a['n']==r['frames'] and int(r['mask_parity_frames'])==len({0,n//2,n-1})
+        assert r['all_errors_match']==r['coverage_match']=='1' and int(r['fields'])>=1
+    print('Offline recomputation receipts',len(rec),'episodes,',v['blocks'],'lossless blocks')
+
 def results(base,keys):
     s=base/'summary'
     seal=sha(base/'freeze.json')
@@ -308,6 +387,7 @@ def results(base,keys):
     cc=get(s/'closes.json')
     timing(s,full,cc)
     matched(s,full,cc)
+    spatial(s,full,get(base/'freeze.json'))
     print('Deep pairs, M5 checks and camera-policy replay verified',len(attempt)-80,'extra attempts')
 
 def media(base):
@@ -390,10 +470,13 @@ def main():
     sensitivity(base)
     if args.stage!='design':offline(base)
     if args.stage=='all':
+        counted(base)
         results(base,keys)
         media(base)
         if args.server:
             check_retained(base)
             deep(base,args.j)
+            from recount93 import recount
+            recount(args.j)
     print('PASS',args.stage)
 if __name__=='__main__':main()

@@ -1,0 +1,21 @@
+{
+  "source": "175a3f7d0a6c4d675536fa0210ab5e4e716506c341b707a1d7db822f273b8839",
+  "reduce": "78076c48aadc672ce68a6f157f6002dbb1db1e23294a94bd109b26906b86db8e",
+  "tables": {
+    "manifest.csv": "23cdff9c7b71987f3d829846da83bf0c44605df9d21b9529a51b318441af24a9",
+    "surface.csv": "1f31a785fe2fcb8667d8d22f5672bba655d0801ace8bcd456d933a8587233bbb",
+    "shape.csv": "bdb0760e5bd07b990bdd57e3fc910f8d98b88571e29256f2b5301d8acfd6bd19",
+    "evidence.csv": "7fb30440061d5db4759bf0e5d2f003f34c2d24993a5e18ad8f1f628e4530d64a",
+    "edge.csv": "aba6ca6031dfccdbefb9349e68c93f423ff23e02671950ec8c3912f82d71cd22",
+    "edge_scene.csv": "1ac6650472f710ef4a5553aff92c93a4d664147dc2a5dec6fcd344f5d2abbb20",
+    "absent.csv": "c653b76874344b0f058523ae9ddcfe52db6bf1d1f29feee63d53fa23d5fc99a1",
+    "keyframes.csv": "d9d1acffb2279f427ba2201a498ce5a9cc7c5e6198931a6888f8aad05beed4d3",
+    "coverage.csv": "9479015bce18dba219d4e13a33d29ec6726453985b5b4d4ed370cd07d813ad3a",
+    "coverage_all.csv": "19a08188b2c124bcc4e6b9b64d6176819d1b1558bd0e56356741e080f1e90a47"
+  },
+  "episodes": 152,
+  "ticks": 92042,
+  "blocks": 5819,
+  "mask_check_frames": 448,
+  "details": "aa948eaef60a5af8d8ddb3a619404a5dbecc6ce2b5037ca628ceaa32a46efd8d"
+}
