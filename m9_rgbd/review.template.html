@@ -192,8 +192,8 @@ footer{padding:0 4px 8px;color:var(--dim);font-size:13px;overflow-wrap:anywhere}
 <p class="note">单位 mm。前四项相加为目标段的实际中点夹入，再加样点与中点差，得到两样点中较浅的一侧。最浅夹入为负表示至少一个样点没有进入夹口。目标段没有横跨两样点时留空。末列按实际绑定独立记录，包括单点。数值先计算后舍入。</p>
 </details>
 <details id="limits"><summary id="limitsLabel">夹指相交位置和落稳依据</summary>
-<div class="rail"><table><thead><tr><th>阶段</th><th>首步</th><th>动作</th><th>相对闭合 / 步</th><th>相对松手 / 步</th><th>当时绑定点</th><th>相交面所含绑定点</th><th>相交面数</th><th>相交步数</th></tr></thead><tbody id="hitRows"></tbody></table></div>
-<p class="note">记录从 S0、S1 开始各段中的首次夹指与被面相交。负数表示早于该事件。相交面中的绑定点只描述三角形顶点，不推断接触力。相交步数按每个阶段内的所有物理步去重。</p>
+<div class="rail"><table><thead><tr><th>阶段</th><th>首步</th><th>动作</th><th>相对闭合 / 步</th><th>相对松手 / 步</th><th>当时绑定点</th><th>相交面所含绑定点</th><th>相交 |X| 范围 mm</th><th>最深 −Z mm</th><th>触及指尖端面</th><th>相交面数</th><th>相交步数</th></tr></thead><tbody id="hitRows"></tbody></table></div>
+<p class="note">记录从 S0、S1 开始各段中的首次夹指与被面相交。负数表示早于该事件。相交面中的绑定点只描述三角形顶点。相交线从夹指 CAD 和布面三角形计算。|X| 大于 9 mm 时在判抓宽度以外，原双点采样在 |X| = 8 mm。最深 −Z 按本步所有相交线量取。端面表示至少一个交点位于指尖平面。表格记录几何关系，不能推断接触力。相交步数按每个阶段内的所有物理步去重。</p>
 <div class="rail"><table><thead><tr><th>落稳状态</th><th>均方根速度 mm/s</th><th>均方根位移范围 mm</th><th>最大位移范围 mm</th><th>最大位移顶点</th></tr></thead><tbody id="windowRows"></tbody></table></div>
 <p class="note">各格为末 0.5 秒的实测值 / 上限。三项都在限内才算落稳。显示精度只影响读数，判定用未舍入值。</p>
 </details>
@@ -434,9 +434,11 @@ function detailsForGroup(){
  fill('hitRows',[1,2].map(n=>{
   const name=n===1?'掀开':'回盖';
   const p=hits.find(h=>Number(h.grasp)===n);
-  if(!p)return row([name,n===2&&!r.s1_reached?'未达':'无相交',...Array(7).fill('—')]);
+  if(!p)return row([name,n===2&&!r.s1_reached?'未达':'无相交',...Array(10).fill('—')]);
   return row([name,p.tick,phases[p.phase]||p.phase,signs(p.relative_close),signs(p.relative_release),
-        entry(p.held),entry(p.bound_vertices_touched),p.faces,p.stage_hit_ticks]);
+        entry(p.held),entry(p.bound_vertices_touched),
+        tag(fmt(p.min_abs_x_mm,3)+' – '+fmt(p.max_abs_x_mm,3),Number(p.all_outside_width)?'warn':'neutral'),
+        fmt(Math.max(0,Number(p.depth_max_mm)),3),Number(p.any_tip_plane)?'是':'否',p.faces,p.stage_hit_ticks]);
  }).join(''));
  const over=(x,k)=>tag(fmt(x[k],3)+' / '+x['limit_'+k],Number(x[k])>Number(x['limit_'+k])?'bad':'neutral');
  fill('windowRows',['S0','S1','S2'].map(n=>{
@@ -528,7 +530,7 @@ function geometry(){
  text('sample',rows.length?rows[0].scenes+' 个铺放、'+rows[0].n+' 个目标边时刻。每格为中位数 / P95，距离单位 mm。各输入使用相同目标段和闭合坐标系。抓取邻域按材料坐标 60 mm 范围统计。静态定位不计作闭环实抓。':'这一组合没有可用片段。');
 }
 $('offline').onchange=geometry;geometry();
-fill('tLinks',[['episodes','逐回合'],['pairs','配对编号'],['closes','逐次闭合'],['online/rescan','重选候选'],['online/insertion','夹入分解'],['online/jaw','闭合几何'],['online/jaw_sections','同层截面'],['online/jaw_cad','指间净距'],['after_handoff','接管后首个问题'],['progression','逐段保留数'],['online/probe_context','两组闭合对齐'],['transitions','判定变化'],['online/intersections','相交区间'],['online/onset_faces','相交面编号'],['online/settling','落稳依据'],['online/matched_effects','同帧输入对照'],['clean_counts','无相交实抓'],['confusion','混淆矩阵'],['offline/keyframes','四输入误差'],['offline/coverage','保护区与覆盖'],['timing','耗时'],['checks','同初态校验'],['rerender','逐帧回放'],['server_files','服务器文件哈希']].map(([p,n])=>makeLink('summary/'+p+'.csv',n)).join(''));
+fill('tLinks',[['episodes','逐回合'],['pairs','配对编号'],['closes','逐次闭合'],['online/rescan','重选候选'],['online/insertion','夹入分解'],['online/jaw','闭合几何'],['online/jaw_sections','同层截面'],['online/jaw_cad','指间净距'],['after_handoff','接管后首个问题'],['progression','逐段保留数'],['online/probe_context','两组闭合对齐'],['transitions','判定变化'],['online/intersections','相交区间'],['online/onset_faces','相交面编号'],['online/cross','相交线位置'],['online/settling','落稳依据'],['online/matched_effects','同帧输入对照'],['clean_counts','无相交实抓'],['confusion','混淆矩阵'],['offline/keyframes','四输入误差'],['offline/coverage','保护区与覆盖'],['timing','耗时'],['checks','同初态校验'],['rerender','逐帧回放'],['server_files','服务器文件哈希']].map(([p,n])=>makeLink('summary/'+p+'.csv',n)).join(''));
 text('audit','冻结代码 '+data.commit+'　·　冻结记录 SHA-256　'+data.seal);
 show(key);
 if(['jaw','jaw2'].includes(startPanel)){

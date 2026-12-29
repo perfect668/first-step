@@ -105,6 +105,7 @@ run93 online_tables93
 run93 insertion93
 run93 jaw93
 OMP_THREAD_LIMIT=2 run93 localize93
+run93 cross93
 run93 matched93 -j "$NCPU93"
 run93 summarize93
 run93 reaudit93 -j "$NCPU93"

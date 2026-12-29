@@ -13,6 +13,8 @@ python -B m9_rgbd/build_review93.py
 
 默认检查覆盖 30 个冻结文件和 23 份冻结前证据、152 条存档索引、四输入统计、诊断矩阵、80 条回合行、闭合记录、接管判定、所有配对编号、视频和叠图摘要。它能从发布的结果复算计数。逐步物理轨迹及上游数据保留在服务器，独立重算涉及它们的部分请用下一节。
 
+另可运行 `python -B m9_rgbd/verify93.py --decode`，逐个将本地随附的 MP4 解码到末帧，核对帧数、起止时钟、编码信息和文件摘要。此项另需 PATH 中的 ffmpeg，或 Python 包 imageio-ffmpeg。视频每 5 个物理步取一帧，末尾额外显示 48 帧。解码检查会核对这些帧，但不将画面停留计入物理时间。
+
 ## 在原服务器复核本次结果
 
 ```bash
@@ -84,6 +86,7 @@ python -B "$D93/media93.py" --keys rgbd_00
 - `offline/surface.csv` 报告逐帧平均顶点误差的分位数，并用 `mpve_mm` 列出按顶点数加权的均值。`target60` 和 `actual60` 为未变形材料坐标下相对目标段或真实绑定中心 60 mm 内的区域。`coverage.csv` 的偏差以百分点表示。`evidence.csv` 统计深度缺测、轮廓支持、冲突和回退，`shape.csv` 单列形变和相交。`unique` 依照 M8 去重标记，绝不把相邻帧当独立铺放。
 - [夹口截面说明](GRIP.md)中，`online/jaw_cad.csv` 从闭合 CAD 计算三个截面的逐深度间隙，`jaw.csv` 记录真实绑定、静态几何与同层投影，`jaw_sections.csv` 只跟踪实抓双点的三个截面，`jaw_traces.json` 另存夹空与单点的原始网格交线供回看。所有长度以 mm 计。运行 `python -B "$D93/jaw93.py"` 可单独重算。完整 `review` 在临时目录独立重算这三张表、交线和以下夹入分解，逐项比对摘要，不修改物理判据。
 - `online/insertion.csv` 对每次实际执行的闭合解释夹入。以闭合时的工具 Z 正方向投影，从最后一次跟踪到闭合的估计中点记作 E、跟踪时和闭合时的真实中点记作 A 和 B、目标和实际工具原点记作 C 和 P。实际中点夹入 `(P−B)·Z` 等于目标 `(C−E)·Z`、逆解执行残差 `(P−C)·Z`、视觉偏差 `(E−A)·Z`、材料移动项 `(A−B)·Z` 之和。目标偏移为[首抓](../m5/policy.py) 0.23 mm、[重抓](../m5/regrasp.py) 0.40 mm，后者有转角限速，沿实际闭合轴的投影可能略小。中点夹入加 `pad_min_minus_mid_mm` 才是选定段两样点的最浅夹入，未跨双点时留空。实际绑定样点独立列在 `bound_depth_mm`。汇总表 `online/insertion_groups.csv` 的分位数按列单算，不能相加。
+- `online/cross.csv` 是首次相交线在实际工具系中的位置。相交部位可从每对三角形和交线端点复核，详见[夹口截面说明](GRIP.md)。先运行 `OMP_THREAD_LIMIT=2 python -B "$D93/localize93.py"`，再运行 `python -B "$D93/cross93.py"`。`review` 只在临时目录重算交线，并会再次调用原 M5 对全部 120 Hz 轨迹检查。
 - `online/onsets.csv` 以 S1 为分界，在掀开、回盖两段中分别列出夹指与织物最早相交的一步。`relative_release`、`relative_close` 用相交步减松手步、闭合步。`stage_hit_ticks` 跨手指去重。原 `intersections.npz` 每步每对网格只记录找到的第一个三角面。`localize93.py` 用原 `intersect.so` 在同一姿态反复排除已找到的面，直到不再相交，逐面编号见 `online/onset_faces.csv`。若三角形的顶点含绑定点，只能说该处被面与绑定点相邻，不能据此认定穿过了绑定点或推断拉力。
 - `online/settling.csv` 列出末 60 个物理步的 61 个采样点，均方根速度上限 10 mm/s，均方根位移范围 1.5 mm，最大位移范围 7.5 mm。最大瞬时速度记录在案，不另作门槛。
 - `online/probe_context.csv` 对每个铺放分别记录 G2 和 G3 的首抓、重抓是否到达。只有两组都达到，且到闭合为止的 120 Hz 被面、机器人、夹口与命令序列，选边和闭合时刻的四路原图，实际绑定及原判定都一致，才列作同条件闭合。多出的验抓曝光不被当作物理动作，比较跳过计算时延。没有到达的分支保留空值。

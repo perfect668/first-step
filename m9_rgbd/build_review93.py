@@ -47,6 +47,10 @@ def payload(root,folder,all_movies=False):
     windows=[keep(r,'key group stage rms_mm_s rms_extent_mm max_extent_mm limit_rms_mm_s limit_rms_extent_mm limit_max_extent_mm worst_material_id')
              for r in load('online/settling')]
     hits=load('online/onsets') if (s/'online/onsets.csv').is_file() else []
+    crossing=load('online/cross')
+    for hit in hits:
+        line,=[x for x in crossing if all(hit[k]==x[k] for k in ('key','group','grasp','tick'))]
+        hit.update(keep(line,'min_abs_x_mm max_abs_x_mm all_outside_width any_tip_plane depth_max_mm'))
     return dict(path=folder,commit=info['commit'],seal=hashlib.sha256((root/'freeze.json').read_bytes()).hexdigest(),
          slots=slots,films=selected,plates=plates,traces=traces,
          cases={r['category']:r['first'] for r in load('cases')},groups=load('groups'),

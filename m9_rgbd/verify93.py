@@ -454,6 +454,63 @@ def jaw(s,closes):
         assert 0<=float(r['projected_mm2'])<=float(r['connected_mm2'])+1.e-8 and float(r['other_mm2'])>=0
     print('Measured CAD gaps and confirmed cross sections for',len(records),'closures')
 
+def cross(s):
+    d=s/'online'
+    meta=get(d/'cross.json')
+    checked(HERE,'cross93.py',meta['source'])
+    checked(d,'onset_check.json',meta['reference'])
+    for name,h in meta['hashes'].items():checked(d,name,h)
+    data=read_csv(d/'cross.csv')
+    events=read_csv(d/'onsets.csv') if data else []
+    faces=read_csv(d/'onset_faces.csv') if data else []
+    lines=get(d/'cross_mesh.json')
+    assert len(events)==meta['n']==len(data) and meta['lines']==len(lines)
+    def key(v):return v['key'],v['group'],int(v['grasp']),int(v['tick'])
+    def pair(v):return (*key(v),v['link'],int(v['face']))
+    assert {pair(line) for line in lines}=={pair(face) for face in faces}
+    assert len({(*pair(line),line['cad_index']) for line in lines})==len(lines)
+    eps=meta['eps_mm']
+    assert eps==1.e-5
+    def sub(a,b):return [x-y for x,y in zip(a,b)]
+    def dot(a,b):return sum(x*y for x,y in zip(a,b))
+    def on_triangle(p,tri):
+        # Reconstruct the point from barycentric coordinates in this triangle,
+        # independently of cross93's oriented edge half-space test.
+        a,b,c=tri
+        u,v,r=sub(b,a),sub(c,a),sub(p,a)
+        uu,uv,vv=dot(u,u),dot(u,v),dot(v,v)
+        det=uu*vv-uv**2
+        assert det>0
+        x=(vv*dot(r,u)-uv*dot(r,v))/det
+        y=(uu*dot(r,v)-uv*dot(r,u))/det
+        assert min(x,y,1-x-y)>=-eps
+        assert math.dist(r,[x*m+y*n for m,n in zip(u,v)])<eps
+    lookup={pair(v):v for v in faces}
+    for z in lines:
+        f=lookup[pair(z)]
+        assert sorted(z['element'])==list(map(int,f['tri'].split()))
+        for j,a in enumerate('xyz'):
+            equal_float(min(p[j] for p in z['vertices']),f[a+'_min'])
+            equal_float(max(p[j] for p in z['vertices']),f[a+'_max'])
+        for p in (z['a'],z['b']):
+            for tri in (z['cad'],z['vertices']):on_triangle(p,tri)
+    for v,r in zip(data,events):
+        assert key(v)==key(r) and v['bound']==r['held']
+        lines_here=[z for z in lines if key(z)==key(r)]
+        assert len(lines_here)==int(v['segments'])>0
+        endpoints=[z[w] for z in lines_here for w in ('a','b')]
+        x,y,z=zip(*endpoints)
+        floor=0 if any(a['a'][0]*a['b'][0]<=0 for a in lines_here) else min(map(abs,x))
+        equal_float(v['min_abs_x_mm'],floor)
+        equal_float(v['max_abs_x_mm'],max(map(abs,x)))
+        equal_float(v['depth_min_mm'],-max(z))
+        equal_float(v['depth_max_mm'],-min(z))
+        assert int(v['all_beyond_samples'])==int(floor>8+eps)
+        assert int(v['all_outside_width'])==int(floor>9+eps)
+        assert int(v['any_tip_plane'])==int(min(map(abs,z))<=eps)
+        assert int(v['any_inner_plane'])==int(min(abs(abs(t)-float(r['gap_mm'])/2) for t in y)<=eps)
+    print('Both triangles checked at each endpoint of',len(lines),'intersections')
+
 def results(base,keys):
     s=base/'summary'
     seal=sha(base/'freeze.json')
@@ -493,24 +550,57 @@ def results(base,keys):
     matched(s,full,cc)
     insertion(s,cc)
     jaw(s,cc)
+    cross(s)
     spatial(s,full,get(base/'freeze.json'))
     print('Deep pairs, M5 checks and camera-policy replay verified',len(attempt)-80,'extra attempts')
 
-def media(base):
+def decode_movie(path,meta):
+    """Optional complete decode; ffmpeg on PATH, or the imageio-ffmpeg binary."""
+    import shutil,subprocess
+    cmd=shutil.which('ffmpeg')
+    if not cmd:
+        import imageio_ffmpeg
+        cmd=imageio_ffmpeg.get_ffmpeg_exe()
+    result=subprocess.run([cmd,'-v','error','-xerror','-nostdin','-threads','2','-i',str(path),
+        '-map','0:v:0','-vsync','0','-nostats','-progress','pipe:1','-f','null','-'],
+        check=True,stdout=subprocess.PIPE,encoding='ascii')
+    status=dict(row.split('=',1) for row in result.stdout.splitlines() if '=' in row)
+    assert status['progress']=='end' and int(status['frame'])==int(meta['file']['nb_frames'])
+    assert int(status['dup_frames'])==int(status['drop_frames'])==0
+    return int(status['frame'])
+
+def media(base,decode=False):
     s=base/'summary'
     rr=read_csv(s/'movies.csv')
     plates=read_csv(s/'plates.csv')
+    total=[]
+    seen=set()
     for ref in rr:
         fn=ref['key']
         checked(base,'media/'+fn+'.json',ref['meta'])
         checked(base,'media/'+fn+'.jpg',ref['poster'])
         v=get(base/'media'/(fn+'.json'))
+        assert v['key']==fn and fn not in seen and set(v['runs'])==set(GROUPS)
+        seen.add(fn)
+        assert (v['tick0'],v['stride'],v['rate'],v['hold_frames'])==(1440,5,24,48)
+        video=v['file']
+        assert (video['codec_name'],video['width'],video['height'],video['r_frame_rate'])==('h264',1920,1080,'24/1')
+        assert int(video['nb_frames'])==int(ref['n']) and int(ref['end'])==v['tick1']
+        equal_float(video['duration'],int(ref['n'])/24,1.e-5)
         checked(HERE,'film93.py',v['source'])
         assert v['file']['sha256']==ref['sha256'] and v['bytes']==int(ref['bytes'])
         assert (v['tick1']-v['tick0'])//5+1+v['hold_frames']==int(ref['n'])
         if int(ref['featured']) or (base/'media'/(fn+'.mp4')).is_file():
             checked(base,'media/'+fn+'.mp4',ref['sha256'],ref['bytes'])
-        for g,h in v['runs'].items():checked(base,'formal/'+fn+'/'+g+'/complete.json',h)
+            if decode:total.append(decode_movie(base/'media'/(fn+'.mp4'),v))
+        ends=[]
+        for g,h in v['runs'].items():
+            record='formal/'+fn+'/'+g+'/complete.json'
+            checked(base,record,h)
+            ends.append(get(base/record)['result']['last'])
+        assert max(ends)==v['tick1']
+    assert seen and seen.issubset({x['id'] for x in get(base/'placements.json')['rows']})
+    if decode:print('Decoded',len(total),'full videos,',sum(total),'frames without drop or duplication')
     for i,r in enumerate(plates):
         folder=base/'overlays'/r['name']
         checked(HERE,'overlay93.py',r['source'])
@@ -559,12 +649,13 @@ def deep(base,jobs):
         equal(closes,base/'summary/closes.json')
         # Repeat both material-depth and CAD calculations against the original
         # closed-pose archives. Do not use saved diagram coordinates as input.
-        import jaw93,insertion93
+        import jaw93,insertion93,cross93
         new=Path(work)/'metrology'
         new.mkdir()
         insertion93.run(base/'formal',episodes,closes,new)
         jaw93.run(base/'formal',closes,new)
-        for name in ('insertion.json','jaw.json'):
+        cross93.run(base/'formal',new,base/'summary/online')
+        for name in ('insertion.json','jaw.json','cross.json'):
             assert get(new/name)==get(base/'summary/online'/name)
         with ProcessPoolExecutor(jobs) as pool:
             for i,r in enumerate(pool.map(one,paths),1):
@@ -575,6 +666,7 @@ def deep(base,jobs):
 def main():
     p=argparse.ArgumentParser()
     p.add_argument('--base',type=Path,default=HERE/'evidence')
+    p.add_argument('--decode',action='store_true',help='Also decode every supplied movie to the end with ffmpeg')
     p.add_argument('--server',action='store_true',help='Rehash preserved trajectories and inputs, independently recalculate scores')
     p.add_argument('--stage',choices=['design','offline','all'],default='all')
     p.add_argument('-j',type=int,default=3)
@@ -587,7 +679,7 @@ def main():
     if args.stage=='all':
         counted(base)
         results(base,keys)
-        media(base)
+        media(base,args.decode)
         if args.server:
             check_retained(base)
             deep(base,args.j)
