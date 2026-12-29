@@ -1,0 +1,907 @@
+{
+  "frozen_utc": "2026-12-29T10:02:31.757314+00:00",
+  "commit": "bf271bb1a3dce7844bc706847bb77e3c6f5b5159",
+  "baseline": {
+    "base": "3e87c7a59fd280295ff0fa258e5532bc555c6863",
+    "sources": 186,
+    "weights": {
+      "weights": "aca05f6e3bf656cf56ef7faa3518d48720275a9f69ce53ab89bd74340ff405f6",
+      "dino": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+      "policy": "acb66825c628ae98d3915f74966e5abf0d8043a92e7abfcd750c91a4e8627e9f",
+      "calibration": "8f6fbe8e7fbe829cb6c54f9ba1d450c1f98cc68344d516385ae8f4fed0337305"
+    }
+  },
+  "sources": {
+    "controller93.py": "bcc4541fdb023198e7252e3965ccdcb7b43ef2b6c77356fe7939ff184a32dce8",
+    "online93.py": "cfea9be143e4bf7841cca7c61b66dc185068fbf09714169454d13b70fa6c37b1",
+    "rig93.py": "eb90cfe4125dbf45ae72e9ebf1fa34821876417f03a33a63683b8eb4f7f95f12",
+    "fuse93.py": "09f887d22abde861af67cb22364ffa8a76fb3e8335f33a17a32bf279ec574570",
+    "surface93.cc": "f6d2e1811656d2f3737028a39d1f044eb5bdbeb7278963172568294cd52a6fa2",
+    "guard93.cc": "a991fe0ed51968b02edf3d5a6daa557cc9175aa3c6f20eabda0c0877e5975ee2",
+    "constraints93.py": "ac8e7b86777aa14ddf0669516b3091736b474a2614e1ee9130ee58a31ead278f",
+    "verify_grip93.py": "e350b995d7d1303e85882ebcabece72f4dc175106e5004f422bb8e9eec725d8a",
+    "motion93.py": "4e95146891e614e9ab5a050e65e2c966bcb85cd68d02b0c259cf83e3ffbd1173",
+    "lift_path.py": "b480fcf30725d6409fdde813dad00b84ac66a7f191af04e600a22688542cbedd",
+    "config.json": "efcbb88b2a110bdbdf78e00f2c0b8bff810b687c4429de4f853ceee376968f05",
+    "env.sh": "ee8681694152e2279caa820d5421901434af461f56d2f11466c5b68666d7f6d0",
+    "compile.sh": "583d27a5d74c2632a226af72508759c457a1982baf5769e26bcb535f45bd2711",
+    "base.json": "2f94b5ca3bbd52b86f22996a04d22a975bc23daeab58cfddb7650e8a893dfae6",
+    "resources93.py": "d59fb54e0e4524f051305690f46564b48f1b6c4016b695d864cc54f4b555e8db",
+    "batch93.py": "de297e1243a48574aadd36943d58d362a4b27ace2c0d8f850c49badad02483fa",
+    "freeze93.py": "6fadc5de00ac373d74c9bb3701252b5cd58c77542193aa32f39f22843ac68b7f",
+    "draw93.py": "2aeca6ebcffbfa60cd18e74a83dc63e525b13074c181cb2dd3dd41cffda7814b",
+    "inventory.py": "41d35771e19c39ac79bc297a46e0b40535fac15bbb2d8247bf2e5eb8490eaba5",
+    "regression93.py": "8ee9e15e5427183d9af6f2620df5ecb4edc470c18524d3cca901a09e5aa5226d",
+    "paired93.py": "dc06d7b470d315324e1b8274d1a698d12fc6f061c29a63a07a52d2433965782d",
+    "clips93.py": "259f63c998d6c71fcf40ec0f7e4532b4d87bb3e132dbea6b80def3ff3950a350",
+    "clipdata93.py": "5a1b7e0f0a336e84cbcf56429acce8d61fe2d397b290ef8cc49084f1fc13d9e6",
+    "forks93.py": "2e6738a56841df8ffaaebfcfc4183605333a6d2bab10cc7ef31c1bf2f79bc89c",
+    "diagnostic93.py": "dce685ef8dc8a02e4519d0bf97a176fc0360e2faa206409080b87b9e483413b1",
+    "bench93.py": "f29197565cb54555899290270c7d6606b2b962259e4eab31c78c21694d53fcab",
+    "evaluate93.py": "7a2a15300ed3ddd4323fb22f914a04bf0ce992ddbb21968c6fbf11204b9bfe70",
+    "align93.py": "4b7420ed8002df3ed5de9592152db41ad00fa02db8315f5402a8f9e15f298fda",
+    "offline93.py": "133ac4685500ba1157ccf4b85c37b6bc12d8dd1af9db0a5fbec23d50e9aa0af7",
+    "prior93.py": "0d0252decd7727aff9b96f2563fb7be2f8d258f2327ff3dec13d119241b7ff57"
+  },
+  "lib": {
+    "surface93.so": "d3bcd4a0b80234acfc0a01e3e988cb138d5c39b9ceee2000b5d4a73fca1468a7",
+    "guard93.so": "c24ed91788693c56c742841f3a695a1cbb1d522582ff959afc747a99ddf5ec0f",
+    "separate9.so": "297614f4ad917d673c109f4f938a042f6f928bed55b9233df3727b82d730cf81",
+    "depth.so": "ba68973a606ffb969103d693e1105303865ef3e6be02b27fefc677cb7460bd65",
+    "vertical.so": "ef1114fef8136994d7ea6259b5b9a5900b530aabbbd8d288369b3b11aa89258c",
+    "intersect.so": "d0ec5687d222b4f965f8c9bc06fe9ad8231998c5db6c687b845cc677d7925c49"
+  },
+  "offline": {
+    "rig93.py": "eb90cfe4125dbf45ae72e9ebf1fa34821876417f03a33a63683b8eb4f7f95f12",
+    "fuse93.py": "09f887d22abde861af67cb22364ffa8a76fb3e8335f33a17a32bf279ec574570",
+    "surface93.cc": "f6d2e1811656d2f3737028a39d1f044eb5bdbeb7278963172568294cd52a6fa2",
+    "constraints93.py": "ac8e7b86777aa14ddf0669516b3091736b474a2614e1ee9130ee58a31ead278f",
+    "guard93.cc": "a991fe0ed51968b02edf3d5a6daa557cc9175aa3c6f20eabda0c0877e5975ee2",
+    "config.json": "efcbb88b2a110bdbdf78e00f2c0b8bff810b687c4429de4f853ceee376968f05",
+    "offline93.py": "133ac4685500ba1157ccf4b85c37b6bc12d8dd1af9db0a5fbec23d50e9aa0af7",
+    "condition9.py": "1e4b392220c96050b2e8a629a4fba1d8c5827a0f6a94cb9f8b7e418bd7bcc6de",
+    "separate9.cc": "12d82b13e99f166be8224b4642cb2ac9740108b5ec25c5a1716f4902eb2bf23d",
+    "surface93.so": "d3bcd4a0b80234acfc0a01e3e988cb138d5c39b9ceee2000b5d4a73fca1468a7",
+    "guard93.so": "c24ed91788693c56c742841f3a695a1cbb1d522582ff959afc747a99ddf5ec0f",
+    "separate9.so": "297614f4ad917d673c109f4f938a042f6f928bed55b9233df3727b82d730cf81"
+  },
+  "settings": {
+    "version": 1,
+    "proposal": "two-step-guarded",
+    "weights": {
+      "prior": 0.01,
+      "bend": 0.12,
+      "length": 0.32,
+      "strip": 1.2,
+      "colour": 0.85,
+      "depth_jump": 1,
+      "coherence": 0.07,
+      "interior": 1
+    },
+    "probe": {
+      "commands": 12,
+      "reference": 14,
+      "min_mm": 4,
+      "slope": 0.165,
+      "corr": 0.55,
+      "fraction": 0.22,
+      "still_mm": 3,
+      "still_slope": 0.16,
+      "local_mm": 8,
+      "support": 1,
+      "anchor_steps": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "flow": {
+        "rise": 12,
+        "frames": 3,
+        "contrast": 0.22,
+        "support": 0.3,
+        "improve": 5
+      },
+      "both_corr": 0.25
+    },
+    "seed": 20261229093,
+    "group": {
+      "G0": [
+        "V0",
+        false
+      ],
+      "G1": [
+        "VT",
+        false
+      ],
+      "G2": [
+        "VB",
+        false
+      ],
+      "G3": [
+        "VB",
+        true
+      ]
+    },
+    "tuning_start": {
+      "prior": 0.008,
+      "bend": 0.034,
+      "length": 0.32,
+      "strip": 1.2,
+      "colour": 2.2,
+      "depth_jump": 1,
+      "coherence": 0.022,
+      "interior": 1
+    },
+    "passes": 2
+  },
+  "cameras": {
+    "schema": "m7.rgbd.1",
+    "version": "rig-v2",
+    "clock_hz": 120,
+    "control_hz": 24,
+    "seed": 2026122607,
+    "convention": "T_A_B maps B to A. bed = M4 world. Metres. Optical axes right,down,forward. Integer pixel centres.",
+    "head_joints": {
+      "Neck_joint": -0.01016072422866826,
+      "Head_joint": 0.06428765399724941,
+      "status": "provisional",
+      "source": "CareSpace assets/h1/reference.json torso, H1 controller07 snapshot 2026-12-08. Fixed throughout M5/M7. No head encoder time series."
+    },
+    "render": {
+      "near_clip_m": 0.02,
+      "background_rgb": [
+        223,
+        232,
+        236
+      ],
+      "color_codec": "libx264",
+      "crf": 16,
+      "preset": "veryfast",
+      "pixel_format": "yuv420p",
+      "keyframe_interval": 48,
+      "depth_codec": "zstd-predict16",
+      "depth_block": 16,
+      "depth_zstd_level": 4,
+      "shadow_px": 1536,
+      "light": [
+        -0.42,
+        0.28,
+        1
+      ],
+      "color_noise_sd": 0,
+      "cloth_diffuse": [
+        250,
+        177,
+        48
+      ],
+      "material": "M4 draw.cc surface + wardrobe.py, per-vertex normals, UV = undeformed grid, clipped pinhole optical-Z buffer, H1 links and AGX, absolute-pose CAD, shadow map. No overlays.",
+      "h1_finish": {
+        "version": "white-arms-v2",
+        "source": "User reference for M7. Visual materials only, original H1 meshes and contact geometry.",
+        "arm": [
+          242,
+          243,
+          241
+        ],
+        "adapter": [
+          23,
+          24,
+          26
+        ],
+        "gripper": [
+          19,
+          20,
+          22
+        ]
+      }
+    },
+    "devices": {
+      "kinect_top": {
+        "model": "Kinect V2",
+        "enabled": true,
+        "mount": {
+          "parent": "bed",
+          "T_parent_rgb": [
+            [
+              -1,
+              0,
+              0,
+              -0.075
+            ],
+            [
+              0,
+              1,
+              0,
+              -0.14
+            ],
+            [
+              0,
+              0,
+              -1,
+              2.82
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "source": "M7 overhead framing, head on image right and feet left. Height, planar offset and tilt unmeasured.",
+          "status": "provisional"
+        },
+        "stereo": {
+          "T_rgb_depth": [
+            [
+              1,
+              0,
+              0,
+              0.052
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "status": "provisional",
+          "source": "Separate optical centres, assumed 52 mm translation along RGB X. Replace with device SDK measurement."
+        },
+        "rgb": {
+          "width": 1920,
+          "height": 1080,
+          "fps": 30,
+          "fx": 1080,
+          "fy": 1080,
+          "cx": 959.5,
+          "cy": 539.5,
+          "distortion": {
+            "model": "brown_conrady",
+            "coefficients": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "time_offset_s": 0,
+          "latency_s": 0,
+          "status": "provisional",
+          "source": "M7 lab profile. Temporary pinhole, centred principal point, zero distortion and delay."
+        },
+        "depth": {
+          "width": 512,
+          "height": 424,
+          "fps": 30,
+          "fx": 365,
+          "fy": 365,
+          "cx": 255.5,
+          "cy": 211.5,
+          "distortion": {
+            "model": "brown_conrady",
+            "coefficients": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "time_offset_s": 0,
+          "latency_s": 0,
+          "status": "provisional",
+          "source": "M7 lab profile. Temporary depth pinhole with independent optics. Range, timing and mm scale unmeasured.",
+          "unit_m": 0.001,
+          "range_m": [
+            0.5,
+            4.5
+          ],
+          "invalid": 0,
+          "format": "uint16_z_mm",
+          "noise_sigma_mm": 0,
+          "dropout_probability": 0
+        }
+      },
+      "orbbec_head": {
+        "model": "Orbbec Gemini 335L",
+        "enabled": true,
+        "mount": {
+          "parent": "Head_link",
+          "T_parent_rgb": [
+            [
+              -0.0692633813916,
+              -0.9170066490336,
+              0.39281215564995,
+              0.090776970144
+            ],
+            [
+              -0.98480716809713,
+              -1.46513804e-06,
+              -0.17365149484631,
+              -0.042752320961
+            ],
+            [
+              0.15924015091272,
+              -0.39887191631652,
+              -0.90307461968061,
+              0.070568612396
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "source": "CareSpace carespace/sensors.py controller07 Head_link nominal bracket estimate, then local Rx(-16 deg) Ry(+10 deg) for fixed working aim. Not a measured 335L transform.",
+          "status": "provisional"
+        },
+        "stereo": {
+          "T_rgb_depth": [
+            [
+              1,
+              0,
+              0,
+              0.032
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "status": "provisional",
+          "source": "Assume 32 mm along RGB X, parallel axes. Independent intrinsics, no D2C. SDK measurement required."
+        },
+        "rgb": {
+          "width": 1280,
+          "height": 720,
+          "fps": 30,
+          "fx": 596.80965513,
+          "fy": 599.14061365,
+          "cx": 639.5,
+          "cy": 359.5,
+          "distortion": {
+            "model": "brown_conrady",
+            "coefficients": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "time_offset_s": 0,
+          "latency_s": 0,
+          "status": "provisional",
+          "source": "Orbbec Gemini 330 Datasheet v1.6 pp.27,31,53, RGB 16:9 HFOV 94 VFOV 62. Pinhole estimate, not per-device intrinsics. https://www.orbbec.com/wp-content/uploads/2025/06/Gemini-330-series-Datasheet-V1.6.pdf"
+        },
+        "depth": {
+          "width": 1280,
+          "height": 800,
+          "fps": 30,
+          "fx": 640,
+          "fy": 627.87423085,
+          "cx": 639.5,
+          "cy": 399.5,
+          "distortion": {
+            "model": "brown_conrady",
+            "coefficients": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "time_offset_s": 0,
+          "latency_s": 0,
+          "status": "provisional",
+          "source": "Orbbec v1.6 pp.27,31,37,53, 16:10 depth HFOV 90 VFOV 65 at 2m. Minimum Z based on 256 disparity setting. Upper limit, depth scale, distortion and latency provisional.",
+          "unit_m": 0.001,
+          "range_m": [
+            0.25,
+            5.5
+          ],
+          "invalid": 0,
+          "format": "uint16_z_mm",
+          "noise_sigma_mm": 0,
+          "dropout_probability": 0
+        }
+      }
+    }
+  },
+  "clock": {
+    "hz": 120,
+    "stride": 5,
+    "settling": 1440
+  },
+  "eye": {
+    "artifacts": {
+      "weights": "aca05f6e3bf656cf56ef7faa3518d48720275a9f69ce53ab89bd74340ff405f6",
+      "dino": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+      "policy": "acb66825c628ae98d3915f74966e5abf0d8043a92e7abfcd750c91a4e8627e9f",
+      "calibration": "8f6fbe8e7fbe829cb6c54f9ba1d450c1f98cc68344d516385ae8f4fed0337305"
+    },
+    "source": "05ed5889cef671b4db6d728892355f6a100426509e8f08fc2036ca40b618d0f3",
+    "inference": "9269287bed60835b9f457533dd4e2853bc9a57d7ce781b9b86f8dd8e25e58680",
+    "epoch": 34,
+    "bf16": true,
+    "batch": 1,
+    "gpu": "NVIDIA L40",
+    "torch": "2.7.1+cu128"
+  },
+  "topology": "d2531e5451a913804cbff011cd1f74753ed7a4df12b58a17c1ea931380a3d8c9",
+  "body": {
+    "version": "M4-XYY-neck",
+    "parent": "cf4b62d8e1c1c434082517f1b5486cadd91f9472",
+    "care_root": "/root/gpufree-data/CareSpace",
+    "care_commit": "28591e5e60e530a984f52b41e1f3969393228e67",
+    "seed": 20261225,
+    "world": "m; X toward feet, -Y robot and right calf, +Z up; flat bed_base is identity",
+    "bed": {
+      "lift": 0.18,
+      "top": 0.765,
+      "mattress_size": [
+        1.988,
+        0.6,
+        0.038
+      ],
+      "center_x": -0.151,
+      "manikin_dz": 0.225,
+      "pillow_size": [
+        0.263,
+        0.3,
+        0.0455
+      ],
+      "pillow_x": -1.014,
+      "rail_lower": 0
+    },
+    "blanket": {
+      "size": [
+        1.8,
+        0.9
+      ],
+      "count": [
+        61,
+        31
+      ],
+      "center": [
+        0.085,
+        0,
+        1.179
+      ],
+      "material": {
+        "young": 43000,
+        "poisson": 0.32,
+        "thickness": 0.004,
+        "density": 131.94444444444446,
+        "membrane_damping_time": 0.008,
+        "bending_damping_time": 0.008
+      },
+      "contact": {
+        "radius": 0.001,
+        "margin": 0.002,
+        "soft_contact_width": 0.0005,
+        "friction": 0.84,
+        "rest_exclusion": 0.002,
+        "beta": 1000,
+        "capacity": 131072,
+        "self_contact": true,
+        "soft_self_contact": true
+      },
+      "cache_capacity": 262144,
+      "hz": 120,
+      "sweeps": 5,
+      "inner": 10
+    },
+    "settling": {
+      "window": 60,
+      "timeout": 1440,
+      "rms_mm_s": 10,
+      "rms_extent_mm": 1.5,
+      "max_extent_mm": 7.5
+    },
+    "target": {
+      "part": 9,
+      "from_x": 0.245,
+      "to_x": 0.593135,
+      "pitch_m": 0.002
+    },
+    "h1": {
+      "base": [
+        0.178,
+        -0.716,
+        0.2605522
+      ],
+      "yaw_deg": 90,
+      "extension": 0.018,
+      "opening": 0.048,
+      "pregrasp_above": 0.116,
+      "park": [
+        -0.41,
+        1.5707963267948966,
+        1.5707963267948966,
+        1,
+        -0.7853981633974483,
+        0,
+        0
+      ],
+      "left_park": [
+        0.41,
+        1.5707963267948966,
+        -1.5707963267948966,
+        1,
+        -0.7853981633974483,
+        0,
+        0
+      ]
+    },
+    "cameras": {
+      "overview": {
+        "center": [
+          -0.06,
+          -0.205,
+          0.873
+        ],
+        "eye": [
+          1.53,
+          3.7,
+          2.46
+        ],
+        "span": 2.99
+      },
+      "top": {
+        "center": [
+          0.012,
+          0,
+          0.85
+        ],
+        "eye": [
+          0,
+          0,
+          1
+        ],
+        "span": 2.4
+      },
+      "side": {
+        "center": [
+          0.01,
+          0,
+          0.836
+        ],
+        "eye": [
+          0,
+          -1,
+          0
+        ],
+        "span": 2.48
+      },
+      "proposed": {
+        "eye": [
+          0.42,
+          -1.3,
+          1.58
+        ],
+        "target": [
+          0.29,
+          -0.07,
+          0.84
+        ],
+        "fovy_deg": 55
+      },
+      "gown": {
+        "center": [
+          -0.172,
+          0,
+          0.87
+        ],
+        "eye": [
+          -0.3,
+          -1,
+          3.5
+        ],
+        "span": 2.23
+      }
+    },
+    "pose": {
+      "shoulder": [
+        -0.665,
+        0.177,
+        0.655
+      ],
+      "elbow": [
+        -0.387,
+        0.237,
+        0.607
+      ],
+      "wrist": [
+        -0.133,
+        0.225,
+        0.583
+      ],
+      "palm": [
+        -0.021,
+        0.219,
+        0.577
+      ],
+      "toe_out_deg": 15,
+      "toe_forward_deg": 9,
+      "hand_roll_deg": 15
+    },
+    "gown": {
+      "check_m": 0.041,
+      "length_m": 0.623,
+      "style": "grey-white gingham, piping, buttons, pocket, long sleeves"
+    },
+    "face_end_x": -0.83
+  },
+  "placements": "fa7870015a634c1f4d08405f38541bdfb697fca124361f2848862355ec0f0532",
+  "records": [
+    {
+      "id": "rgbd_00",
+      "split": "paired_M93_RGBD",
+      "x_mm": 8.7187,
+      "y_mm": -0.2469,
+      "yaw_deg": -0.3389,
+      "seed": 1401076537,
+      "source": "stratified"
+    },
+    {
+      "id": "rgbd_01",
+      "split": "paired_M93_RGBD",
+      "x_mm": -3.3808,
+      "y_mm": -2.2845,
+      "yaw_deg": 0.5443,
+      "seed": 1572437391,
+      "source": "stratified"
+    },
+    {
+      "id": "rgbd_02",
+      "split": "paired_M93_RGBD",
+      "x_mm": 4.5449,
+      "y_mm": 0.7486,
+      "yaw_deg": -0.2557,
+      "seed": 1634560365,
+      "source": "stratified"
+    },
+    {
+      "id": "rgbd_03",
+      "split": "paired_M93_RGBD",
+      "x_mm": -10.2103,
+      "y_mm": 10.9426,
+      "yaw_deg": 0.1324,
+      "seed": 697614398,
+      "source": "stratified"
+    },
+    {
+      "id": "rgbd_04",
+      "split": "paired_M93_RGBD",
+      "x_mm": 6.9732,
+      "y_mm": 4.1335,
+      "yaw_deg": -0.0392,
+      "seed": 560881763,
+      "source": "stratified"
+    },
+    {
+      "id": "rgbd_05",
+      "split": "paired_M93_RGBD",
+      "x_mm": 5.7961,
+      "y_mm": 2.4529,
+      "yaw_deg": -0.086,
+      "seed": 94153614,
+      "source": "stratified"
+    },
+    {
+      "id": "rgbd_06",
+      "split": "paired_M93_RGBD",
+      "x_mm": 10.3494,
+      "y_mm": 3.65,
+      "yaw_deg": 0.5929,
+      "seed": 1396065337,
+      "source": "stratified"
+    },
+    {
+      "id": "rgbd_07",
+      "split": "paired_M93_RGBD",
+      "x_mm": 0.519,
+      "y_mm": -5.3887,
+      "yaw_deg": 0.0153,
+      "seed": 164288936,
+      "source": "stratified"
+    },
+    {
+      "id": "rgbd_08",
+      "split": "paired_M93_RGBD",
+      "x_mm": 11.9868,
+      "y_mm": 12.6083,
+      "yaw_deg": -0.1766,
+      "seed": 518365859,
+      "source": "stratified"
+    },
+    {
+      "id": "rgbd_09",
+      "split": "paired_M93_RGBD",
+      "x_mm": -4.9571,
+      "y_mm": 7.6663,
+      "yaw_deg": 0.231,
+      "seed": 422169022,
+      "source": "stratified"
+    },
+    {
+      "id": "rgbd_10",
+      "split": "paired_M93_RGBD",
+      "x_mm": -1.9065,
+      "y_mm": -4.4068,
+      "yaw_deg": 0.4143,
+      "seed": 1273699470,
+      "source": "stratified"
+    },
+    {
+      "id": "rgbd_11",
+      "split": "paired_M93_RGBD",
+      "x_mm": -6.9722,
+      "y_mm": -12.5493,
+      "yaw_deg": 0.074,
+      "seed": 622306046,
+      "source": "stratified"
+    },
+    {
+      "id": "rgbd_12",
+      "split": "paired_M93_RGBD",
+      "x_mm": -0.383,
+      "y_mm": 8.0297,
+      "yaw_deg": -0.5428,
+      "seed": 1010224013,
+      "source": "stratified"
+    },
+    {
+      "id": "rgbd_13",
+      "split": "paired_M93_RGBD",
+      "x_mm": -8.6157,
+      "y_mm": -7.5574,
+      "yaw_deg": 0.3202,
+      "seed": 355335071,
+      "source": "stratified"
+    },
+    {
+      "id": "rgbd_14",
+      "split": "paired_M93_RGBD",
+      "x_mm": 1.8478,
+      "y_mm": -8.6937,
+      "yaw_deg": -0.4246,
+      "seed": 597555069,
+      "source": "stratified"
+    },
+    {
+      "id": "rgbd_15",
+      "split": "paired_M93_RGBD",
+      "x_mm": -11.8802,
+      "y_mm": -9.9735,
+      "yaw_deg": -0.3009,
+      "seed": 195864686,
+      "source": "stratified"
+    },
+    {
+      "id": "rgbd_16",
+      "split": "paired_M93_RGBD",
+      "x_mm": 3.3201,
+      "y_mm": -2.7991,
+      "yaw_deg": -0.4796,
+      "seed": 1354035106,
+      "source": "stratified"
+    },
+    {
+      "id": "rgbd_17",
+      "split": "paired_M93_RGBD",
+      "x_mm": -3.6605,
+      "y_mm": 9.9931,
+      "yaw_deg": 0.5091,
+      "seed": 1087714485,
+      "source": "stratified"
+    },
+    {
+      "id": "rgbd_18",
+      "split": "paired_M93_RGBD",
+      "x_mm": 7.3533,
+      "y_mm": -10.5435,
+      "yaw_deg": 0.3888,
+      "seed": 662501741,
+      "source": "stratified"
+    },
+    {
+      "id": "rgbd_19",
+      "split": "paired_M93_RGBD",
+      "x_mm": -8.2551,
+      "y_mm": 5.6908,
+      "yaw_deg": -0.6342,
+      "seed": 820305782,
+      "source": "stratified"
+    }
+  ],
+  "protocol": {
+    "paired": 20,
+    "groups": [
+      "G0",
+      "G1",
+      "G2",
+      "G3"
+    ],
+    "attempts": 80,
+    "mppi": false,
+    "disturb": false,
+    "primary": "first to_knee call, execution and estimated hold and no finger/shell contact through that tick",
+    "strict": "primary plus exact ordered two-point linear_edge",
+    "full": "m5/checks.py without changes"
+  },
+  "resources": {
+    "t": 1798538551.8960578,
+    "used_MiB": 840,
+    "free_MiB": 44870,
+    "util": 0,
+    "temp": 42,
+    "free_bytes": 35285299200,
+    "shm_bytes": 64370356224
+  },
+  "references": {
+    "inventory.json": "29c21cdf9dac7e0aa65277839ce2f1a7076f81974ef1d0863093aa2a95b5ff20",
+    "inventory.csv": "89455b3cf47364a5197e505cc7f603191abdfe57f8c1aba62f01e5acabb2ff13",
+    "qa/alignment.csv": "a109888bc7aa5b9f3b5421f47ab2dc8f5eece60cfd40a23db5c168d4d49da73f",
+    "qa/alignment.json": "ad3cf81576fb202ea4f49e2d09c77e65b9807164b6f44bf5377307a9bc542a3a",
+    "dedup.json": "ea187081eb3e4f92247dac1627c606d70de81a01d0bb751ef1068aaee997ca6d",
+    "dev/gpilot/stock.json": "950eac911e0202178c4e58261001ed533bf525affb91a53bf6c655e2577d9046",
+    "dev/gpilot/tr00_G0_swap.json": "ef95df7e643b0b672c525a1887a5bf927d12b8c71713481c75d2a976005c7746",
+    "dev/gpilot/tr00_G3_swap.json": "e1003a8164c4594054cf33293633074d2279e3fc62c1789fff3d183f8ea157db",
+    "dev/gpilot/audit/checks.json": "425f80ef1fb803a7662ba7359727beb9ff4269b0895e6990a534a9b9774aebcf",
+    "dev/gpilot/audit/episodes.csv": "cb1ba81ce7ce548a57a98b0c09a73b2e2b990079e37ed872236c12e6066b56ac",
+    "dev/guard2/matrix.csv": "0ea672ebeff5c3df8c0c60e621bb8952b97ff5f722477a99580289831379bcd6",
+    "dev/guard2/diagnostic.csv": "66f2f5e02a3bc26e4c85fd13a149d57c7a93d81317fe50f58c8c8c10551f40f1",
+    "dev/guard2/run.json": "c6ffd75b4c9f38782add3bffed9cbf5c6804181a2f427c5aa5caa9bcb5799277",
+    "prior_train.csv": "346aa9714ec52a66b68ac6343c565a32b9e346e75917843401cf2f343800ec78",
+    "prior_validation.csv": "8b002e8882836fb0cf7726c82e69787448e7695ba60d47b4ca0eec87447eb68c",
+    "dev/gpilot/tr00/G0/complete.json": "f6a373c64c2f91d52e37fe3f0159284e9868347b004e33150df509d88d09474f",
+    "dev/gpilotG0/gpu.json": "eb1ff32a07a821dd9c7e40e3f9e85bc1c4d457dbf0b5307549f5b7fc009140ed",
+    "dev/gpilot/tr00/G1/complete.json": "64ffd2a566c7fe356eca73166009dbba18b2b69187dd7700d4b81ab408b61366",
+    "dev/gpilotG1/gpu.json": "0f4da90ef7aa7fd9668b44eeeac46e57051e435891aaba9f5b1a3a6df984c13c",
+    "dev/gpilot/tr00/G2/complete.json": "5e8f788f0bf408a97b6a90595d1cfe509b9d9287817c1a6775abf0debd22ccc1",
+    "dev/gpilotG2/gpu.json": "ea13357262fd0936cc9f4bb6007c872f6c3a30328ec990e2d76f51ca6590937a",
+    "dev/gpilot/tr00/G3/complete.json": "1df39e3641bf951a2964cc49c407ea5d7af9b9f3e5d386d9b91a2d1b88726618",
+    "dev/gpilotG3/gpu.json": "5b433de527bd06cc27505c3bfa58962e876f54702fea95689b5ea99ddfe80c46"
+  }
+}
