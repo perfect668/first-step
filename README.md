@@ -1,3 +1,11 @@
+# H1 照护床掀被与回盖
+
+**[新对话从交接说明开始](HANDOFF.md)**　[研究总计划](docs/h1/PLAN.md)　[Word 版](docs/h1/PLAN.docx)　[M9.4 执行提示词](docs/h1/M9.4_Codex.txt)
+
+2026 年 12 月 30 日更新。[M9.3 双视角实验](m9_rgbd/RESULTS.md)已发布。旧版依靠顶点绑定，四组共 80 回合里没有完整通过掀盖任务。下一步 M9.4 用仿真真值验证无绑定摩擦夹持，首抓和重抓均要求实际夹入至少 10 mm。下方保留各阶段的历史记录。
+
+---
+
 # SILR × EnJade · M8 单帧 RGB 重建被面与 H1 动作误差
 
 [**二次闭合示范**](./m8/evidence/media/demo.mp4)　·　[**盖回成功**](./m8/evidence/media/ab02-b.mp4)　·　[二次夹空](./m8/evidence/media/ab03-b.mp4)　·　[无可用被边](./m8/evidence/media/ab04-c.mp4)　·　[最差回合](./m8/evidence/media/ab02-a.mp4)
