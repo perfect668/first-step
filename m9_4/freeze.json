@@ -1,0 +1,69 @@
+{
+  "reference": "335792743ed4181252d42e99866e6bd1450730dd",
+  "integration_parent": "574d097ecf64ef8d202db4f87783f9fa43ed0dfd",
+  "utc": "2026-12-31T06:36:08.393773+00:00",
+  "cases": [
+    "va00",
+    "va01",
+    "va02",
+    "va03"
+  ],
+  "attempts_per_case": 1,
+  "contact": "binary 0 release, 1 full -10 N per finger, no cloth targets",
+  "feedback": "local simulated mesh only",
+  "metric": {
+    "cut_mm": [
+      -8,
+      0,
+      8
+    ],
+    "depth_mm": 10,
+    "frequency_hz": 120,
+    "observation_ticks": 1440,
+    "coverage": [
+      0.9,
+      0.2,
+      0.9
+    ],
+    "new_exposure_limit": 0.1
+  },
+  "files": {
+    "agx94.py": "8c024fd140ce12d60201cfafa0fd7cba39b202149e205f0ebff1bbf95a248908",
+    "assess94.sh": "6f39e9ac12aea44adfd7fc1f57e5d4fa99f4025b310e00b321ab27765f64e1cc",
+    "audit94.py": "e3f6e5818cc2a542ba60c0c41602ac906e5aeb2ae22aebeff41a197ddc70379f",
+    "baseline.json": "5d9dec7f32140c929e77faec1b69a1c68c132a2767e86ac27b0c787a4ba86a9d",
+    "check94.py": "118cd3cd27c94a35b73ed877534161d0a167c6d16cedf787b793482a06c88812",
+    "continuity94.py": "e35284514b63d699c324a968625ef4511a343e447034785e29bce35c6438ecba",
+    "core94.py": "723774c3e04c940f63cc98d4f5c32c8d4ed7be40331cb864227f0395087fb3b7",
+    "decision94.py": "0e332616a18a583d6200e99b670c65f747f2c69fe428cf4375ee0065db1bac92",
+    "development94.json": "582b2d1f28fabea936ccb0bdc8f13d7219011808f8cab6170b52b534d8ba1614",
+    "development94.py": "80e0feb8700ed500cb569de6b0f9a893664924d2c7f2596e8d2e1a8dfe1fe8c7",
+    "diagnose94.py": "94da7bb1e710f9a2e3ebc9058bd0ef329983c4019de10b3d0cd2387f747eb535",
+    "edge94.py": "e6856b50fdc561be5771d4be625faa9dcbd432656928971c70a1ce8d70c59ed3",
+    "encode94.py": "ea9b4a3f154b596c1a5c5ee273dd5230106eecbfd0e6428e9f51a1d93f73ffb2",
+    "env.sh": "64113068a89ff1aaf6cd4479b013efb63966b74751e0f8e3a4e2521e72224ee6",
+    "execute94.py": "285194e983f6f4ee2b467f1d286c918051851523ca89db6c01d42e0a11ce7931",
+    "film94.py": "a82066a57c49407090e1accef8efb8135d544f8457715beca50239da03f6d278",
+    "ik94.py": "1d04a1c6e12cf45911033dce215ea6e943296512cce39e5427e7a5fd0a63a599",
+    "meshcheck94.py": "ebf45cc0088d811b9861b8490ddfeeb0bf0abd1665daa14fbfe5b3b8785507d2",
+    "metrology94.py": "9ed30d911cd1c4ec0705ef79cac1ddfee573d72a44d88906259998674a904f1a",
+    "observe94.py": "475a5ecd8f45e21fa5420d1da9b3efdcb53515aa390b87432f4fabfee602732d",
+    "path94.py": "84c4b47ef087cb74550002c4c46914af3a9fd8fe5025bd0e43bffbf527cafa46",
+    "planner94.py": "e5eb45e72a74ef7e4753142151b543d96f165c41eed999bdc27bbd87f708a58d",
+    "prepare94.sh": "60a703bec79a9a3052aa11d374d8a8cd16e683746ed135d31a7d715af3479596",
+    "probe94.py": "f1bd490ed97f651c79d159af4a88de83ce1b0482da7757d69d364ed246085342",
+    "provenance94.py": "cf7de1ded4f73eb821eb885c8cfd22397dca6d2dab6cce93e03344820a3c9038",
+    "publish94.py": "f3ac8d1214136edcbcb3035db87fb658cc3aa7befee0b78f4d5630ce81b5795f",
+    "recover94.py": "21adf37203d1af0d03949c6b44c32bd1284ea6d9dc402e683d5d87ec0818e66b",
+    "refine94.py": "c4a457353b56c306ff8e888c11302d84c65ec844fa981398b4efc4f94520f05a",
+    "refresh94.py": "0f5d4c816d169dc3296f7eb90679374be3a07cc018861cf8971a43779ad16ed1",
+    "route94.py": "fff8ae24bfd6f50c5e818d6a1a69250a6eee1d5584ab3073dc175cc6c6e2ff02",
+    "rule94.json": "f1f5a0dd2dbed9d2b88d3c42fdd04f3e08f87c87fc79a6d65d3a35764aa7a54f",
+    "run94.py": "80f218c58f598491bc62c2782e12de1a6df570f5009e05d69350548e2911fdc3",
+    "score94.py": "95beca69ab25277fdb8868e7f4bf44a1951c1600f7a47effbe8926d453b302d6",
+    "section94.py": "d5a9ef3082dfcca0a18752f81c5327343dfb025c6d9768fce775fd510d7e7e2b",
+    "travel94.py": "fe623acc1bd6dbb51ce67ae9e1bff6bf65017dae6ab7e0a6d396b2fe82abae6c",
+    "validate94.sh": "d798077ed1ce50d3d50c13b47d7495f061345804adc9af6d9e6139bb5fdefe17",
+    "verify94.py": "748d6011c013f9cfd881914a04ea60d286669ffaa07df76b2bff152c58b6a7c3"
+  }
+}
