@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>H1 掀被与回盖 · M9.4 连续轨迹审核</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f2f5f6,#0f1822);--panel:light-dark(#fff,#192532);--ink:light-dark(#162737,#edf5fa);--muted:light-dark(#546574,#afc1cf);--line:light-dark(#d8e2e7,#344657);--teal:light-dark(#006f67,#61dfc8);--low:light-dark(#a44120,#ffb089);--tint:color-mix(in srgb,var(--teal) 10%,var(--panel));font:15px/1.55 "Segoe UI","Noto Sans CJK SC","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg);font-variant-numeric:tabular-nums}
+*{box-sizing:border-box}
+body{margin:0}
+main{width:min(1410px,95%);margin:0 auto;padding:22px 0 56px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(21px,2.2vw,30px);line-height:1.34;font-weight:650;letter-spacing:.01em}
+h2{font-size:18px;line-height:1.4;font-weight:650}
+small,.note{color:var(--muted);font-size:13px}
+header,.line,.state,.bar,footer{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+header,.line,footer{justify-content:space-between}
+header{margin-bottom:18px}
+.eyebrow{display:flex;gap:12px;align-items:center;font-size:13px;color:var(--muted);margin-bottom:6px}
+.eyebrow b{letter-spacing:.09em;color:var(--teal)}
+select,button{font:inherit;color:inherit;cursor:pointer;border:1px solid var(--line);border-radius:8px;background:var(--panel);padding:8px 12px;max-width:100%}
+select{font-weight:550;min-height:44px}
+select:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+button:hover,.shot[aria-pressed=true]{background:var(--tint);color:var(--teal)}
+a{color:var(--teal);text-underline-offset:4px}
+.select{display:flex;flex-direction:column;gap:5px;min-width:240px;max-width:100%}
+.view{display:grid;grid-template-columns:minmax(0,1fr) clamp(308px,25vw,365px);gap:18px;align-items:start}
+video{width:100%;display:block;aspect-ratio:16/9;border-radius:12px;background:var(--ink)}
+.player{background:var(--panel);border-radius:12px;overflow:hidden}
+.player video{border-radius:0}
+.playline{padding:8px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.playline button{font-size:14px;padding:5px 9px}
+.playline input{accent-color:var(--teal);flex:auto;min-width:60px;margin:0 5px}
+.playline output{font-size:13px}
+.player:fullscreen{display:flex;align-items:stretch;justify-content:center;flex-direction:column}
+.player:fullscreen video{height:0;flex:auto;object-fit:contain}
+@media(max-width:550px){.playline{gap:6px;justify-content:space-between}.playline input{flex-basis:100%;order:-1}.playline button{padding:4px 7px}.playline output{font-size:12px}}
+.bar{gap:14px;padding-top:13px;font-size:14px}
+.bar .note{margin-right:auto}
+.state{gap:8px;margin-top:12px}
+.state button{font-size:14px;padding:8px 12px}
+.state button span{font-weight:600;padding-left:5px}
+.panel{background:var(--panel);padding:18px;border-radius:12px;border:1px solid var(--line);min-width:0}
+.panel h2{font-size:17px}
+#status{font-weight:600;color:var(--teal);overflow-wrap:anywhere;font-size:14px}
+#status.warn,.warn{color:var(--low)}
+.aside p{margin-top:8px}
+.group{margin-top:13px}
+.group+.group{border-top:1px solid var(--line);padding-top:12px}
+.group-title,.shot{display:grid;grid-template-columns:minmax(76px,1.4fr) 1fr 1fr;gap:4px;text-align:right;align-items:center;width:100%}
+.group-title{padding:2px 9px 7px;color:var(--muted);font-size:12px}
+.group-title b{font-size:14px;text-align:left;color:var(--ink)}
+.shot{padding:7px 9px;text-align:right;font-size:15px;border:0;border-radius:7px}
+.shot .label{font-size:14px;text-align:left}
+.shot .label:before{content:'▷';font-family:sans-serif;font-size:12px;color:var(--teal);margin-right:7px}
+.shot[aria-pressed=true] .label:before{content:'▶'}
+.shot strong{font-weight:600}
+.pressure{border-top:1px solid var(--line);margin-top:14px;padding:12px 0 2px;font-size:13px;color:var(--muted);min-height:55px}
+.links{display:flex;flex-wrap:wrap;gap:9px 18px;font-size:14px;padding-top:12px}
+.results,details{margin-top:20px}
+.scroll{overflow:auto;max-width:100%;margin-top:9px}
+table{border-collapse:collapse;text-align:right;width:100%;font-size:14px}
+td,th{padding:9px 12px;white-space:nowrap;border-bottom:1px solid var(--line)}
+th{font-size:13px;color:var(--muted);font-weight:500}
+td:first-child,th:first-child,td:last-child,th:last-child{text-align:left}
+td:last-child{white-space:normal;min-width:160px}
+tr:last-child td{border:0}
+tr[data-active=true]{background:var(--tint)}
+td button{padding:3px 10px;font-size:14px;font-weight:600;color:var(--teal)}
+summary{cursor:pointer;font-size:17px;font-weight:600;color:var(--ink)}
+#plate{width:100%;height:auto;display:block;margin-top:16px}
+footer{padding-top:18px;font-size:13px;color:var(--muted)}
+[hidden]{display:none!important}
+@media(max-width:930px){.view{grid-template-columns:1fr}.aside{padding:16px}#groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:0 20px}.group+.group{border-top:0;padding-top:0}.pressure{min-height:0}main{width:94%}}
+@media(max-width:560px){.select,.select select{width:100%}header{margin-bottom:12px}.panel{padding:12px}.bar{gap:6px 14px}.bar .note{flex-basis:100%}.state button{padding:7px 8px}.state{gap:6px}.line{gap:5px 12px}#groups{display:block}}
+@media(pointer:coarse){button,.state button{min-height:44px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div><div class="eyebrow"><b>M9.4</b><span>仿真真值输入</span><span>120 Hz</span><span>两指摩擦夹持</span></div><h1>H1 掀开右小腿并盖回</h1></div>
+  <label class="select"><small>选择连续录像</small><select id="choose"></select></label>
+</header>
+<div class="view">
+  <section><div class="player" id="screen"><video id="player" preload="metadata" controls playsinline aria-label="同步显示整机、右夹指剖视和俯视覆盖"></video>
+    <div id="controls" class="playline" hidden>
+      <button id="toggle" type="button">播放</button>
+      <button id="back" type="button" aria-label="上一视频帧">−1 帧</button>
+      <button id="forward" type="button" aria-label="下一视频帧">+1 帧</button>
+      <input type="range" min="0" max="1" value="0" step="1" id="seek" aria-label="视频帧进度">
+      <output id="counter" for="seek"></output>
+      <button id="large" type="button">全屏</button>
+    </div></div>
+    <div class="bar"><span class="note" id="position"></span><a id="mp4">原视频</a><a id="mapping">帧号表</a><a id="csv">夹持日志</a><a id="audit">碰撞核验</a></div>
+    <div id="states" class="state" aria-label="跳转到固定观察时点"></div>
+    <div id="scrutiny" class="state" aria-label="首抓放被过程与首次缺失"></div>
+    <p id="error" role="alert" hidden>找不到录像。请保留本页与 evidence 文件夹的相对位置。</p>
+  </section>
+  <aside class="panel aside"><div class="line"><h2>夹持时刻</h2><span id="status"></span></div>
+    <p class="note">点选时刻查看对应视频帧。深度取三截面最浅值，滑移取闭合时三个材料点的最大相对位移。</p>
+    <div id="groups"></div>
+    <div id="detail" class="pressure" aria-live="polite"></div>
+    <div class="links"><a href="#section" id="jump">查看截面</a><a id="metrics">接触读数</a><a id="ik">候选逆解</a></div>
+  </aside>
+</div>
+<section id="results" class="panel results">
+  <div class="line"><h2>四个验证铺放</h2><div class="line"><a href="evidence/phase_counts.csv">分阶段覆盖</a><a href="evidence/summary.csv">完整结果表</a></div></div>
+  <div class="scroll"><table><thead><tr><th>铺放</th><th>首抓 / mm</th><th>重抓 / mm</th><th>右小腿覆盖 S0 → S1 → S2</th><th>最大新增误露</th><th>整轮结果或首个失败原因</th></tr></thead><tbody id="cases"></tbody></table></div>
+  <p class="note">闭合时要求两侧受压且至少 10 mm。掀后覆盖不高于 20%，初始和盖回后至少 90%。误露按各区初始已覆盖部分计。“—”表示未到达或无法确认。四例只做开发验收。</p>
+</section>
+<details id="section" class="panel"><summary id="sectiontitle">夹指截面与接触</summary><a id="rawplate"><img id="plate" alt="两指实际位置、同一层被料截面、法向载荷与入口深度" loading="lazy"></a></details>
+<footer><span>EnJade · H1 / AGX　镜头同步，插入与开合慢放，落稳等待加速。</span><a href="evidence/inventory.json">证据校验清单</a></footer>
+</main>
+<script id="measurements" type="application/json">@@DATA@@</script>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const {videos,validations}=JSON.parse($("measurements").textContent);
+const player=$("player"), picker=$("choose");
+const number=x=>x==null?"—":x.toFixed(2);
+const percentage=x=>x==null?"—":number(x)+"%";
+const title=v=>({b10:"床边对照 · 正常夹提",b11:"床边对照 · 故意夹空",l01:"早期演示 · tr00","train/tx09":"同参数开发演示 · tr09"}[v.case]||"验证铺放 · "+v.case);
+let current, pending=null;
+function button(text,click) {
+  const b=document.createElement("button");
+  b.type="button"; b.textContent=text; b.addEventListener("click",click); return b;
+}
+function seek(frame) {
+  player.pause();
+  pending=frame;
+  if (player.readyState>=1) {
+    player.currentTime=(frame+0.25)/24;
+    pending=null;update();
+  }
+}
+function update() {
+  if (!current) return;
+  const i=Math.min(current.ticks.length-1,Math.max(0,Math.floor(player.currentTime*24+0.0001)));
+  $("seek").value=String(i);
+  $("counter").textContent=(i/24).toFixed(1)+" / "+(current.ticks.length/24).toFixed(1)+" s";
+  $("position").textContent="物理步 "+current.ticks[i]+"　模拟时间 "+(current.ticks[i]/120).toFixed(2)+" s";
+  for (const b of document.querySelectorAll(".shot")) b.setAttribute("aria-pressed",Number(b.dataset.frame)===i?"true":"false");
+}
+function chooseShot(s) {
+  seek(s.frame);
+  const state=s.reason?" · "+s.reason:"";
+  $("detail").textContent=(s.stage===1?"首抓":"重抓")+" · "+s.name+"　物理步 "+s.tick+"　指缝 "+number(s.gap)+" mm　两侧受压 "+s.pressure.map(number).join(" / ")+" N"+state;
+}
+function selectVideo(index) {
+  player.pause();pending=null;
+  const v=videos[index];current=v;picker.value=String(index);
+  $("seek").max=String(v.ticks.length-1);
+  const base="evidence/"+v.case+"/", movie="evidence/media/"+v.media;
+  $("error").hidden=true;
+  player.src=movie+".mp4";player.load();
+  $("mp4").href=movie+".mp4";$("mapping").href=movie+".csv";
+  for (const [name,file] of Object.entries({csv:"grip.csv",audit:"audit.json",metrics:"metrics.json",ik:"ik.csv",rawplate:"sections.png"})) $(name).href=base+file;
+  $("ik").hidden=v.summary.first_candidates==null;
+  $("csv").hidden=$("section").hidden=$("jump").hidden=v.shots.length===0;
+  if (v.shots.length) $("plate").src=base+"sections.png";
+  $("sectiontitle").textContent=title(v)+"　截面与接触";
+  $("status").textContent=v.title;
+  $("status").classList.toggle("warn",!v.summary.complete&&v.case.startsWith("va"));
+  $("groups").replaceChildren();$("states").replaceChildren();
+  const c=v.summary;
+  $("detail").textContent=v.case.startsWith("va")?(c.first_carried?"首抓持续持被到主动松手。":"首抓有 "+c.first_missing_sections+" 步缺少完整截面。")+(c.second_carried?"重抓持续持被到主动松手。":"重抓未证实持续持被。"):"闭合深度下限 10 mm。点选时刻可查看两侧受压和实际指缝。";
+  for (const k of [1,2]) {
+    let shots=v.shots.filter(s=>s.stage===k);
+    if(!shots.length) continue;
+    const div=document.createElement("div");div.className="group";
+    const label=k===1?"首抓":"重抓";
+    div.innerHTML='<div class="group-title"><b>'+label+'</b><span>深度 / mm</span><span>滑移 / mm</span></div>';
+    for(const s of shots) {
+      const b=button("",()=>chooseShot(s));
+      b.dataset.frame=s.frame;b.className="shot";b.setAttribute("aria-pressed","false");
+      b.setAttribute("aria-label",label+s.name+"，深度 "+number(s.mm)+" 毫米，滑移 "+number(s.slip)+" 毫米");
+      b.innerHTML='<span class="label">'+s.name+'</span><strong>'+number(s.mm)+'</strong><span>'+number(s.slip)+'</span>';
+      div.appendChild(b);
+    }
+    $("groups").appendChild(div);
+  }
+  for(const s of v.states) {
+    const b=button({S0:"S0 初始",S1:"S1 掀后",S2:"S2 盖回"}[s.name],()=>{
+      seek(s.frame);$("detail").textContent=s.name+" · 右小腿覆盖 "+percentage(s.pct)+"　物理步 "+s.tick;
+    });
+    const span=document.createElement("span");span.textContent=percentage(s.pct);b.append(span);
+    $("states").append(b);
+  }
+  const phases=$("scrutiny");
+  phases.replaceChildren();
+  phases.hidden=!v.scrutiny.length;
+  for(const s of v.scrutiny) {
+    const b=button(s.name,()=>{seek(s.frame);$("detail").textContent=s.text});
+    const span=document.createElement("span");span.textContent=s.pct==null?"步 "+s.tick:percentage(s.pct);
+    if(s.pct==null)b.className="warn";
+    b.dataset.frame=s.frame;b.append(span);phases.append(b);
+  }
+  for(const tr of $("cases").rows) tr.dataset.active=String(tr.dataset.case===v.case);
+  update();
+}
+for(const [i,v] of videos.entries()) picker.add(new Option(title(v),String(i)));
+picker.addEventListener("change",()=>selectVideo(Number(picker.value)));
+player.addEventListener("loadedmetadata",()=>{if(pending!=null) seek(pending);update()});
+player.addEventListener("error",()=>{if(player.error) $("error").hidden=false});
+for(const evt of ["timeupdate","seeked","pause"]) player.addEventListener(evt,update);
+$("jump").addEventListener("click",()=>{$("section").open=true});
+$("results").hidden=!validations.length;
+for(const r of validations) {
+  const tr=$("cases").insertRow();tr.dataset.case=r.case;
+  const caseCell=tr.insertCell(),i=videos.findIndex(v=>v.case===r.case);
+  if (i===-1) caseCell.textContent=r.case;
+  else caseCell.appendChild(button(r.case,()=>{selectVideo(i);player.scrollIntoView({block:"nearest"})}));
+  const exposure=[r.S1_worst_pct,r.S2_worst_pct].filter(v=>v!=null);
+  for(const text of [number(r.first_close_mm),number(r.second_close_mm),[r.S0_calf_pct,r.S1_calf_pct,r.S2_calf_pct].map(percentage).join(" → "),percentage(exposure.length?Math.max(...exposure):null),r.result]) tr.insertCell().textContent=text;
+  if(!r.complete) tr.lastElementChild.className="warn";
+}
+player.controls=false;
+$("controls").hidden=false;
+$("seek").addEventListener("input",()=>seek(Number($("seek").value)));
+$("back").onclick=()=>seek(Math.max(0,Number($("seek").value)-1));
+$("forward").onclick=()=>seek(Math.min(Number($("seek").max),Number($("seek").value)+1));
+function playToggle(){if(player.paused)player.play().catch(e=>{if(e.name!=="AbortError")$("error").hidden=false});else player.pause()}
+$("toggle").onclick=player.onclick=playToggle;
+player.addEventListener("play",()=>{$("toggle").textContent="暂停";requestAnimationFrame(advance)});
+player.addEventListener("pause",()=>{$("toggle").textContent="播放"});
+function advance(){update();if(!player.paused)requestAnimationFrame(advance)}
+$("large").hidden=!document.fullscreenEnabled;
+$("large").onclick=()=>document.fullscreenElement?document.exitFullscreen():$("screen").requestFullscreen();
+document.addEventListener("fullscreenchange",()=>{$("large").textContent=document.fullscreenElement?"退出全屏":"全屏"});
+selectVideo(0);
+</script>
+</body>
+</html>

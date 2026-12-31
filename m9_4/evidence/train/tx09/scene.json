@@ -1,0 +1,9 @@
+{
+  "id": "tr09",
+  "split": "train",
+  "x_mm": -9.9409,
+  "y_mm": -12.1289,
+  "yaw_deg": 0.6159,
+  "seed": 2105313950,
+  "source": "stratified"
+}

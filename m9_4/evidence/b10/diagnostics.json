@@ -1,0 +1,66 @@
+{
+  "face_peak": 0,
+  "face_ticks": 0,
+  "support": {
+    "pad": {
+      "min_plane_gap_mm": 1.6484262414416797,
+      "tick": 2047,
+      "part": "pad",
+      "triangle": 1651,
+      "inside_frames": 0,
+      "thick_frames": 974,
+      "thickness_proxy_mm": 0.3515737585583203,
+      "mid_surface_depth_mm": 0.0
+    },
+    "pillow": {
+      "min_plane_gap_mm": null,
+      "tick": null,
+      "part": null,
+      "triangle": -1,
+      "inside_frames": 0,
+      "thick_frames": 0,
+      "thickness_proxy_mm": 0.0,
+      "mid_surface_depth_mm": 0.0
+    },
+    "rail": {
+      "min_plane_gap_mm": 2.660115967761809,
+      "tick": 1609,
+      "part": "left_armrest1",
+      "triangle": 2278,
+      "inside_frames": 0,
+      "thick_frames": 0,
+      "thickness_proxy_mm": 0.0,
+      "mid_surface_depth_mm": 0.0
+    },
+    "body": {
+      "min_plane_gap_mm": 2.6429132484144375,
+      "tick": 1886,
+      "part": "11",
+      "triangle": 649,
+      "inside_frames": 0,
+      "thick_frames": 0,
+      "thickness_proxy_mm": 0.0,
+      "mid_surface_depth_mm": 0.0
+    }
+  },
+  "strain": {
+    "grip_intervals": [
+      {
+        "begin": 1882,
+        "end": 2159,
+        "max_ratio": 1.1336236000061035,
+        "tick": 2139,
+        "edge": [
+          1561,
+          1592
+        ],
+        "max_p99_ratio": 1.0457990169525146,
+        "max_step_mm": 2.808656930923462
+      }
+    ],
+    "whole_max_ratio": 1.1337910890579224,
+    "whole_max_p99": 1.0457990169525146,
+    "max_step_mm": 7.025083065032959
+  },
+  "withdrawal": {}
+}

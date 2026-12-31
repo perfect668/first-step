@@ -1,0 +1,95 @@
+{
+  "scene": {
+    "id": "va03",
+    "split": "validation",
+    "x_mm": -11.538,
+    "y_mm": -12.2737,
+    "yaw_deg": -0.1198,
+    "seed": 404375216,
+    "source": "stratified"
+  },
+  "tag": "va03",
+  "input": "仿真真值输入",
+  "control": false,
+  "endpoint_probe": null,
+  "clock_steps": 9209,
+  "observed_frames": 7770,
+  "free": 1891,
+  "status": {
+    "status": "completed",
+    "tick": 9209
+  },
+  "ik": {
+    "first": {
+      "candidates": 4,
+      "seven": 0,
+      "eleven": 4,
+      "both": 0
+    },
+    "second": {
+      "candidates": 21,
+      "seven": 1,
+      "eleven": 10,
+      "both": 1
+    }
+  },
+  "grips": [
+    {
+      "deep": true,
+      "carried": true,
+      "load_release": true,
+      "clear": true,
+      "close_mm": 24.677722486590746,
+      "hold_mm": 24.706286657231878,
+      "proof_mm": 24.454132512124893,
+      "before_open_mm": 9.302071810699914,
+      "minimum_mm": 9.302071810699914,
+      "missing_sections": 0,
+      "missing_pressure": 0,
+      "material_lift_mm": 62.77458090068802,
+      "horizontal_mm": 799.2544679185388
+    },
+    {
+      "deep": true,
+      "carried": true,
+      "load_release": true,
+      "clear": true,
+      "close_mm": 11.773414559713638,
+      "hold_mm": 11.785962022704776,
+      "proof_mm": 11.934115697419124,
+      "before_open_mm": 12.464261893030146,
+      "minimum_mm": 11.773414559713638,
+      "missing_sections": 0,
+      "missing_pressure": 0,
+      "material_lift_mm": 49.543528336472654,
+      "horizontal_mm": 743.6455056486523
+    }
+  ],
+  "stages": {
+    "S0": {
+      "calf": 1.0,
+      "face_points": 0,
+      "worst_new": 0.0,
+      "ok": true
+    },
+    "S1": {
+      "calf": 0.05978723404255319,
+      "face_points": 0,
+      "worst_new": 0.037427823702903665,
+      "ok": true
+    },
+    "S2": {
+      "calf": 1.0,
+      "face_points": 0,
+      "worst_new": 0.016698028177922552,
+      "ok": true
+    }
+  },
+  "reached_second": true,
+  "coverage": true,
+  "issues": [],
+  "flags": [],
+  "valid": true,
+  "withdrawal": true,
+  "complete": true
+}

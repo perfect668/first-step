@@ -1,0 +1,239 @@
+{
+  "tag": "va02",
+  "materials": {
+    "version": "white-arms-v2",
+    "source": "User reference for M7. Visual materials only, original H1 meshes and contact geometry.",
+    "arm": [
+      242,
+      243,
+      241
+    ],
+    "adapter": [
+      23,
+      24,
+      26
+    ],
+    "gripper": [
+      19,
+      20,
+      22
+    ]
+  },
+  "links": {
+    "L_adapter": [
+      23,
+      24,
+      26
+    ],
+    "L_gripper_base": [
+      19,
+      20,
+      22
+    ],
+    "L_gripper_link1": [
+      19,
+      20,
+      22
+    ],
+    "L_gripper_link2": [
+      19,
+      20,
+      22
+    ],
+    "R_adapter": [
+      23,
+      24,
+      26
+    ],
+    "R_gripper_base": [
+      19,
+      20,
+      22
+    ],
+    "R_gripper_link1": [
+      19,
+      20,
+      22
+    ],
+    "R_gripper_link2": [
+      19,
+      20,
+      22
+    ],
+    "AR5-5_07L_base": [
+      242,
+      243,
+      241
+    ],
+    "AR5-5_07L_link1": [
+      242,
+      243,
+      241
+    ],
+    "AR5-5_07L_link2": [
+      242,
+      243,
+      241
+    ],
+    "AR5-5_07L_link3": [
+      242,
+      243,
+      241
+    ],
+    "AR5-5_07L_link4": [
+      242,
+      243,
+      241
+    ],
+    "AR5-5_07L_link5": [
+      242,
+      243,
+      241
+    ],
+    "AR5-5_07L_link6": [
+      242,
+      243,
+      241
+    ],
+    "AR5-5_07L_link7": [
+      242,
+      243,
+      241
+    ],
+    "AR5-5_07R_base": [
+      242,
+      243,
+      241
+    ],
+    "AR5-5_07R_link1": [
+      242,
+      243,
+      241
+    ],
+    "AR5-5_07R_link2": [
+      242,
+      243,
+      241
+    ],
+    "AR5-5_07R_link3": [
+      242,
+      243,
+      241
+    ],
+    "AR5-5_07R_link4": [
+      242,
+      243,
+      241
+    ],
+    "AR5-5_07R_link5": [
+      242,
+      243,
+      241
+    ],
+    "AR5-5_07R_link6": [
+      242,
+      243,
+      241
+    ],
+    "AR5-5_07R_link7": [
+      242,
+      243,
+      241
+    ]
+  },
+  "camera": {
+    "eye": [
+      2.85,
+      3.14,
+      3.52
+    ],
+    "center": [
+      -0.06,
+      -0.27,
+      0.72
+    ],
+    "span": 3.01
+  },
+  "cad_triangles": 739204,
+  "visual_parts": 43,
+  "asset_files": 106,
+  "compared_meshes": 104,
+  "depth": [
+    {
+      "phase": "S0",
+      "tick": 1440,
+      "changed_z_samples": 0,
+      "samples": 3126688,
+      "max_z_delta_m": 0.0,
+      "arm_samples": 48597
+    },
+    {
+      "phase": "close",
+      "tick": 1882,
+      "changed_z_samples": 0,
+      "samples": 3126688,
+      "max_z_delta_m": 0.0,
+      "arm_samples": 51664
+    },
+    {
+      "phase": "proof",
+      "tick": 2036,
+      "changed_z_samples": 0,
+      "samples": 3126688,
+      "max_z_delta_m": 0.0,
+      "arm_samples": 45833
+    },
+    {
+      "phase": "place",
+      "tick": 3024,
+      "changed_z_samples": 0,
+      "samples": 3126688,
+      "max_z_delta_m": 0.0,
+      "arm_samples": 46358
+    },
+    {
+      "phase": "S1",
+      "tick": 5323,
+      "changed_z_samples": 0,
+      "samples": 3126688,
+      "max_z_delta_m": 0.0,
+      "arm_samples": 51687
+    },
+    {
+      "phase": "re_close",
+      "tick": 6097,
+      "changed_z_samples": 0,
+      "samples": 3126688,
+      "max_z_delta_m": 0.0,
+      "arm_samples": 54231
+    },
+    {
+      "phase": "re_proof",
+      "tick": 6254,
+      "changed_z_samples": 0,
+      "samples": 3126688,
+      "max_z_delta_m": 0.0,
+      "arm_samples": 54888
+    },
+    {
+      "phase": "re_hold",
+      "tick": 7174,
+      "changed_z_samples": 0,
+      "samples": 3126688,
+      "max_z_delta_m": 0.0,
+      "arm_samples": 51712
+    },
+    {
+      "phase": "S2",
+      "tick": 9209,
+      "changed_z_samples": 0,
+      "samples": 3126688,
+      "max_z_delta_m": 0.0,
+      "arm_samples": 48597
+    }
+  ],
+  "reference": "M7 Rig, same transform, same camera, M4 rasterizer",
+  "source": "b5667b36452381ad6a11d24dcf251496fb73d8294296f039bbb3fab255244394",
+  "motion": "705f12e9ec78a17a66e4e834fc317551a8333566d138c0360612c0a19069ce7f",
+  "studio": "602c5351466dbc345dcf815203e8dbf4009c00371763cdda03ecd7b656583de9"
+}

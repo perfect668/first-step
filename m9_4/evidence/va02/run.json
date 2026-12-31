@@ -1,0 +1,11 @@
+{
+  "start": "2026-12-31T06:40:41+00:00",
+  "end": "2026-12-31T06:42:38+00:00",
+  "rc": "0",
+  "case": "va02",
+  "source": "/root/gpufree-data/silr-enjade/results/m9_4_20261230T0542Z/va02",
+  "log_sha256": "fb56c2ed80e8702a0823268307085ab84b874f9559e68964cc35477ec169b3b2",
+  "log_starts": 1,
+  "rule": "f1f5a0dd2dbed9d2b88d3c42fdd04f3e08f87c87fc79a6d65d3a35764aa7a54f",
+  "freeze": "a1a620fc38a1f50560c79f9dc892336c8a9e79dba248725a7fc608e961e91974"
+}

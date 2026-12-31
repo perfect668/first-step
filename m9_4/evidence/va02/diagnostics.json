@@ -1,0 +1,89 @@
+{
+  "face_peak": 0,
+  "face_ticks": 0,
+  "support": {
+    "pad": {
+      "min_plane_gap_mm": 1.677358778418684,
+      "tick": 2341,
+      "part": "pad",
+      "triangle": 3477,
+      "inside_frames": 0,
+      "thick_frames": 1740,
+      "thickness_proxy_mm": 0.3226412215813159,
+      "mid_surface_depth_mm": 0.0
+    },
+    "pillow": {
+      "min_plane_gap_mm": null,
+      "tick": null,
+      "part": null,
+      "triangle": -1,
+      "inside_frames": 0,
+      "thick_frames": 0,
+      "thickness_proxy_mm": 0.0,
+      "mid_surface_depth_mm": 0.0
+    },
+    "rail": {
+      "min_plane_gap_mm": 2.4889310383337455,
+      "tick": 1934,
+      "part": "right_armrest2",
+      "triangle": 811,
+      "inside_frames": 0,
+      "thick_frames": 0,
+      "thickness_proxy_mm": 0.0,
+      "mid_surface_depth_mm": 0.0
+    },
+    "body": {
+      "min_plane_gap_mm": 2.1264363935893504,
+      "tick": 2926,
+      "part": "14",
+      "triangle": 3579,
+      "inside_frames": 0,
+      "thick_frames": 0,
+      "thickness_proxy_mm": 0.0,
+      "mid_surface_depth_mm": 0.0
+    }
+  },
+  "strain": {
+    "grip_intervals": [
+      {
+        "begin": 1882,
+        "end": 3024,
+        "max_ratio": 1.6486808061599731,
+        "tick": 2377,
+        "edge": [
+          1426,
+          1457
+        ],
+        "max_p99_ratio": 1.1502177715301514,
+        "max_step_mm": 19.546916961669922
+      },
+      {
+        "begin": 6097,
+        "end": 7174,
+        "max_ratio": 1.574260950088501,
+        "tick": 7172,
+        "edge": [
+          1550,
+          1581
+        ],
+        "max_p99_ratio": 1.0752263069152832,
+        "max_step_mm": 7.836704254150391
+      }
+    ],
+    "whole_max_ratio": 1.6486808061599731,
+    "whole_max_p99": 1.1502177715301514,
+    "max_step_mm": 19.546916961669922
+  },
+  "withdrawal": {
+    "S1": {
+      "window_steps": 120,
+      "mean_mm_per_s": 6.689828872680664,
+      "peak_mm_per_s": 169.25987243652344
+    },
+    "S2": {
+      "window_steps": 120,
+      "mean_mm_per_s": 5.080910682678223,
+      "peak_mm_per_s": 127.29430389404297
+    }
+  }
+}

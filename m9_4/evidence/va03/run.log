@@ -1,0 +1,77 @@
+start va03 va03 仿真真值输入 2026-12-31T06:42:39.760731+00:00 f1f5a0dd2dbed9d2b88d3c42fdd04f3e08f87c87fc79a6d65d3a35764aa7a54f
+ 1440 S0                 9.35s slide [10.5 10.5] N [ 0. -0.] peak [0. 0.]
+ 1734 approach          14.06s slide [10.544 10.456] N [-0.203  0.203] peak [0. 0.]
+first near-47--18--1 reserve mm 1.33
+ 1832 insert            14.88s slide [10.542 10.458] N [-0.191  0.192] peak [0. 0.]
+ 1882 close             15.34s slide [3.976 2.009] N [-10. -10.] peak [18.803 31.151]
+ 1906 press             15.56s slide [4.473 1.514] N [-10. -10.] peak [12.359 10.246]
+ 2014 lift              16.52s slide [4.435 1.532] N [-10. -10.] peak [12.869 10.54 ]
+ 2036 proof             16.72s slide [4.442 1.525] N [-10. -10.] peak [14.597 10.932]
+ 2178 lift_edge         17.96s slide [4.457 1.53 ] N [-10. -10.] peak [14.069 17.08 ]
+ 2365 clear_rim         19.52s slide [4.454 1.534] N [-10. -10.] peak [12.926 13.009]
+ 2585 to_knee           21.27s slide [4.489 1.5  ] N [-10. -10.] peak [13.381 11.817]
+ 2819 turn              23.21s slide [4.478 1.505] N [-10. -10.] peak [13.475 12.48 ]
+ 3049 place             25.22s slide [3.728 2.258] N [-10. -10.] peak [21.79  15.154]
+ 3124 open              25.87s slide [10.497 10.503] N [ 0.013 -0.013] peak [0.637 0.   ]
+ 3142 free              26.03s slide [10.497 10.503] N [ 0.013 -0.013] peak [0. 0.]
+ 3217 release           26.64s slide [10.498 10.502] N [ 0.008 -0.009] peak [0. 0.]
+ 3366 clear_fold        27.93s slide [10.503 10.497] N [-0.016  0.016] peak [0. 0.]
+ 3540 return            29.57s slide [10.511 10.489] N [-0.05  0.05] peak [0. 0.]
+ 3704 withdraw          31.10s slide [10.525 10.475] N [-0.113  0.113] peak [0. 0.]
+ 3883 outside           32.87s slide [10.541 10.459] N [-0.188  0.188] peak [0. 0.]
+ 5323 S1                44.00s slide [10.537 10.463] N [-0.171  0.17 ] peak [0. 0.]
+ 5563 re_mid            56.71s slide [10.551 10.45 ] N [-0.232  0.232] peak [0. 0.]
+ 5947 re_approach       60.64s slide [10.54 10.46] N [-0.185  0.185] peak [0. 0.]
+second near-49--24--1-yaw+7-pre45 reserve mm 3.38
+ 6047 re_insert         61.95s slide [10.54 10.46] N [-0.182  0.183] peak [0. 0.]
+ 6097 re_close          62.46s slide [3.953 2.028] N [-10. -10.] peak [11.528 11.867]
+ 6121 re_press          62.73s slide [4.437 1.538] N [-10. -10.] peak [11.045 10.864]
+ 6232 re_lift           63.90s slide [4.444 1.534] N [-10. -10.] peak [14.18  17.088]
+ 6254 re_proof          64.15s slide [4.467 1.516] N [-10. -10.] peak [12.508 13.736]
+ 6410 re_free_fold      65.78s slide [4.453 1.527] N [-10. -10.] peak [14.498 14.076]
+ 6608 re_high           67.88s slide [4.47  1.511] N [-10. -10.] peak [18.942 17.307]
+ 6818 re_spread         70.11s slide [4.477 1.503] N [-10. -10.] peak [15.496 13.134]
+ 7016 re_foot           72.24s slide [4.482 1.501] N [-10. -10.] peak [24.732 11.967]
+ 7156 re_drape          73.74s slide [4.461 1.536] N [-10. -10.] peak [18.749  9.977]
+ 7174 re_hold           73.95s slide [4.469 1.515] N [-10. -10.] peak [23.054 30.217]
+ 7225 re_open           74.51s slide [10.545 10.455] N [-0.206  0.205] peak [4.253 0.   ]
+ 7332 re_leave          75.67s slide [10.545 10.455] N [-0.206  0.206] peak [0. 0.]
+ 7445 re_clear          76.93s slide [10.545 10.455] N [-0.206  0.206] peak [0. 0.]
+ 7769 re_park           80.61s slide [10.5 10.5] N [-0.002  0.002] peak [0. 0.]
+ 9209 S2                93.40s slide [10.5 10.5] N [ 0. -0.] peak [0. 0.]
+va03 right calf [100.0, 5.98, 100.0] {'S0': True, 'S1': True, 'S2': True}
+grip 1 deep held clear True True True missing 0 0 lift 62.77458090068802 xy 799.2544679185388
+  close 24.678 5.99 [ 9.796 10.013]
+  press 24.706 5.99 [9.562 9.543]
+  lift 24.449 5.97 [9.871 9.699]
+  proof 24.454 5.97 [9.847 9.896]
+  midway 20.203 5.98 [8.88  8.722]
+  before_open 9.302 5.99 [ 8.973 10.784]
+  open width not spanned 21.0 [0. 0.]
+  withdrawn width not spanned 21.0 [0. 0.]
+grip 2 deep held clear True True True missing 0 0 lift 49.543528336472654 xy 743.6455056486523
+  close 11.773 5.98 [9.489 9.83 ]
+  press 11.786 5.98 [11.045 10.864]
+  lift 11.892 5.98 [9.776 9.222]
+  proof 11.934 5.98 [9.726 8.927]
+  midway 12.677 5.98 [10.135  8.666]
+  before_open 12.464 5.98 [10.875  8.981]
+  open width not spanned 21.0 [0. 0.]
+  withdrawn width not spanned 21.0 [0. 0.]
+va03 rigid_and_limits True issues []
+va03 pad 1.5724 0
+va03 pillow 3.2 0
+va03 rail 2.2309 0
+va03 body 2.4082 0
+va03 strain {'grip_intervals': [{'begin': 1882, 'end': 3049, 'max_ratio': np.float32(1.5730785), 'tick': np.int64(2375), 'edge': array([1426, 1457], dtype=int32), 'max_p99_ratio': np.float32(1.1529924), 'max_step_mm': np.float32(14.684146)}, {'begin': 6097, 'end': 7174, 'max_ratio': np.float32(1.5119123), 'tick': np.int64(6925), 'edge': array([1550, 1581], dtype=int32), 'max_p99_ratio': np.float32(1.0557004), 'max_step_mm': np.float32(6.139805)}], 'whole_max_ratio': np.float32(1.5730785), 'whole_max_p99': np.float32(1.1529924), 'max_step_mm': np.float32(14.684146)} face 0
+va03 complete True issues [] flags [] ik {'first': {'candidates': 4, 'seven': 0, 'eleven': 4, 'both': 0}, 'second': {'candidates': 21, 'seven': 1, 'eleven': 10, 'both': 1}}
+va03 grip 1 1168 ticks, unavailable cuts 0 missing two-pad load 0
+va03 grip 2 1078 ticks, unavailable cuts 0 missing two-pad load 0
+va03 right calf {'S0': 100.0, 'S1': 5.979, 'S2': 100.0}
+  grip 1 close mm 24.68 N [ 9.796 10.013]
+  grip 1 proof mm 24.45 N [9.847 9.896]
+  grip 1 before_open mm 9.3 N [ 8.973 10.784]
+  grip 2 close mm 11.77 N [9.489 9.83 ]
+  grip 2 proof mm 11.93 N [9.726 8.927]
+  grip 2 before_open mm 12.46 N [10.875  8.981]
+va03 3 states, 16 actual-pose frames verified

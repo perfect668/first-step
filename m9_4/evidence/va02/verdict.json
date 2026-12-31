@@ -1,0 +1,98 @@
+{
+  "scene": {
+    "id": "va02",
+    "split": "validation",
+    "x_mm": -3.5531,
+    "y_mm": 12.1563,
+    "yaw_deg": 0.4356,
+    "seed": 990955181,
+    "source": "stratified"
+  },
+  "tag": "va02",
+  "input": "仿真真值输入",
+  "control": false,
+  "endpoint_probe": null,
+  "clock_steps": 9209,
+  "observed_frames": 7770,
+  "free": 1891,
+  "status": {
+    "status": "completed",
+    "tick": 9209
+  },
+  "ik": {
+    "first": {
+      "candidates": 7,
+      "seven": 0,
+      "eleven": 7,
+      "both": 0
+    },
+    "second": {
+      "candidates": 18,
+      "seven": 2,
+      "eleven": 4,
+      "both": 2
+    }
+  },
+  "grips": [
+    {
+      "deep": true,
+      "carried": false,
+      "load_release": false,
+      "clear": true,
+      "close_mm": 14.345576895368986,
+      "hold_mm": 14.361604830768476,
+      "proof_mm": 14.480469747486772,
+      "before_open_mm": null,
+      "minimum_mm": 0.16123665019879496,
+      "missing_sections": 50,
+      "missing_pressure": 0,
+      "material_lift_mm": 55.61140841330123,
+      "horizontal_mm": 737.3646808699718
+    },
+    {
+      "deep": true,
+      "carried": true,
+      "load_release": true,
+      "clear": true,
+      "close_mm": 12.165729854169204,
+      "hold_mm": 12.166268028655125,
+      "proof_mm": 12.362641429432587,
+      "before_open_mm": 12.117840544016815,
+      "minimum_mm": 11.898382430073973,
+      "missing_sections": 0,
+      "missing_pressure": 0,
+      "material_lift_mm": 49.63106382146247,
+      "horizontal_mm": 702.626454300458
+    }
+  ],
+  "stages": {
+    "S0": {
+      "calf": 1.0,
+      "face_points": 0,
+      "worst_new": 0.0,
+      "ok": true
+    },
+    "S1": {
+      "calf": 0.2104255319148936,
+      "face_points": 0,
+      "worst_new": 0.01492938590248454,
+      "ok": false
+    },
+    "S2": {
+      "calf": 1.0,
+      "face_points": 0,
+      "worst_new": 0.01540383672565672,
+      "ok": true
+    }
+  },
+  "reached_second": true,
+  "coverage": false,
+  "issues": [
+    "grip 1 lost continuous hold",
+    "S1 right calf"
+  ],
+  "flags": [],
+  "valid": true,
+  "withdrawal": true,
+  "complete": false
+}

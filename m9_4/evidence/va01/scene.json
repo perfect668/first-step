@@ -1,0 +1,9 @@
+{
+  "id": "va01",
+  "split": "validation",
+  "x_mm": 8.4592,
+  "y_mm": 5.4243,
+  "yaw_deg": 0.1346,
+  "seed": 684324039,
+  "source": "stratified"
+}

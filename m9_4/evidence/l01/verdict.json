@@ -1,0 +1,79 @@
+{
+  "scene": {
+    "id": "tr00",
+    "split": "train",
+    "x_mm": 0.0,
+    "y_mm": 0.0,
+    "yaw_deg": 0.0,
+    "seed": 1285099767,
+    "source": "M6 train only"
+  },
+  "tag": "l01",
+  "input": "仿真真值输入",
+  "control": false,
+  "endpoint_probe": null,
+  "clock_steps": 9209,
+  "observed_frames": 7770,
+  "free": 1891,
+  "status": null,
+  "ik": {},
+  "grips": [
+    {
+      "deep": true,
+      "carried": true,
+      "load_release": true,
+      "clear": true,
+      "close_mm": 19.637064878492396,
+      "hold_mm": 19.61276614497347,
+      "proof_mm": 19.259654642504877,
+      "before_open_mm": 18.0677879578761,
+      "minimum_mm": 16.68476050473968,
+      "missing_sections": 0,
+      "missing_pressure": 0,
+      "material_lift_mm": 59.744539607692104,
+      "horizontal_mm": 807.8753689567106
+    },
+    {
+      "deep": true,
+      "carried": true,
+      "load_release": true,
+      "clear": true,
+      "close_mm": 11.957421203957054,
+      "hold_mm": 12.126583209038191,
+      "proof_mm": 12.227439943180359,
+      "before_open_mm": 11.72249049232272,
+      "minimum_mm": 11.652967054439255,
+      "missing_sections": 0,
+      "missing_pressure": 0,
+      "material_lift_mm": 49.4261899623624,
+      "horizontal_mm": 777.9645243674629
+    }
+  ],
+  "stages": {
+    "S0": {
+      "calf": 1.0,
+      "face_points": 0,
+      "worst_new": 0.0,
+      "ok": true
+    },
+    "S1": {
+      "calf": 0.14468085106382977,
+      "face_points": 0,
+      "worst_new": 0.029909026710422466,
+      "ok": true
+    },
+    "S2": {
+      "calf": 1.0,
+      "face_points": 0,
+      "worst_new": 0.011906646822255297,
+      "ok": true
+    }
+  },
+  "reached_second": true,
+  "coverage": true,
+  "issues": [],
+  "flags": [],
+  "valid": true,
+  "withdrawal": true,
+  "complete": true
+}

@@ -1,0 +1,877 @@
+{
+  "case": {
+    "id": "tr00",
+    "split": "train",
+    "x_mm": 0.0,
+    "y_mm": 0.0,
+    "yaw_deg": 0.0,
+    "seed": 1285099767,
+    "source": "M6 train only"
+  },
+  "tag": "b11",
+  "coverage": {
+    "S0": {
+      "right_calf": {
+        "total": 9400,
+        "covered": 9400,
+        "fraction": 1.0,
+        "baseline_covered": 9400,
+        "lost": 0,
+        "exposed": 0.0
+      },
+      "other_calf": {
+        "total": 11991,
+        "covered": 11991,
+        "fraction": 1.0,
+        "baseline_covered": 11991,
+        "lost": 0,
+        "exposed": 0.0
+      },
+      "right_thigh": {
+        "total": 24073,
+        "covered": 24073,
+        "fraction": 1.0,
+        "baseline_covered": 24073,
+        "lost": 0,
+        "exposed": 0.0
+      },
+      "left_thigh": {
+        "total": 24334,
+        "covered": 24334,
+        "fraction": 1.0,
+        "baseline_covered": 24334,
+        "lost": 0,
+        "exposed": 0.0
+      },
+      "trunk": {
+        "total": 63241,
+        "covered": 63158,
+        "fraction": 0.998687560285258,
+        "baseline_covered": 63158,
+        "lost": 0,
+        "exposed": 0.0
+      },
+      "face": {
+        "total": 10395,
+        "covered": 0,
+        "fraction": 0.0,
+        "baseline_covered": 0,
+        "lost": 0,
+        "exposed": null
+      }
+    }
+  },
+  "passes": {
+    "S0": true
+  },
+  "coverage_ok": false,
+  "grips": [
+    {
+      "side": "near",
+      "anchor": [
+        1.305,
+        0.0
+      ],
+      "command_start": 1833,
+      "open_command": 2160,
+      "stable_ticks": 278,
+      "missing_sections": 278,
+      "missing_bilateral": 278,
+      "longest_section_loss": 278,
+      "longest_pressure_loss": 278,
+      "min_confirmed_mm": null,
+      "min_loads_N": [
+        0.0,
+        0.0
+      ],
+      "deep": false,
+      "carried": false,
+      "tool_opened_and_clear": true,
+      "released_with_load": false,
+      "material_lift_mm": null,
+      "material_transport_xy_mm": null,
+      "checkpoints": {
+        "close": {
+          "tick": 1882,
+          "gap_mm": 2.1909413225234733,
+          "depth_mm": null,
+          "reason": "hem outside entrance",
+          "cuts": [
+            {
+              "x_mm": -8.0,
+              "edge": [
+                1333,
+                1364
+              ],
+              "weight": 0.5466474711221344,
+              "uv_m": [
+                1.306399424133664,
+                0.0
+              ],
+              "xyz_mm": [
+                -8.000000000000002,
+                -37.464674968601884,
+                40.68085285780019
+              ],
+              "axial_mm": -40.68085285780019,
+              "reason": "hem outside entrance",
+              "faces": [],
+              "yz_mm": [
+                [
+                  -37.464674968601884,
+                  40.68085285780019
+                ]
+              ]
+            },
+            {
+              "x_mm": 0.0,
+              "edge": [
+                1333,
+                1364
+              ],
+              "weight": 0.2862507414060817,
+              "uv_m": [
+                1.2985875222421823,
+                0.0
+              ],
+              "xyz_mm": [
+                0.0,
+                -37.467376347255346,
+                40.68575605611305
+              ],
+              "axial_mm": -40.68575605611305,
+              "reason": "hem outside entrance",
+              "faces": [],
+              "yz_mm": [
+                [
+                  -37.467376347255346,
+                  40.68575605611305
+                ]
+              ]
+            },
+            {
+              "x_mm": 8.0,
+              "edge": [
+                1333,
+                1364
+              ],
+              "weight": 0.025854011690029016,
+              "uv_m": [
+                1.2907756203507008,
+                0.0
+              ],
+              "xyz_mm": [
+                8.0,
+                -37.47007772590881,
+                40.69065925442591
+              ],
+              "axial_mm": -40.69065925442591,
+              "reason": "hem outside entrance",
+              "faces": [],
+              "yz_mm": [
+                [
+                  -37.47007772590881,
+                  40.69065925442591
+                ]
+              ]
+            }
+          ],
+          "pads": [
+            {
+              "N": 0.0,
+              "rows": 0,
+              "tangential_N": 0.0
+            },
+            {
+              "N": 0.0,
+              "rows": 0,
+              "tangential_N": 0.0
+            }
+          ],
+          "pressure_both": false,
+          "deep": false
+        },
+        "press": {
+          "tick": 1906,
+          "gap_mm": 2.190934975196812,
+          "depth_mm": null,
+          "reason": "hem outside entrance",
+          "cuts": [
+            {
+              "x_mm": -8.0,
+              "edge": [
+                1333,
+                1364
+              ],
+              "weight": 0.5469706569195675,
+              "uv_m": [
+                1.3064091197075869,
+                0.0
+              ],
+              "xyz_mm": [
+                -7.999999999999998,
+                -37.25869216955401,
+                40.51064028858979
+              ],
+              "axial_mm": -40.51064028858979,
+              "reason": "hem outside entrance",
+              "faces": [],
+              "yz_mm": [
+                [
+                  -37.25869216955401,
+                  40.51064028858979
+                ]
+              ]
+            },
+            {
+              "x_mm": 0.0,
+              "edge": [
+                1333,
+                1364
+              ],
+              "weight": 0.2866376968517312,
+              "uv_m": [
+                1.298599130905552,
+                0.0
+              ],
+              "xyz_mm": [
+                0.0,
+                -37.23788549708032,
+                40.50901979131859
+              ],
+              "axial_mm": -40.50901979131859,
+              "reason": "hem outside entrance",
+              "faces": [],
+              "yz_mm": [
+                [
+                  -37.23788549708032,
+                  40.50901979131859
+                ]
+              ]
+            },
+            {
+              "x_mm": 8.0,
+              "edge": [
+                1333,
+                1364
+              ],
+              "weight": 0.02630473678389484,
+              "uv_m": [
+                1.290789142103517,
+                0.0
+              ],
+              "xyz_mm": [
+                8.0,
+                -37.21707882460664,
+                40.5073992940474
+              ],
+              "axial_mm": -40.5073992940474,
+              "reason": "hem outside entrance",
+              "faces": [],
+              "yz_mm": [
+                [
+                  -37.21707882460664,
+                  40.5073992940474
+                ]
+              ]
+            }
+          ],
+          "pads": [
+            {
+              "N": 0.0,
+              "rows": 0,
+              "tangential_N": 0.0
+            },
+            {
+              "N": 0.0,
+              "rows": 0,
+              "tangential_N": 0.0
+            }
+          ],
+          "pressure_both": false,
+          "deep": false
+        },
+        "lift": {
+          "tick": 2014,
+          "gap_mm": 2.1909066537754,
+          "depth_mm": null,
+          "reason": "hem outside entrance",
+          "cuts": [
+            {
+              "x_mm": -8.0,
+              "edge": [
+                1333,
+                1364
+              ],
+              "weight": 0.3846961117998493,
+              "uv_m": [
+                1.3015408833539954,
+                0.0
+              ],
+              "xyz_mm": [
+                -8.0,
+                -59.143945762935424,
+                81.31499216391097
+              ],
+              "axial_mm": -81.31499216391097,
+              "reason": "hem outside entrance",
+              "faces": [],
+              "yz_mm": [
+                [
+                  -59.143945762935424,
+                  81.31499216391097
+                ]
+              ]
+            },
+            {
+              "x_mm": 0.0,
+              "edge": [
+                1333,
+                1364
+              ],
+              "weight": 0.12452277575964582,
+              "uv_m": [
+                1.2937356832727893,
+                0.0
+              ],
+              "xyz_mm": [
+                0.0,
+                -59.14143917104436,
+                81.29362510454365
+              ],
+              "axial_mm": -81.29362510454365,
+              "reason": "hem outside entrance",
+              "faces": [],
+              "yz_mm": [
+                [
+                  -59.14143917104436,
+                  81.29362510454365
+                ]
+              ]
+            },
+            {
+              "x_mm": 8.0,
+              "edge": [
+                1302,
+                1333
+              ],
+              "weight": 0.8646754349573319,
+              "uv_m": [
+                1.28594026304872,
+                0.0
+              ],
+              "xyz_mm": [
+                8.0,
+                -59.06669206992373,
+                81.26748967075778
+              ],
+              "axial_mm": -81.26748967075778,
+              "reason": "hem outside entrance",
+              "faces": [],
+              "yz_mm": [
+                [
+                  -59.06669206992373,
+                  81.26748967075778
+                ]
+              ]
+            }
+          ],
+          "pads": [
+            {
+              "N": 0.0,
+              "rows": 0,
+              "tangential_N": 0.0
+            },
+            {
+              "N": 0.0,
+              "rows": 0,
+              "tangential_N": 0.0
+            }
+          ],
+          "pressure_both": false,
+          "deep": false
+        },
+        "proof": {
+          "tick": 2036,
+          "gap_mm": 2.1908468775653898,
+          "depth_mm": null,
+          "reason": "hem outside entrance",
+          "cuts": [
+            {
+              "x_mm": -8.0,
+              "edge": [
+                1333,
+                1364
+              ],
+              "weight": 0.3850522774655706,
+              "uv_m": [
+                1.3015515683239671,
+                0.0
+              ],
+              "xyz_mm": [
+                -8.0,
+                -59.05760220270922,
+                81.27251491940784
+              ],
+              "axial_mm": -81.27251491940784,
+              "reason": "hem outside entrance",
+              "faces": [],
+              "yz_mm": [
+                [
+                  -59.05760220270922,
+                  81.27251491940784
+                ]
+              ]
+            },
+            {
+              "x_mm": 0.0,
+              "edge": [
+                1333,
+                1364
+              ],
+              "weight": 0.12479528132804237,
+              "uv_m": [
+                1.2937438584398413,
+                0.0
+              ],
+              "xyz_mm": [
+                0.0,
+                -59.058921129579836,
+                81.26224277193008
+              ],
+              "axial_mm": -81.26224277193008,
+              "reason": "hem outside entrance",
+              "faces": [],
+              "yz_mm": [
+                [
+                  -59.058921129579836,
+                  81.26224277193008
+                ]
+              ]
+            },
+            {
+              "x_mm": 8.0,
+              "edge": [
+                1302,
+                1333
+              ],
+              "weight": 0.8648543216877155,
+              "uv_m": [
+                1.2859456296506315,
+                0.0
+              ],
+              "xyz_mm": [
+                8.0,
+                -58.985896702912854,
+                81.24488184286432
+              ],
+              "axial_mm": -81.24488184286432,
+              "reason": "hem outside entrance",
+              "faces": [],
+              "yz_mm": [
+                [
+                  -58.985896702912854,
+                  81.24488184286432
+                ]
+              ]
+            }
+          ],
+          "pads": [
+            {
+              "N": 0.0,
+              "rows": 0,
+              "tangential_N": 0.0
+            },
+            {
+              "N": 0.0,
+              "rows": 0,
+              "tangential_N": 0.0
+            }
+          ],
+          "pressure_both": false,
+          "deep": false
+        },
+        "midway": {
+          "tick": 2097,
+          "gap_mm": 2.190914349019738,
+          "depth_mm": null,
+          "reason": "hem outside entrance",
+          "cuts": [
+            {
+              "x_mm": -8.0,
+              "edge": [
+                1302,
+                1333
+              ],
+              "weight": 0.3575832602165492,
+              "uv_m": [
+                1.2707274978064964,
+                0.0
+              ],
+              "xyz_mm": [
+                -8.0,
+                -62.14467765520901,
+                81.6546496357626
+              ],
+              "axial_mm": -81.6546496357626,
+              "reason": "hem outside entrance",
+              "faces": [],
+              "yz_mm": [
+                [
+                  -62.14467765520901,
+                  81.6546496357626
+                ]
+              ]
+            },
+            {
+              "x_mm": 0.0,
+              "edge": [
+                1302,
+                1333
+              ],
+              "weight": 0.09800795147285861,
+              "uv_m": [
+                1.2629402385441857,
+                0.0
+              ],
+              "xyz_mm": [
+                0.0,
+                -61.997397837943474,
+                81.62784847190983
+              ],
+              "axial_mm": -81.62784847190983,
+              "reason": "hem outside entrance",
+              "faces": [],
+              "yz_mm": [
+                [
+                  -61.997397837943474,
+                  81.62784847190983
+                ]
+              ]
+            },
+            {
+              "x_mm": 8.0,
+              "edge": [
+                1271,
+                1302
+              ],
+              "weight": 0.8386051347077731,
+              "uv_m": [
+                1.255158154041233,
+                0.0
+              ],
+              "xyz_mm": [
+                8.0,
+                -61.73754977447542,
+                81.58054436089847
+              ],
+              "axial_mm": -81.58054436089847,
+              "reason": "hem outside entrance",
+              "faces": [],
+              "yz_mm": [
+                [
+                  -61.73754977447542,
+                  81.58054436089847
+                ]
+              ]
+            }
+          ],
+          "pads": [
+            {
+              "N": 0.0,
+              "rows": 0,
+              "tangential_N": 0.0
+            },
+            {
+              "N": 0.0,
+              "rows": 0,
+              "tangential_N": 0.0
+            }
+          ],
+          "pressure_both": false,
+          "deep": false
+        },
+        "before_open": {
+          "tick": 2159,
+          "gap_mm": 2.1908911425166067,
+          "depth_mm": null,
+          "reason": "hem outside entrance",
+          "cuts": [
+            {
+              "x_mm": -8.0,
+              "edge": [
+                1271,
+                1302
+              ],
+              "weight": 0.7068097724648553,
+              "uv_m": [
+                1.2512042931739458,
+                0.0
+              ],
+              "xyz_mm": [
+                -7.999999999999998,
+                -63.46733353414398,
+                81.67139912733882
+              ],
+              "axial_mm": -81.67139912733882,
+              "reason": "hem outside entrance",
+              "faces": [],
+              "yz_mm": [
+                [
+                  -63.46733353414398,
+                  81.67139912733882
+                ]
+              ]
+            },
+            {
+              "x_mm": 0.0,
+              "edge": [
+                1271,
+                1302
+              ],
+              "weight": 0.447399692277489,
+              "uv_m": [
+                1.2434219907683246,
+                0.0
+              ],
+              "xyz_mm": [
+                0.0,
+                -63.14479469424502,
+                81.61952366518221
+              ],
+              "axial_mm": -81.61952366518221,
+              "reason": "hem outside entrance",
+              "faces": [],
+              "yz_mm": [
+                [
+                  -63.14479469424502,
+                  81.61952366518221
+                ]
+              ]
+            },
+            {
+              "x_mm": 8.0,
+              "edge": [
+                1271,
+                1302
+              ],
+              "weight": 0.18798961209012266,
+              "uv_m": [
+                1.2356396883627037,
+                0.0
+              ],
+              "xyz_mm": [
+                8.0,
+                -62.82225585434606,
+                81.56764820302563
+              ],
+              "axial_mm": -81.56764820302563,
+              "reason": "hem outside entrance",
+              "faces": [],
+              "yz_mm": [
+                [
+                  -62.82225585434606,
+                  81.56764820302563
+                ]
+              ]
+            }
+          ],
+          "pads": [
+            {
+              "N": 0.0,
+              "rows": 0,
+              "tangential_N": 0.0
+            },
+            {
+              "N": 0.0,
+              "rows": 0,
+              "tangential_N": 0.0
+            }
+          ],
+          "pressure_both": false,
+          "deep": false
+        },
+        "open": {
+          "tick": 2206,
+          "gap_mm": 20.999938443189812,
+          "depth_mm": null,
+          "reason": "hem outside entrance",
+          "cuts": [
+            {
+              "x_mm": -8.0,
+              "edge": [
+                1271,
+                1302
+              ],
+              "weight": 0.7068832913680253,
+              "uv_m": [
+                1.2512064987410407,
+                0.0
+              ],
+              "xyz_mm": [
+                -8.0,
+                -63.441133791223464,
+                81.53808269628743
+              ],
+              "axial_mm": -81.53808269628743,
+              "reason": "hem outside entrance",
+              "faces": [],
+              "yz_mm": [
+                [
+                  -63.441133791223464,
+                  81.53808269628743
+                ]
+              ]
+            },
+            {
+              "x_mm": 0.0,
+              "edge": [
+                1271,
+                1302
+              ],
+              "weight": 0.4475905064149319,
+              "uv_m": [
+                1.243427715192448,
+                0.0
+              ],
+              "xyz_mm": [
+                0.0,
+                -63.116805007070155,
+                81.48722632744291
+              ],
+              "axial_mm": -81.48722632744291,
+              "reason": "hem outside entrance",
+              "faces": [],
+              "yz_mm": [
+                [
+                  -63.116805007070155,
+                  81.48722632744291
+                ]
+              ]
+            },
+            {
+              "x_mm": 8.0,
+              "edge": [
+                1271,
+                1302
+              ],
+              "weight": 0.18829772146183849,
+              "uv_m": [
+                1.2356489316438553,
+                0.0
+              ],
+              "xyz_mm": [
+                8.0,
+                -62.79247622291685,
+                81.43636995859838
+              ],
+              "axial_mm": -81.43636995859838,
+              "reason": "hem outside entrance",
+              "faces": [],
+              "yz_mm": [
+                [
+                  -62.79247622291685,
+                  81.43636995859838
+                ]
+              ]
+            }
+          ],
+          "pads": [
+            {
+              "N": 0.0,
+              "rows": 0,
+              "tangential_N": 0.0
+            },
+            {
+              "N": 0.0,
+              "rows": 0,
+              "tangential_N": 0.0
+            }
+          ],
+          "pressure_both": false,
+          "deep": false
+        },
+        "withdrawn": {
+          "tick": 2413,
+          "gap_mm": 21.00006696148091,
+          "depth_mm": null,
+          "reason": "hem outside entrance",
+          "cuts": [
+            {
+              "x_mm": -8.0,
+              "edge": [
+                1271,
+                1302
+              ],
+              "weight": 0.419097372841482,
+              "uv_m": [
+                1.2425729211852445,
+                0.0
+              ],
+              "xyz_mm": [
+                -7.999999999999999,
+                -89.74286387469704,
+                160.64001665321516
+              ],
+              "axial_mm": -160.64001665321516,
+              "reason": "hem outside entrance",
+              "faces": [],
+              "yz_mm": [
+                [
+                  -89.74286387469704,
+                  160.64001665321516
+                ]
+              ]
+            },
+            {
+              "x_mm": 0.0,
+              "edge": [
+                1271,
+                1302
+              ],
+              "weight": 0.1598980909611683,
+              "uv_m": [
+                1.234796942728835,
+                0.0
+              ],
+              "xyz_mm": [
+                0.0,
+                -89.40810381480036,
+                160.57516877342354
+              ],
+              "axial_mm": -160.57516877342354,
+              "reason": "hem outside entrance",
+              "faces": [],
+              "yz_mm": [
+                [
+                  -89.40810381480036,
+                  160.57516877342354
+                ]
+              ]
+            },
+            {
+              "x_mm": 8.0,
+              "reason": "width not spanned",
+              "candidates": []
+            }
+          ],
+          "pads": [
+            {
+              "N": 0.0,
+              "rows": 0,
+              "tangential_N": 0.0
+            },
+            {
+              "N": 0.0,
+              "rows": 0,
+              "tangential_N": 0.0
+            }
+          ],
+          "pressure_both": false,
+          "deep": false
+        }
+      }
+    }
+  ],
+  "frames": 974
+}

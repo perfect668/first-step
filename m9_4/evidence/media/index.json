@@ -1,0 +1,10 @@
+{
+  "va03": "va03",
+  "va00": "va00",
+  "va01": "va01",
+  "va02": "va02",
+  "tx09": "train/tx09",
+  "development": "l01",
+  "normal": "b10",
+  "miss": "b11"
+}

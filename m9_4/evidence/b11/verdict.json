@@ -1,0 +1,77 @@
+{
+  "scene": {
+    "id": "tr00",
+    "split": "train",
+    "x_mm": 0.0,
+    "y_mm": 0.0,
+    "yaw_deg": 0.0,
+    "seed": 1285099767,
+    "source": "M6 train only"
+  },
+  "tag": "b11",
+  "input": "仿真真值输入",
+  "control": true,
+  "endpoint_probe": {
+    "edge": [
+      1333,
+      1364
+    ],
+    "proof_mm": [
+      0.045999884605407715,
+      -0.15741586685180664,
+      -0.3241896629333496
+    ],
+    "hold_mm": [
+      0.13720989227294922,
+      -0.58765709400177,
+      0.04026293754577637
+    ],
+    "out_mm": [
+      0.25822222232818604,
+      -0.46934187412261963,
+      -0.35709142684936523
+    ],
+    "peak_abs_z_mm": 0.6120204925537109,
+    "tip_lift_mm": 49.993924096521255
+  },
+  "clock_steps": 2413,
+  "observed_frames": 974,
+  "free": 1891,
+  "status": null,
+  "ik": {},
+  "grips": [
+    {
+      "deep": false,
+      "carried": false,
+      "load_release": false,
+      "clear": true,
+      "close_mm": null,
+      "hold_mm": null,
+      "proof_mm": null,
+      "before_open_mm": null,
+      "minimum_mm": null,
+      "missing_sections": 278,
+      "missing_pressure": 278,
+      "material_lift_mm": null,
+      "horizontal_mm": null
+    }
+  ],
+  "stages": {
+    "S0": {
+      "calf": 1.0,
+      "face_points": 0,
+      "worst_new": 0.0,
+      "ok": true
+    }
+  },
+  "reached_second": false,
+  "coverage": false,
+  "issues": [
+    "grip 1 unconfirmed or shallow",
+    "grip 1 lost continuous hold"
+  ],
+  "flags": [],
+  "valid": true,
+  "withdrawal": false,
+  "complete": false
+}

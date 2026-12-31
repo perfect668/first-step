@@ -1,0 +1,50 @@
+{
+  "tag": "va03",
+  "source": {
+    "mesh.npz": "7e4f948af7b4ca978fc58249a058a3077a208b246509c06c6a482b1555177436",
+    "raw.npz": "2915c6973e808fd843c631113b2af50abe47b9d814fb1a7527c12b256e197c38",
+    "motion.npz": "cdc37fbff224d496e1d1967bfd4f357c28abbf2b9c2c32c7e586eb13f8b5f607",
+    "steps.json": "4aea92d355fb7c0f74b75a0d74e1fefcaaefc835899fbfc5168e874e0706c951",
+    "metrics.json": "3723dd394eea3fc9639d7a709a2b28465cc8e6beff0a54f599bab7ab2a27f9f6",
+    "verdict.json": "2c527f4b37e2059bfeba15c4c5891480880bfd6002b466e9bd6ea093a1c1d636",
+    "rays.npz": "e8b797e5c0ed64438f3f2519f22f2a0f29ae684c2d35b5cee5bd886f2d7c5541"
+  },
+  "frames": 1108,
+  "camera": {
+    "eye": [
+      2.85,
+      3.14,
+      3.52
+    ],
+    "center": [
+      -0.06,
+      -0.27,
+      0.72
+    ],
+    "span": 3.01
+  },
+  "finish": {
+    "version": "white-arms-v2",
+    "source": "User reference for M7. Visual materials only, original H1 meshes and contact geometry.",
+    "arm": [
+      242,
+      243,
+      241
+    ],
+    "adapter": [
+      23,
+      24,
+      26
+    ],
+    "gripper": [
+      19,
+      20,
+      22
+    ]
+  },
+  "output": "3c2e9005181422549e42823c791e79a2de74f3685307654b481bd317fdeff6f3",
+  "schedule": "b95af6ff95033fc2441c197cf279da182fcb436e6cf3717b7e04ab1b878a9922",
+  "same_timeline": true,
+  "renderer": "602c5351466dbc345dcf815203e8dbf4009c00371763cdda03ecd7b656583de9",
+  "antialias": 2
+}
